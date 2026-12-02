@@ -247,6 +247,9 @@ fn workspace_floating(name: &str) -> Vec<Floating<PanelKind>> {
 
 /// The height of a frame's tab strip ([`Tokens::tab_h`]).
 pub const TAB_STRIP: f32 = 30.0;
+/// Width of the Default workspace's right column: wide enough for the Properties, Align, Audio and
+/// Effects & Presets tabs to show their whole names.
+pub const DEFAULT_RIGHT_COLUMN: f32 = 404.0;
 /// The height of Default's Preview frame: its tab strip over a 46-point body that fits the
 /// playback controls.
 pub const PREVIEW_FRAME: f32 = TAB_STRIP + 46.0;
@@ -396,7 +399,7 @@ fn workspace_root(name: &str) -> Node<PanelKind> {
         // Default (as in After Effects): Project/Effect Controls | Composition over the Timeline,
         // and a full-height right column: a short Preview frame above the Properties frame.
         _ => hsplit(
-            FixedSecond(300.0),
+            FixedSecond(DEFAULT_RIGHT_COLUMN),
             vsplit(
                 Ratio(0.56),
                 hsplit(FixedFirst(300.0), tabs(&[Project, EffectControls], 0), tabs(&[Composition, Layer], 0)),
@@ -750,7 +753,7 @@ mod tests {
     #[test]
     fn default_right_column_is_a_short_preview_frame_over_the_properties_frame() {
         let default = workspace("Default");
-        let Some(Node::Split { second, size: SplitSize::FixedSecond(300.0), .. }) = &default.root else { panic!("{default:?}") };
+        let Some(Node::Split { second, size: SplitSize::FixedSecond(DEFAULT_RIGHT_COLUMN), .. }) = &default.root else { panic!("{default:?}") };
         let Node::Split { axis: SplitAxis::Vertical, size: SplitSize::FixedFirst(PREVIEW_FRAME), first, second } = second.as_ref() else {
             panic!("{second:?}")
         };
