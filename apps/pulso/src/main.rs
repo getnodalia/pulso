@@ -1,6 +1,6 @@
 //! Pulso desktop app.
 //!
-//! Usage: `pulso [--control <port>] [--demo|--empty|--home] [--] [project.ecproj | media files…]`
+//! Usage: `pulso [--control <port>] [--demo|--empty|--home] [--] [project.pulso | media files…]`
 //!
 //! An unknown option or a bad port prints an error and exits with status 1 before anything starts.
 //!
@@ -54,10 +54,7 @@ fn app_icon() -> egui::IconData {
 /// Both native JSON projects and Save a Copy As XML projects are openable on launch.
 /// Keep this classification shared by project opening and the subsequent media-import pass.
 fn is_project_file(path: &str) -> bool {
-    std::path::Path::new(path)
-        .extension()
-        .and_then(std::ffi::OsStr::to_str)
-        .is_some_and(|ext| ext.eq_ignore_ascii_case("ecproj") || ext.eq_ignore_ascii_case("ecprojx"))
+    std::path::Path::new(path).extension().and_then(std::ffi::OsStr::to_str).is_some_and(pulso_engine::project::extensions::is_project_extension)
 }
 
 /// winit 0.30 cannot deliver native Wayland file drops. XWayland can.
@@ -408,7 +405,11 @@ fn run_desktop(reporter: &crash_report::Shutdown) -> eframe::Result {
                 rfd::FileDialog::new().add_filter("Media", exts).pick_files().unwrap_or_default().into_iter().map(|p| p.to_string_lossy().to_string()).collect()
             }));
             app.hooks.pick_save = Some(Box::new(|name: &str| {
-                rfd::FileDialog::new().add_filter("Pulso Project", &["ecproj"]).set_file_name(name).save_file().map(|p| p.to_string_lossy().to_string())
+                rfd::FileDialog::new()
+                    .add_filter("Pulso Project", &["pulso", "ecproj"])
+                    .set_file_name(name)
+                    .save_file()
+                    .map(|p| p.to_string_lossy().to_string())
             }));
             // The window closes after a lost graphics device (#591); say why, unless an agent drives
             // the app through the control channel.
@@ -427,7 +428,10 @@ fn run_desktop(reporter: &crash_report::Shutdown) -> eframe::Result {
                 }));
             }
             app.hooks.pick_open_project = Some(Box::new(|| {
-                rfd::FileDialog::new().add_filter("Pulso Project", &["ecproj", "ecprojx"]).pick_file().map(|p| p.to_string_lossy().to_string())
+                rfd::FileDialog::new()
+                    .add_filter("Pulso Project", &["pulso", "pulsox", "ecproj", "ecprojx"])
+                    .pick_file()
+                    .map(|p| p.to_string_lossy().to_string())
             }));
             app.hooks.system_theme = appearance::service();
             app.hooks.audio_device = Some(Box::new(audio_out::open));
@@ -738,17 +742,17 @@ mod tests {
         assert_eq!(d.label, Some("Pulso device"));
     }
 
-    /// A positional .ecprojx is a project file, not an unsupported media import (#528).
+    /// A positional .pulsox is a project file, not an unsupported media import (#528).
     #[test]
     fn launch_classifies_xml_and_json_projects_as_projects() {
-        for path in ["Copy.ecprojx", "/tmp/Scene.ecproj", "C:\\\\work\\\\Shot.ECPROJX"] {
+        for path in ["Copy.pulsox", "/tmp/Scene.pulso", "C:\\\\work\\\\Shot.PULSOX"] {
             assert!(super::is_project_file(path), "{path}");
         }
-        for path in ["scene.ecprojx.png", "scene.mp4", "scene", "copy.ecprojx.bak"] {
+        for path in ["scene.pulsox.png", "scene.mp4", "scene", "copy.pulsox.bak"] {
             assert!(!super::is_project_file(path), "{path}");
         }
-        let files = ["scene.ecprojx".to_string(), "clip.mov".to_string()];
-        assert_eq!(files.iter().find(|f| super::is_project_file(f)).map(String::as_str), Some("scene.ecprojx"));
+        let files = ["scene.pulsox".to_string(), "clip.mov".to_string()];
+        assert_eq!(files.iter().find(|f| super::is_project_file(f)).map(String::as_str), Some("scene.pulsox"));
         assert_eq!(files.iter().filter(|f| !super::is_project_file(f)).map(String::as_str).collect::<Vec<_>>(), vec!["clip.mov"],);
     }
 
@@ -758,8 +762,8 @@ mod tests {
         assert_eq!(parse(&[]), Some(Args::default()));
         assert!(parse(&["--demo"]).is_some_and(|a| a.demo));
         assert!(parse(&["--demo", "--empty"]).is_some_and(|a| !a.demo));
-        let a = parse(&["--control", "9877", "--home", "a.ecproj"]).unwrap_or_default();
-        assert_eq!((a.control_port, a.home, a.files), (Some(9877), Some(true), vec!["a.ecproj".to_string()]));
+        let a = parse(&["--control", "9877", "--home", "a.pulso"]).unwrap_or_default();
+        assert_eq!((a.control_port, a.home, a.files), (Some(9877), Some(true), vec!["a.pulso".to_string()]));
         assert_eq!(parse(&["--version"]), None);
         assert_eq!(parse_env(&[], Ok("9000".into())).unwrap().map(|a| a.control_port), Some(Some(9000)));
     }

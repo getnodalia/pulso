@@ -46,10 +46,10 @@ fn essential_graphics_template_via_script_and_commands() {
     std::fs::create_dir_all(&dir).unwrap();
     std::fs::write(dir.join("build.jsx"), BUILD).unwrap();
 
-    let r = ok(&dir, &["script", "build.jsx", "--save-as", "t.ecproj"]);
+    let r = ok(&dir, &["script", "build.jsx", "--save-as", "t.pulso"]);
     assert_eq!(r["ok"], true, "{r}");
     assert_eq!(r["output"], "controls: 3");
-    let list = ok(&dir, &["exec", "essential.list", r##"{"comp":"Lower Third"}"##, "t.ecproj"]);
+    let list = ok(&dir, &["exec", "essential.list", r##"{"comp":"Lower Third"}"##, "t.pulso"]);
     let controls: Vec<(String, String)> =
         list["controls"].as_array().unwrap().iter().map(|c| (c["name"].as_str().unwrap().to_string(), c["type"].as_str().unwrap().to_string())).collect();
     assert_eq!(
@@ -63,7 +63,7 @@ fn essential_graphics_template_via_script_and_commands() {
         &dir,
         &[
             "run",
-            "t.ecproj",
+            "t.pulso",
             "comp.new",
             r##"{"name":"Edit","width":320,"height":90,"frameRate":12,"duration":2}"##,
             "layer.addItem",
@@ -83,15 +83,15 @@ fn essential_graphics_template_via_script_and_commands() {
             "--save",
         ],
     );
-    let inst = ok(&dir, &["exec", "essential.instance", r##"{"comp":"Edit","layer":"#1"}"##, "t.ecproj"]);
+    let inst = ok(&dir, &["exec", "essential.instance", r##"{"comp":"Edit","layer":"#1"}"##, "t.pulso"]);
     assert!(inst["controls"].as_array().unwrap().iter().all(|c| c["overridden"] == true), "{inst}");
-    let (code, e) = cli(&dir, &["exec", "essential.set", r##"{"comp":"Edit","layer":"#1","control":"Subtitle","value":"x"}"##, "t.ecproj"]);
+    let (code, e) = cli(&dir, &["exec", "essential.set", r##"{"comp":"Edit","layer":"#1","control":"Subtitle","value":"x"}"##, "t.pulso"]);
     assert_eq!(code, 1);
     assert!(e["error"].as_str().unwrap().contains("controls: Title, Bar Color, Bar Opacity"), "{e} ({r})");
 
     // Render both instances and compare.
-    ok(&dir, &["render-frame", "t.ecproj", "--comp", "Edit", "--time", "1", "--out", "edit.png"]);
-    ok(&dir, &["render-frame", "t.ecproj", "--comp", "Plain", "--time", "1", "--out", "plain.png"]);
+    ok(&dir, &["render-frame", "t.pulso", "--comp", "Edit", "--time", "1", "--out", "edit.png"]);
+    ok(&dir, &["render-frame", "t.pulso", "--comp", "Plain", "--time", "1", "--out", "plain.png"]);
     let edit = image::open(dir.join("edit.png")).unwrap().to_rgba8();
     let plain = image::open(dir.join("plain.png")).unwrap().to_rgba8();
     let bar = edit.get_pixel(10, 75).0;
@@ -104,13 +104,13 @@ fn essential_graphics_template_via_script_and_commands() {
     assert!(diff(10, 45) > 100, "the title text differs");
 
     // Export the template and bring it into a fresh project.
-    let x = ok(&dir, &["exec", "essential.exportTemplate", r##"{"comp":"Lower Third","path":"lt.ectemplate"}"##, "t.ecproj"]);
+    let x = ok(&dir, &["exec", "essential.exportTemplate", r##"{"comp":"Lower Third","path":"lt.ectemplate"}"##, "t.pulso"]);
     assert_eq!(x["controls"], 3, "{x}");
     let info = ok(&dir, &["exec", "essential.templateInfo", r##"{"path":"lt.ectemplate"}"##, "--empty"]);
     assert_eq!(info["name"], "Lower Third", "{info}");
-    let imp = ok(&dir, &["run", "--empty", "essential.importTemplate", r##"{"path":"lt.ectemplate"}"##, "--save-as", "fresh.ecproj"]);
+    let imp = ok(&dir, &["run", "--empty", "essential.importTemplate", r##"{"path":"lt.ectemplate"}"##, "--save-as", "fresh.pulso"]);
     assert!(imp["saved"].is_string(), "{imp}");
-    let list = ok(&dir, &["exec", "essential.list", r##"{"comp":"Lower Third"}"##, "fresh.ecproj"]);
+    let list = ok(&dir, &["exec", "essential.list", r##"{"comp":"Lower Third"}"##, "fresh.pulso"]);
     assert_eq!(list["controls"].as_array().unwrap().len(), 3, "{list}");
 
     // One-shot rendering applies the JSON values to an instance, preserving the template defaults.
@@ -196,7 +196,7 @@ fn template_usage_errors(dir: &PathBuf) {
         vec!["render-frame", "--values", "values.json"],
         vec!["info", "--template", "lt.ectemplate"],
         vec!["render-frame", "--template", "lt.ectemplate", "--comp", "Lower Third"],
-        vec!["render-frame", "t.ecproj", "--template", "lt.ectemplate"],
+        vec!["render-frame", "t.pulso", "--template", "lt.ectemplate"],
         vec!["render", "--template", "lt.ectemplate", "--queue"],
         vec!["render-frame", "--template", "lt.ectemplate", "--bridge", "1"],
     ] {
@@ -208,7 +208,7 @@ fn template_usage_errors(dir: &PathBuf) {
 fn rational_template_keeps_exact_rate(dir: &PathBuf, original_template: &[u8]) {
     // File-loaded templates can use exact rational rates that comp.new's float parser rounds.
     // Preserve that rate, Tick duration, work area, background and locked source layers.
-    let mut project = pulso_engine::project::Project::from_json(&std::fs::read_to_string(dir.join("t.ecproj")).unwrap()).unwrap();
+    let mut project = pulso_engine::project::Project::from_json(&std::fs::read_to_string(dir.join("t.pulso")).unwrap()).unwrap();
     let source = project.find_by_name("Lower Third").unwrap().id;
     let rate = pulso_time::FrameRate::new(24001, 1001);
     let comp = project.comp_mut(source).unwrap();
@@ -217,8 +217,8 @@ fn rational_template_keeps_exact_rate(dir: &PathBuf, original_template: &[u8]) {
     comp.work_area = (rate.tick_of(3), rate.tick_of(7));
     comp.background = [0.08, 0.16, 0.24];
     comp.layers.first_mut().unwrap().switches.locked = true;
-    std::fs::write(dir.join("rational.ecproj"), project.to_json()).unwrap();
-    ok(dir, &["exec", "essential.exportTemplate", r#"{"comp":"Lower Third","path":"rational.ectemplate"}"#, "rational.ecproj"]);
+    std::fs::write(dir.join("rational.pulso"), project.to_json()).unwrap();
+    ok(dir, &["exec", "essential.exportTemplate", r#"{"comp":"Lower Third","path":"rational.ectemplate"}"#, "rational.pulso"]);
     let rational_template = std::fs::read(dir.join("rational.ectemplate")).unwrap();
     let rational = ok(dir, &["render-frame", "--template", "rational.ectemplate", "--frame", "5", "--out", "rational.png"]);
     assert!((rational["time"].as_f64().unwrap() - 5.0 / rate.as_f64()).abs() < 1e-9, "{rational}");
@@ -240,9 +240,9 @@ fn template_output_alias_fixture(case: &str) -> PathBuf {
     let _ = std::fs::remove_dir_all(&dir);
     std::fs::create_dir_all(&dir).unwrap();
     std::fs::write(dir.join("build.jsx"), BUILD).unwrap();
-    let built = ok(&dir, &["script", "build.jsx", "--save-as", "t.ecproj"]);
+    let built = ok(&dir, &["script", "build.jsx", "--save-as", "t.pulso"]);
     assert_eq!(built["output"], "controls: 3", "{built}");
-    let exported = ok(&dir, &["exec", "essential.exportTemplate", r#"{"comp":"Lower Third","path":"lt.ectemplate"}"#, "t.ecproj"]);
+    let exported = ok(&dir, &["exec", "essential.exportTemplate", r#"{"comp":"Lower Third","path":"lt.ectemplate"}"#, "t.pulso"]);
     assert_eq!(exported["controls"], 3, "{exported}");
     std::fs::write(dir.join("values.json"), r##"{"Title":"John Smith","Bar Color":"#00c080","bar opacity":50}"##).unwrap();
     let template_before = std::fs::read(dir.join("lt.ectemplate")).unwrap();
@@ -312,7 +312,7 @@ fn template_frame_output_cannot_alias_its_template_through_parent_components() {
 }
 
 fn timeline_tail_render_pair(dir: &PathBuf, name: &str, duration: pulso_time::Tick) {
-    let mut project = pulso_engine::project::Project::from_json(&std::fs::read_to_string(dir.join("base.ecproj")).unwrap()).unwrap();
+    let mut project = pulso_engine::project::Project::from_json(&std::fs::read_to_string(dir.join("base.pulso")).unwrap()).unwrap();
     let source = project.find_by_name("Lower Third").unwrap().id;
     let comp = project.comp_mut(source).unwrap();
     assert_eq!(comp.frame_rate, pulso_time::FrameRate::new(12, 1));
@@ -322,7 +322,7 @@ fn timeline_tail_render_pair(dir: &PathBuf, name: &str, duration: pulso_time::Ti
         layer.out_point = duration;
     }
     assert!(comp.layers.iter().all(|layer| layer.is_active_at(pulso_time::Tick::from_seconds_f64(1.0))));
-    let project_name = format!("{name}.ecproj");
+    let project_name = format!("{name}.pulso");
     let template_name = format!("{name}.ectemplate");
     let source_frame = format!("{name}-source.png");
     let template_frame = format!("{name}-template.png");
@@ -362,7 +362,7 @@ fn template_instance_preserves_the_partial_final_source_frame() {
     let _ = std::fs::remove_dir_all(&dir);
     std::fs::create_dir_all(&dir).unwrap();
     std::fs::write(dir.join("build.jsx"), BUILD).unwrap();
-    let built = ok(&dir, &["script", "build.jsx", "--save-as", "base.ecproj"]);
+    let built = ok(&dir, &["script", "build.jsx", "--save-as", "base.pulso"]);
     assert_eq!(built["output"], "controls: 3", "{built}");
 
     // Establish ordinary instance rendering before testing the final partial source frame.
@@ -408,12 +408,12 @@ fn template_wrapper_preserves_authored_motion_blur() {
     let _ = std::fs::remove_dir_all(&dir);
     std::fs::create_dir_all(&dir).unwrap();
     std::fs::write(dir.join("motion.jsx"), GEOMETRY_BLUR_BUILD).unwrap();
-    let built = ok(&dir, &["script", "motion.jsx", "--save-as", "moving.ecproj"]);
+    let built = ok(&dir, &["script", "motion.jsx", "--save-as", "moving.pulso"]);
     assert_eq!(built["ok"], true, "{built}");
 
     // Check the authored switch/key setup, then use an unchanged top-level composition as
     // the production pixel oracle. No expected raster or threshold is synthesized here.
-    let project = pulso_engine::project::Project::from_json(&std::fs::read_to_string(dir.join("moving.ecproj")).unwrap()).unwrap();
+    let project = pulso_engine::project::Project::from_json(&std::fs::read_to_string(dir.join("moving.pulso")).unwrap()).unwrap();
     let source = project.find_by_name("Blur Template").unwrap().id;
     let comp = project.comp(source).unwrap();
     assert!(comp.enable_motion_blur);
@@ -421,7 +421,7 @@ fn template_wrapper_preserves_authored_motion_blur() {
     assert_eq!(comp.layers.len(), 1);
     assert!(comp.layers[0].switches.motion_blur);
     assert_eq!(comp.layers[0].props.prop("transform/position").unwrap().keys.len(), 2);
-    let exported = ok(&dir, &["exec", "essential.exportTemplate", r#"{"comp":"Blur Template","path":"moving.ectemplate"}"#, "moving.ecproj"]);
+    let exported = ok(&dir, &["exec", "essential.exportTemplate", r#"{"comp":"Blur Template","path":"moving.ectemplate"}"#, "moving.pulso"]);
     assert_eq!(exported["controls"], 1, "{exported}");
 
     // The positive control disables only the source layer's authored Motion Blur switch.
@@ -430,23 +430,23 @@ fn template_wrapper_preserves_authored_motion_blur() {
         &dir,
         &[
             "run",
-            "moving.ecproj",
+            "moving.pulso",
             "layer.setSwitch",
             r#"{"comp":"Blur Template","layers":["Mover"],"switch":"motionBlur","value":false}"#,
             "--save-as",
-            "unblurred.ecproj",
+            "unblurred.pulso",
         ],
     );
-    let exported = ok(&dir, &["exec", "essential.exportTemplate", r#"{"comp":"Blur Template","path":"unblurred.ectemplate"}"#, "unblurred.ecproj"]);
+    let exported = ok(&dir, &["exec", "essential.exportTemplate", r#"{"comp":"Blur Template","path":"unblurred.ectemplate"}"#, "unblurred.pulso"]);
     assert_eq!(exported["controls"], 1, "{exported}");
-    let inputs: Vec<_> = ["moving.ecproj", "moving.ectemplate", "unblurred.ecproj", "unblurred.ectemplate"]
+    let inputs: Vec<_> = ["moving.pulso", "moving.ectemplate", "unblurred.pulso", "unblurred.ectemplate"]
         .into_iter()
         .map(|name| (name, std::fs::read(dir.join(name)).unwrap()))
         .collect();
 
-    ok(&dir, &["render-frame", "moving.ecproj", "--comp", "Blur Template", "--time", "0.5", "--transparent", "--out", "direct-blur.png"]);
+    ok(&dir, &["render-frame", "moving.pulso", "--comp", "Blur Template", "--time", "0.5", "--transparent", "--out", "direct-blur.png"]);
     geometry_blur_assert_inputs(&dir, &inputs);
-    ok(&dir, &["render-frame", "unblurred.ecproj", "--comp", "Blur Template", "--time", "0.5", "--transparent", "--out", "direct-unblurred.png"]);
+    ok(&dir, &["render-frame", "unblurred.pulso", "--comp", "Blur Template", "--time", "0.5", "--transparent", "--out", "direct-unblurred.png"]);
     geometry_blur_assert_inputs(&dir, &inputs);
     ok(&dir, &["render-frame", "--template", "unblurred.ectemplate", "--time", "0.5", "--transparent", "--out", "template-unblurred.png"]);
     geometry_blur_assert_inputs(&dir, &inputs);
@@ -481,20 +481,20 @@ fn template_unknown_control_does_not_replace_extracted_media() {
     let _ = std::fs::remove_dir_all(&dir);
     std::fs::create_dir_all(&dir).unwrap();
     std::fs::write(dir.join("build.jsx"), BUILD).unwrap();
-    let built = ok(&dir, &["script", "build.jsx", "--save-as", "t.ecproj"]);
+    let built = ok(&dir, &["script", "build.jsx", "--save-as", "t.pulso"]);
     assert_eq!(built["output"], "controls: 3", "{built}");
 
     // Both PNGs are generated here; the template uses an ordinary file-backed footage layer.
     image::RgbaImage::from_pixel(2, 2, image::Rgba([30, 60, 90, 255])).save(dir.join("source.png")).unwrap();
-    let imported_reply = ok(&dir, &["exec", "file.import", r#"{"paths":["source.png"]}"#, "t.ecproj", "--save"]);
+    let imported_reply = ok(&dir, &["exec", "file.import", r#"{"paths":["source.png"]}"#, "t.pulso", "--save"]);
     let imported = &imported_reply["result"];
     assert!(imported["errors"].as_array().unwrap().is_empty(), "{imported}");
     let items = imported["items"].as_array().unwrap();
     assert_eq!(items.len(), 1, "{imported}");
     let item = items[0].as_u64().unwrap();
     let params = serde_json::json!({"comp": "Lower Third", "item": item, "position": [8, 8], "time": 0}).to_string();
-    ok(&dir, &["exec", "layer.addItem", &params, "t.ecproj", "--save"]);
-    let exported = ok(&dir, &["exec", "essential.exportTemplate", r#"{"comp":"Lower Third","path":"lt.ectemplate"}"#, "t.ecproj"]);
+    ok(&dir, &["exec", "layer.addItem", &params, "t.pulso", "--save"]);
+    let exported = ok(&dir, &["exec", "essential.exportTemplate", r#"{"comp":"Lower Third","path":"lt.ectemplate"}"#, "t.pulso"]);
     assert_eq!(exported["controls"], 3, "{exported}");
     let info = ok(&dir, &["exec", "essential.templateInfo", r#"{"path":"lt.ectemplate"}"#, "--empty"]);
     let media = info["media"].as_array().unwrap();
@@ -581,20 +581,20 @@ fn template_missing_output_does_not_replace_extracted_media() {
     let _ = std::fs::remove_dir_all(&dir);
     std::fs::create_dir_all(&dir).unwrap();
     std::fs::write(dir.join("build.jsx"), BUILD).unwrap();
-    let built = ok(&dir, &["script", "build.jsx", "--save-as", "t.ecproj"]);
+    let built = ok(&dir, &["script", "build.jsx", "--save-as", "t.pulso"]);
     assert_eq!(built["output"], "controls: 3", "{built}");
 
     // Both PNGs are generated here; the template uses an ordinary file-backed footage layer.
     image::RgbaImage::from_pixel(2, 2, image::Rgba([30, 60, 90, 255])).save(dir.join("source.png")).unwrap();
-    let imported_reply = ok(&dir, &["exec", "file.import", r#"{"paths":["source.png"]}"#, "t.ecproj", "--save"]);
+    let imported_reply = ok(&dir, &["exec", "file.import", r#"{"paths":["source.png"]}"#, "t.pulso", "--save"]);
     let imported = &imported_reply["result"];
     assert!(imported["errors"].as_array().unwrap().is_empty(), "{imported}");
     let items = imported["items"].as_array().unwrap();
     assert_eq!(items.len(), 1, "{imported}");
     let item = items[0].as_u64().unwrap();
     let params = serde_json::json!({"comp": "Lower Third", "item": item, "position": [8, 8], "time": 0}).to_string();
-    ok(&dir, &["exec", "layer.addItem", &params, "t.ecproj", "--save"]);
-    let exported = ok(&dir, &["exec", "essential.exportTemplate", r#"{"comp":"Lower Third","path":"lt.ectemplate"}"#, "t.ecproj"]);
+    ok(&dir, &["exec", "layer.addItem", &params, "t.pulso", "--save"]);
+    let exported = ok(&dir, &["exec", "essential.exportTemplate", r#"{"comp":"Lower Third","path":"lt.ectemplate"}"#, "t.pulso"]);
     assert_eq!(exported["controls"], 3, "{exported}");
     let info = ok(&dir, &["exec", "essential.templateInfo", r#"{"path":"lt.ectemplate"}"#, "--empty"]);
     let media = info["media"].as_array().unwrap();
@@ -706,17 +706,17 @@ fn media_template(case: &str) -> PathBuf {
     let _ = std::fs::remove_dir_all(&dir);
     std::fs::create_dir_all(&dir).unwrap();
     std::fs::write(dir.join("build.jsx"), BUILD).unwrap();
-    ok(&dir, &["script", "build.jsx", "--save-as", "t.ecproj"]);
+    ok(&dir, &["script", "build.jsx", "--save-as", "t.pulso"]);
     image::RgbaImage::from_pixel(2, 2, image::Rgba([30, 60, 90, 255])).save(dir.join("source.png")).unwrap();
     image::RgbaImage::from_pixel(2, 2, image::Rgba([200, 20, 40, 255])).save(dir.join("other.png")).unwrap();
-    let imported = ok(&dir, &["exec", "file.import", r#"{"paths":["source.png"]}"#, "t.ecproj", "--save"]);
+    let imported = ok(&dir, &["exec", "file.import", r#"{"paths":["source.png"]}"#, "t.pulso", "--save"]);
     let item = imported["result"]["items"][0].as_u64().unwrap();
     let params = serde_json::json!({"comp": "Lower Third", "item": item, "position": [8, 8], "time": 0}).to_string();
-    let added = ok(&dir, &["exec", "layer.addItem", &params, "t.ecproj", "--save"]);
+    let added = ok(&dir, &["exec", "layer.addItem", &params, "t.pulso", "--save"]);
     let layer = added["result"]["layer"].as_u64().unwrap();
     let params = serde_json::json!({"comp": "Lower Third", "layer": layer, "name": "Clip"}).to_string();
-    ok(&dir, &["exec", "essential.addMedia", &params, "t.ecproj", "--save"]);
-    ok(&dir, &["exec", "essential.exportTemplate", r#"{"comp":"Lower Third","path":"lt.ectemplate"}"#, "t.ecproj"]);
+    ok(&dir, &["exec", "essential.addMedia", &params, "t.pulso", "--save"]);
+    ok(&dir, &["exec", "essential.exportTemplate", r#"{"comp":"Lower Third","path":"lt.ectemplate"}"#, "t.pulso"]);
     dir
 }
 
@@ -789,9 +789,9 @@ fn template_render_outputs_keep_the_template_composition_name() {
         "bar.property(\"ADBE Transform Group\").property(\"ADBE Position\").expression = '[comp(\"Title Card 2\").numLayers * 80, 65]';\nvar fill =",
     );
     std::fs::write(dir.join("build.jsx"), build).unwrap();
-    let built = ok(&dir, &["script", "build.jsx", "--save-as", "t.ecproj"]);
+    let built = ok(&dir, &["script", "build.jsx", "--save-as", "t.pulso"]);
     assert_eq!(built["output"], "controls: 3", "{built}");
-    ok(&dir, &["exec", "essential.exportTemplate", r#"{"comp":"Title Card 2","path":"card.ectemplate"}"#, "t.ecproj"]);
+    ok(&dir, &["exec", "essential.exportTemplate", r#"{"comp":"Title Card 2","path":"card.ectemplate"}"#, "t.pulso"]);
     let template_before = std::fs::read(dir.join("card.ectemplate")).unwrap();
     std::fs::write(dir.join("values.json"), r#"{"Title":"John Smith"}"#).unwrap();
 

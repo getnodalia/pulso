@@ -82,7 +82,7 @@ fn footage_on_other_computers_is_never_looked_at() {
         let f = Footage { path: path.clone(), width: 64, height: 48, has_video: true, ..Default::default() };
         Arc::make_mut(&mut s.project).add_item(name, crate::color::Label::None, None, ItemKind::Footage(f));
     }
-    let project = dir.join("p.ecproj");
+    let project = dir.join("p.pulso");
     s.execute("file.saveAs", json!({"path": project.to_string_lossy()})).unwrap();
 
     let rec = Arc::new(Recording::default());
@@ -145,7 +145,7 @@ fn footage_on_other_computers_is_never_looked_at() {
 
 #[test]
 fn stored_paths_resolve_against_the_project() {
-    let doc = std::env::temp_dir().join("art").join("intro.ecproj");
+    let doc = std::env::temp_dir().join("art").join("intro.pulso");
     let doc = doc.to_str().unwrap();
     assert_eq!(super::resolve("clip.mov", Some(doc)), Ok(std::env::temp_dir().join("art").join("clip.mov")));
     assert_eq!(super::resolve("clip.mov", None), Err(super::NotFollowed::NoProjectFolder));
@@ -167,7 +167,7 @@ fn stored_paths_resolve_against_the_project() {
     #[cfg(unix)]
     assert_eq!(super::resolve(r"C:\art\clip.mov", Some(doc)), Err(super::NotFollowed::Refused(super::Refused::Invalid)));
     #[cfg(windows)]
-    assert!(super::resolve(r"\\server\share\x.mov", Some(r"\\SERVER\share\job\intro.ecproj")).is_ok());
+    assert!(super::resolve(r"\\server\share\x.mov", Some(r"\\SERVER\share\job\intro.pulso")).is_ok());
 }
 
 #[test]
@@ -201,7 +201,7 @@ fn relative_proxy_is_resolved_and_checked_next_to_the_project() {
     );
     Arc::make_mut(&mut s.project).item_mut(id).unwrap().proxy =
         Some(Box::new(pulso_project::Proxy { footage: Footage { path: "proxy.png".into(), width: 32, height: 16, ..Default::default() }, enabled: true }));
-    let project = dir.join("project.ecproj");
+    let project = dir.join("project.pulso");
     s.execute("file.saveAs", json!({"path": project})).unwrap();
     let mut reopened = Session::default();
     reopened.execute("file.open", json!({"path": project})).unwrap();

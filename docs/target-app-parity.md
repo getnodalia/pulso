@@ -899,7 +899,7 @@ Project files name the version that wrote them (`savedBy`); opening one that a n
 saved warns that what this version doesn't know is lost on saving (`file.open` reports
 `savedBy`). Saving checks that the file reads back first, so a value JSON can't hold (NaN)
 fails the save with a message instead of writing a project that can never be opened (the file
-on disk is left as it was). Increment and Save and Save a Copy keep an XML project (`.ecprojx`)
+on disk is left as it was). Increment and Save and Save a Copy keep an XML project (`.pulsox`)
 XML; a file that isn't a project says so by name. A corrupt or hostile project opens within the
 limits the commands use (#788): compositions, solids and footage at most 30,000 × 30,000 px (as in
 After Effects), frame rates 0.001–1000 fps, pixel aspect 0.1–10, compositions at least one frame
@@ -977,7 +977,7 @@ Card, Logo Reveal, Kinetic Type, Social Square 1080×1080, Vertical 9:16 Story, 
 Text Orbit, Countdown 3-2-1, Quote Card, Product Spotlight and Bar Chart Intro — each with Essential Graphics controls on its main comp and a thumbnail rendered by
 our own renderer the first time the gallery shows it. **File ▸ Save as Template…** writes the
 open project as an `.ectemplate` (the open template container: `manifest.json` with
-`kind: "project"`, `project.ecproj`, `poster.png`, `thumb.txt`) into the config Templates
+`kind: "project"`, `project.pulso`, `poster.png`, `thumb.txt`) into the config Templates
 folder (in the browser: the settings store); the gallery lists built-in and user templates,
 user cards can be deleted, and opening any template makes an untitled copy. Commands:
 `templates.list`, `templates.thumbnail`, `templates.create`, `templates.saveAs`,

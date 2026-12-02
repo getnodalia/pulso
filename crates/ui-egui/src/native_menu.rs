@@ -768,10 +768,10 @@ mod tests {
         assert_eq!(lock, Some(true));
         assert_ne!(undo(&spec0), undo(&spec1));
         // A recent project changes the structure (Open Recent grows).
-        app.session.prefs.push_recent("/tmp/Recent Test.ecproj");
+        app.session.prefs.push_recent("/tmp/Recent Test.pulso");
         let spec2 = build(&app);
         assert_ne!(spec1.structure(), spec2.structure());
-        assert!(spec2.items().iter().any(|i| i.command == "file.openRecent" && i.label == "Recent Test.ecproj"));
+        assert!(spec2.items().iter().any(|i| i.command == "file.openRecent" && i.label == "Recent Test.pulso"));
     }
 
     /// A script's key changed to another key changes the key, so the File ▸ Scripts entry gets

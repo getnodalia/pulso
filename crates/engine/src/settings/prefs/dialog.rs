@@ -129,7 +129,7 @@ pub fn pages() -> Vec<Page> {
                 Section("Project Files"),
                 s("project.compactProjectFiles", "Save Compact Project Files", B, true),
                 Note(
-                    "Saves .ecproj files as compact JSON on one line: smaller and faster to save and open, but hard to read or diff in version control. Off, they are indented, one value per line.",
+                    "Saves .pulso files as compact JSON on one line: smaller and faster to save and open, but hard to read or diff in version control. Off, they are indented, one value per line.",
                 ),
                 Section("Auto-Save"),
                 s("autoSave.enabled", "Automatically Save Projects", B, true),

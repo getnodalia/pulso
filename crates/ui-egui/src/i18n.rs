@@ -9069,7 +9069,7 @@ mod tests {
     fn swedish_translates_menus_without_changing_bindings_or_user_names() {
         let mut app = PulsoApp::new(pulso_engine::Session::default());
         app.session.execute("prefs.set", json!({"key": "general.language", "value": "en"})).unwrap();
-        app.session.prefs.push_recent("File.ecproj");
+        app.session.prefs.push_recent("File.pulso");
         let en = crate::native_menu::build(&app);
         let state = crate::native_menu::state_key(&app);
         app.session.execute("prefs.set", json!({"key": "general.language", "value": "sv"})).unwrap();
@@ -9085,7 +9085,7 @@ mod tests {
         assert_eq!(bindings(&en), bindings(&sv));
         assert!(sv.items().iter().any(|i| i.command == "comp.new" && i.label == "Ny komposition..."));
         assert!(sv.items().iter().any(|i| i.command == "keys.easyEase" && i.label == "Mjukt in och ut"));
-        assert!(sv.items().iter().any(|i| i.command == "file.openRecent" && i.label == "File.ecproj"));
+        assert!(sv.items().iter().any(|i| i.command == "file.openRecent" && i.label == "File.pulso"));
         for (source, translated) in
             [("File", "Arkiv"), ("Edit", "Redigera"), ("Composition", "Komposition"), ("Layer", "Lager"), ("Window", "Fönster"), ("Help", "Hjälp")]
         {
@@ -9259,8 +9259,8 @@ mod tests {
         assert_eq!(bindings(&en), bindings(&ja));
         assert!(ja.items().iter().any(|i| i.command == "comp.new" && i.label == label(&app, "comp.new", "New Composition...")));
         assert_eq!(label(&app, "unknown.command", "Text"), "Text");
-        app.session.prefs.push_recent("/tmp/File.ecproj");
-        assert!(crate::native_menu::build(&app).items().iter().any(|i| i.command == "file.openRecent" && i.label == "File.ecproj"));
+        app.session.prefs.push_recent("/tmp/File.pulso");
+        assert!(crate::native_menu::build(&app).items().iter().any(|i| i.command == "file.openRecent" && i.label == "File.pulso"));
         app.session.execute("prefs.set", json!({"key":"general.language", "value":"en"})).unwrap();
         assert_eq!(label(&app, "", "Composition"), "Composition");
     }

@@ -9,7 +9,7 @@
 //! comments):
 //!
 //! ```text
-//! {"start": "new" | "demo" | {"project": "path.ecproj"}, "allow_errors"?: bool}   optional, first
+//! {"start": "new" | "demo" | {"project": "path.pulso"}, "allow_errors"?: bool}   optional, first
 //! {"command": "comp.new", "params": {...}, "expect_error"?: true | "substring"}
 //! {"expect": {"query": "prop.get", "params": {...}, "pointer"?: "/value", "equals"?: ...}}
 //! {"expect_no_error": true}
@@ -617,7 +617,7 @@ mod tests {
             "{\"command\": \"comp.new\"}\n{\"start\": \"new\"}",
             "{\"what\": 1}",
             "{\"expect_no_error\": true}",
-            "{\"start\": {\"project\": \"/no/such/file.ecproj\"}}",
+            "{\"start\": {\"project\": \"/no/such/file.pulso\"}}",
         ] {
             let r = replay(bad);
             assert!(!r.ok && !r.panicked, "{bad}: {r:?}");
@@ -727,7 +727,7 @@ mod revert_tests {
     #[test]
     fn save_as_then_revert_exports_a_replayable_open() {
         let dir = tempfile::tempdir().unwrap();
-        let path = dir.path().join("saved.ecproj");
+        let path = dir.path().join("saved.pulso");
         let mut s = Session::new();
         s.execute("comp.new", json!({"name": "Saved"})).unwrap();
         s.execute("file.saveAs", json!({"path": path})).unwrap();

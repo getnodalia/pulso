@@ -128,7 +128,7 @@ pub fn format_size(bytes: u64) -> String {
 /// The Kind column: what a recent file is, by its extension, in the interface language.
 fn kind_of(path: &str) -> &'static str {
     tr(match std::path::Path::new(path).extension().and_then(std::ffi::OsStr::to_str).map(str::to_ascii_lowercase).as_deref() {
-        Some("ecproj") => "Pulso project",
+        Some(e) if pulso_project::extensions::is_json_extension(e) => "Pulso project",
         Some("aep" | "aepx") => "After Effects project",
         Some("json" | "lottie") => "Lottie animation",
         _ => "Project",
@@ -498,8 +498,8 @@ mod tests {
     #[test]
     fn recent_list_comes_from_settings() {
         let mut prefs = pulso_engine::prefs::Prefs::default();
-        prefs.push_recent("/projects/a/Alpha.ecproj");
-        prefs.push_recent("/projects/b/Beta.ecproj");
+        prefs.push_recent("/projects/a/Alpha.pulso");
+        prefs.push_recent("/projects/b/Beta.pulso");
         let e = recent_entries(&prefs);
         assert_eq!(e.len(), 2);
         assert_eq!((e[0].name.as_str(), e[0].folder.as_str(), e[0].index), ("Beta", "/projects/b", 0));
@@ -508,7 +508,7 @@ mod tests {
         // A real file has a date.
         let dir = std::env::temp_dir().join(format!("ec-home-{}", std::process::id()));
         std::fs::create_dir_all(&dir).unwrap();
-        let f = dir.join("Real.ecproj");
+        let f = dir.join("Real.pulso");
         std::fs::write(&f, "{}").unwrap();
         prefs.push_recent(&f.to_string_lossy());
         let e = recent_entries(&prefs);
@@ -535,7 +535,7 @@ mod tests {
         assert_eq!(back.pixels[THUMB_H / 2 * THUMB_W + THUMB_W / 2], Color32::from_rgb(10, 200, 30));
         assert_ne!(back.pixels[THUMB_W / 2], Color32::from_rgb(10, 200, 30));
         assert!(decode_thumb("abc").is_none());
-        assert_ne!(thumb_name("/a.ecproj"), thumb_name("/b.ecproj"));
+        assert_ne!(thumb_name("/a.pulso"), thumb_name("/b.pulso"));
     }
 
     #[test]
@@ -549,7 +549,7 @@ mod tests {
         assert_eq!(format_ago(now, now - 30 * 86_400), "2026-08-22");
         assert_eq!(format_ago(now, now + 100), "Just now");
         assert_eq!((format_size(900), format_size(13_000), format_size(3_500_000)), ("900 B".into(), "13 KB".into(), "3.3 MB".into()));
-        assert_eq!((kind_of("/a/B.ecproj"), kind_of("c.AEP"), kind_of("x")), ("Pulso project", "After Effects project", "Project"));
+        assert_eq!((kind_of("/a/B.pulso"), kind_of("c.AEP"), kind_of("x")), ("Pulso project", "After Effects project", "Project"));
         // After a week it is the date, whole even for a five-digit year.
         assert_eq!(format_ago(i64::MAX, 253_402_300_800), "10000-01-01");
     }
@@ -560,7 +560,7 @@ mod tests {
     fn home_text_follows_the_interface_language() {
         let now = 1_790_000_000;
         crate::i18n::set_current("zh-hans");
-        let shown = (format_ago(now, now - 5), format_ago(now, now - 3 * 3_600), format_ago(now, now - 90_000), kind_of("/a/B.ecproj"));
+        let shown = (format_ago(now, now - 5), format_ago(now, now - 3 * 3_600), format_ago(now, now - 90_000), kind_of("/a/B.pulso"));
         let catalog = (tr("Just now").to_string(), tr_args("{} hours ago", &[&3]), tr("Yesterday").to_string(), tr("Pulso project"));
         crate::i18n::set_current("en");
         assert_eq!(shown, catalog);
@@ -570,7 +570,7 @@ mod tests {
     #[test]
     fn home_screen_registers_its_controls() {
         let mut s = pulso_engine::Session::default();
-        s.prefs.push_recent("/projects/Alpha.ecproj");
+        s.prefs.push_recent("/projects/Alpha.pulso");
         let mut app = PulsoApp::new(s);
         let ctx = egui::Context::default();
         crate::theme::install(&ctx, &app.tokens, crate::i18n::language(&app));

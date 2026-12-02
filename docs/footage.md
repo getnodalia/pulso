@@ -60,14 +60,14 @@ Order.
 
 ## Importing another project
 
-File ▸ Import ▸ Pulso Project… (or an `.ecproj` / `.ecprojx` file given to File ▸ Import)
+File ▸ Import ▸ Pulso Project… (or an `.pulso` / `.pulsox` file given to File ▸ Import)
 merges that project into the open one, inside a folder named after the file, as After Effects
 imports an `.aep`. Every item, layer and property id moves past the open project's, so precomps,
 parents, track mattes, Layer Control values, Essential Graphics and tracker targets keep pointing
 at the right things. It is one undo step. Footage paths relative to the imported project resolve
 next to it.
 
-Agents: `file.importProject {"path": "/projects/titles.ecproj"}` returns the comps, the root comps,
+Agents: `file.importProject {"path": "/projects/titles.pulso"}` returns the comps, the root comps,
 `primaryComp` (the only root comp, if there is one) and any missing media.
 
 After Effects projects (`.aep`, `.aepx`) given to File ▸ Import ▸ File… or dropped on the window

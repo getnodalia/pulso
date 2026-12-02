@@ -43,10 +43,10 @@ fn hostile_project() -> String {
 
 #[test]
 fn a_hostile_project_opens_within_the_limits_and_says_what_changed() {
-    let json_path = tmp("Hostile.ecproj");
+    let json_path = tmp("Hostile.pulso");
     let text = hostile_project();
     std::fs::write(&json_path, &text).unwrap();
-    let xml_path = tmp("Hostile.ecprojx");
+    let xml_path = tmp("Hostile.pulsox");
     std::fs::write(&xml_path, crate::xml_project::to_xml(&text).unwrap()).unwrap();
     for path in [json_path, xml_path] {
         let mut s = Session::default();
@@ -141,7 +141,7 @@ fn a_project_with_a_precomp_cycle_opens_adds_and_renders_without_running_out_of_
             std::sync::Arc::make_mut(cc).layers.push(l);
         }
     }
-    let path = tmp("cycle.ecproj");
+    let path = tmp("cycle.pulso");
     std::fs::write(&path, s.project.to_file_json().unwrap()).unwrap();
     let mut t = Session::default();
     t.execute("file.open", json!({"path": path})).unwrap();

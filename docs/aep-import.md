@@ -48,7 +48,7 @@ refused losses) leaves the project unchanged.
 - The result is `{folder, comps, items, report}`; one undo step removes everything. The first
   composition opens in the viewer. The path is confined like every other file-reading command in
   the automation layer; from the shell:
-  `pulso-cli exec file.importAep '{"path":"in.aep","allowLosses":true}' out.ecproj --save`.
+  `pulso-cli exec file.importAep '{"path":"in.aep","allowLosses":true}' out.pulso --save`.
 
 ## What is imported
 

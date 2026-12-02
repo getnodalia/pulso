@@ -479,7 +479,7 @@ fn save_and_open_roundtrip() {
     let mut s = demo();
     let dir = std::env::temp_dir().join(format!("ec-test-{}", std::process::id()));
     std::fs::create_dir_all(&dir).unwrap();
-    let path = dir.join("demo.ecproj").to_string_lossy().to_string();
+    let path = dir.join("demo.pulso").to_string_lossy().to_string();
     s.execute("file.saveAs", json!({"path": path})).unwrap();
     let before = s.project.clone();
     let mut s2 = Session::default();
@@ -763,7 +763,7 @@ fn reopening_a_project_restores_its_active_comp() {
     use pulso_project::ItemId;
     let dir = std::env::temp_dir().join(format!("ec-test-748-{}", std::process::id()));
     std::fs::create_dir_all(&dir).unwrap();
-    let path = dir.join("view.ecproj").to_string_lossy().to_string();
+    let path = dir.join("view.pulso").to_string_lossy().to_string();
     let mut s = Session::default();
     let a = s.execute("comp.new", json!({"name": "CompA"})).unwrap()["comp"].as_u64().unwrap();
     let b = s.execute("comp.new", json!({"name": "CompB"})).unwrap()["comp"].as_u64().unwrap();
@@ -801,7 +801,7 @@ fn reopening_a_project_restores_its_active_comp() {
     assert_eq!((s5.state.active_comp, s5.state.open_comps.clone()), (Some(ItemId(a)), vec![ItemId(a)]));
 
     // XML copies carry it too.
-    let xml = dir.join("view.ecprojx").to_string_lossy().to_string();
+    let xml = dir.join("view.pulsox").to_string_lossy().to_string();
     s.execute("file.saveAs", json!({"path": xml})).unwrap();
     let mut s6 = Session::default();
     s6.execute("file.open", json!({"path": xml})).unwrap();
@@ -823,7 +823,7 @@ fn reopening_a_project_restores_layer_times_and_current_time() {
     use pulso_time::{FrameRate, Tick};
     let dir = std::env::temp_dir().join(format!("ec-test-1714-{}", std::process::id()));
     std::fs::create_dir_all(&dir).unwrap();
-    let path = dir.join("times.ecproj").to_string_lossy().to_string();
+    let path = dir.join("times.pulso").to_string_lossy().to_string();
     let mut s = Session::default();
     s.execute("comp.new", json!({"name": "C", "width": 108, "height": 192, "duration": 60})).unwrap();
     s.execute("layer.newSolid", json!({"name": "crown"})).unwrap();

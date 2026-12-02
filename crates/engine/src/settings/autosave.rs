@@ -1,7 +1,7 @@
 //! Auto-save and crash recovery (PRJ-7).
 //!
 //! - **Auto-save**: every *n* minutes a dirty project is written to an "Pulso Auto-Save"
-//!   folder next to it (or a custom folder) as `<name> auto-save N.ecproj`, the After Effects
+//!   folder next to it (or a custom folder) as `<name> auto-save N.pulso`, the After Effects
 //!   naming. Slots rotate through 1…max versions, overwriting the oldest. Writes are atomic
 //!   (temporary file + rename), so a crash mid-write never damages the previous auto-save.
 //! - **Crash recovery**: while the app runs, a sentinel (`session.lock` in the config store)
@@ -20,7 +20,7 @@ use crate::prefs::Prefs;
 pub const AUTOSAVE_FOLDER: &str = "Pulso Auto-Save";
 /// Crash-recovery sentinel in the config store.
 pub const SENTINEL: &str = "session.lock";
-const EXT: &str = "ecproj";
+const EXT: &str = pulso_project::extensions::EXTENSION;
 
 /// Auto-save bookkeeping of a session.
 #[derive(Clone, Debug, Default)]
@@ -86,12 +86,12 @@ impl PendingWrite {
     }
 }
 
-/// File-name stem of a project (`/a/Intro.ecproj` → `Intro`; untitled → `Untitled Project`).
+/// File-name stem of a project (`/a/Intro.pulso` → `Intro`; untitled → `Untitled Project`).
 pub fn project_stem(path: Option<&str>) -> String {
     path.and_then(|p| Path::new(p).file_stem()).map(|s| s.to_string_lossy().to_string()).unwrap_or_else(|| "Untitled Project".into())
 }
 
-/// `<stem> auto-save N.ecproj`.
+/// `<stem> auto-save N.pulso`.
 pub fn file_name(stem: &str, n: u32) -> String {
     format!("{stem} auto-save {n}.{EXT}")
 }
@@ -99,7 +99,8 @@ pub fn file_name(stem: &str, n: u32) -> String {
 /// The slot number of an auto-save file name for `stem`.
 pub fn slot_of(stem: &str, name: &str) -> Option<u32> {
     let rest = name.strip_prefix(stem)?.strip_prefix(" auto-save ")?;
-    rest.strip_suffix(&format!(".{EXT}"))?.parse().ok()
+    // An auto-save written under the older extension still counts as a slot.
+    std::iter::once(EXT).chain(pulso_project::extensions::OLDER_EXTENSIONS.iter().copied()).find_map(|ext| rest.strip_suffix(&format!(".{ext}"))?.parse().ok())
 }
 
 /// Where a project's auto-saves go: next to the project, or the custom folder; untitled projects
@@ -256,8 +257,8 @@ pub fn end(store: &dyn ConfigStore) {
     let _ = store.remove(SENTINEL);
 }
 
-/// After Effects' Increment and Save name: `Intro.ecproj` → `Intro 2.ecproj`, `Intro 2.ecproj`
-/// → `Intro 3.ecproj` (skipping names that exist; the extension, `.ecprojx` too, is kept).
+/// After Effects' Increment and Save name: `Intro.pulso` → `Intro 2.pulso`, `Intro 2.pulso`
+/// → `Intro 3.pulso` (skipping names that exist; the extension, `.pulsox` too, is kept).
 pub fn increment_path(path: &str, exists: impl Fn(&str) -> bool) -> String {
     let p = Path::new(path);
     let stem = p.file_stem().map(|s| s.to_string_lossy().to_string()).unwrap_or_default();

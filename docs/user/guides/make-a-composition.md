@@ -1,6 +1,6 @@
 ---
 title: Make your first composition
-description: Create a composition, add a text layer and save the project as an .ecproj file.
+description: Create a composition, add a text layer and save the project as an .pulso file.
 order: 10
 verified: 0.9.2
 ---
@@ -17,7 +17,7 @@ Choose **Composition ▸ New Composition...**, set the size, frame rate and dura
 6. Add more layers from **Layer ▸ New**: **Solid...**, **Shape Layer**, **Null Object**, **Adjustment Layer**, **Light...** and **Camera...**.
 7. Choose **File ▸ Save** to save the project.
 
-Projects are saved as `.ecproj` files. An `.ecproj` file is readable JSON, so it also works with version control.
+Projects are saved as `.pulso` files. An `.pulso` file is readable JSON, so it also works with version control.
 
 ## Change the settings later
 

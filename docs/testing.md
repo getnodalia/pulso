@@ -121,7 +121,7 @@ layer cache.
 ```sh
 nice -n 10 cargo xtask bench --bin target/release/pulso-cli   # or no --bin: one `--release` build into target/bench
 nice -n 10 cargo xtask bench --quick --compare before.jsonl        # 8 frames instead of 60, % change against an earlier run
-cargo xtask bench --project F.ecproj --comp "Main"                 # any project's comp
+cargo xtask bench --project F.pulso --comp "Main"                 # any project's comp
 ```
 
 measures memory, CPU and wall time of whole `pulso-cli` runs, so every optimisation has a

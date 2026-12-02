@@ -5,6 +5,7 @@ GenericName=Motion Graphics Editor
 Comment=Motion graphics and visual effects compositor
 Exec=pulso %F
 TryExec=pulso
+MimeType=application/x-pulso;application/x-pulso-xml;
 Icon=dev.danielmiguelt.Pulso
 Terminal=false
 StartupNotify=true

@@ -8,7 +8,7 @@
 //!   property edit of the master property); Push to Comp writes the override into the source
 //!   comp, Revert drops it.
 //! - **Templates**: `essential.exportTemplate` writes an open `.ectemplate` (a ZIP holding
-//!   `manifest.json` with the exposed controls, `project.ecproj` with the comp and everything it
+//!   `manifest.json` with the exposed controls, `project.pulso` with the comp and everything it
 //!   uses, the media files and a poster frame); `essential.importTemplate` merges one into the
 //!   project and adds an instance to the active comp.
 
@@ -866,7 +866,7 @@ fn export_template(s: &mut Session, p: &Value) -> Result<Value> {
     {
         entries.push(("poster.png".into(), png));
     }
-    entries.insert(0, ("project.ecproj".into(), sub.to_json().into_bytes()));
+    entries.insert(0, ("project.pulso".into(), sub.to_json().into_bytes()));
     entries.insert(0, ("manifest.json".into(), serde_json::to_vec_pretty(&manifest).unwrap_or_default()));
     let bytes = pulso_lottie::zip::store(&entries);
     s.write_output(&path, &bytes)?;
@@ -886,7 +886,8 @@ pub fn read_template(bytes: &[u8]) -> std::result::Result<(Value, Project, Vec<(
     if manifest.get("version").and_then(Value::as_u64).unwrap_or(0) > TEMPLATE_VERSION as u64 {
         return Err("the template was made by a newer Pulso".into());
     }
-    let text = String::from_utf8(get("project.ecproj").ok_or("template has no project.ecproj")?).map_err(|e| e.to_string())?;
+    // `project.pulso` is the entry name templates exported before the rename carry.
+    let text = String::from_utf8(get("project.pulso").or_else(|| get("project.ecproj")).ok_or("template has no project.pulso")?).map_err(|e| e.to_string())?;
     let mut project = Project::from_json(&text).map_err(|e| e.to_string())?;
     crate::upgrade_effects(&mut project);
     Ok((manifest, project, entries))
