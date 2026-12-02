@@ -8,6 +8,7 @@ use pulso_engine::project::LayerId;
 use pulso_ui_egui::PulsoApp;
 use serde_json::json;
 
+// The window is 104 points wider than it was: the Default workspace's right column grew by that much, which keeps the Timeline the width these tests were written for.
 /// A 10 s comp at 30 fps with a solid trimmed to 2–6 s and a 20 s precomp trimmed to 3–7 s (its
 /// source runs past both ends, so the slip zones sit right beside its bar's ends).
 fn harness() -> (Harness<'static, PulsoApp>, u64, u64) {
@@ -20,7 +21,7 @@ fn harness() -> (Harness<'static, PulsoApp>, u64, u64) {
     s.execute("layer.timing", json!({"layers": [pre], "in": 3.0, "out": 7.0})).unwrap();
     s.execute("layer.select", json!({"layers": []})).unwrap();
     let app = PulsoApp::new(s);
-    let mut h = Harness::builder().with_size(vec2(1600.0, 1000.0)).build_eframe(|_| app);
+    let mut h = Harness::builder().with_size(vec2(1704.0, 1000.0)).build_eframe(|_| app);
     h.run_steps(4);
     (h, solid, pre)
 }
