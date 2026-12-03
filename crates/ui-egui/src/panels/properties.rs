@@ -51,6 +51,31 @@ fn decimals(v: f64) -> usize {
     if (v - v.round()).abs() < 1e-6 { 0 } else { 1 }
 }
 
+/// Nothing selected: the composition's own numbers (its name, size, frame rate and length) so the
+/// panel is never a blank frame, and the hint to select a layer under them.
+fn empty_state(app: &PulsoApp, p: &egui::Painter, rect: Rect) {
+    use crate::i18n::tr;
+    let t = app.tokens;
+    let x0 = rect.min.x + 12.0;
+    let x1 = rect.max.x - 12.0;
+    let mut y = rect.min.y + 18.0;
+    if let (Some(cid), Some(comp)) = (app.session.active_comp_id(), app.session.active_comp_arc()) {
+        let name = app.session.project.item(cid).map_or("", |i| i.name.as_str());
+        p.text(pos2(x0, y), Align2::LEFT_CENTER, tr("Composition"), Tokens::ui(11.5), t.text_dim);
+        p.text(pos2(x1, y), Align2::RIGHT_CENTER, name, Tokens::semibold(12.0), t.text);
+        let length = crate::panels::duration(&app.session, &comp, comp.duration);
+        let rows = [(tr("Size"), format!("{} × {} px", comp.width, comp.height)), (tr("Frame Rate"), comp.frame_rate.to_string()), (tr("Duration"), length)];
+        for (label, value) in rows {
+            y += 22.0;
+            p.text(pos2(x0, y), Align2::LEFT_CENTER, label, Tokens::ui(11.5), t.text_dim);
+            p.text(pos2(x1, y), Align2::RIGHT_CENTER, value, Tokens::mono(11.5), t.text);
+        }
+        y += 30.0;
+        p.line_segment([pos2(x0, y - 15.0), pos2(x1, y - 15.0)], egui::Stroke::new(1.0, t.separator));
+    }
+    p.text(pos2(rect.center().x, y), Align2::CENTER_CENTER, tr("Select a layer to see its properties"), Tokens::ui(12.0), t.text_faint);
+}
+
 /// The Properties panel for the first selected layer: "N Selected Objects" when several are
 /// selected, the Layer Transform section (with Reset) and, for a text layer, the text, paragraph
 /// and Text Animation sections that edit the range being edited in the viewer. Rows are evaluated
@@ -64,7 +89,7 @@ pub fn show(app: &mut PulsoApp, ui: &mut egui::Ui, rect: Rect) {
     let comp = app.session.active_comp_arc();
     let layer = comp.as_ref().and_then(|c| app.session.state.selected_layers.first().and_then(|id| c.layer(*id)).cloned());
     let (Some(comp), Some(cid), Some(layer)) = (comp, app.session.active_comp_id(), layer) else {
-        p.text(rect.center(), Align2::CENTER_CENTER, crate::i18n::tr("Select a layer to see its properties"), Tokens::ui(12.0), t.text_faint);
+        empty_state(app, &p, rect);
         return;
     };
     let project = app.session.project.clone();

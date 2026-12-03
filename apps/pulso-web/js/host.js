@@ -722,7 +722,7 @@ export function showDeviceLost(message, kept) {
   save.onclick = () =>
     self.pulso
       .execute("file.save", {})
-      .catch(() => self.pulso.execute("file.saveAs", { path: "/Untitled Project.ecproj" }))
+      .catch(() => self.pulso.execute("file.saveAs", { path: "/Untitled Project.pulso" }))
       .catch((e) => (text.textContent = `Saving failed: ${e?.message || e}`));
   const reload = document.createElement("button");
   reload.textContent = "Reload";

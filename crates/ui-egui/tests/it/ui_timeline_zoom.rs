@@ -16,7 +16,7 @@ fn harness() -> (Harness<'static, PulsoApp>, u64) {
     let layer = s.execute("layer.newSolid", json!({"name": "Plate", "color": "#406080"})).unwrap()["layer"].as_u64().unwrap();
     let mut app = PulsoApp::new(s);
     app.ui.timeline.pps = Some(200.0);
-    let mut h = Harness::builder().with_size(vec2(1600.0, 1000.0)).build_eframe(|_| app);
+    let mut h = Harness::builder().with_size(vec2(1704.0, 1000.0)).build_eframe(|_| app);
     h.run_steps(3);
     (h, layer)
 }

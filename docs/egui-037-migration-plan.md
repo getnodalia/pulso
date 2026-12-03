@@ -1126,7 +1126,7 @@ Nothing in the egui bump may change these:
   stay green.
   `Session::history.merge_key` is reset when a numeric scrub ends (`lib.rs:1866-1867`,
   `pointer_wrap.rs:31-36`).
-- Save/reopen: `.ecproj` JSON contains no egui types; save, reopen and pixel-compare a comp after a
+- Save/reopen: `.pulso` JSON contains no egui types; save, reopen and pixel-compare a comp after a
   UI edit. Workspace state (`workspaces.json`, **version 1**, `workspace_state.rs:37-40,85-88`)
   contains `PanelKind`, rects and floats, not egui ids; save, restart and restore the dock/floating/
   window layout. If a new field is ever required, specify an explicit version bump, a migration and
@@ -1267,7 +1267,7 @@ input → next `run_ui`, and it must not replay input events from `tick`. Use `A
 
 ### 8.5 Save/reopen and command/undo workflows
 
-- UI edit → save `.ecproj` → reopen in a fresh `PulsoApp` → project JSON equal and viewer
+- UI edit → save `.pulso` → reopen in a fresh `PulsoApp` → project JSON equal and viewer
   pixels equal; undo/redo across the save still works.
 - Dock/floating/panel-window layout → save workspace → restart → restored; maximize/restore and
   split sizes unchanged.

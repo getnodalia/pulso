@@ -18,7 +18,7 @@ use wasm_bindgen::prelude::*;
 use wasm_bindgen_futures::JsFuture;
 
 use crate::files::STORE;
-use crate::store::{SNAPSHOT, SNAPSHOT_META, SnapshotMeta, WebConfig};
+use crate::store::{OLDER_SNAPSHOT, SNAPSHOT, SNAPSHOT_META, SnapshotMeta, WebConfig};
 
 #[wasm_bindgen(module = "/js/host.js")]
 extern "C" {
@@ -208,7 +208,7 @@ pub fn snapshot(s: &Session, now: f64, min_secs: f64) {
 /// Reopen the last visit's project and editor state. Returns whether there was one.
 pub fn restore(s: &mut Session) -> bool {
     let c = config();
-    let (Some(json), Some(meta)) = (c.read(SNAPSHOT), c.read(SNAPSHOT_META)) else { return false };
+    let (Some(json), Some(meta)) = (c.read(SNAPSHOT).or_else(|| c.read(OLDER_SNAPSHOT)), c.read(SNAPSHOT_META)) else { return false };
     let meta: SnapshotMeta = serde_json::from_str(&meta).unwrap_or_default();
     let p = match Project::from_json(&json) {
         Ok(p) => p,
@@ -235,7 +235,7 @@ pub fn register_media(pool: &pulso_media::MediaPool) -> usize {
     let mut n = 0;
     for (path, _, _, persisted) in STORE.files() {
         if persisted
-            && !path.to_ascii_lowercase().ends_with(".ecproj")
+            && !pulso_engine::project::extensions::is_json_path(&path)
             && let Some(d) = STORE.file(&path)
         {
             pool.add_bytes(&path, d);

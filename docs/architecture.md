@@ -27,7 +27,7 @@ cpal or muda. Everything in L0 to L4, the egui UI and the web app also build for
 | L1 | `segment` | Swappable trained models for Roto Brush and face tracking: the `MaskModel` and `FaceModel` interfaces, a registry of open-licensed models (authors, licence, URL, size, SHA-256), PyTorch checkpoint and TensorFlow Lite readers (with an interpreter), SHA-256, MobileSAM (TinyViT + Segment Anything decoder) and MediaPipe Face Landmarker (BlazeFace + Face Mesh V2) on rayon and ndarray's safe GEMM |
 | L1 | `psd` | Photoshop PSD/PSB reader (layers, groups, masks, blend modes, text, layer effects, adjustment layers; 8/16/32-bit; RGB/CMYK/Gray/Lab) and a minimal writer, from Adobe's published format specification |
 | L1 | `path` | Bezier paths, path operators (trim, offset, round corners, zig zag, twist, merge…), stroking, coverage masks |
-| L2 | `project` | The document: items, compositions, layers, the property tree, render queue model, `.ecproj` serde |
+| L2 | `project` | The document: items, compositions, layers, the property tree, render queue model, `.pulso` serde |
 | L2 | `text` | Fonts, shaping, layout, per-glyph geometry, text animators and selectors |
 | L2 | `effects` | The effect registry (306 effects) and their CPU implementations |
 | L2 | `svg` | SVG import (W3C SVG 1.1/2 static subset: shapes, paths, transforms, `use`, CSS, gradients) and rasterisation at any scale |
@@ -94,16 +94,20 @@ Everything animatable is a `Property` in the layer's `PropGroup` tree, addressed
 `transform/position`, `effects/#1/blurriness`, `masks/#1/feather`, or by `@uid`. Effects, masks,
 text animators and shape contents are groups in the same tree.
 
-A project file (`.ecproj`) is the project as readable JSON, headed by `savedBy` (the Pulso
-version that wrote it) and `schema`; `.ecprojx` is the same data as XML (File ▸ Save a Copy As
+A project file (`.pulso`) is the project as readable JSON, headed by `savedBy` (the Pulso
+version that wrote it) and `schema`; `.pulsox` is the same data as XML (File ▸ Save a Copy As
 XML). Saving goes through `Project::to_file_json`, which checks that the text reads back before
 anything is written (JSON can't hold NaN or infinity), and files are written atomically. Opening
 a file that a newer Pulso saved shows a warning: fields this version doesn't know are
 dropped if it saves the project. Save, Save As, Save a Copy and Increment and Save keep the
-file's format (`.ecprojx` stays XML). Next to `savedBy` the file records the active comp and the
+file's format (`.pulsox` stays XML). Next to `savedBy` the file records the active comp and the
 open comp tabs (`activeComp`, `openComps`), which opening restores; they are editor state, not
 part of `Project`, so older files (and ids that no longer name a comp) open on the first comp and
 older versions ignore them.
+
+Projects saved before the rename are `.ecproj` (and `.ecprojx` for the XML copy): they open
+like the new ones everywhere (`pulso_project::extensions`), and the next save writes `.pulso`.
+The file's contents are unchanged.
 
 `schema` changes when a saved value changes meaning; a project from an older schema is converted
 when it is opened (`pulso_engine::upgrade_effects`, which also refreshes effect instances
@@ -554,7 +558,7 @@ that instance. A collapsed instance carries its property, Font and Media Replace
 into the nested render context (`Collapsed`, `EvalCtx::{property_overrides, media_overrides}`);
 other instances are drawn from a copy of the project with the overridden source properties set
 (`essential::with_overrides`). Templates are `.ectemplate`
-ZIPs: `manifest.json` (controls), `project.ecproj` (the comp and its dependencies), `media/…` and
+ZIPs: `manifest.json` (controls), `project.pulso` (the comp and its dependencies), `media/…` and
 `poster.png`; importing offsets every id past the project's (`essential::offset_ids`).
 **Responsive Design — Time**: a time-stretched precomp maps time piecewise so its protected
 marker regions play at 100 % (`eval::responsive_source_time`).

@@ -1,3 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
+<!-- shared-mime-info definitions for Pulso's own types. Installed to /usr/share/mime/packages/
+     (update-mime-database runs on install). The type name matches the macOS UTI's
+     public.mime-type in packaging/macos/Info.plist.in. -->
 <mime-info xmlns="http://www.freedesktop.org/standards/shared-mime-info">
+  <mime-type type="application/x-pulso">
+    <comment>Pulso project</comment>
+    <sub-class-of type="application/json"/>
+    <icon name="dev.danielmiguelt.Pulso"/>
+    <glob pattern="*.pulso"/>
+    <!-- projects saved before the rename -->
+    <glob pattern="*.ecproj"/>
+  </mime-type>
+  <mime-type type="application/x-pulso-xml">
+    <comment>Pulso project (XML copy)</comment>
+    <sub-class-of type="application/xml"/>
+    <icon name="dev.danielmiguelt.Pulso"/>
+    <glob pattern="*.pulsox"/>
+    <glob pattern="*.ecprojx"/>
+  </mime-type>
 </mime-info>

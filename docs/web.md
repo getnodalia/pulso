@@ -57,13 +57,13 @@ device of their own), `?nosw` (don't register the service worker).
 | tracker / mask tracker / Warp Stabilizer / 3D Camera Tracker / Roto Brush Freeze threads, Content-Aware Fill tasks | the same workers; the analysed property group (or the fill layer) comes back as one undo step |
 | `rayon` parallel loops (raster, effects, export batches) | rayon's global pool falls back to the calling thread when threads are unavailable: same code, serial |
 | `std::time::Instant` / `SystemTime` (panic on wasm32) | `web-time` (re-exports `std::time` on native) |
-| `std::fs` project reads/writes (`FsServices`) | `files::WebServices`: the virtual file table, persisted (below); saving also downloads the `.ecproj` |
+| `std::fs` project reads/writes (`FsServices`) | `files::WebServices`: the virtual file table, persisted (below); saving also downloads the `.pulso` |
 | config directory: settings, shortcut presets, recent projects, the recovery sentinel | `store::WebConfig` in browser storage |
 | auto-save folder | `/Pulso Auto-Save/` in browser storage (`ConfigStore::files`) |
 | media reads (`MediaPool`, `probe`) | `files::WebImporter`: bytes from the file table, handed to `MediaPool::add_bytes` / `probe_bytes` |
 | Memory & CPU cache budgets, scaled to the system's RAM | the page's memory, at most 4 GiB (wasm32), which the caches share with the decoders' own decoded frames (Toma keeps up to 384 MB per open movie): the Layer Cache stays within 512 MB and the Footage Frame Cache within 256 MB (`Prefs::cache_budgets`) |
 | export writes (`pulso-export`) | the job's `sink` (`pulso_host::FileExporter { sink }`): files land in the table and download after the render; several files (an image sequence) download as one stored `.zip` |
-| rfd file dialogs | `<input type=file>` for File ▸ Open / Import; drop files anywhere on the page (`.ecproj` opens, everything else imports); "Save As" / "Output To" pick a download name |
+| rfd file dialogs | `<input type=file>` for File ▸ Open / Import; drop files anywhere on the page (`.pulso` opens, everything else imports); "Save As" / "Output To" pick a download name |
 | Media Browser on the file system | browser storage and folders opened with the File System Access API (below) |
 | system fonts | not scanned; the bundled fonts (Inter, Noto Serif, JetBrains Mono) are always there |
 | TCP control channel / MCP | `window.pulso` (below) |
@@ -89,7 +89,7 @@ writes are atomic: a swap file replaced on close). Keys:
 |---|---|
 | `config/prefs.json`, `config/shortcuts.json` | Settings (with File ▸ Open Recent's list) and keyboard shortcut presets |
 | `config/session.lock` | the crash-recovery sentinel |
-| `config/session.ecproj`, `config/session.json` | the session snapshot: the open project and editor state (active comp, time, selection), written at most once a second while they change |
+| `config/session.pulso`, `config/session.json` | the session snapshot: the open project and editor state (active comp, time, selection), written at most once a second while they change |
 | `files/<path>` | the file table: imported media, projects saved with File ▸ Save / Save As or `saveToBrowser`, auto-saves |
 
 On the next visit the app reopens the snapshot (unsaved changes stay unsaved: the project is
@@ -413,9 +413,9 @@ with the method's `result`, errors reject with the message.
 | `pulso.commands()` / `pulso.inspect()` | `engine.commands` / `ui.inspect` |
 | `pulso.renderFrame(params)` | `render.frame` with `base64: true`: `{comp, time, width, height, png}` |
 | `pulso.screenshot(params)` | `ui.screenshot`; without `path` the PNG comes back inline as `png` (base64) |
-| `pulso.addFile(fileOrUrl, name?)` | put a `File`/`Blob` (or fetched URL) into the file table (stored) and open (`.ecproj`) or import it; resolves with its path |
+| `pulso.addFile(fileOrUrl, name?)` | put a `File`/`Blob` (or fetched URL) into the file table (stored) and open (`.pulso`) or import it; resolves with its path |
 | `pulso.files()` / `pulso.readFile(path)` | the file table `[{path, size}]` / a file's bytes (`Uint8Array`), e.g. a render |
-| `pulso.saveToBrowser(path?)` | save the project to browser storage without downloading it (default: its path, or `/<name>.ecproj`); resolves with `{path, bytes}` |
+| `pulso.saveToBrowser(path?)` | save the project to browser storage without downloading it (default: its path, or `/<name>.pulso`); resolves with `{path, bytes}` |
 | `pulso.listStored()` | `{backend, usage, quota, persisted, pending, files: [{path, size, modified}], config: [name]}` |
 | `pulso.removeStored(path)` | delete a stored file |
 | `pulso.flush()` | resolves once every change is written to browser storage; rejects when a write failed (quota exceeded…: the change stays pending and is retried) |
@@ -428,7 +428,7 @@ with the method's `result`, errors reject with the message.
 await pulso.execute("layer.newSolid", {color: "#ff8800"});
 await pulso.request("ui.menu.invoke", {id: "renderQueue.add", params: {format: "gif", resolution: 0.25}});
 await pulso.execute("renderQueue.render", {wait: false});  // renders in a worker; the GIF downloads
-await pulso.saveToBrowser("/my-project.ecproj");            // File ▸ Open Recent has it after a reload
+await pulso.saveToBrowser("/my-project.pulso");            // File ▸ Open Recent has it after a reload
 ```
 
 ## Browser test

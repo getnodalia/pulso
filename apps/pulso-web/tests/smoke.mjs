@@ -432,12 +432,12 @@ try {
   check(au.played > 0, "audio clock advancing");
   check(Math.max(...(pb.levelsDb || [-99])) > -20, `meters (${JSON.stringify(pb.levelsDb)})`);
 
-  // Save As → .ecproj download; reopen it.
-  await js(`pulso.execute("file.saveAs", {path: "/smoke.ecproj"})`);
-  const proj = await waitDownload((n) => n.endsWith(".ecproj"));
+  // Save As → .pulso download; reopen it.
+  await js(`pulso.execute("file.saveAs", {path: "/smoke.pulso"})`);
+  const proj = await waitDownload((n) => n.endsWith(".pulso"));
   report.steps.save = proj;
   await js(`pulso.execute("file.newProject", {})`);
-  const opened = await js(`(async () => { const d = pulso.readFile("/smoke.ecproj"); const p = await pulso.addFile(new File([d], "smoke-copy.ecproj")); await new Promise(r => setTimeout(r, 800)); return {path: p, files: pulso.files()}; })()`);
+  const opened = await js(`(async () => { const d = pulso.readFile("/smoke.pulso"); const p = await pulso.addFile(new File([d], "smoke-copy.pulso")); await new Promise(r => setTimeout(r, 800)); return {path: p, files: pulso.files()}; })()`);
   const comps = await js(`pulso.inspect().then(i => i.activeComp)`);
   if (!comps) throw new Error("reopened project has no active comp");
   report.steps.reopen = { ...opened, activeComp: comps };
@@ -446,7 +446,7 @@ try {
   // and the footage check finds the imported media instead of marking it missing.
   const hf = await js(`(async () => {
     const p = await pulso.addFile(new File(["from the page"], "script-data.txt"));
-    await pulso.saveToBrowser("/host-files.ecproj");
+    await pulso.saveToBrowser("/host-files.pulso");
     const run = await pulso.execute("script.run", {code: "var f = new File(" + JSON.stringify(p) + "); writeLn(f.open('r') ? f.read() : f.error);"});
     return {output: run.output, footage: await pulso.execute("footage.check", {wait: true})};
   })()`);
@@ -459,7 +459,7 @@ try {
   // survive a reload; File ▸ Open Recent reopens the project.
   await js(`pulso.execute("layer.newSolid", {name: "Persisted Solid", color: "#22aa66"})`);
   await js(`pulso.execute("prefs.set", {key: "general.recentItems", value: 7})`);
-  const saved = await js(`pulso.saveToBrowser("/persist-test.ecproj")`);
+  const saved = await js(`pulso.saveToBrowser("/persist-test.pulso")`);
   await js(`pulso.execute("layer.newSolid", {name: "Unsaved Solid"})`);
   // A layer slow enough on the CPU for its buffer to go to the disk cache too (M13.30).
   await js(`(async () => {
@@ -504,9 +504,9 @@ try {
   report.steps.persistence = { saved, reloadMs: Date.now() - tr, load: load2, restored: info2.restored, storage: info2.storage, layers, recentItems, recent: rec.recentProjects, stored: paths, usage: after.usage, filesBefore: before.files.length };
   check(info2.restored, "session restored after reload");
   check(layers.includes("Persisted Solid") && layers.includes("Unsaved Solid"), `layers after reload: ${layers}`);
-  check(paths.includes("/tone.wav") && paths.includes("/persist-test.ecproj"), `stored files: ${paths}`);
+  check(paths.includes("/tone.wav") && paths.includes("/persist-test.pulso"), `stored files: ${paths}`);
   check(recentItems === 7, `setting after reload: ${recentItems}`);
-  check(rec.recentProjects[0] === "/persist-test.ecproj", `recent projects: ${rec.recentProjects}`);
+  check(rec.recentProjects[0] === "/persist-test.pulso", `recent projects: ${rec.recentProjects}`);
   // The disk cache survived the reload: the same frames come from it, not from a render.
   report.steps.diskCache = await js(`(async () => {
     const t0 = performance.now();

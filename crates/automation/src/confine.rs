@@ -728,8 +728,8 @@ mod tests {
             assert!(c.check_command(id, &serde_json::json!({"path": p(&write, "cut.xml")})).is_ok());
         }
         let create = |project: String| serde_json::json!({"path": p(&read, "t.ectemplate"), "projectPath": project});
-        assert!(c.check_command("templates.create", &create(p(&read, "new.ecproj"))).is_err(), "templates.create writes projectPath");
-        assert!(c.check_command("templates.create", &create(p(&write, "new.ecproj"))).is_ok());
+        assert!(c.check_command("templates.create", &create(p(&read, "new.pulso"))).is_err(), "templates.create writes projectPath");
+        assert!(c.check_command("templates.create", &create(p(&write, "new.pulso"))).is_ok());
         assert!(c.check_command("file.createProxy", &serde_json::json!({"output": "[compName]_proxy"})).is_ok(), "a template name");
         assert!(c.check_command("file.createProxy", &serde_json::json!({"output": p(&outside, "proxy.mov")})).is_err());
         let _ = std::fs::remove_dir_all(&base);

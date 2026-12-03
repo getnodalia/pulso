@@ -1,6 +1,6 @@
-//! File ▸ Save a Copy As XML…: the project as an XML document (`.ecprojx`), the counterpart of
-//! After Effects' `.aepx`. It is a lossless, element-per-value encoding of the `.ecproj` JSON, so
-//! File ▸ Open reads it back (and saving to a `.ecprojx` path writes XML again):
+//! File ▸ Save a Copy As XML…: the project as an XML document (`.pulsox`), the counterpart of
+//! After Effects' `.aepx`. It is a lossless, element-per-value encoding of the `.pulso` JSON, so
+//! File ▸ Open reads it back (and saving to a `.pulsox` path writes XML again):
 //!
 //! ```xml
 //! <?xml version="1.0" encoding="UTF-8"?>
@@ -31,8 +31,7 @@ pub fn is_xml(text: &str) -> bool {
 
 /// Whether a path names an XML project copy.
 pub fn is_xml_path(path: &str) -> bool {
-    let p = path.to_ascii_lowercase();
-    p.ends_with(".ecprojx") || p.ends_with(".xml")
+    pulso_project::extensions::is_xml_project_path(path) || path.to_ascii_lowercase().ends_with(".xml")
 }
 
 fn esc(s: &str, out: &mut String) {

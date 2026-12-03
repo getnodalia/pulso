@@ -40,7 +40,7 @@ You can also register it from the command line:
 Desktop, Cursor and the like) take the same `command` and `args`.
 
 - **Headless** (`["mcp"]`): an in-process session with no window. Add `"--demo"` or
-  `"--project", "file.ecproj"` to start with content. Startup is instant. It renders on the CPU
+  `"--project", "file.pulso"` to start with content. Startup is instant. It renders on the CPU
   unless you add `"--gpu"` (`["mcp", "--gpu"]`), which attaches the GPU compositor on a device of
   its own; if no adapter is usable the server says why and exits. `get_project`'s `renderer`
   (`render.backend`) reports `active` (`gpu` / `cpu`) and, on the CPU, `why`.
@@ -90,8 +90,8 @@ for recovery; remove old folders once their work is saved elsewhere.
 
 `initialize` instructions and `_meta.pulsoAutoSave` list the current folder and up to five
 previous dirty sessions; `get_project.autosave` also reports the latest checkpoint and errors.
-Recover explicitly with `open_project {"path":"<checkpoint .ecproj>"}`, then
-`save_project {"path":"Recovered.ecproj"}`. Prior sessions may still be running and are never
+Recover explicitly with `open_project {"path":"<checkpoint .pulso>"}`, then
+`save_project {"path":"Recovered.pulso"}`. Prior sessions may still be running and are never
 opened automatically. Replacing a dirty project with `open_project` or `file.newProject` discards
 it intentionally; save it first. The metadata describes the current project in each session.
 
@@ -170,7 +170,7 @@ instead of being ignored.
 2. `execute_command {"command":"layer.newText","params":{"text":"Hello","size":160,"fill":"#ffffff"}}` returns `{"layer": 2}`.
 3. `add_keyframe {"layer":2,"path":"transform/position","keys":[{"time":0,"value":[-300,540]},{"time":1.5,"value":[960,540]}],"interpolation":"easyEase"}`
 4. `execute_command {"command":"effect.apply","params":{"layer":2,"effect":"Gaussian Blur"}}`, then `set_property {"layer":2,"path":"effects/#1/blurriness","value":8}`
-5. `render_frame {"time":1.0}` lets you look at the result, and `save_project {"path":"intro.ecproj"}` saves it.
+5. `render_frame {"time":1.0}` lets you look at the result, and `save_project {"path":"intro.pulso"}` saves it.
 
 ### Cookbook
 
@@ -190,7 +190,7 @@ Short recipes; every step is one tool call.
 | Check the result | `render_frame {"time":1.5,"max_side":640}`; in bridge mode `screenshot {"panel":"Timeline"}` |
 | Undo a mistake | `undo {}`, or `history {}` then `history {"goto": n}` |
 | Missing media after opening | `execute_command footage.check {"wait":true}` → `{checked, missing, probed}`; then `file.findMissing {"what":"footage"}` |
-| Save | `save_project {"path":"out.ecproj"}` |
+| Save | `save_project {"path":"out.pulso"}` |
 
 The desktop app checks footage in the background after every open (a "Checking footage" job in
 the Progress panel, `jobs.list`); headless sessions run `footage.check` when they want it.
@@ -322,7 +322,7 @@ build real projects through these interfaces; they are worked examples of everyt
   then `keys.velocity {"outSpeed":0,"outInfluence":33.33}`.
 * **Gradients**: `set_property {"path":"contents/gfill/colors","value":["#0080ff","#ffff00"]}` or
   `{"colors":[[0,"#0080ff"],[1,[1,1,0]]],"opacities":[[0,1],[1,0.5]]}`.
-* **Projects**: `file.import` takes `.ecproj` / `.ecprojx` and After Effects projects (`.aep`, `.aepx`)
+* **Projects**: `file.import` takes `.pulso` / `.pulsox` and After Effects projects (`.aep`, `.aepx`)
   too, each into a folder named after it (`projects` in the result). An After Effects project that
   would lose parts is refused (an `errors` entry, nothing imported): `file.importAep {"path": …,
   "dryRun": true}` lists the losses, `"allowLosses": true` imports the rest.
@@ -433,7 +433,7 @@ pass `"wait": true` to block until it finishes, which is what the CLI and headle
    adapt-feature and "If Confidence is Below" behaviour; `track.status` reports the track points.
 
 ```sh
-pulso-cli run clip.ecproj track.motion '{"layer":"#2"}' \
+pulso-cli run clip.pulso track.motion '{"layer":"#2"}' \
   track.setPoint '{"point":1,"center":[812,440]}' \
   track.analyze '{"wait":true}' track.apply '{}' --save
 ```
@@ -466,7 +466,7 @@ face method returns `faceModel`, the engine it tries first (the classical one wh
 no face in the mask).
 
 ```sh
-pulso-cli run clip.ecproj face.model.download '{"id":"mediapipe-face","wait":true}' face.model.select '{"id":"mediapipe-face","wait":true}' \
+pulso-cli run clip.pulso face.model.download '{"id":"mediapipe-face","wait":true}' face.model.select '{"id":"mediapipe-face","wait":true}' \
   track.mask '{"layer":"#1","mask":1,"method":"faceDetailed","direction":"forward","wait":true}' --save
 ```
 
@@ -479,8 +479,8 @@ ends the same vertex count with a matched correspondence. Options: `keyframeRate
 panel's defaults.
 
 ```sh
-pulso-cli exec track.mask '{"layer":"#2","mask":1,"method":"perspective","wait":true}' clip.ecproj --save
-pulso-cli exec mask.interpolate '{"layer":"#2","mask":"Mask 1","times":[0,2],"addVertices":10}' clip.ecproj --save --json
+pulso-cli exec track.mask '{"layer":"#2","mask":1,"method":"perspective","wait":true}' clip.pulso --save
+pulso-cli exec mask.interpolate '{"layer":"#2","mask":"Mask 1","times":[0,2],"addVertices":10}' clip.pulso --save --json
 ```
 
 ### Warp Stabilizer
@@ -504,10 +504,10 @@ scenes with depth stabilise where one perspective transform cannot;
 softer mesh) tunes it.
 
 ```sh
-pulso-cli run shaky.ecproj track.warpStabilizer '{"layer":"#1","wait":true}' \
+pulso-cli run shaky.pulso track.warpStabilizer '{"layer":"#1","wait":true}' \
   prop.set '{"layer":"#1","path":"effects/#1/stabilization/result","value":1}' --save
-pulso-cli exec warp.analyze '{"layer":"#1","wait":true}' shaky.ecproj --save --json
-pulso-cli exec warp.status '{"layer":"#1"}' shaky.ecproj --json
+pulso-cli exec warp.analyze '{"layer":"#1","wait":true}' shaky.pulso --save --json
+pulso-cli exec warp.status '{"layer":"#1"}' shaky.pulso --json
 ```
 
 ### 3D Camera Tracker
@@ -544,9 +544,9 @@ Changing the layer's frames clears the analysis; changing `effects/#1/shotType`,
 `effects/#1/horizontalAngleOfView`, `effects/#1/advanced/solveMethod` re-solves the stored tracks.
 
 ```sh
-pulso-cli run shot.ecproj track.camera '{"layer":"#1","wait":true}' \
+pulso-cli run shot.pulso track.camera '{"layer":"#1","wait":true}' \
   camera.points '{}' --json
-pulso-cli run shot.ecproj camera.createFromSolve '{"kind":"solid","points":[12,40,77]}' --save
+pulso-cli run shot.pulso camera.createFromSolve '{"kind":"solid","points":[12,40,77]}' --save
 ```
 
 ### Roto Brush & Refine Edge
@@ -591,12 +591,12 @@ Trained model (Roto Brush 2.0 / 3.0):
   classic engine (1.0) and the chosen model (2.0, 3.0).
 
 ```sh
-pulso-cli run clip.ecproj roto.model.install '{"path":"mobile_sam.pt"}' roto.model.select '{"id":"mobilesam","wait":true}' \
+pulso-cli run clip.pulso roto.model.install '{"path":"mobile_sam.pt"}' roto.model.select '{"id":"mobilesam","wait":true}' \
   roto.stroke '{"layer":"#1","points":[[300,200],[360,230]],"radius":10}' roto.propagate '{"layer":"#1","wait":true}' --save
 ```
 
 ```sh
-pulso-cli run clip.ecproj roto.stroke '{"layer":"#1","points":[[300,200],[360,230]],"radius":10}' \
+pulso-cli run clip.pulso roto.stroke '{"layer":"#1","points":[[300,200],[360,230]],"radius":10}' \
   roto.stroke '{"layer":"#1","kind":"bg","points":[[40,40],[600,40]],"radius":12}' \
   roto.propagate '{"layer":"#1","wait":true}' roto.freeze '{"layer":"#1","wait":true}' --save
 ```
@@ -617,7 +617,7 @@ Media & Disk Cache), computed Object Matte and Roto Brush segmentations are also
 by what they are made of, so reopening a project reuses them.
 
 ```sh
-pulso-cli run clip.ecproj objectMatte.apply '{"layer":"#1","point":[320,200],"box":[250,120,400,300]}' \
+pulso-cli run clip.pulso objectMatte.apply '{"layer":"#1","point":[320,200],"box":[250,120,400,300]}' \
   objectMatte.propagate '{"layer":"#1","wait":true}' objectMatte.freeze '{"layer":"#1","wait":true}' --save
 ```
 
@@ -779,7 +779,7 @@ in the Plug-in Library: [publishing-plugins.md](publishing-plugins.md).
 ## CLI
 
 Each invocation runs a headless engine with no window. It opens the demo project unless you pass
-`--project F.ecproj`, a positional `*.ecproj` or `--empty`. Add `--json` for one compact JSON document
+`--project F.pulso`, a positional `*.pulso` or `--empty`. Add `--json` for one compact JSON document
 on stdout. Errors print `{"error": ...}` and exit with status 1; usage errors, such as an unknown
 option, exit with status 2 before anything runs.
 
@@ -787,19 +787,19 @@ option, exit with status 2 before anything runs.
 pulso-cli info --json
 pulso-cli commands --filter keys
 pulso-cli exec --list --schemas --json                     # every command with its params JSON Schema
-pulso-cli exec comp.new --params '{"name":"Main","width":1280,"height":720}' --empty --save-as main.ecproj
-pulso-cli exec layer.newSolid '{"color":"#3366ff"}' main.ecproj --save
-pulso-cli props Main '#1' --project main.ecproj           # flat property list with paths
-pulso-cli set Main '#1' transform/opacity 40 main.ecproj --save
-pulso-cli set Main '#1' transform/position '[100,360]' --time 0 main.ecproj --save
-pulso-cli get Main '#1' transform/position --time 0.5 main.ecproj --json
-pulso-cli run main.ecproj comp.open '{"comp":"Main"}' time.set '{"time":1}' --json
-pulso-cli render-frame main.ecproj --time 1 --max-side 640 --out f.png --json
+pulso-cli exec comp.new --params '{"name":"Main","width":1280,"height":720}' --empty --save-as main.pulso
+pulso-cli exec layer.newSolid '{"color":"#3366ff"}' main.pulso --save
+pulso-cli props Main '#1' --project main.pulso           # flat property list with paths
+pulso-cli set Main '#1' transform/opacity 40 main.pulso --save
+pulso-cli set Main '#1' transform/position '[100,360]' --time 0 main.pulso --save
+pulso-cli get Main '#1' transform/position --time 0.5 main.pulso --json
+pulso-cli run main.pulso comp.open '{"comp":"Main"}' time.set '{"time":1}' --json
+pulso-cli render-frame main.pulso --time 1 --max-side 640 --out f.png --json
 pulso-cli exec layer.newNull --bridge 9877                 # same commands, against the live app
-pulso-cli exec file.exportLottie '{"comp":"Main","path":"main.json","includeExpressions":true}' main.ecproj --json
-pulso-cli exec file.importLottie '{"path":"anim.json"}' main.ecproj --save
-pulso-cli render main.ecproj --comp Main --out main.mov --format prores --progress   # progress lines on stderr for a program that reads them
-pulso-cli render main.ecproj --comp Main --out 'main_[#####].exr' --exr-compression piz --exr-depth half   # half-float PIZ OpenEXR frames
+pulso-cli exec file.exportLottie '{"comp":"Main","path":"main.json","includeExpressions":true}' main.pulso --json
+pulso-cli exec file.importLottie '{"path":"anim.json"}' main.pulso --save
+pulso-cli render main.pulso --comp Main --out main.mov --format prores --progress   # progress lines on stderr for a program that reads them
+pulso-cli render main.pulso --comp Main --out 'main_[#####].exr' --exr-compression piz --exr-depth half   # half-float PIZ OpenEXR frames
 ```
 
 Runs that save over the project they opened (`--save`, or `--save-as` the same file) take turns, so
@@ -819,15 +819,15 @@ usage error naming its index (from 0, as in the results) before anything runs, a
 that fails ends with `(step N)`:
 
 ```sh
-pulso-cli run --commands steps.json --empty --save-as main.ecproj
-generate-steps | pulso-cli run main.ecproj --commands - --save --json
+pulso-cli run --commands steps.json --empty --save-as main.pulso
+generate-steps | pulso-cli run main.pulso --commands - --save --json
 ```
 
 Scripts written against After Effects' documented scripting API run with `script`:
 
 ```sh
-pulso-cli script build.jsx --save-as main.ecproj     # empty project unless one is given
-pulso-cli script --eval 'app.project.item(1).numLayers' main.ecproj --json
+pulso-cli script build.jsx --save-as main.pulso     # empty project unless one is given
+pulso-cli script --eval 'app.project.item(1).numLayers' main.pulso --json
 pulso-cli script tweak.jsx --bridge 9877              # against the live app
 ```
 
@@ -849,9 +849,9 @@ Premiere Pro interop goes through timeline interchange (MCP: the `execute_comman
 with the same ids):
 
 ```sh
-pulso-cli exec file.importTimeline '{"path":"edit.xml"}' main.ecproj --save      # FCP7 XML / .fcpxml / .otio / .edl / .aaf / .omf
-pulso-cli exec file.exportTimeline '{"comp":"Main","path":"Main.xml"}' main.ecproj --json
-pulso-cli exec file.exportTimeline '{"comp":"Main","path":"Main.otio","prerender":"none"}' main.ecproj
+pulso-cli exec file.importTimeline '{"path":"edit.xml"}' main.pulso --save      # FCP7 XML / .fcpxml / .otio / .edl / .aaf / .omf
+pulso-cli exec file.exportTimeline '{"comp":"Main","path":"Main.xml"}' main.pulso --json
+pulso-cli exec file.exportTimeline '{"comp":"Main","path":"Main.otio","prerender":"none"}' main.pulso
 ```
 
 `file.importTimeline` returns `{format, folder, comps, allComps, items, missing, warnings}`
@@ -873,7 +873,7 @@ something an agent can replay and a regression test becomes a data file.
 
 ```text
 // comments: lines starting with // or #; blank lines are skipped
-{"start": "new" | "demo" | {"project": "rel/or/abs.ecproj"}, "allow_errors": false}   optional, first line
+{"start": "new" | "demo" | {"project": "rel/or/abs.pulso"}, "allow_errors": false}   optional, first line
 {"command": "comp.new", "params": {"name": "Main", "frameRate": 30}}
 {"command": "comp.settings", "params": {"frameRate": 0}, "expect_error": "frameRate"}
 {"expect": {"query": "comp.info", "pointer": "/frameRate", "equals": 30}}

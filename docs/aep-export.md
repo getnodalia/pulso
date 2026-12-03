@@ -53,7 +53,7 @@ the dry run `analyze(&Project) -> ExportReport`. A refused or failed export writ
   losses to export anyway`. With `allowLosses: true` it writes the file and returns the same report.
 - `dryRun: true` returns only the report. The result is `{path, bytes, report}`. The path is
   confined like every other file-writing command (`crates/automation/src/confine.rs`). From the
-  shell: `pulso-cli exec file.exportAep '{"path":"out.aep","allowLosses":true}' in.ecproj --json`.
+  shell: `pulso-cli exec file.exportAep '{"path":"out.aep","allowLosses":true}' in.pulso --json`.
 
 ## What is exported
 

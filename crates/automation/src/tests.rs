@@ -246,7 +246,7 @@ fn headless_workflow() {
     // Save + reopen.
     let dir = std::env::temp_dir().join(format!("ec-mcp-test-{}", std::process::id()));
     std::fs::create_dir_all(&dir).unwrap();
-    let path = dir.join("t.ecproj").to_string_lossy().into_owned();
+    let path = dir.join("t.pulso").to_string_lossy().into_owned();
     let saved = call_json(&mut s, "save_project", json!({"path": path}));
     assert_eq!(saved["dirty"], false);
     call_json(&mut s, "open_project", json!({"new": true}));
@@ -386,7 +386,7 @@ fn autosave_errors_preserve_tool_success_retry_and_fail_shutdown() {
 #[test]
 fn autosave_keeps_sessions_and_desktop_recovery_separate() {
     let dir = autosave_test_dir("isolated");
-    let desktop_save = dir.join(pulso_engine::autosave::AUTOSAVE_FOLDER).join("Untitled Project auto-save 1.ecproj");
+    let desktop_save = dir.join(pulso_engine::autosave::AUTOSAVE_FOLDER).join("Untitled Project auto-save 1.pulso");
     std::fs::create_dir_all(desktop_save.parent().unwrap()).unwrap();
     std::fs::write(&desktop_save, "desktop backup").unwrap();
     std::fs::write(dir.join("session.lock"), "desktop sentinel").unwrap();
@@ -425,7 +425,7 @@ fn autosave_marks_saved_or_undone_work_clean_without_losing_its_path() {
     assert_eq!(manifest["dirty"], false);
     call_json(&mut s, "redo", json!({}));
     let path = autosave_status(&mut s)["latestPath"].clone();
-    call_json(&mut s, "save_project", json!({"path": dir.join("Saved.ecproj")}));
+    call_json(&mut s, "save_project", json!({"path": dir.join("Saved.pulso")}));
     assert_eq!(autosave_status(&mut s)["latestPath"], path, "save resets the engine bookkeeping but the server remembers the recovery file");
     let manifest: Value = serde_json::from_str(&std::fs::read_to_string(folder.join("session.json")).unwrap()).unwrap();
     assert_eq!(manifest["dirty"], false);
@@ -978,7 +978,7 @@ fn autosave_isolation_also_applies_to_engine_autosaves_and_preference_changes() 
     let dir = autosave_test_dir("engine-save");
     let desktop = dir.join("DesktopCustom");
     std::fs::create_dir_all(&desktop).unwrap();
-    std::fs::write(desktop.join("Untitled Project auto-save 1.ecproj"), "desktop backup").unwrap();
+    std::fs::write(desktop.join("Untitled Project auto-save 1.pulso"), "desktop backup").unwrap();
     let mut session = Session::default();
     session.prefs.auto_save.location = "custom".into();
     session.prefs.auto_save.folder = desktop.to_string_lossy().into_owned();
@@ -997,14 +997,14 @@ fn autosave_isolation_also_applies_to_engine_autosaves_and_preference_changes() 
             {"command":"file.autoSave","params":{}}
         ]}),
     );
-    call_json(&mut s, "save_project", json!({"path":dir.join("Named.ecproj")}));
+    call_json(&mut s, "save_project", json!({"path":dir.join("Named.pulso")}));
     call_json(&mut s, "execute_command", json!({"command":"layer.newText","params":{"text":"Latest isolated edit"}}));
     let current = autosave_status(&mut s);
     assert!(std::path::Path::new(current["latestPath"].as_str().unwrap()).starts_with(status["folder"].as_str().unwrap()));
     assert!(std::fs::read_to_string(current["latestPath"].as_str().unwrap()).unwrap().contains("Latest isolated edit"));
     let recovery = call_json(&mut s, "execute_command", json!({"command":"file.recoveryInfo"}));
     assert_eq!(recovery["folder"], status["folder"]);
-    assert_eq!(std::fs::read_to_string(desktop.join("Untitled Project auto-save 1.ecproj")).unwrap(), "desktop backup");
+    assert_eq!(std::fs::read_to_string(desktop.join("Untitled Project auto-save 1.pulso")).unwrap(), "desktop backup");
     assert_eq!(std::fs::read_dir(&desktop).unwrap().count(), 2, "only the original desktop file and the MCP subfolder");
     std::fs::remove_dir_all(dir).unwrap();
 }
@@ -1416,8 +1416,8 @@ fn automation_roots_confine_file_access() {
     // Unconfined (the default): anywhere.
     let mut s = server();
     call_json(&mut s, "execute_command", json!({"command": "comp.new", "params": {"name": "A", "width": 64, "height": 64}}));
-    call_json(&mut s, "save_project", json!({"path": p(&outside, "free.ecproj")}));
-    call_json(&mut s, "save_project", json!({"path": p(&read, "source.ecproj")}));
+    call_json(&mut s, "save_project", json!({"path": p(&outside, "free.pulso")}));
+    call_json(&mut s, "save_project", json!({"path": p(&read, "source.pulso")}));
 
     let mut s = server();
     s.backend().confine(Confinement::new(std::slice::from_ref(&read), std::slice::from_ref(&write)).unwrap());
@@ -1433,25 +1433,25 @@ fn automation_roots_confine_file_access() {
     call_json(&mut s, "execute_command", json!({"command": "renderQueue.add", "params": {"comp": "Unsaved", "output": p(&write, "unsaved.mp4")}}));
     call_json(&mut s, "execute_command", json!({"command": "renderQueue.remove"}));
     // Reading: inside a read root, not outside.
-    call_json(&mut s, "open_project", json!({"path": p(&read, "source.ecproj")}));
-    let msg = denied(&mut s, "open_project", json!({"path": p(&outside, "free.ecproj")}));
+    call_json(&mut s, "open_project", json!({"path": p(&read, "source.pulso")}));
+    let msg = denied(&mut s, "open_project", json!({"path": p(&outside, "free.pulso")}));
     assert!(msg.contains("outside the automation roots"), "{msg}");
     // Writing: inside a write root only; not into a read root, not relative, not with `..`.
-    call_json(&mut s, "save_project", json!({"path": p(&write, "saved.ecproj")}));
-    assert!(write.join("saved.ecproj").is_file());
-    denied(&mut s, "save_project", json!({"path": p(&read, "copy.ecproj")}));
-    denied(&mut s, "save_project", json!({"path": "relative.ecproj"}));
-    denied(&mut s, "save_project", json!({"path": p(&write, "../elsewhere/up.ecproj")}));
+    call_json(&mut s, "save_project", json!({"path": p(&write, "saved.pulso")}));
+    assert!(write.join("saved.pulso").is_file());
+    denied(&mut s, "save_project", json!({"path": p(&read, "copy.pulso")}));
+    denied(&mut s, "save_project", json!({"path": "relative.pulso"}));
+    denied(&mut s, "save_project", json!({"path": p(&write, "../elsewhere/up.pulso")}));
     denied(&mut s, "execute_command", json!({"command": "comp.saveFrameAs", "params": {"path": p(&outside, "f.png")}}));
     // Any other absolute path a command is given.
     denied(&mut s, "execute_command", json!({"command": "renderQueue.add", "params": {"output": p(&outside, "movie.mp4")}}));
     // A batch step.
-    let steps = json!([{"command": "comp.new", "params": {"name": "B"}}, {"command": "file.saveAs", "params": {"path": p(&outside, "b.ecproj")}}]);
+    let steps = json!([{"command": "comp.new", "params": {"name": "B"}}, {"command": "file.saveAs", "params": {"path": p(&outside, "b.pulso")}}]);
     denied(&mut s, "batch", json!({"steps": steps}));
     let steps = json!([{"command": "file.saveAs", "params": {"path": "$1.path"}}]);
     denied(&mut s, "batch", json!({"steps": steps}));
     // Save (and Increment and Save) write the open project's own file: it must be writable.
-    call_json(&mut s, "open_project", json!({"path": p(&read, "source.ecproj")}));
+    call_json(&mut s, "open_project", json!({"path": p(&read, "source.pulso")}));
     denied(&mut s, "save_project", json!({}));
     denied(&mut s, "execute_command", json!({"command": "file.incrementAndSave"}));
     // Rendering the queue writes its items' outputs (by default beside the project).
@@ -1460,14 +1460,14 @@ fn automation_roots_confine_file_access() {
     assert!(queue["items"][0]["outputPath"].as_str().is_some_and(|o| o.starts_with(&*read.to_string_lossy())), "{queue}");
     let msg = denied(&mut s, "execute_command", json!({"command": "renderQueue.render"}));
     assert!(msg.contains("cannot write"), "{msg}");
-    call_json(&mut s, "open_project", json!({"path": p(&write, "saved.ecproj")}));
+    call_json(&mut s, "open_project", json!({"path": p(&write, "saved.pulso")}));
     call_json(&mut s, "save_project", json!({}));
     // Through a symbolic link out of a root.
     #[cfg(unix)]
     {
         std::os::unix::fs::symlink(&outside, write.join("link")).unwrap();
-        denied(&mut s, "save_project", json!({"path": p(&write.join("link"), "escaped.ecproj")}));
-        assert!(!outside.join("escaped.ecproj").exists());
+        denied(&mut s, "save_project", json!({"path": p(&write.join("link"), "escaped.pulso")}));
+        assert!(!outside.join("escaped.pulso").exists());
     }
     // Scripts can read and write anything: refused.
     denied(&mut s, "run_script", json!({"code": "1 + 1"}));
@@ -1542,7 +1542,7 @@ fn automation_roots_refuse_a_queued_output_from_an_unsaved_project() {
     assert!(err, "a proxy outside the roots should be refused: {c:?}");
     assert!(c[0]["text"].as_str().unwrap_or_default().contains("outside the automation roots"), "{c:?}");
     // Once the project is saved there, the default output (beside it) is queued as before.
-    call_json(&mut s, "save_project", json!({"path": p("proj.ecproj")}));
+    call_json(&mut s, "save_project", json!({"path": p("proj.pulso")}));
     // A name that is not a path is an Output Module template, and the output it resolves to lands
     // beside the saved project: inside the write root, so it is allowed (#1347 relies on this).
     call_json(&mut s, "execute_command", json!({"command": "file.createProxy", "params": {"comp": "A", "path": "ProxyTemplate"}}));
@@ -1650,7 +1650,7 @@ fn render_frame_never_writes_over_a_file_the_project_reads() {
     let dir = std::env::temp_dir().join(format!("pulso-mcp-overwrite-{}", std::process::id()));
     let _ = std::fs::remove_dir_all(&dir);
     std::fs::create_dir_all(&dir).unwrap();
-    let (clip, project) = (dir.join("clip.png"), dir.join("Project.ecproj"));
+    let (clip, project) = (dir.join("clip.png"), dir.join("Project.pulso"));
     std::fs::write(&clip, b"SOURCE FOOTAGE").unwrap();
     let mut session = Session::default();
     session.execute("comp.new", json!({"width": 16, "height": 16})).unwrap();
@@ -1776,21 +1776,21 @@ fn automation_roots_confine_the_footage_a_project_names() {
         let px = image::load_from_memory(&png).unwrap().to_rgba8().get_pixel(4, 4).0;
         px[0] > 200 && px[3] > 200
     };
-    let mut projects = vec![("absolute", project("absolute.ecproj", &p(&outside, "secret.png")))];
+    let mut projects = vec![("absolute", project("absolute.pulso", &p(&outside, "secret.png")))];
     #[cfg(unix)]
     {
         std::os::unix::fs::symlink(outside.join("secret.png"), read.join("link.png")).unwrap();
         std::os::unix::fs::symlink(&outside, read.join("dir")).unwrap();
-        projects.push(("linked file", project("linked-file.ecproj", &p(&read, "link.png"))));
-        projects.push(("linked folder", project("linked-folder.ecproj", &p(&read.join("dir"), "secret.png"))));
+        projects.push(("linked file", project("linked-file.pulso", &p(&read, "link.png"))));
+        projects.push(("linked folder", project("linked-folder.pulso", &p(&read.join("dir"), "secret.png"))));
     }
     // Relative to the project: `../elsewhere/secret.png`, written into a copy of a project.
-    let own = project("own.ecproj", &p(&read, "own.png"));
+    let own = project("own.pulso", &p(&read, "own.png"));
     let text = std::fs::read_to_string(&own).unwrap();
     assert!(text.contains(&p(&read, "own.png")) || text.contains("own.png"), "{text}");
     let relative = text.replace(&p(&read, "own.png"), "../elsewhere/secret.png").replace("\"own.png\"", "\"../elsewhere/secret.png\"");
-    std::fs::write(read.join("relative.ecproj"), relative).unwrap();
-    projects.push(("relative", p(&read, "relative.ecproj")));
+    std::fs::write(read.join("relative.pulso"), relative).unwrap();
+    projects.push(("relative", p(&read, "relative.pulso")));
 
     let confined = || {
         let mut s = McpServer::new(Backend::headless(pulso_host::session()));
@@ -1835,7 +1835,7 @@ fn automation_roots_check_relinked_footage_again() {
     let link = read.join("link.png");
     std::os::unix::fs::symlink(read.join("own.png"), &link).unwrap();
     let link_path = link.to_string_lossy().into_owned();
-    let project = read.join("relink.ecproj").to_string_lossy().into_owned();
+    let project = read.join("relink.pulso").to_string_lossy().into_owned();
     {
         let mut s = McpServer::new(Backend::headless(pulso_host::session()));
         call_json(&mut s, "execute_command", json!({"command": "comp.new", "params": {"name": "C", "width": 8, "height": 8}}));

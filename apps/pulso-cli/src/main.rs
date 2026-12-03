@@ -23,19 +23,19 @@
 //!     `progress <frames done> <frames total> <seconds elapsed> <seconds left, or - when unknown>`
 //! pulso-cli render --template T.ectemplate [--values V.json] --out FILE
 //! pulso-cli render-frame --template T.ectemplate [--values V.json] [--time S] [--out F.png]
-//! pulso-cli render F.ecproj --queue                    render the project's Render Queue
+//! pulso-cli render F.pulso --queue                    render the project's Render Queue
 //! pulso-cli bench [--comp C] [--time S] [--scale K] [--n N] [--play N] [--gpu [--adv3d]]   render timings
 //!     (--gpu: CPU vs GPU ms/frame for every comp at Full and Half)
 //! pulso-cli bench --ops [--small] [--layers N] [--comps N] [--footage N]   everyday-operation timings
 //!     on a large generated project (open, save, auto-save, undo/redo, timeline, Project panel)
 //! pulso-cli bench --roto [--frames N] [--sam2 model.safetensors] [--mobilesam mobile_sam.pt] [--fixes] [--clip FRAMES --truth MASKS] [--json]   Roto Brush trackers on synthetic clips with known mattes
 //!     (classical engine, MobileSAM and SAM 2.1 (any installed size) when installed; IoU, flicker, re-appearance, seconds per frame)
-//! pulso-cli script FILE.jsx [F.ecproj] | --eval CODE    run an After Effects-style script
+//! pulso-cli script FILE.jsx [F.pulso] | --eval CODE    run an After Effects-style script
 //! pulso-cli replay SCRIPT.jsonl [--keep-going]        replay a repro script (docs/agents.md)
 //! pulso-cli mcp [--autosave | --bridge PORT]            MCP server on stdio
 //!
-//! Project:  --project F.ecproj (or a positional *.ecproj) | --demo | --empty   (default: demo; mcp: empty)
-//! Saving:   --save (back to --project) | --save-as F.ecproj
+//! Project:  --project F.pulso (or a positional *.pulso) | --demo | --empty   (default: demo; mcp: empty)
+//! Saving:   --save (back to --project) | --save-as F.pulso
 //! GPU:      --gpu renders on the GPU compositor (GPU Acceleration) when an adapter exists;
 //!           the default is the CPU (Software Rendering)
 //! Bridge:   --bridge PORT drives a running `pulso --control PORT` instead of a headless session
@@ -136,7 +136,7 @@ const USAGE: &str = "usage: pulso-cli <info|commands|exec|run|props|get|set|rend
   bench --roto [--frames N] [--sam2 FILE] [--mobilesam FILE] [--fixes] [--clip FRAMES_DIR --truth MASKS_DIR] [--json]
                                            Roto Brush trackers on synthetic clips with known mattes: movement,
                                            lighting change, occlusion, leaving and re-entering the frame
-  script FILE.jsx [F.ecproj] | --eval CODE run JavaScript with the After Effects-style object model
+  script FILE.jsx [F.pulso] | --eval CODE run JavaScript with the After Effects-style object model
                                            (app.project, comps, layers, properties…); prints writeLn
                                            output and the result; errors exit 1 with file:line:col
   replay SCRIPT.jsonl [--keep-going]       replay a repro script headless (journal.export, crash repros):
@@ -146,7 +146,7 @@ const USAGE: &str = "usage: pulso-cli <info|commands|exec|run|props|get|set|rend
       [--automation-read-root DIR] [--automation-write-root DIR]
                                            confine the agent's file access: reads under a read or write root,
                                            writes under a write root (each repeatable); scripts are refused
-options: --project F.ecproj | --demo | --empty   --save | --save-as F   --bridge PORT   --json   --gpu
+options: --project F.pulso | --demo | --empty   --save | --save-as F   --bridge PORT   --json   --gpu
 <comp>: id or name, '-' = active comp; <layer>: id, '#n' or name; <value>: JSON or bare string";
 
 /// Options that take a value.
@@ -233,7 +233,7 @@ const FLAGS: &[&str] = &[
 struct Args {
     pos: Vec<String>,
     opts: Vec<(String, Option<String>)>,
-    /// `--project F` or a positional `*.ecproj`.
+    /// `--project F` or a positional `*.pulso`.
     project: Option<String>,
 }
 
@@ -262,7 +262,7 @@ impl Args {
             }
         }
         // Before anything runs: a misspelt option must not run the command with defaults, or
-        // leave its value behind as a positional (`--saveas x.ecproj` opening x.ecproj).
+        // leave its value behind as a positional (`--saveas x.pulso` opening x.pulso).
         if !unknown.is_empty() {
             let s = if unknown.len() == 1 { "" } else { "s" };
             return Err(format!("unknown option{s} {}", unknown.join(", ")));
@@ -270,7 +270,7 @@ impl Args {
         let mut a = Args { pos, opts, project: None };
         a.project = match a.opt("--project") {
             Some(p) => Some(p.to_string()),
-            None => a.pos.iter().position(|x| x.ends_with(".ecproj")).map(|i| a.pos.remove(i)),
+            None => a.pos.iter().position(|x| pulso_engine::project::extensions::is_json_path(x)).map(|i| a.pos.remove(i)),
         };
         Ok(a)
     }
@@ -1218,7 +1218,7 @@ fn bench_ops(args: &Args) -> Result<(), Failure> {
     let host_ms = t0.elapsed().as_secs_f64() * 1000.0;
     let (mut m, _) = perf::ops_bench(&spec, &dir, &pulso_host::session);
     m.insert(0, perf::Measure { name: "hostSession", ms: host_ms, note: "a fully wired session (media, expressions, scripting, export)".into() });
-    let path = dir.join("bench-large.ecproj").to_string_lossy().to_string();
+    let path = dir.join("bench-large.pulso").to_string_lossy().to_string();
     m.extend(pulso_ui_egui::bench::ui_ops(|| {
         let mut s = pulso_host::session();
         if let Err(e) = s.execute("file.open", json!({"path": path})) {
@@ -1632,11 +1632,11 @@ mod tests {
     #[test]
     fn unknown_options_are_refused() {
         let err = |args: &[&str]| parse(args).err().unwrap();
-        assert_eq!(err(&["exec", "comp.new", "--bogus", "--empty", "--saveas", "z.ecproj"]), "unknown options `--bogus`, `--saveas`");
+        assert_eq!(err(&["exec", "comp.new", "--bogus", "--empty", "--saveas", "z.pulso"]), "unknown options `--bogus`, `--saveas`");
         assert_eq!(err(&["render", "--bogus=1"]), "unknown option `--bogus`");
         assert_eq!(err(&["info", "--json=yes"]), "--json takes no value");
-        let a = parse(&["render", "t.ecproj", "--comp=Main", "--work-area", "--out", "x.mp4", "--json"]).unwrap();
-        assert_eq!((a.project.as_deref(), a.opt("--comp"), a.opt("--out")), (Some("t.ecproj"), Some("Main"), Some("x.mp4")));
+        let a = parse(&["render", "t.pulso", "--comp=Main", "--work-area", "--out", "x.mp4", "--json"]).unwrap();
+        assert_eq!((a.project.as_deref(), a.opt("--comp"), a.opt("--out")), (Some("t.pulso"), Some("Main"), Some("x.mp4")));
         assert!(a.flag("--work-area") && a.flag("--json"));
     }
 

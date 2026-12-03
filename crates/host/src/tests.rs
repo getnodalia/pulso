@@ -559,12 +559,12 @@ fn script_imports_footage_and_saves() {
             [still instanceof FootageItem, still.width, still.mainSource.isStill, l.source.name, app.project.file.name]
             "#,
         png = q("frame.png"),
-        proj = q("p.ecproj")
+        proj = q("p.pulso")
     );
     let r = s.execute("script.run", json!({"code": code})).unwrap();
     assert_eq!(r["ok"], json!(true), "{r}");
-    assert_eq!(r["result"], json!([true, 32, true, "frame.png", "p.ecproj"]), "{r}");
-    let r = s.execute("script.run", json!({"code": format!("app.open(new File({})); app.project.numItems", q("p.ecproj"))})).unwrap();
+    assert_eq!(r["result"], json!([true, 32, true, "frame.png", "p.pulso"]), "{r}");
+    let r = s.execute("script.run", json!({"code": format!("app.open(new File({})); app.project.numItems", q("p.pulso"))})).unwrap();
     assert_eq!(r["result"], json!(5), "{r}"); // Src, Solids, G, frame.png, Main
 }
 

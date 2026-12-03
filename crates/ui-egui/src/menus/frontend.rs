@@ -628,11 +628,11 @@ pub(super) fn file_dialog(app: &mut PulsoApp, id: &str, params: &Value) -> Optio
     let (key, ask) = match id {
         // Projects too, as After Effects' File… takes an .aep: they import as projects
         // (`run_with_picked`, and `file.import` for Pulso projects).
-        "file.import" | "file.importMultiple" => ("paths", Ask::Import(&["aep", "aepx", "ecproj", "ecprojx"])),
+        "file.import" | "file.importMultiple" => ("paths", Ask::Import(&["aep", "aepx", "pulso", "pulsox", "ecproj", "ecprojx"])),
         "file.open" => ("path", Ask::OpenProject),
-        "file.save" if app.session.path.is_none() => ("path", Ask::Save(project_as("", "ecproj"))),
-        "file.saveAs" => ("path", Ask::Save(project_as("", "ecproj"))),
-        "file.saveCopy" => ("path", Ask::Save(project_as(" copy", "ecproj"))),
+        "file.save" if app.session.path.is_none() => ("path", Ask::Save(project_as("", "pulso"))),
+        "file.saveAs" => ("path", Ask::Save(project_as("", "pulso"))),
+        "file.saveCopy" => ("path", Ask::Save(project_as(" copy", "pulso"))),
         "comp.saveFrameAs" => ("path", Ask::Save("Frame.png".into())),
         "comp.saveFrameAsPsd" => ("path", Ask::Save("Frame.psd".into())),
         "comp.saveFrameAsExr" => ("path", Ask::Save("Frame.exr".into())),
@@ -646,7 +646,7 @@ pub(super) fn file_dialog(app: &mut PulsoApp, id: &str, params: &Value) -> Optio
         "file.exportAep" => ("path", Ask::Save("Project.aep".into())),
         "file.importLottie" => ("path", Ask::Open(&["json", "lottie"])),
         "file.importAep" => ("path", Ask::Open(&["aep", "aepx"])),
-        "file.importProject" => ("path", Ask::Open(&["ecproj", "ecprojx"])),
+        "file.importProject" => ("path", Ask::Open(&["pulso", "pulsox", "ecproj", "ecprojx"])),
         "file.importTimeline" => ("path", Ask::Open(&["xml", "fcpxml", "otio", "edl", "aaf", "omf"])),
         "render.saveCurrentPreview" => ("path", Ask::Save("Preview.mp4".into())),
         "file.runScript" if params.get("name").is_none() && params.get("recent").is_none() => ("path", Ask::Open(&["jsx", "js", "jsonl", "json", "txt"])),
@@ -660,8 +660,14 @@ pub(super) fn file_dialog(app: &mut PulsoApp, id: &str, params: &Value) -> Optio
         "file.collectFiles" => ("folder", Ask::Save("Collected Files".into())),
         // An open XML project gets ` copy` too: the copy never writes over the open file.
         "file.saveCopyAsXml" => {
-            let xml = app.session.path.as_deref().and_then(|p| std::path::Path::new(p).extension()).is_some_and(|e| e.eq_ignore_ascii_case("ecprojx"));
-            ("path", Ask::Save(project_as(if xml { " copy" } else { "" }, "ecprojx")))
+            let xml = app
+                .session
+                .path
+                .as_deref()
+                .and_then(|p| std::path::Path::new(p).extension())
+                .and_then(|e| e.to_str())
+                .is_some_and(pulso_project::extensions::is_xml_extension);
+            ("path", Ask::Save(project_as(if xml { " copy" } else { "" }, "pulsox")))
         }
         "keys.rpfCameraImport" => ("path", Ask::Open(&["json", "csv", "txt"])),
         "essential.exportTemplate" => ("path", Ask::Save("Template.ectemplate".into())),

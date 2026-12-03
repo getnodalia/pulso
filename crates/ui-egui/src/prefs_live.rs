@@ -67,10 +67,7 @@ pub fn dropped_files(app: &mut PulsoApp, ui: &egui::Ui, bounds: Rect) {
     // drop (#2661).
     let handed_by_a_floating_window = std::mem::take(&mut app.forwarded.dropped_on_timeline);
 
-    let (proj, rest): (Vec<String>, Vec<String>) = paths.into_iter().partition(|p| {
-        let l = p.to_ascii_lowercase();
-        l.ends_with(".ecproj") || l.ends_with(".ecprojx")
-    });
+    let (proj, rest): (Vec<String>, Vec<String>) = paths.into_iter().partition(|p| pulso_project::extensions::is_project_path(p));
 
     if proj.len() > 1 {
         errors.push(crate::i18n::tr_args("Only one project can be opened per drop; skipped {} more", &[&proj.len().saturating_sub(1)]));

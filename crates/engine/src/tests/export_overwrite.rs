@@ -22,7 +22,7 @@ fn give_proxy(f: &mut Fixture, item: ItemId, file: &str) {
     Arc::make_mut(&mut f.s.project).item_mut(item).unwrap().proxy = Some(Box::new(Proxy { footage, enabled: true }));
 }
 
-/// A project, saved as `Project.ecproj`, that reads `clip.<ext>` (footage) with `proxy.<ext>` as
+/// A project, saved as `Project.pulso`, that reads `clip.<ext>` (footage) with `proxy.<ext>` as
 /// its proxy and the frames `shot_00000.<ext>` to `shot_00004.<ext>` of an image sequence, all
 /// holding `SOURCE`. Its composition `Main` holds a red solid.
 fn reading(name: &str, ext: &str) -> Fixture {
@@ -84,9 +84,9 @@ fn never_replaces_what_the_project_reads(case: &Case) {
     let mut f = reading(&format!("{}-{ext}", case.command), ext);
     (case.setup)(&mut f);
     let mut reads = vec![(format!("clip.{ext}"), "footage"), (format!("proxy.{ext}"), "proxy"), (format!("shot_00002.{ext}"), "footage")];
-    // (A timeline export adds its extension to `Project.ecproj`: it has a test of its own.)
+    // (A timeline export adds its extension to `Project.pulso`: it has a test of its own.)
     if case.command != "file.exportTimeline" {
-        reads.push(("Project.ecproj".to_string(), "project"));
+        reads.push(("Project.pulso".to_string(), "project"));
     }
     let before: Vec<Vec<u8>> = reads.iter().map(|(file, _)| f.read(file)).collect();
     let listed = listing(&f.dir);
@@ -121,8 +121,8 @@ never_replaces!(save_frame_as_photoshop_layers, "comp.saveFrameAsPsd", "psd", no
 never_replaces!(save_frame_as_proexr, "comp.saveFrameAsExr", "exr", nothing);
 never_replaces!(export_lottie_json, "file.exportLottie", "json", nothing);
 never_replaces!(export_lottie_dotlottie, "file.exportLottie", "lottie", nothing);
-never_replaces!(save_a_copy, "file.saveCopy", "ecproj", nothing);
-never_replaces!(save_a_copy_as_xml, "file.saveCopyAsXml", "ecprojx", nothing);
+never_replaces!(save_a_copy, "file.saveCopy", "pulso", nothing);
+never_replaces!(save_a_copy_as_xml, "file.saveCopyAsXml", "pulsox", nothing);
 never_replaces!(export_timeline, "file.exportTimeline", "xml", nothing);
 never_replaces!(export_template, "essential.exportTemplate", "ectemplate", expose_opacity);
 never_replaces!(save_animation_preset, "anim.savePreset", "ecpreset", select_opacity);
@@ -156,7 +156,7 @@ fn collect_is_refused(mut f: Fixture, original: &str, there: &str, source: &str)
     assert!(e.contains(original) && e.contains(source), "{e}");
     assert_eq!(f.read(there), b"NOT TO BE REPLACED", "the file the project reads is as it was");
     assert_eq!(f.read(&format!("in/{original}")), SOURCE, "the original is as it was");
-    assert!(!f.path("out/Project.ecproj").exists(), "the collected project was not written");
+    assert!(!f.path("out/Project.pulso").exists(), "the collected project was not written");
     assert_eq!(listing(&f.path("out/(Footage)")), listed, "nothing else was copied");
 }
 
@@ -186,11 +186,11 @@ fn collect_files_does_not_copy_over_a_sequence_frame() {
 #[test]
 fn collect_files_does_not_write_over_the_project_file() {
     let mut f = collecting("collect-project", "a.mov");
-    let project = f.read("Project.ecproj");
+    let project = f.read("Project.pulso");
     let folder = f.dir.to_string_lossy().into_owned();
     let e = f.s.execute("file.collectFiles", json!({"folder": folder})).unwrap_err().to_string();
-    assert!(e.contains("Project.ecproj") && e.contains("project"), "{e}");
-    assert_eq!(f.read("Project.ecproj"), project, "the project file is as it was");
+    assert!(e.contains("Project.pulso") && e.contains("project"), "{e}");
+    assert_eq!(f.read("Project.pulso"), project, "the project file is as it was");
     assert!(!f.path("(Footage)").exists(), "no folder was made, nothing was copied");
 }
 
@@ -201,7 +201,7 @@ fn collect_files_copies_into_a_free_folder() {
     assert_eq!((r["copied"].as_u64(), &r["errors"]), (Some(1), &json!([])), "{r}");
     assert_eq!(f.read("out/(Footage)/a.mov"), SOURCE);
     assert_eq!(f.read("in/a.mov"), SOURCE, "the original stays");
-    assert!(f.path("out/Project.ecproj").exists());
+    assert!(f.path("out/Project.pulso").exists());
 }
 
 /// Footage that is where its copy would go is already collected: it is not copied onto itself.
@@ -260,7 +260,7 @@ fn a_timeline_export_does_not_pre_render_over_footage() {
 #[test]
 fn check_output_names_the_files_an_export_may_not_use() {
     let mut f = reading("check-output", "png");
-    for (file, source) in [("clip.png", "footage"), ("proxy.png", "proxy"), ("shot_00003.png", "footage"), ("Project.ecproj", "project")] {
+    for (file, source) in [("clip.png", "footage"), ("proxy.png", "proxy"), ("shot_00003.png", "footage"), ("Project.pulso", "project")] {
         let r = f.s.execute("file.checkOutput", json!({"path": f.text(file)})).unwrap();
         assert_eq!((r["blocked"].as_bool(), r["source"].as_str()), (Some(true), Some(source)), "{file}: {r}");
         assert!(r["reason"].as_str().unwrap().contains(file), "{file}: {r}");

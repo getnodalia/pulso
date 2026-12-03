@@ -244,8 +244,8 @@ Issues #41–#47 (all from the Linux AppImage 0.1.1, 5 October): panning the vie
 - Fuzz the inputs we don't control: project files, imported media and documents, expressions,
   scripts, control-channel and MCP requests. Every crash found becomes a regression test
   (AGENTS.md "Never crash"). Project files are fuzzed (#779): a seeded, dependency-free mutation
-  fuzzer runs in `cargo test -p pulso-engine` (`fuzz_file_open_never_crashes`, `.ecproj`
-  JSON and `.ecprojx` XML through File ▸ Open, the first queries and a thumbnail render; longer
+  fuzzer runs in `cargo test -p pulso-engine` (`fuzz_file_open_never_crashes`, `.pulso`
+  JSON and `.pulsox` XML through File ▸ Open, the first queries and a thumbnail render; longer
   runs via `PULSO_FUZZ_ITERS` / `PULSO_FUZZ_SECS`). It found one crash, deeply nested
   XML overflowing the stack, now refused. Imported media and documents, expressions, scripts and
   control-channel / MCP requests are still to do.
@@ -262,7 +262,7 @@ Issues #41–#47 (all from the Linux AppImage 0.1.1, 5 October): panning the vie
 - A candidate for that decision (#248): [py-aep](https://github.com/forticheprod/py-aep), an MIT
   licensed Python library that reads and writes `.aep` files, reported by a user as working well.
   It can't be linked into the pure-Rust app. It could run as an external converter (`.aep` to
-  `.ecproj`, the way ffmpeg is used only from outside), or its format knowledge could be ported.
+  `.pulso`, the way ffmpeg is used only from outside), or its format knowledge could be ported.
   The second means reading another implementation of the format, which AGENTS.md rules out
   unless the clean-room scope allows it.
 - Also in this area: relative footage paths and relinking when a project moves (gap 18).
