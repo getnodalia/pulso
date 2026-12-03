@@ -18,8 +18,6 @@
 mod appearance;
 #[cfg_attr(not(target_os = "linux"), allow(dead_code))]
 mod appimage;
-#[cfg(target_os = "macos")]
-mod apple_events;
 mod audio_out;
 mod control_server;
 mod crash_report;
@@ -29,6 +27,7 @@ mod launch_guard;
 mod linux_menu;
 #[cfg(target_os = "macos")]
 mod native_menu;
+mod open_requests;
 // Built everywhere so it stays checked; the macOS and Linux apps use it.
 #[cfg_attr(not(any(target_os = "macos", target_os = "linux")), allow(dead_code))]
 mod sheet_dialogs;
@@ -256,6 +255,15 @@ fn run_desktop(reporter: &crash_report::Shutdown) -> eframe::Result {
     // Settings ▸ Startup & Repair ▸ Window Graphics, switched to OpenGL when the last launch
     // stopped as its window opened (the marker alone does not establish a cause).
     let backend_override = std::env::var_os("WGPU_BACKEND");
+    // Files the file manager opens with Pulso. Registered before the event loop starts, so it
+    // catches the Finder event that launched us as well as later ones, and before the launch guard
+    // writes its marker: on Linux and Windows a launch that only names files is handed to the Pulso
+    // already running and ends here. An automation run (`--control`) keeps a window of its own.
+    let opener = match nodalia_open::Config::new(appimage::APP_ID).hand_over(control_port.is_none()).handle_quit(true).start(std::env::args_os().skip(1)) {
+        nodalia_open::Launch::Forwarded => return Ok(()),
+        nodalia_open::Launch::Run(opener) => opener,
+    };
+    let opener = &opener;
     let mut launch = launch_guard::Launch::begin(pulso_host::config_dir().as_deref(), backend_override.is_some());
     diagnostic_state::record(reporter, launch.source.event());
     if let Some(value) = backend_override {
@@ -286,12 +294,6 @@ fn run_desktop(reporter: &crash_report::Shutdown) -> eframe::Result {
     // Start-up milestones go to stderr and the session log, so a window that never appears
     // shows how far start-up got (#234).
     log::info!("pulso {}: opening the window", env!("CARGO_PKG_VERSION"));
-    // Registered before the event loop starts, so it catches the Finder event that launched us as
-    // well as later ones. Lives until the event loop returns; the app creator only borrows it.
-    #[cfg(target_os = "macos")]
-    let apple_events = apple_events::AppleEvents::install();
-    #[cfg(target_os = "macos")]
-    let apple_events = &apple_events;
     let desktop_reporter = reporter.clone();
     let result = eframe::run_native(
         "Pulso",
@@ -472,8 +474,7 @@ fn run_desktop(reporter: &crash_report::Shutdown) -> eframe::Result {
             Ok(Box::new(Desktop {
                 #[cfg(target_os = "macos")]
                 menu: native_menu::NativeBar::new(&cc.egui_ctx),
-                #[cfg(target_os = "macos")]
-                apple_events: apple_events.connect(&cc.egui_ctx),
+                opened: open_requests::connect(opener, &cc.egui_ctx),
                 #[cfg(target_os = "linux")]
                 global_menu,
                 app,
@@ -563,9 +564,8 @@ struct Desktop {
     file_dialogs: Option<std::sync::mpsc::Receiver<sheet_dialogs::Asked>>,
     #[cfg(target_os = "macos")]
     menu: native_menu::NativeBar,
-    /// Documents opened from Finder, the Dock or `open` (macOS).
-    #[cfg(target_os = "macos")]
-    apple_events: apple_events::Opened,
+    /// Documents opened from the file manager, the Dock or `open`, and macOS quit requests.
+    opened: open_requests::Opened,
     /// The window's size and position, saved for the next launch.
     window: window::Tracker,
     launch: launch_guard::Launch,
@@ -630,8 +630,7 @@ impl eframe::App for Desktop {
     }
 
     fn raw_input_hook(&mut self, ctx: &egui::Context, raw_input: &mut egui::RawInput) {
-        #[cfg(target_os = "macos")]
-        self.apple_events.feed(self.app.is_ready(), ctx, raw_input);
+        self.opened.feed(self.app.is_ready(), ctx, raw_input);
         self.app.raw_input_hook(ctx, raw_input);
     }
 }
