@@ -784,8 +784,6 @@ pub fn apply_visuals(ctx: &egui::Context, t: &Tokens) {
         s.text_styles.insert(TextStyle::Heading, FontId::new(15.0, FontFamily::Name("semibold".into())));
         s.text_styles.insert(TextStyle::Monospace, FontId::new(12.0, FontFamily::Monospace));
         s.animation_time = 0.1;
-        // Lists and side bars stop at their ends: no stretching past the top or bottom on a trackpad.
-        s.spacing.scroll.kinetic.rubber_band = false;
     });
 }
 
