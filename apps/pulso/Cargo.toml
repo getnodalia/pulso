@@ -43,6 +43,8 @@ winit = { version = "0.30", default-features = false, features = ["wayland-csd-a
 # Settings ▸ Appearance ▸ Sync with System: the XDG desktop portal's colour scheme. Already in
 # Cargo.lock (accesskit, through eframe), so it adds no new crates.
 zbus = "5.19"
+# The global menu (src/linux_menu.rs): the shared exporter from nodalia-design.
+nodalia-global-menu = { git = "https://github.com/getnodalia/nodalia-design", rev = "fa9f561bd22930a4f75dad023234125e4f8192ae" }
 
 [build-dependencies]
 # Icon + VERSIONINFO for pulso.exe; build.rs only uses it when targeting Windows.

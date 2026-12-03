@@ -3040,6 +3040,15 @@ version = "0.1.0"
 source = "git+https://github.com/getnodalia/foundation?rev=7e52986747f361f86799feaaacc5af8281bdcaa5#7e52986747f361f86799feaaacc5af8281bdcaa5"
 
 [[package]]
+name = "nodalia-global-menu"
+version = "0.1.0-alpha.1"
+source = "git+https://github.com/getnodalia/nodalia-design?rev=fa9f561bd22930a4f75dad023234125e4f8192ae#fa9f561bd22930a4f75dad023234125e4f8192ae"
+dependencies = [
+ "serde",
+ "zbus",
+]
+
+[[package]]
 name = "nodalia-i18n"
 version = "0.1.0"
 source = "git+https://github.com/getnodalia/foundation?rev=7e52986747f361f86799feaaacc5af8281bdcaa5#7e52986747f361f86799feaaacc5af8281bdcaa5"
@@ -4038,6 +4047,7 @@ dependencies = [
  "egui",
  "log",
  "muda",
+ "nodalia-global-menu",
  "nodalia-open",
  "objc2 0.6.5",
  "objc2-app-kit 0.3.2",
