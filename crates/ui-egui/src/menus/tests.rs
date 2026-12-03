@@ -828,7 +828,7 @@ fn picked_projects_report_every_error() {
     app.hooks.pick_files = Some(Box::new(move |_: &[&str]| paths.clone()));
     let _ = invoke(&mut app, &ctx, "file.import", json!({}));
     let status = &app.ui.status;
-    assert!(status.contains("broken.aep") && status.contains("broken.pulso"), "{status}");
+    assert!(status.contains("broken.aep") && status.contains("broken.pulso"), "the blocking dialog's status line names both files");
     let _ = std::fs::remove_dir_all(&dir);
 }
 
