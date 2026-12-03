@@ -40,7 +40,7 @@ of its own.
 </p>
 
 > [!IMPORTANT]
-> **Pulso is at an early stage.** Version 0.1.1 is the latest published build: download it from
+> **Pulso is at an early stage.** Version 0.4.1 is the latest published build: download it from
 > [Releases](https://github.com/getnodalia/pulso/releases). Expect rough edges.
 
 ## Build and run
