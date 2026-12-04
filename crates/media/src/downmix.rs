@@ -187,7 +187,7 @@ mod tests {
 
     /// AudioSpecificConfigs as ffmpeg 8.1 and Toma's encoder write them (48 kHz AAC-LC).
     const PCE_FFMPEG_61: &str = "118004c848002000c4400d4c61766336322e32382e31303256e500";
-    const PCE_FILMCRAFT_61: &str = "118004c845000108840000";
+    const PCE_CENTRE_FIRST_61: &str = "118004c845000108840000";
 
     fn order(hex: &str) -> Order {
         let asc: Vec<u8> = (0..hex.len() / 2).filter_map(|i| hex.get(2 * i..2 * i + 2).and_then(|b| u8::from_str_radix(b, 16).ok())).collect();
@@ -209,7 +209,7 @@ mod tests {
         assert_eq!(speakers(&aac_order(&AudioSpecificConfig::lc(3, 4))), [FL, FR, FC, CS]);
         assert_eq!(speakers(&aac_order(&AudioSpecificConfig::lc(3, 7))), [FC, FL, FR, SL, SR, SL, SR, LFE]);
         assert_eq!(speakers(&order(PCE_FFMPEG_61)), [FL, FR, FC, LFE, CS, SL, SR], "ffmpeg's 6.1 carries the LFE in a side SCE");
-        assert_eq!(speakers(&order(PCE_FILMCRAFT_61)), [FC, FL, FR, SL, SR, CS, LFE], "a centre-first PCE by position");
+        assert_eq!(speakers(&order(PCE_CENTRE_FIRST_61)), [FC, FL, FR, SL, SR, CS, LFE], "a centre-first PCE by position");
     }
 
     #[test]
@@ -234,7 +234,7 @@ mod tests {
 
     #[test]
     fn a_decode_of_fewer_channels_takes_the_first_of_the_layout_and_more_go_by_count() {
-        assert_eq!(decoded_gains(2, &order(PCE_FILMCRAFT_61)), [FC, FL]);
+        assert_eq!(decoded_gains(2, &order(PCE_CENTRE_FIRST_61)), [FC, FL]);
         assert_eq!(decoded_gains(7, &Order::Speakers(CONFIG_7.into())), normalised(&CONFIG_7[..7]));
         assert_eq!(decoded_gains(9, &Order::Speakers(CONFIG_7.into())), stereo_gains(9));
         assert_eq!(decoded_gains(4, &Order::Aac), normalised(&[FL, FR, FC, CS]));
