@@ -137,6 +137,11 @@ pub fn gradient_rect(painter: &egui::Painter, rect: egui::Rect, top: Color32, bo
 }
 
 impl Tokens {
+    /// A button's or field's fill at rest: a shade off the panel it sits on, in place of an outline.
+    pub fn control(&self) -> Color32 {
+        self.panel_bg.lerp_to_gamma(self.hover, 0.65)
+    }
+
     /// Text drawn on an accent fill (a primary button): white or NDL's near-black, whichever reads
     /// better on this accent. Pulso's lime needs dark text in the dark themes.
     pub fn on_accent(&self) -> Color32 {
@@ -751,13 +756,18 @@ pub fn apply_visuals(ctx: &egui::Context, t: &Tokens) {
     v.widgets.noninteractive.weak_bg_fill = t.panel_bg;
     v.widgets.noninteractive.bg_stroke = Stroke::new(1.0, t.separator);
     v.widgets.noninteractive.fg_stroke = Stroke::new(1.0, t.text);
+    // Buttons and fields have no outline: a fill a shade off the panel shows them.
+    let rest = t.control();
     v.widgets.inactive.bg_fill = t.field_bg;
-    v.widgets.inactive.weak_bg_fill = t.field_bg;
-    v.widgets.inactive.bg_stroke = Stroke::new(1.0, t.field_border);
+    v.widgets.inactive.weak_bg_fill = rest;
+    v.widgets.inactive.bg_stroke = Stroke::NONE;
+    if t.field_bg == t.panel_bg {
+        v.text_edit_bg_color = Some(rest);
+    }
     v.widgets.inactive.fg_stroke = Stroke::new(1.0, t.text);
     v.widgets.hovered.bg_fill = t.hover;
     v.widgets.hovered.weak_bg_fill = t.hover;
-    v.widgets.hovered.bg_stroke = Stroke::new(1.0, t.field_border);
+    v.widgets.hovered.bg_stroke = Stroke::NONE;
     v.widgets.hovered.fg_stroke = Stroke::new(1.0, t.tab_text_active);
     v.widgets.active.bg_fill = t.pressed;
     v.widgets.active.weak_bg_fill = t.pressed;

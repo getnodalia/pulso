@@ -796,7 +796,7 @@ fn puppet_options(app: &mut PulsoApp, ui: &mut egui::Ui, p: &egui::Painter, mut 
     let w = 104.0;
     let r = Rect::from_min_size(pos2(x, cy - 10.0), vec2(w, 20.0));
     let resp = ui.interact(r, egui::Id::unique("puppet-record-options"), egui::Sense::click()).on_hover_text(tr("⌘/Ctrl-drag a pin to record its motion"));
-    p.rect_stroke(r, 3.0, egui::Stroke::new(1.0, if resp.hovered() { t.accent } else { t.field_border }), egui::StrokeKind::Inside);
+    p.rect_filled(r, 3.0, if resp.hovered() { t.pressed } else { t.control() });
     p.text(r.center(), Align2::CENTER_CENTER, label, Tokens::ui(11.5), t.text);
     app.auto.add("header.puppet.recordOptions", r, label);
     if resp.clicked() {
@@ -811,7 +811,7 @@ fn puppet_options(app: &mut PulsoApp, ui: &mut egui::Ui, p: &egui::Painter, mut 
     let resp = ui
         .interact(r, egui::Id::unique("puppet-follow"), egui::Sense::click())
         .on_hover_text(tr("Select the leader pin, then Shift-click the pins that should trail it (hair, cloth, tails)"));
-    p.rect_stroke(r, 3.0, egui::Stroke::new(1.0, if resp.hovered() { t.accent } else { t.field_border }), egui::StrokeKind::Inside);
+    p.rect_filled(r, 3.0, if resp.hovered() { t.pressed } else { t.control() });
     p.text(r.center(), Align2::CENTER_CENTER, label, Tokens::ui(11.5), t.text);
     app.auto.add("header.puppet.follow", r, label);
     if resp.clicked() {
