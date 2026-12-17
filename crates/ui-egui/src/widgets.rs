@@ -414,9 +414,33 @@ pub fn dropdown_tip(ui: &mut Ui, rect: Rect, text: &str, tip: Option<&str>, t: &
     resp
 }
 
+/// Horizontal padding kept on each side of a pill button's label.
+const BUTTON_LABEL_PAD: f32 = 14.0;
+
+/// `rect` widened around its centre so a label `text_w` points wide fits with [`BUTTON_LABEL_PAD`] on each side,
+/// then slid back inside `bounds` when that growth would leave them (long Spanish or German labels overflowed the
+/// fixed-width pill they were drawn in). A rect that is already wide enough is returned unchanged.
+pub(crate) fn fit_label_rect(rect: Rect, text_w: f32, bounds: Rect) -> Rect {
+    let need = text_w + 2.0 * BUTTON_LABEL_PAD;
+    if !need.is_finite() || need <= rect.width() {
+        return rect;
+    }
+    let mut r = Rect::from_center_size(rect.center(), egui::vec2(need, rect.height()));
+    if bounds.width() >= r.width() {
+        if r.left() < bounds.left() {
+            r = r.translate(egui::vec2(bounds.left() - r.left(), 0.0));
+        } else if r.right() > bounds.right() {
+            r = r.translate(egui::vec2(bounds.right() - r.right(), 0.0));
+        }
+    }
+    r
+}
+
 /// Text button with a subtle fill.
 pub fn text_button(ui: &mut Ui, rect: Rect, text: &str, primary: bool, t: &Tokens, id: egui::Id) -> Response {
     let text = crate::i18n::tr(text);
+    let text_w = ui.painter().layout_no_wrap(text.to_string(), Tokens::medium(12.0), Color32::WHITE).size().x;
+    let rect = fit_label_rect(rect, text_w, ui.clip_rect());
     let resp = ui.interact(rect, id, Sense::click());
     resp.widget_info(|| egui::WidgetInfo::labeled(egui::Role::Button, ui.is_enabled(), text));
     let bg = if primary {
@@ -1106,6 +1130,47 @@ pub(crate) fn shifted(c: &[f64], d: usize, v: f64) -> Vec<f64> {
 #[cfg(test)]
 mod tests {
     use super::*;
+
+    /// A label wider than its pill grows the pill around the same centre, never the other way round.
+    #[test]
+    fn fit_label_rect_grows_around_the_centre() {
+        let bounds = Rect::from_min_size(pos2(0.0, 0.0), vec2(800.0, 600.0));
+        let r = Rect::from_center_size(pos2(400.0, 300.0), vec2(220.0, 30.0));
+        assert_eq!(fit_label_rect(r, 100.0, bounds), r, "a label that fits leaves the rect alone");
+        let g = fit_label_rect(r, 260.0, bounds);
+        assert_eq!(g.center(), r.center());
+        assert_eq!(g.height(), r.height());
+        assert!(g.width() >= 260.0 + 2.0 * BUTTON_LABEL_PAD);
+        assert_eq!(fit_label_rect(r, f32::NAN, bounds), r);
+    }
+
+    /// Growth that would leave the visible area slides back inside it.
+    #[test]
+    fn fit_label_rect_stays_inside_bounds() {
+        let bounds = Rect::from_min_size(pos2(0.0, 0.0), vec2(300.0, 100.0));
+        let r = Rect::from_min_size(pos2(0.0, 10.0), vec2(80.0, 24.0));
+        let g = fit_label_rect(r, 200.0, bounds);
+        assert!(g.left() >= 0.0 && g.right() <= 300.0, "{g:?}");
+    }
+
+    /// Regression: the empty Composition viewer's 220 pt pill was narrower than the Spanish label
+    /// "Nueva composición a partir de material de archivo", so the text ran out of the button.
+    #[test]
+    fn text_button_contains_its_long_label() {
+        let ctx = egui::Context::default();
+        let t = Tokens::for_kind(Default::default());
+        for label in ["Nueva composición a partir de material de archivo", "Neue Komposition aus Footage erstellen und öffnen"] {
+            let mut button = Rect::NOTHING;
+            let mut text_w = 0.0;
+            let mut output = ctx.run_ui(egui::RawInput::default(), |ui| {
+                let rect = Rect::from_center_size(pos2(400.0, 300.0), vec2(220.0, 30.0));
+                text_w = ui.painter().layout_no_wrap(label.to_string(), Tokens::medium(12.0), Color32::WHITE).size().x;
+                button = text_button(ui, rect, label, false, &t, egui::Id::unique(("fit", label))).rect;
+            });
+            output.textures_delta.clear();
+            assert!(button.width() >= text_w, "{label}: button {} < text {text_w}", button.width());
+        }
+    }
 
     /// One frame of rows `rows(width)` tall in a 100 tall `PanelScroll`: the width they got.
     fn scroll_frame(ctx: &egui::Context, rows: &dyn Fn(f32) -> f32) -> f32 {

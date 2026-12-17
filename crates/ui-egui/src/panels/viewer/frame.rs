@@ -9,15 +9,17 @@ pub(super) fn empty_state(app: &mut PulsoApp, ui: &mut egui::Ui, rect: Rect) {
     let c = rect.center();
     p.text(c - vec2(0.0, 40.0), Align2::CENTER_CENTER, crate::i18n::tr("Composition"), Tokens::semibold(16.0), t.text);
     let b1 = Rect::from_center_size(c + vec2(0.0, 0.0), vec2(220.0, 30.0));
-    if widgets::text_button(ui, b1, crate::i18n::tr("New Composition"), true, &t, egui::Id::unique("empty-newcomp")).clicked() {
+    let r1 = widgets::text_button(ui, b1, crate::i18n::tr("New Composition"), true, &t, egui::Id::unique("empty-newcomp"));
+    if r1.clicked() {
         crate::panels::dialogs::open_new_comp(app);
     }
-    app.auto.add("viewer.empty.newComp", b1, "New Composition");
+    app.auto.add("viewer.empty.newComp", r1.rect, "New Composition");
     let b2 = Rect::from_center_size(c + vec2(0.0, 40.0), vec2(220.0, 30.0));
-    if widgets::text_button(ui, b2, crate::i18n::tr("New Composition From Footage"), false, &t, egui::Id::unique("empty-fromfootage")).clicked() {
+    let r2 = widgets::text_button(ui, b2, crate::i18n::tr("New Composition From Footage"), false, &t, egui::Id::unique("empty-fromfootage"));
+    if r2.clicked() {
         let _ = crate::menus::invoke(app, &ui.ctx().clone(), "file.import", json!({"newComp": true}));
     }
-    app.auto.add("viewer.empty.import", b2, "New Composition From Footage");
+    app.auto.add("viewer.empty.import", r2.rect, "New Composition From Footage");
     // A Project item dropped on the empty viewer creates the first composition,
     // just like dropping it onto an empty Timeline (#684). Multiple selected
     // items use the existing New Comp from Selection dialog.
