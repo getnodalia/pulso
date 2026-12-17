@@ -481,6 +481,9 @@ impl PulsoApp {
         }
         let t = self.tokens;
         let full = ui.max_rect();
+        // The panels fade with the window, so shared icons need to know what shows through them.
+        let fades = self.dialog.is_some() && self.dialog != Some(Dialog::GradientEditor) && !panels::live_preview::active(self);
+        nodalia_theme::icons::set_faded_backdrop(&ctx, fades.then_some(WINDOW_CLEAR));
         if self.dialog.is_some() {
             ui.disable();
             // A dialog that edits what is behind it live (Preview) leaves the window at full
@@ -698,3 +701,7 @@ impl PulsoApp {
         }
     }
 }
+
+/// What the window is cleared to before the panels are painted (eframe's default clear colour), so
+/// it is what shows through panels faded behind a dialog.
+const WINDOW_CLEAR: egui::Color32 = egui::Color32::from_rgb(12, 12, 12);

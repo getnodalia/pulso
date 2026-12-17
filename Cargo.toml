@@ -4,7 +4,7 @@ members = ["crates/*", "apps/*", "xtask"]
 default-members = ["crates/*", "apps/*"]
 
 [workspace.package]
-version = "0.4.1"
+version = "0.4.2"
 edition = "2024"
 license = "MIT OR Apache-2.0"
 rust-version = "1.95"
@@ -18,7 +18,7 @@ nodalia-ecproj-format = { version = "0.1.0", git = "https://github.com/getnodali
 # In-app updates from this app's GitHub releases, with the update windows for egui.
 nodalia-open = { git = "https://github.com/getnodalia/nodalia-design", rev = "9f6840e101ee411be1e8e2105f797dbe593b37fe" }
 nodalia-update = { git = "https://github.com/getnodalia/nodalia-design", rev = "ab812bf438e0b089d6bf0ef39e7925a4dc9f7b00", features = ["egui"] }
-nodalia-theme = { git = "https://github.com/getnodalia/nodalia-design", rev = "f9cc5977d4a0d20ca64372af9742ca0ee99af358" }
+nodalia-theme = { git = "https://github.com/getnodalia/nodalia-design", rev = "118f1b73e6fba5e8e3d98c846213ae533a532195" }
 # internal
 pulso-time = { path = "crates/time" }
 pulso-geom = { path = "crates/geom" }
