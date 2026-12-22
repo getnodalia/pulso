@@ -4939,7 +4939,7 @@ fn footer_zoom(app: &mut PulsoApp, ui: &mut egui::Ui, g: &Rw, footer: Rect) {
             set_zoom(&mut app.ui.timeline, &comp, pps * k, fit_pps, cti, cti_px);
         }
     }
-    p.rect_filled(zs, 2.0, t.field_bg);
+    p.rect_filled(zs, 2.0, t.pressed);
     let maxpps = MAX_PPS.max(fit_pps * 1.001);
     let frac = ((pps / fit_pps).ln() / (maxpps / fit_pps).ln()).clamp(0.0, 1.0) as f32;
     let knob = pos2(zs.min.x + zs.width() * frac, zs.center().y);
