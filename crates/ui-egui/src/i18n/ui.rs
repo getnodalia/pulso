@@ -17901,6 +17901,7 @@ mod tests {
         ("menus/invoke.rs", include_str!("../menus/invoke.rs")),
         ("menus/shortcuts.rs", include_str!("../menus/shortcuts.rs")),
         ("state.rs", include_str!("../state.rs")),
+        ("theme.rs", include_str!("../theme.rs")),
         ("prefs_live.rs", include_str!("../prefs_live.rs")),
         ("titlebar.rs", include_str!("../titlebar.rs")),
         ("updates_ui.rs", include_str!("../updates_ui.rs")),
