@@ -515,10 +515,10 @@ fn creates_buttons(app: &mut PulsoApp, ui: &mut egui::Ui, mut x: f32, cy: f32) -
     for (mask, icon, tip, key) in [(false, Icon::ShapeLayer, "Tool Creates Shape", "createsShape"), (true, Icon::MaskVis, "Tool Creates Mask", "createsMask")] {
         let r = Rect::from_min_size(pos2(x, cy - 13.0), vec2(26.0, 26.0));
         let on = app.session.state.shape_tool.creates_mask == mask;
-        if widgets::icon_button(ui, r, icon, on, &t, egui::Id::unique(("tool-creates", key))).on_hover_text(tip).clicked() {
+        if widgets::icon_button(ui, r, icon, on, &t, egui::Id::unique(("tool-creates", key))).on_hover_text(crate::i18n::tr(tip)).clicked() {
             tool_options(app, json!({"createsMask": mask}));
         }
-        app.auto.add(&format!("header.{key}"), r, tip);
+        app.auto.add(&format!("header.{key}"), r, crate::i18n::tr(tip));
         x += 28.0;
     }
     x + 10.0
@@ -541,7 +541,8 @@ fn fill_stroke_options(app: &mut PulsoApp, ui: &mut egui::Ui, p: &egui::Painter,
     };
     for (key, title) in [("fill", "Fill"), ("stroke", "Stroke")] {
         let tp = if key == "fill" { &app.session.state.shape_tool.fill } else { &app.session.state.shape_tool.stroke }.clone();
-        let options = format!("{title} Options");
+        let options = crate::i18n::tr(if key == "fill" { "Fill Options" } else { "Stroke Options" }).to_string();
+        let title = crate::i18n::tr(title);
         let g = p.layout_no_wrap(format!("{title}:"), Tokens::ui(12.0), t.text_dim);
         let wr = Rect::from_min_size(pos2(x, cy - g.size().y / 2.0), g.size());
         let wresp = ui.interact(wr, egui::Id::unique(("tool-paint-word", key)), Sense::click()).on_hover_text(&options);
