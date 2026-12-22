@@ -748,6 +748,7 @@ pub fn apply_visuals(ctx: &egui::Context, t: &Tokens) {
     v.override_text_color = Some(t.text);
     v.selection.bg_fill = t.row_selected;
     v.selection.stroke = Stroke::new(1.0, t.text);
+    nodalia_theme::slider::set_accent(ctx, t.accent);
     v.hyperlink_color = t.accent;
     // NDL: dialogs are islands, menus and popovers take the control radius.
     v.window_stroke = Stroke::new(1.0, t.separator);

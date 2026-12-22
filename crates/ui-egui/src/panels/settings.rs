@@ -156,7 +156,7 @@ fn page_ui(app: &mut PulsoApp, ui: &mut egui::Ui, page: &Page, cur: &Value, t: &
                                 Kind::Slider(lo, hi) => {
                                     let mut x = v.as_f64().unwrap_or(0.0);
                                     ui.label(RichText::new(tr("Darker")).color(t.text_dim));
-                                    let r = ui.add(egui::Slider::new(&mut x, lo..=hi).show_value(false));
+                                    let r = ui.add(nodalia_theme::slider::Slider::new(&mut x, lo..=hi).show_value(false));
                                     ui.label(RichText::new(tr("Lighter")).color(t.text_dim));
                                     if ui.small_button(tr("Default")).clicked() {
                                         acts.push(Act::Set(key.into(), json!(0.0)));

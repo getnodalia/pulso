@@ -476,7 +476,7 @@ fn value_widget(app: &mut PulsoApp, ui: &mut egui::Ui, auto: &str, ty: Option<Co
         ControlType::Slider | ControlType::Media => {
             let mut x = v.as_f64();
             let r = match p.ui {
-                ParamUi::Slider { slider_min, slider_max, .. } => ui.add(egui::Slider::new(&mut x, slider_min..=slider_max).max_decimals(2)),
+                ParamUi::Slider { slider_min, slider_max, .. } => ui.add(nodalia_theme::slider::Slider::new(&mut x, slider_min..=slider_max).max_decimals(2)),
                 _ => ui.add(crate::widgets::drag_value(egui::DragValue::new(&mut x).speed(0.5).max_decimals(2))),
             };
             if r.changed() {

@@ -614,14 +614,16 @@ fn slider_row(
     if tr.width() < 40.0 {
         return;
     }
-    p.rect_filled(tr, 2.0, t.field_bg);
     let f = ((v - slider_min) / (slider_max - slider_min)).clamp(0.0, 1.0) as f32;
-    p.rect_filled(Rect::from_min_max(tr.min, pos2(tr.min.x + tr.width() * f, tr.max.y)), 2.0, t.accent.gamma_multiply(0.7));
-    p.circle_filled(pos2(tr.min.x + tr.width() * f, tr.center().y), 5.0, t.text);
     let dec = decimals as usize;
-    p.text(pos2(tr.min.x, tr.max.y + 4.0), Align2::LEFT_TOP, format!("{slider_min:.dec$}"), Tokens::ui(10.5), t.text_dim);
-    p.text(pos2(tr.max.x, tr.max.y + 4.0), Align2::RIGHT_TOP, format!("{slider_max:.dec$}"), Tokens::ui(10.5), t.text_dim);
+    p.text(pos2(tr.min.x, tr.max.y + 6.0), Align2::LEFT_TOP, format!("{slider_min:.dec$}"), Tokens::ui(10.5), t.text_dim);
+    p.text(pos2(tr.max.x, tr.max.y + 6.0), Align2::RIGHT_TOP, format!("{slider_max:.dec$}"), Tokens::ui(10.5), t.text_dim);
     let sresp = ui.interact(tr.expand2(vec2(4.0, 6.0)), egui::Id::unique(("ec-slider", uid)), Sense::click_and_drag());
+    let mut capsule = nodalia_theme::slider::Capsule::new(tr, f).height(14.0);
+    if slider_min < 0.0 && slider_max > 0.0 {
+        capsule = capsule.from((-slider_min / (slider_max - slider_min)) as f32);
+    }
+    capsule.paint_with(ui, p, &sresp);
     app.auto.add(&format!("effectControls.prop.{uid}.slider"), tr, &prop.name);
     if (sresp.dragged() || sresp.clicked())
         && let Some(pt) = sresp.interact_pointer_pos()

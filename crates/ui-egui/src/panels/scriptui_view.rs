@@ -187,7 +187,7 @@ fn draw_widget(app: &mut PulsoApp, ui: &mut egui::Ui, origin: egui::Pos2, win: u
                 .add_enabled_ui(w.enabled, |ui| {
                     ui.scope_builder(UiBuilder::new().max_rect(rect), |ui| {
                         ui.spacing_mut().slider_width = rect.width() - 4.0;
-                        ui.add(egui::Slider::new(&mut v, lo..=hi).show_value(false))
+                        ui.add(nodalia_theme::slider::Slider::new(&mut v, lo..=hi).show_value(false))
                     })
                     .inner
                 })
