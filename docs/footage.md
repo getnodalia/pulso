@@ -176,7 +176,8 @@ including files overwritten at the same path and byte size.
   made on Windows opened on macOS); File ▸ Replace Footage on a missing item does the same. One
   undo step; `footage.missing` lists what is still missing.
 - **A project moved with its footage** finds it again on open: the footage check that runs after
-  File ▸ Open tries each missing file at the same place under the project's new folder, without
+  File ▸ Open tries each missing file at the same place under the project's new folder, then
+  beside that folder (one level up, for footage kept in a folder next to the project's), without
   marking the project modified.
 - **File ▸ Reload Footage** (Ctrl+Alt+L) reads the files again. A sequence picks up frames
   added to its folder (a render still in progress) and keeps its interpretation; a still is

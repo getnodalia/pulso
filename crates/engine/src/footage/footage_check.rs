@@ -264,6 +264,28 @@ mod tests {
         let _ = std::fs::remove_dir_all(d);
     }
 
+    /// Media beside the folder of the project, not inside it: `Job/edit/p.pulso` and `Job/media/a.png`.
+    #[test]
+    fn footage_beside_the_moved_projects_folder_is_found_on_open() {
+        let d = std::env::temp_dir().join(format!("ec-footage-beside-{}", std::process::id()));
+        let _ = std::fs::remove_dir_all(&d);
+        for dir in ["Job/edit", "Job/media"] {
+            std::fs::create_dir_all(d.join(dir)).unwrap();
+        }
+        for file in ["Job/media/a.png", "Job/b.png"] {
+            std::fs::write(d.join(file), b"x").unwrap();
+        }
+        // `b.png` was in another folder: its name alone doesn't make the one here the same file.
+        let mut s = session_with(&["D:\\Work\\Job\\media\\a.png", "D:\\Other\\b.png"]);
+        let path = d.join("Job").join("edit").join("p.pulso").to_string_lossy().to_string();
+        s.execute("file.saveAs", json!({"path": path})).unwrap();
+        let mut o = Session::default();
+        o.execute("file.open", json!({"path": path})).unwrap();
+        let r = o.execute("footage.check", json!({"wait": true})).unwrap();
+        assert_eq!((r["relinked"].as_u64(), r["missing"].as_u64()), (Some(1), Some(1)), "{r}");
+        let _ = std::fs::remove_dir_all(d);
+    }
+
     #[test]
     fn moved_source_recovery_survives_a_watcher_status_update() {
         let mut s = session_with(&["/old/project/plate.png"]);
