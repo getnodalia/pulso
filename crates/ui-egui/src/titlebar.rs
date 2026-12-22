@@ -14,6 +14,10 @@ use crate::PulsoApp;
 /// The room the round window controls take at the app bar's right end, with their gap to the
 /// window's edge.
 pub const WIDTH: f32 = nodalia_theme::window_controls::WIDTH + EDGE_GAP;
+/// The left edge of the macOS close button, in a title row taller than AppKit's own.
+pub const MAC_LIGHTS_LEFT: f32 = 14.0;
+/// The height of the in-window menu bar, the top row while it shows.
+pub(crate) const MENU_ROW: f32 = 26.0;
 /// The controls' distance from the window's right edge.
 const EDGE_GAP: f32 = 8.0;
 /// Resize zone thickness along an edge, and the side of a corner zone.

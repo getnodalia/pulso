@@ -41,7 +41,7 @@ pub fn show(app: &mut PulsoApp, ui: &mut egui::Ui, rect: Rect) {
     // stretch and the right end is free.
     let controls_left = crate::titlebar::side(app) == Some(nodalia_theme::titlebar::Side::Left);
     let x = rect.min.x
-        + if app.integrated_titlebar && !app.ui.show_menu_bar {
+        + if app.integrated_titlebar && app.title_row().max >= HEIGHT {
             nodalia_theme::titlebar::MAC_LIGHTS
         } else if controls_left {
             crate::titlebar::WIDTH + nodalia_theme::titlebar::CONTENT_GAP

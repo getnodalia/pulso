@@ -114,6 +114,14 @@ fn parse_args(args: impl IntoIterator<Item = String>, env_port: Result<String, s
     Ok(Some(out))
 }
 
+/// macOS draws the window into the title bar, so the app bar holds the traffic lights.
+const INTEGRATED_TITLE_BAR: bool = cfg!(target_os = "macos");
+
+/// Extends the content under a transparent title bar, keeping the system's traffic lights.
+fn integrated_title_bar(viewport: egui::ViewportBuilder, integrated: bool) -> egui::ViewportBuilder {
+    if integrated { viewport.with_fullsize_content_view(true).with_titlebar_shown(false).with_title_shown(false) } else { viewport }
+}
+
 /// Whether the app looks for a newer release when it starts. Not when started for an agent
 /// (`--control`): the "update available" prompt is modal and would block the run until a person
 /// dismisses it. Help ▸ Check for Updates still works.
@@ -275,7 +283,7 @@ fn run_desktop(reporter: &crash_report::Shutdown) -> eframe::Result {
     let notice = launch.notice.take();
     let nodalia_frame = nodalia_title_bar();
     let options = eframe::NativeOptions {
-        viewport: egui::ViewportBuilder::default()
+        viewport: integrated_title_bar(egui::ViewportBuilder::default(), INTEGRATED_TITLE_BAR)
             .with_title("Pulso")
             // Linux with Nodalia's window controls: no decorations, the app bar is the title bar.
             .with_decorations(!nodalia_frame)
@@ -388,6 +396,7 @@ fn run_desktop(reporter: &crash_report::Shutdown) -> eframe::Result {
             let _ = session.execute("window.restoreScriptPanels", json!({}));
             let mut app = PulsoApp::new(session);
             app.custom_titlebar = nodalia_frame;
+            app.integrated_titlebar = INTEGRATED_TITLE_BAR;
             app.set_startup_update_check(startup_update_check(control_port));
             app.set_gpu_failure_bridge(gpu_failures);
             app.ui.start_screen = show_home;
@@ -597,6 +606,10 @@ impl eframe::App for Desktop {
 
     fn ui(&mut self, ui: &mut egui::Ui, frame: &mut eframe::Frame) {
         self.app.ui(ui, frame);
+        if INTEGRATED_TITLE_BAR {
+            // AppKit moves them back whenever it lays the window out again.
+            frame.set_traffic_lights_position(ui.ctx(), self.app.title_row(), pulso_ui_egui::titlebar::MAC_LIGHTS_LEFT);
+        }
         if let Some(asked) = &self.file_dialogs {
             sheet_dialogs::show_asked(asked, frame, ui.ctx());
         }
@@ -831,6 +844,13 @@ mod tests {
     /// #1275: a blocking desktop-portal dialog on Linux leaves the window not answering the
     /// compositor while it is open, so the commands' file dialogs go through the non-blocking
     /// host hook there (as they do on macOS, #511). Windows' dialog pumps its own messages.
+    #[test]
+    fn the_integrated_title_bar_runs_the_content_under_the_traffic_lights() {
+        let inset = super::integrated_title_bar(egui::ViewportBuilder::default(), true);
+        assert_eq!((inset.fullsize_content_view, inset.titlebar_shown, inset.title_shown), (Some(true), Some(false), Some(false)));
+        assert_eq!(super::integrated_title_bar(egui::ViewportBuilder::default(), false).fullsize_content_view, None);
+    }
+
     #[test]
     fn commands_file_dialogs_do_not_block_the_frame() {
         let mut app = pulso_ui_egui::PulsoApp::new(pulso_engine::Session::default());
