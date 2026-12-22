@@ -100,7 +100,7 @@ pub fn vr_editor(app: &mut PulsoApp, ui: &mut egui::Ui, rect: Rect) {
     for (label, auto, v) in [("Pan", "vrEditor.pan", &mut pan), ("Tilt", "vrEditor.tilt", &mut tilt), ("Roll", "vrEditor.roll", &mut roll)] {
         ui.horizontal(|ui| {
             ui.label(label);
-            let r = ui.add(egui::Slider::new(v, -180.0..=180.0).suffix("°").max_decimals(1));
+            let r = ui.add(nodalia_theme::slider::Slider::new(v, -180.0..=180.0).suffix("°").max_decimals(1));
             app.auto.add(auto, r.rect, label);
             changed |= r.changed();
         });
