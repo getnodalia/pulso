@@ -547,8 +547,8 @@ pub fn show(app: &mut PulsoApp, ctx: &egui::Context, t: &Tokens) {
                 for (n, k) in keys.iter().enumerate() {
                     ui.horizontal(|ui| {
                         ui.label(RichText::new(crate::menus::shortcut_text(k)).monospace());
-                        let r = ui.small_button("Remove");
-                        app.auto.add(&format!("shortcuts.removeKey.{n}"), r.rect, "Remove");
+                        let r = ui.small_button(crate::i18n::tr("Remove"));
+                        app.auto.add(&format!("shortcuts.removeKey.{n}"), r.rect, crate::i18n::tr("Remove"));
                         if r.clicked() {
                             let rest: Vec<&String> = keys.iter().filter(|x| *x != k).collect();
                             run.push(("shortcuts.set".into(), json!({"command": b.command, "params": b.params, "keys": rest})));

@@ -315,7 +315,7 @@ pub fn viewer_hook(app: &mut PulsoApp, ui: &mut egui::Ui, painter: &egui::Painte
             ("Create Null and Camera", "null"),
             ("Create Shadow Catcher, Camera and Light", "shadowCatcher"),
         ] {
-            if ui.add_enabled(some, egui::Button::new(label)).clicked() {
+            if ui.add_enabled(some, egui::Button::new(tr(label))).clicked() {
                 pick = Some(("camera.createFromSolve", with(Some(kind), false)));
             }
         }
@@ -323,7 +323,7 @@ pub fn viewer_hook(app: &mut PulsoApp, ui: &mut egui::Ui, painter: &egui::Painte
         for (label, kind) in
             [("Create Multiple Text Layers and Camera", "text"), ("Create Multiple Solids and Camera", "solid"), ("Create Multiple Nulls and Camera", "null")]
         {
-            if ui.add_enabled(many, egui::Button::new(label)).clicked() {
+            if ui.add_enabled(many, egui::Button::new(tr(label))).clicked() {
                 pick = Some(("camera.createFromSolve", with(Some(kind), true)));
             }
         }
