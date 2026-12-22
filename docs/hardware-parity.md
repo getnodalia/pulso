@@ -22,7 +22,7 @@ monitors are missing, and two GPU start-up failures are open.
 | Hardware video encode | H.264 / HEVC via VideoToolbox, NVENC, Quick Sync (render queue and Media Encoder) | none | none | none | none | #498 asks for NVENC (answered: Nvidia's SDK needs FFI, which the no-`unsafe` rule forbids; open PR #819 adds hardware decoding); our software encoders are slower and lack B-frames |
 | Video output devices | Mercury Transmit to AJA, Blackmagic, second display | second preview window only (Video Preview) | same | same | — | No SDI/HDMI device output |
 | HDR display | HDR monitoring on EDR / HDR displays | tone-mapped SDR view; no EDR output | no HDR output | no | no | Colour engine handles HDR maths (Rec. 2100 PQ/HLG output files) |
-| Pen tablets (pressure, tilt) | yes, for Paint and Roto | Brushes panel has pressure options, but no tablet pressure is read | same | same | same | Paint strokes store pressure per vertex; input never fills it |
+| Pen tablets (pressure, tilt) | yes, for Paint and Roto | pressure for Paint; no tilt | same | same | same | Every point a pen reports fills the stroke's pressure per vertex and its eraser end erases (Nodalia UI 0.3.0); Roto takes every point; tested with simulated pens only |
 | Multiple monitors | panels and windows across screens | panels move into their own native windows on any screen (Move Panel to New Window; desktop builds) | same | same (#486) | — | gap 20 |
 | Touch / trackpad gestures | pinch zoom in viewers | Composition and Layer viewers: two-finger scroll pans, pinch zooms around the pointer (Alt + scroll and the mouse wheel zoom too); Timeline pinch zooms time | two-finger scroll pans once it moves diagonally (a pixel-precise wheel keeps zooming); pinch arrives as Ctrl + scroll and zooms | same | same | No rotate or swipe gestures; tested in `ui_viewer_trackpad.rs` (UI logic, not on hardware) |
 | Audio hardware | Core Audio / ASIO / WASAPI, device choice, latency | cpal output; preview sound late after a start offset (#504 open; #554 closed) | cpal | cpal (ALSA) | Web Audio | No input or device latency settings |
@@ -32,14 +32,15 @@ monitors are missing, and two GPU start-up failures are open.
 ## Estimate
 
 **≈ 60–120 h**: Direct3D 12 and adapter start-up fixes 6–12 h; hardware decode on three platforms
-20–35 h and encode 15–30 h (borrowing Toma's work); multiple monitors 10–20 h; tablet pressure
-4–8 h; HDR output 8–15 h. Needs Windows and Linux GPUs we don't have locally, and a human for
+20–35 h and encode 15–30 h (borrowing Toma's work); multiple monitors 10–20 h; tablet tilt
+2–4 h; HDR output 8–15 h. Needs Windows and Linux GPUs we don't have locally, and a human for
 the Adreno and Intel cases.
 
 ## Revision history
 
 | Date | Change | Summary |
 |---|---|---|
+| 2026-12-22 | minor | Pen pressure in Paint, the eraser end, every point of a stroke, through Nodalia UI 0.3.0 |
 | 2026-10-29 | minor | Content-Aware Fill's PatchMatch and flow block matching run on the GPU (`FillBackend`/`Accelerator::inpaint`, `pulso_gpu::inpaint`) |
 | 2026-10-12 | minor | #591, #596 and #554 marked closed; #498 answer and open PR #819 |
 | 2026-10-10 | major | First hardware parity document |
