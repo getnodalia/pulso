@@ -855,9 +855,6 @@ mod tests {
         }
     }
 
-    /// #1275: a blocking desktop-portal dialog on Linux leaves the window not answering the
-    /// compositor while it is open, so the commands' file dialogs go through the non-blocking
-    /// host hook there (as they do on macOS, #511). Windows' dialog pumps its own messages.
     #[test]
     fn the_integrated_title_bar_runs_the_content_under_the_traffic_lights() {
         let inset = super::integrated_title_bar(egui::ViewportBuilder::default(), true);
@@ -865,6 +862,9 @@ mod tests {
         assert_eq!(super::integrated_title_bar(egui::ViewportBuilder::default(), false).fullsize_content_view, None);
     }
 
+    /// #1275: a blocking desktop-portal dialog on Linux leaves the window not answering the
+    /// compositor while it is open, so the commands' file dialogs go through the non-blocking
+    /// host hook there (as they do on macOS, #511). Windows' dialog pumps its own messages.
     #[test]
     fn commands_file_dialogs_do_not_block_the_frame() {
         let mut app = pulso_ui_egui::PulsoApp::new(pulso_engine::Session::default());
