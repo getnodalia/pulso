@@ -514,9 +514,9 @@ fn instance(app: &mut PulsoApp, ui: &mut egui::Ui, actions: &mut Actions) {
         let is_over = over.contains(&p.uid);
         ui.horizontal(|ui| {
             ui.label(RichText::new(if is_over { "●" } else { "○" }).color(if is_over { t.accent } else { t.text_faint })).on_hover_text(if is_over {
-                "Overridden in this instance"
+                crate::i18n::tr("Overridden in this instance")
             } else {
-                "Follows the source composition"
+                crate::i18n::tr("Follows the source composition")
             });
             ui.label(&c.name);
             let auto = format!("essential.instance.{}.value", c.id);
@@ -557,8 +557,8 @@ fn instance(app: &mut PulsoApp, ui: &mut egui::Ui, actions: &mut Actions) {
                 if r.clicked() {
                     actions.push(("essential.revert".into(), json!({"layer": layer.id.0, "control": c.id})));
                 }
-                let r = ui.small_button("Push");
-                app.auto.add(&format!("essential.instance.{}.push", c.id), r.rect, "Push to Comp");
+                let r = ui.small_button(crate::i18n::tr("Push"));
+                app.auto.add(&format!("essential.instance.{}.push", c.id), r.rect, crate::i18n::tr("Push to Comp"));
                 if r.clicked() {
                     actions.push(("essential.pushToComp".into(), json!({"layer": layer.id.0, "control": c.id})));
                 }
