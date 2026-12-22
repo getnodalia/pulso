@@ -17,6 +17,8 @@ workspace = true
 
 [dependencies]
 nodalia-open = { workspace = true }
+# The loading banner (NDL), shared by the Engineering and Creator apps.
+nodalia-splash = { workspace = true, features = ["boot", "jpeg"] }
 pulso-engine = { workspace = true }
 pulso-host = { workspace = true }
 pulso-ui-egui = { workspace = true }
