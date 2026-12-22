@@ -327,7 +327,8 @@ impl Tokens {
             fx_header: c(p.control_bg),
             fx_header_active: c(p.selection_bg),
             tl_graph_selected: c(p.control_bg),
-            switch_well: c(p.control_field_bg),
+            // The light palette's field colour is the panel's: the empty switches would not show.
+            switch_well: if light { c(p.control_bg) } else { c(p.control_field_bg) },
             expr_bg: c(p.control_field_bg),
             pasteboard: c(p.surface_window),
             radius: ISLAND_RADIUS,
@@ -1031,6 +1032,17 @@ pub fn loading_language(prefs: &pulso_engine::prefs::Prefs) -> &'static str {
 #[cfg(test)]
 mod tests {
     use super::*;
+
+    #[test]
+    fn empty_layer_switches_show_on_their_row_in_every_theme() {
+        for kind in [ThemeKind::Dark, ThemeKind::Darker, ThemeKind::Light] {
+            let t = Tokens::for_kind(kind);
+            for row in [t.row, t.row_alt] {
+                assert_ne!(t.switch_well, row, "{kind:?}");
+            }
+            assert_ne!(t.pressed, t.tl_bg, "{kind:?}: the zoom slider's track");
+        }
+    }
 
     /// The last `n` font names of `family`, in order.
     fn tail(family: &[String], n: usize) -> Vec<&str> {
