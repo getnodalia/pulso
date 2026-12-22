@@ -4,7 +4,7 @@ members = ["crates/*", "apps/*", "xtask"]
 default-members = ["crates/*", "apps/*"]
 
 [workspace.package]
-version = "0.5.0"
+version = "0.6.0"
 edition = "2024"
 license = "MIT OR Apache-2.0"
 rust-version = "1.95"
@@ -18,9 +18,9 @@ nodalia-ecproj-format = { version = "0.1.0", git = "https://github.com/getnodali
 # In-app updates from this app's GitHub releases, with the update windows for egui.
 nodalia-open = { git = "https://github.com/getnodalia/nodalia-design", rev = "9f6840e101ee411be1e8e2105f797dbe593b37fe" }
 nodalia-update = { git = "https://github.com/getnodalia/nodalia-design", rev = "ab812bf438e0b089d6bf0ef39e7925a4dc9f7b00", features = ["egui"] }
-# The loading banner. Its own pin: nodalia-design#165.
-nodalia-splash = { git = "https://github.com/getnodalia/nodalia-design", rev = "e577401c881460d2db54ad312284c43d697a8c93" }
-nodalia-theme = { git = "https://github.com/getnodalia/nodalia-design", rev = "118f1b73e6fba5e8e3d98c846213ae533a532195" }
+# The loading banner. Its own pin: nodalia-design#181.
+nodalia-splash = { git = "https://github.com/getnodalia/nodalia-design", rev = "b015b4a21a26275705ae4d8d24bdbe20ecb3936d" }
+nodalia-theme = { git = "https://github.com/getnodalia/nodalia-design", rev = "8118086a9cbe03eb7e734bbffd306bfcffc118b9" }
 # internal
 pulso-time = { path = "crates/time" }
 pulso-geom = { path = "crates/geom" }
