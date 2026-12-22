@@ -1,4 +1,4 @@
-//! Relinking footage that moved together (gaps.md G4; After Effects' Replace Footage on a missing
+//! Relinking footage that moved together (After Effects' Replace Footage on a missing
 //! file, which then finds the other missing files in the same place). Searching a folder for
 //! compatible files is `file.relinkFootage` ([`super::relink`]).
 //!
@@ -7,7 +7,7 @@
 //!   or a drive was renamed). One undo step. Replace Footage on a missing item does the same.
 //! - `footage.missing`: the missing items.
 //! - When a project opens from a folder it wasn't saved in, the footage check ([`moved_candidates`])
-//!   tries each missing file at the same place under the project's new folder.
+//!   tries each missing file at the same place under the project's new folder, then beside it.
 //!
 //! Paths are compared by their parts, split on `/` and `\`, so a project made on Windows relinks on
 //! macOS and the other way round.
@@ -111,10 +111,18 @@ fn missing_items(s: &Session) -> Vec<(ItemId, Footage)> {
 
 /// Where a file a moved project lost may be now: the same place under the project's new folder,
 /// trying the longest tail of its old path first (`/old/proj/shots/a.mov` with the project now in
-/// `/new/proj` → `/new/proj/old/proj/shots/a.mov`, …, `/new/proj/shots/a.mov`, `/new/proj/a.mov`).
+/// `/new/proj` → `/new/proj/old/proj/shots/a.mov`, …, `/new/proj/shots/a.mov`, `/new/proj/a.mov`),
+/// then the same place beside that folder, for a job that keeps its projects and its media in
+/// folders of their own (`/new/job/edit/p.pulso` → `/new/job/media/a.mov`). A file name alone is
+/// not looked for there: that folder can hold other jobs.
 pub(crate) fn moved_candidates(project_dir: &str, path: &str) -> Vec<String> {
     let p = parts(path);
-    (1..=MOVED_PARTS.min(p.len())).rev().filter_map(|k| p.get(p.len() - k..)).map(|tail| join(project_dir, tail)).collect()
+    let tails = |shortest: usize| (shortest..=MOVED_PARTS.min(p.len())).rev().filter_map(|k| p.get(p.len() - k..));
+    // Beside a share's own folder there is only another share.
+    let share = project_dir.starts_with("\\\\") && parts(project_dir).len() < 3;
+    let beside = if share { None } else { self::project_dir(project_dir) };
+    let beside = beside.iter().flat_map(|dir| tails(2).map(|tail| join(dir, tail)));
+    tails(1).map(|tail| join(project_dir, tail)).chain(beside).collect()
 }
 
 /// A missing item found again under a moved project's folder ([`moved_candidates`]), with its
@@ -262,8 +270,18 @@ mod tests {
         assert_eq!((old, new.as_str()), (vec!["a"], "/b"));
         assert_eq!(
             moved_candidates("/new/p", "/old/p/shots/a.mov"),
-            ["/new/p/old/p/shots/a.mov", "/new/p/p/shots/a.mov", "/new/p/shots/a.mov", "/new/p/a.mov"]
+            [
+                "/new/p/old/p/shots/a.mov",
+                "/new/p/p/shots/a.mov",
+                "/new/p/shots/a.mov",
+                "/new/p/a.mov",
+                "/new/old/p/shots/a.mov",
+                "/new/p/shots/a.mov",
+                "/new/shots/a.mov"
+            ]
         );
+        assert_eq!(moved_candidates("/new", "/shots/a.mov"), ["/new/shots/a.mov", "/new/a.mov"], "nothing beside a folder at the root");
+        assert_eq!(moved_candidates("\\\\server\\share", "/shots/a.mov").len(), 2, "nor beside a share");
         assert_eq!(project_dir("/x/y/p.pulso").as_deref(), Some("/x/y"));
         assert_eq!(project_dir("p.pulso"), None);
         // Windows paths keep their separator, and a UNC share its `\\`.

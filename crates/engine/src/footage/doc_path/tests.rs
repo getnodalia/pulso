@@ -69,13 +69,15 @@ fn footage_on_other_computers_is_never_looked_at() {
     let _ = std::fs::remove_dir_all(&root);
     let dir = root.join("job");
     std::fs::create_dir_all(&dir).unwrap();
-    std::fs::create_dir_all(root.join("media")).unwrap();
+    // Out of reach of the search for footage that moved with its project.
+    let away = std::env::temp_dir().join(format!("ec-doc-path-{}-away", std::process::id()));
+    std::fs::create_dir_all(&away).unwrap();
     std::fs::write(dir.join("clip.png"), b"x").unwrap();
-    std::fs::write(root.join("media").join("far.png"), b"x").unwrap();
+    std::fs::write(away.join("far.png"), b"x").unwrap();
     let mut stored = vec![("unc", r"\\192.0.2.1\share\x.png".to_string()), ("url", "file://192.0.2.1/s/x.png".to_string()), ("beside", "clip.png".to_string())];
     // Linux reads `//tmp/…/far.png` as the local file: a sink that skipped the check would find it.
     if cfg!(unix) {
-        stored.push(("slashes", format!("/{}", root.join("media").join("far.png").display())));
+        stored.push(("slashes", format!("/{}", away.join("far.png").display())));
     }
     let mut s = Session::default();
     for (name, path) in &stored {
@@ -107,7 +109,7 @@ fn footage_on_other_computers_is_never_looked_at() {
 
     let seen = rec.0.lock().unwrap().clone();
     assert!(seen.iter().any(|p| std::path::Path::new(p) == dir.join("clip.png")), "{seen:?}");
-    // Only files in the temporary folder (the project's folder, where moved footage is looked for).
+    // Only files in the temporary folder (in and beside the project's folder, where moved footage is looked for).
     let local = root.to_string_lossy().into_owned();
     for p in &seen {
         assert!(p.starts_with(&local), "looked at {p}");
@@ -140,6 +142,7 @@ fn footage_on_other_computers_is_never_looked_at() {
             assert!(q.execute("file.revealInFinder", json!({})).is_err());
         }
     }
+    let _ = std::fs::remove_dir_all(&away);
     let _ = std::fs::remove_dir_all(&root);
 }
 

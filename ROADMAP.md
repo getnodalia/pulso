@@ -2,7 +2,7 @@
 
 **Stage: alpha** · next: beta, ~30 points of "ready for real work" and ~350–620 h away
 
-> **Last reviewed:** 2026-10-22 · **Last updated:** 2026-11-05 · **Change:** minor (ProRes alpha final-run conformance; previously: features of 30 October in the progress log: text Line Join, Timeline drag-reorder and multi-select of effects, viewer edge pan, ScriptUI drag capture and dock size; previously: localization recount after #1774) · **Target:** Adobe After Effects 2026 (26.5.0.89)
+> **Last reviewed:** 2026-10-22 · **Last updated:** 2026-12-21 · **Change:** minor (moved footage beside the project's folder; ProRes alpha final-run conformance; previously: features of 30 October in the progress log: text Line Join, Timeline drag-reorder and multi-select of effects, viewer edge pan, ScriptUI drag capture and dock size; previously: localization recount after #1774) · **Target:** Adobe After Effects 2026 (26.5.0.89)
 
 Pulso aims to do what After Effects does, with the same panels, menus and behaviour, written
 from scratch in Rust. This page is the one-page summary; the evidence is in
@@ -117,6 +117,8 @@ Come tell us what matters most to you in [GitHub issues](https://github.com/getn
 
 ## Progress log
 
+- 2026-12-21: footage kept in a folder beside the project's is found when both move together
+  (gap 18). No readiness percentage change.
 - 2026-11-05: ProRes 4444 and XQ exports write the required run after the final alpha
   difference. The Toma encoder pin fixes alpha movies rejected by native macOS
   decoding; an export regression checks the stored bytes for both profiles, alpha modes,
