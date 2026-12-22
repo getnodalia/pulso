@@ -125,12 +125,12 @@ fn integrated_title_bar(viewport: egui::ViewportBuilder, integrated: bool) -> eg
 /// Whether the app looks for a newer release when it starts. Not when started for an agent
 /// (`--control`): the "update available" prompt is modal and would block the run until a person
 /// dismisses it. Help ▸ Check for Updates still works.
-/// Whether the window draws Nodalia's own title bar and round window controls: on Linux, unless
-/// Preferences ▸ Appearance ▸ Window Controls asks for the desktop's. macOS and Windows keep the
-/// system's controls. Read once at start, as the window is created with or without decorations.
+/// Whether the window draws Pulso's own title bar and window controls: always on Windows (caption
+/// buttons in Windows' style), and on Linux unless Preferences ▸ Appearance ▸ Window Controls asks
+/// for the desktop's. macOS keeps the system's controls. Read once at start, as the window is created with or without decorations.
 fn nodalia_title_bar() -> bool {
     if !cfg!(target_os = "linux") {
-        return false;
+        return cfg!(windows);
     }
     let saved = pulso_host::config_dir().and_then(|d| std::fs::read_to_string(d.join(pulso_engine::prefs::PREFS_FILE)).ok());
     let controls =
