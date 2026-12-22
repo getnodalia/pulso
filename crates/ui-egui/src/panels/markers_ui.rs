@@ -181,8 +181,8 @@ pub fn dialog(app: &mut PulsoApp, ctx: &egui::Context, t: &Tokens) {
             if let Some(i) = remove {
                 d.cue_params.remove(i);
             }
-            let r = ui.small_button("+ Parameter");
-            app.auto.add("dialog.marker.cue.addParam", r.rect, "Add Parameter");
+            let r = ui.small_button(crate::i18n::tr("+ Parameter"));
+            app.auto.add("dialog.marker.cue.addParam", r.rect, crate::i18n::tr("Add Parameter"));
             if r.clicked() {
                 d.cue_params.push((String::new(), String::new()));
             }
