@@ -525,9 +525,11 @@ pub fn options_dialog(app: &mut PulsoApp, ctx: &egui::Context, t: &Tokens) {
         ui.horizontal(|ui| {
             let r = crate::widgets::labelled_checkbox(ui, &mut d.blur_on, crate::i18n::tr("Blur"));
             app.auto.add("dialog.trackOptions.blurOn", r.rect, "Blur");
-            let r =
-                ui.add_enabled(d.blur_on, crate::widgets::drag_value(egui::DragValue::new(&mut d.opts.blur).speed(0.1).range(0.5..=50.0).suffix(" pixels")));
-            app.auto.add("dialog.trackOptions.blur", r.rect, "Blur pixels");
+            let r = ui.add_enabled(
+                d.blur_on,
+                crate::widgets::drag_value(egui::DragValue::new(&mut d.opts.blur).speed(0.1).range(0.5..=50.0).suffix(crate::i18n::tr(" pixels"))),
+            );
+            app.auto.add("dialog.trackOptions.blur", r.rect, crate::i18n::tr("Blur pixels"));
             let r = crate::widgets::labelled_checkbox(ui, &mut d.opts.enhance, crate::i18n::tr("Enhance"));
             app.auto.add("dialog.trackOptions.enhance", r.rect, "Enhance");
         });
