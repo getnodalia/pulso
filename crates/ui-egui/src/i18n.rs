@@ -22,7 +22,12 @@ const CATALOG_CODES: [&str; 13] = ["cs", "de", "es", "fr", "pl", "pt-br", "sv", 
 /// The active interface language: the stored preference when it names a catalog, otherwise `en`
 /// (English is the source of every label and needs no lookup).
 pub(crate) fn language(app: &PulsoApp) -> &'static str {
-    match app.session.prefs.general.language.as_str() {
+    language_of(&app.session.prefs)
+}
+
+/// The interface language the settings `prefs` ask for.
+pub(crate) fn language_of(prefs: &pulso_engine::prefs::Prefs) -> &'static str {
+    match prefs.general.language.as_str() {
         "system" => system_language(),
         stored => code(stored),
     }

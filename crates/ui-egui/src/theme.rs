@@ -385,6 +385,16 @@ impl Tokens {
         t
     }
 
+    /// What the desktop app's loading banner is drawn with before there is a [`crate::PulsoApp`]:
+    /// the tokens for the settings `p` (and the system appearance, when known) and its status text
+    /// in the interface language.
+    pub fn for_loading(p: &pulso_engine::prefs::Prefs, system: Option<egui::Theme>) -> (Tokens, String) {
+        let light = system.map(|t| t == egui::Theme::Light);
+        let kind = ThemeKind::from_name(p.appearance.resolved_theme(light)).unwrap_or_default();
+        crate::i18n::set_current(crate::i18n::language_of(p));
+        (Tokens::from_prefs(p, kind), crate::i18n::tr("Starting…").to_string())
+    }
+
     /// Lighten (b > 0) or darken (b < 0) the interface greys, like After Effects' brightness
     /// slider. Accent colours, labels and keyframe colours are kept.
     pub fn with_brightness(mut self, b: f32) -> Tokens {
@@ -1010,6 +1020,12 @@ mod script_font_tests {
             }
         });
     }
+}
+
+/// The interface language the settings ask for, resolved, as a code such as `es`: what the desktop
+/// app's loading banner is written in.
+pub fn loading_language(prefs: &pulso_engine::prefs::Prefs) -> &'static str {
+    crate::i18n::language_of(prefs)
 }
 
 #[cfg(test)]

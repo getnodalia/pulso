@@ -1,4 +1,4 @@
-use super::choices::{APPEARANCE_MODES, DARK_THEMES, LANGUAGES, LIGHT_THEMES, WINDOW_GRAPHICS};
+use super::choices::{APPEARANCE_MODES, BANNER_STAYS, DARK_THEMES, LANGUAGES, LIGHT_THEMES, WINDOW_GRAPHICS};
 use super::{Value, json};
 
 // ---------------------------------------------------------------- schema (Settings dialog)
@@ -107,6 +107,8 @@ pub fn pages() -> Vec<Page> {
             title: "Startup & Repair",
             items: vec![
                 s("startup.showHomeOnLaunch", "Show Home Screen When Launching", B, true),
+                s("startup.showLoadingBanner", "Show the Loading Banner", B, true),
+                s("startup.loadingBannerStay", "Keep the banner on screen", Kind::Choice(BANNER_STAYS), true),
                 s("startup.showHomeOnOpenProject", "Show Home Screen When Opening a Project", B, true),
                 s("startup.offerCrashRecovery", "Offer to Open the Latest Auto-Save After a Crash", B, true),
                 s("startup.windowGraphics", "Window Graphics", Kind::Choice(WINDOW_GRAPHICS), true),

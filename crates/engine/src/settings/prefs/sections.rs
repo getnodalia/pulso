@@ -52,6 +52,10 @@ page!(General {
 
 page!(Startup {
     show_home_on_launch: bool = true,
+    /// The desktop app shows its loading banner while it gets ready.
+    show_loading_banner: bool = true,
+    /// Seconds the banner stays at least: "0", "1", "2", "3" or "5".
+    loading_banner_stay: String = "0".into(),
     show_home_on_open_project: bool = false,
     /// After a crash, offer to open the most recent auto-save.
     offer_crash_recovery: bool = true,
