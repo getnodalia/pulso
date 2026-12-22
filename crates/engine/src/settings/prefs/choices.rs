@@ -20,6 +20,8 @@ pub const LANGUAGES: &[(&str, &str)] = &[
 ];
 
 /// Settings ▸ Startup & Repair ▸ Window Graphics: (label, `startup.windowGraphics` value).
+pub const BANNER_STAYS: &[(&str, &str)] =
+    &[("Until the app is ready", "0"), ("At least 1 s", "1"), ("At least 2 s", "2"), ("At least 3 s", "3"), ("At least 5 s", "5")];
 pub const WINDOW_GRAPHICS: &[(&str, &str)] = &[("Automatic", "auto"), ("OpenGL (compatibility)", "gl")];
 
 /// Settings ▸ Appearance ▸ Appearance Mode: (label, `appearance.appearanceMode` value). Auto

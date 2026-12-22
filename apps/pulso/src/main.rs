@@ -31,6 +31,7 @@ mod open_requests;
 // Built everywhere so it stays checked; the macOS and Linux apps use it.
 #[cfg_attr(not(any(target_os = "macos", target_os = "linux")), allow(dead_code))]
 mod sheet_dialogs;
+mod splash;
 mod window;
 
 use pulso_ui_egui::PulsoApp;
@@ -263,7 +264,9 @@ fn run_desktop(reporter: &crash_report::Shutdown) -> eframe::Result {
         nodalia_open::Launch::Forwarded => return Ok(()),
         nodalia_open::Launch::Run(opener) => opener,
     };
-    let opener = &opener;
+    // Shared with the closure that builds the app behind the loading banner; this one outlives the window.
+    let opener = std::rc::Rc::new(opener);
+    let window_opener = std::rc::Rc::clone(&opener);
     let mut launch = launch_guard::Launch::begin(pulso_host::config_dir().as_deref(), backend_override.is_some());
     diagnostic_state::record(reporter, launch.source.event());
     if let Some(value) = backend_override {
@@ -339,151 +342,162 @@ fn run_desktop(reporter: &crash_report::Shutdown) -> eframe::Result {
                     lost.report(&format!("GPU device lost ({reason:?}): {message}"), true);
                 });
             }
-            let mut session = pulso_host::session();
-            // Lazy open and non-blocking auto-save: footage is checked and auto-saves are
-            // written on background threads (M13.14).
-            session.check_footage_on_open = true;
-            session.autosave.background = true;
-            // Settings, shortcut presets and the crash-recovery sentinel live in the platform
-            // config directory. Agent-driven runs (`--control`) skip crash recovery.
-            if let Some(dir) = pulso_host::config_dir() {
-                // WebAssembly effect plug-ins in <config>/Plug-ins load before the menus are built.
-                let plugins = dir.join(pulso_engine::commands::PLUGINS_DIR);
-                if plugins.is_dir() {
-                    let _ = session.execute("effect.plugins.load", json!({"folder": plugins.to_string_lossy()}));
-                    // Packages installed from the Plug-in Library (<config>/Plug-ins/Library).
-                    // Each package that fails to load is logged by the library itself.
-                    if let Err(e) = session.execute("library.loadInstalled", json!({})) {
-                        log::warn!("plug-in library: {e}");
-                    }
-                }
-                start_helpers_if_opted_in(&mut session);
-                session.config = Some(std::sync::Arc::new(pulso_engine::config::DirConfig::new(dir)));
-            }
-            session.load_settings();
+            let config = pulso_host::config_dir().map(pulso_engine::config::DirConfig::new);
             // Fit the window to its monitor, or put it back where it was (still hidden).
-            let saved_window = session.config.as_deref().and_then(window::load);
-            let opened = cc.winit_window().map(|w| window::restore(w, saved_window));
-            // Scripts in Scripts/Startup run before a project opens (a failing one is reported in
-            // a toast).
-            let _ = session.execute("file.runStartupScripts", json!({}));
-            let recovery = if control_port.is_none() { session.begin_recovery() } else { None };
-            let project = files.iter().find(|f| is_project_file(f)).cloned();
-            if let Some(p) = project {
-                if let Err(e) = session.execute("file.open", json!({"path": p})) {
-                    log::warn!("{p}: {e}");
+            let saved_window = config.as_ref().and_then(|c| window::load(c));
+            let placed = cc.winit_window().map(|w| window::restore(w, saved_window));
+            let banner = if control_port.is_none() { splash::banner(&cc.egui_ctx, config.as_ref()) } else { None };
+            let load = move |ctx: &egui::Context, ()| {
+                let mut session = pulso_host::session();
+                // Lazy open and non-blocking auto-save: footage is checked and auto-saves are
+                // written on background threads (M13.14).
+                session.check_footage_on_open = true;
+                session.autosave.background = true;
+                // Settings, shortcut presets and the crash-recovery sentinel live in the platform
+                // config directory. Agent-driven runs (`--control`) skip crash recovery.
+                if let Some(dir) = pulso_host::config_dir() {
+                    // WebAssembly effect plug-ins in <config>/Plug-ins load before the menus are built.
+                    let plugins = dir.join(pulso_engine::commands::PLUGINS_DIR);
+                    if plugins.is_dir() {
+                        let _ = session.execute("effect.plugins.load", json!({"folder": plugins.to_string_lossy()}));
+                        // Packages installed from the Plug-in Library (<config>/Plug-ins/Library).
+                        // Each package that fails to load is logged by the library itself.
+                        if let Err(e) = session.execute("library.loadInstalled", json!({})) {
+                            log::warn!("plug-in library: {e}");
+                        }
+                    }
+                    start_helpers_if_opted_in(&mut session);
+                    session.config = Some(std::sync::Arc::new(pulso_engine::config::DirConfig::new(dir)));
                 }
-            } else if demo {
-                let _ = session.execute("file.openDemoProject", json!({}));
-            }
-            let media: Vec<String> = files.iter().filter(|f| !is_project_file(f)).cloned().collect();
-            if !media.is_empty()
-                && let Err(e) = session.execute("file.import", json!({"paths": media}))
-            {
-                log::warn!("import: {e}");
-            }
-            let show_home = home.unwrap_or(session.prefs.startup.show_home_on_launch && files.is_empty() && control_port.is_none());
-            // The ScriptUI panels open when the app last quit open again (a failing one is
-            // reported in a toast and forgotten).
-            let _ = session.execute("window.restoreScriptPanels", json!({}));
-            let mut app = PulsoApp::new(session);
-            app.custom_titlebar = nodalia_frame;
-            app.set_startup_update_check(startup_update_check(control_port));
-            app.set_gpu_failure_bridge(gpu_failures);
-            app.ui.start_screen = show_home;
-            if let Some(n) = notice {
-                app.ui.status = n;
-            }
-            if let Some(r) = recovery {
-                app.offer_recovery(r);
-            }
-            #[cfg(target_os = "linux")]
-            if let Some(note) = wayland_drop_notice(std::env::var_os("WAYLAND_DISPLAY").as_deref(), std::env::var_os("WINIT_UNIX_BACKEND").as_deref())
-                && app.ui.status.is_empty()
-            {
-                app.ui.status = note.into();
-            }
-            app.hooks.pick_files = Some(Box::new(|exts: &[&str]| {
-                rfd::FileDialog::new().add_filter("Media", exts).pick_files().unwrap_or_default().into_iter().map(|p| p.to_string_lossy().to_string()).collect()
-            }));
-            app.hooks.pick_save = Some(Box::new(|name: &str| {
-                rfd::FileDialog::new()
-                    .add_filter("Pulso Project", &["pulso", "ecproj"])
-                    .set_file_name(name)
-                    .save_file()
-                    .map(|p| p.to_string_lossy().to_string())
-            }));
-            // The window closes after a lost graphics device (#591); say why, unless an agent drives
-            // the app through the control channel.
-            if control_port.is_none() {
-                app.hooks.device_lost = Some(Box::new(|saved: Option<Result<String, String>>| {
-                    let saved = match saved {
-                        Some(Ok(path)) => format!("\n\nYour unsaved changes were saved to:\n{path}\n\nReopen Pulso to recover them."),
-                        Some(Err(e)) => format!("\n\nYour unsaved changes could not be saved ({e})."),
-                        None => String::new(),
-                    };
-                    rfd::MessageDialog::new()
-                        .set_level(rfd::MessageLevel::Error)
-                        .set_title("Pulso: graphics device lost")
-                        .set_description(format!("The graphics driver stopped responding, so Pulso has to close.{saved}"))
-                        .show();
-                }));
-            }
-            app.hooks.pick_open_project = Some(Box::new(|| {
-                rfd::FileDialog::new()
-                    .add_filter("Pulso Project", &["pulso", "pulsox", "ecproj", "ecprojx"])
-                    .pick_file()
-                    .map(|p| p.to_string_lossy().to_string())
-            }));
-            app.hooks.system_theme = appearance::service();
-            app.hooks.audio_device = Some(Box::new(audio_out::open));
-            app.hooks.audio_devices = Some(Box::new(audio_out::devices));
-            app.hooks.pick_folder = Some(Box::new(|| rfd::FileDialog::new().pick_folder().map(|p| p.to_string_lossy().to_string())));
-            app.hooks.pick_save_file = Some(Box::new(|name: &str, ext: &str| {
-                // A default with a folder that exists opens the dialog there.
-                let path = std::path::Path::new(name);
-                // (No filter for a name without an extension, such as a folder to create.)
-                let mut d = if ext.is_empty() { rfd::FileDialog::new() } else { rfd::FileDialog::new().add_filter(ext, &[ext]) };
-                if let Some(dir) = path.parent().filter(|d| d.is_dir()) {
-                    d = d.set_directory(dir);
+                session.load_settings();
+                // Scripts in Scripts/Startup run before a project opens (a failing one is reported in
+                // a toast).
+                let _ = session.execute("file.runStartupScripts", json!({}));
+                let recovery = if control_port.is_none() { session.begin_recovery() } else { None };
+                let project = files.iter().find(|f| is_project_file(f)).cloned();
+                if let Some(p) = project {
+                    if let Err(e) = session.execute("file.open", json!({"path": p})) {
+                        log::warn!("{p}: {e}");
+                    }
+                } else if demo {
+                    let _ = session.execute("file.openDemoProject", json!({}));
                 }
-                let file = path.file_name().map(|n| n.to_string_lossy().to_string()).unwrap_or_default();
-                d.set_file_name(file).save_file().map(|p| p.to_string_lossy().to_string())
-            }));
-            // The commands' file dialogs don't block the frame where the platform's backend
-            // would (#511, #1275); see [`install_file_dialogs`].
-            let file_dialogs = install_file_dialogs(&mut app);
-            #[cfg(target_os = "macos")]
-            {
-                app.hooks.app_action = Some(Box::new(native_menu::app_action));
-                app.hooks.clipboard_text = Some(Box::new(native_menu::clipboard_text));
-            }
-            // Linux: the menus go to the top bar when the desktop has a global menu (Nodalix), and
-            // the in-window bar shows only while it doesn't.
-            #[cfg(target_os = "linux")]
-            let global_menu = linux_menu::install(&cc.egui_ctx, &app).map(|mut menu| {
-                app.hooks.global_menu_shown = Some(std::mem::replace(&mut menu.shown, Box::new(|| false)));
-                menu
-            });
-            if let Some(port) = control_port {
-                disable_app_nap();
-                let rx = control_server::start(port, cc.egui_ctx.clone());
-                app = app.with_control(rx);
-            }
-            log::info!("app created; the window shows after its first frame");
-            Ok(Box::new(Desktop {
-                #[cfg(target_os = "macos")]
-                menu: native_menu::NativeBar::new(&cc.egui_ctx),
-                opened: open_requests::connect(opener, &cc.egui_ctx),
+                let media: Vec<String> = files.iter().filter(|f| !is_project_file(f)).cloned().collect();
+                if !media.is_empty()
+                    && let Err(e) = session.execute("file.import", json!({"paths": media}))
+                {
+                    log::warn!("import: {e}");
+                }
+                let show_home = home.unwrap_or(session.prefs.startup.show_home_on_launch && files.is_empty() && control_port.is_none());
+                // The ScriptUI panels open when the app last quit open again (a failing one is
+                // reported in a toast and forgotten).
+                let _ = session.execute("window.restoreScriptPanels", json!({}));
+                let mut app = PulsoApp::new(session);
+                app.custom_titlebar = nodalia_frame;
+                app.set_startup_update_check(startup_update_check(control_port));
+                app.set_gpu_failure_bridge(gpu_failures);
+                app.ui.start_screen = show_home;
+                if let Some(n) = notice {
+                    app.ui.status = n;
+                }
+                if let Some(r) = recovery {
+                    app.offer_recovery(r);
+                }
                 #[cfg(target_os = "linux")]
-                global_menu,
-                app,
-                file_dialogs,
-                window: window::Tracker::new(opened, saved_window, control_port.is_none()),
-                launch,
-                drawn: false,
-                reporter: desktop_reporter,
-            }))
+                if let Some(note) = wayland_drop_notice(std::env::var_os("WAYLAND_DISPLAY").as_deref(), std::env::var_os("WINIT_UNIX_BACKEND").as_deref())
+                    && app.ui.status.is_empty()
+                {
+                    app.ui.status = note.into();
+                }
+                app.hooks.pick_files = Some(Box::new(|exts: &[&str]| {
+                    rfd::FileDialog::new()
+                        .add_filter("Media", exts)
+                        .pick_files()
+                        .unwrap_or_default()
+                        .into_iter()
+                        .map(|p| p.to_string_lossy().to_string())
+                        .collect()
+                }));
+                app.hooks.pick_save = Some(Box::new(|name: &str| {
+                    rfd::FileDialog::new()
+                        .add_filter("Pulso Project", &["pulso", "ecproj"])
+                        .set_file_name(name)
+                        .save_file()
+                        .map(|p| p.to_string_lossy().to_string())
+                }));
+                // The window closes after a lost graphics device (#591); say why, unless an agent drives
+                // the app through the control channel.
+                if control_port.is_none() {
+                    app.hooks.device_lost = Some(Box::new(|saved: Option<Result<String, String>>| {
+                        let saved = match saved {
+                            Some(Ok(path)) => format!("\n\nYour unsaved changes were saved to:\n{path}\n\nReopen Pulso to recover them."),
+                            Some(Err(e)) => format!("\n\nYour unsaved changes could not be saved ({e})."),
+                            None => String::new(),
+                        };
+                        rfd::MessageDialog::new()
+                            .set_level(rfd::MessageLevel::Error)
+                            .set_title("Pulso: graphics device lost")
+                            .set_description(format!("The graphics driver stopped responding, so Pulso has to close.{saved}"))
+                            .show();
+                    }));
+                }
+                app.hooks.pick_open_project = Some(Box::new(|| {
+                    rfd::FileDialog::new()
+                        .add_filter("Pulso Project", &["pulso", "pulsox", "ecproj", "ecprojx"])
+                        .pick_file()
+                        .map(|p| p.to_string_lossy().to_string())
+                }));
+                app.hooks.system_theme = appearance::service();
+                app.hooks.audio_device = Some(Box::new(audio_out::open));
+                app.hooks.audio_devices = Some(Box::new(audio_out::devices));
+                app.hooks.pick_folder = Some(Box::new(|| rfd::FileDialog::new().pick_folder().map(|p| p.to_string_lossy().to_string())));
+                app.hooks.pick_save_file = Some(Box::new(|name: &str, ext: &str| {
+                    // A default with a folder that exists opens the dialog there.
+                    let path = std::path::Path::new(name);
+                    // (No filter for a name without an extension, such as a folder to create.)
+                    let mut d = if ext.is_empty() { rfd::FileDialog::new() } else { rfd::FileDialog::new().add_filter(ext, &[ext]) };
+                    if let Some(dir) = path.parent().filter(|d| d.is_dir()) {
+                        d = d.set_directory(dir);
+                    }
+                    let file = path.file_name().map(|n| n.to_string_lossy().to_string()).unwrap_or_default();
+                    d.set_file_name(file).save_file().map(|p| p.to_string_lossy().to_string())
+                }));
+                // The commands' file dialogs don't block the frame where the platform's backend
+                // would (#511, #1275); see [`install_file_dialogs`].
+                let file_dialogs = install_file_dialogs(&mut app);
+                #[cfg(target_os = "macos")]
+                {
+                    app.hooks.app_action = Some(Box::new(native_menu::app_action));
+                    app.hooks.clipboard_text = Some(Box::new(native_menu::clipboard_text));
+                }
+                // Linux: the menus go to the top bar when the desktop has a global menu (Nodalix), and
+                // the in-window bar shows only while it doesn't.
+                #[cfg(target_os = "linux")]
+                let global_menu = linux_menu::install(ctx, &app).map(|mut menu| {
+                    app.hooks.global_menu_shown = Some(std::mem::replace(&mut menu.shown, Box::new(|| false)));
+                    menu
+                });
+                if let Some(port) = control_port {
+                    disable_app_nap();
+                    let rx = control_server::start(port, ctx.clone());
+                    app = app.with_control(rx);
+                }
+                log::info!("app created; the window shows after its first frame");
+                Desktop {
+                    #[cfg(target_os = "macos")]
+                    menu: native_menu::NativeBar::new(ctx),
+                    opened: open_requests::connect(&window_opener, ctx),
+                    #[cfg(target_os = "linux")]
+                    global_menu,
+                    app,
+                    file_dialogs,
+                    window: window::Tracker::new(placed, saved_window, control_port.is_none()),
+                    launch,
+                    drawn: false,
+                    reporter: desktop_reporter,
+                }
+            };
+            Ok(Box::new(nodalia_splash::Boot::start(&cc.egui_ctx, banner, |_| (), load)))
         }),
     );
     if let Err(e) = &result {
