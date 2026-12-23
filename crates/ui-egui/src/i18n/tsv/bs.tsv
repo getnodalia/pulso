@@ -1,0 +1,2081 @@
+Front	Prednja
+Bevel	Kosina
+Side	Bočna
+Back	Zadnja
+Color	Boja
+Pulso	Pulso
+About Pulso...	O programu Pulso...
+Settings...	Postavke...
+General...	Opće...
+Startup & Repair...	Pokretanje i popravka...
+Project...	Projekat...
+Composition...	Kompozicija...
+Previews...	Pregledi...
+Appearance...	Izgled...
+Grids & Guides...	Mreže i vodilice...
+Labels...	Oznake...
+Type...	Tekst...
+Import...	Uvoz...
+Export...	Izvoz...
+Audio...	Zvuk...
+Disk...	Disk...
+Memory & CPU...	Memorija i CPU...
+Video...	Video...
+3D...	3D...
+Scripting & Expressions...	Skripte i izrazi...
+Hide Pulso	Sakrij Pulso
+Hide Others	Sakrij ostale
+Show All	Prikaži sve
+Quit Pulso	Zatvori Pulso
+File	Datoteka
+New	Novo
+New Project	Novi projekat
+New Project from Template...	Novi projekat iz šablona...
+New Folder	Nova fascikla
+Open Project...	Otvori projekat...
+Open Recent	Otvori nedavne
+Clear Recent Projects	Obriši nedavne projekte
+Close	Zatvori
+Close Project	Zatvori projekat
+Save	Sačuvaj
+Save As	Sačuvaj kao
+Save As...	Sačuvaj kao...
+Save a Copy...	Sačuvaj kopiju...
+Save a Copy As XML...	Sačuvaj kopiju kao XML...
+Save as Template...	Sačuvaj kao šablon...
+Increment and Save	Uvećaj i sačuvaj
+Revert	Vrati na prethodno
+Import	Uvoz
+File...	Datoteka...
+Multiple Files...	Više datoteka...
+Adobe Premiere Pro Project...	Adobe Premiere Pro projekat...
+Adobe After Effects Project...	Adobe After Effects projekat...
+Pulso Project...	Pulso projekat...
+Placeholder...	Rezervisano mjesto...
+Solid...	Čvrsti sloj...
+Lottie...	Lottie...
+Vanishing Point (.vpe)...	Nestajuća tačka (.vpe)...
+Essential Graphics Template...	Šablon Osnovne grafike...
+Import Recent Footage	Uvezi nedavni materijal
+Clear Recent Footage	Obriši nedavni materijal
+Export	Izvoz
+Add to Render Queue	Dodaj u red za renderovanje
+Lottie JSON...	Lottie JSON...
+Find	Pronađi
+Add Footage to Comp	Dodaj materijal u kompoziciju
+New Comp from Selection...	Nova kompozicija iz odabira...
+Dependencies	Zavisnosti
+Collect Files...	Prikupi datoteke...
+Consolidate All Footage	Objedini sav materijal
+Remove Unused Footage	Ukloni nekorišteni materijal
+Reduce Project	Smanji projekat
+Find Missing Effects	Pronađi nedostajuće efekte
+Find Missing Fonts	Pronađi nedostajuće fontove
+Find Missing Footage	Pronađi nedostajući materijal
+Relink Missing Footage...	Ponovo poveži nedostajući materijal...
+Watch Folder...	Prati fasciklu...
+Scripts	Skripte
+Install Script File...	Instaliraj datoteku skripte...
+Install ScriptUI Panel...	Instaliraj ScriptUI panel...
+Run Script File...	Pokreni datoteku skripte...
+Recent Script Files	Nedavne datoteke skripti
+Create Proxy	Kreiraj proxy
+Still...	Nepokretna slika...
+Movie...	Film...
+Set Proxy	Postavi proxy
+None	Nema
+Interpret Footage	Tumači materijal
+Main...	Glavno...
+Proxy...	Proxy...
+Remember Interpretation	Zapamti tumačenje
+Apply Interpretation	Primijeni tumačenje
+Replace Footage	Zamijeni materijal
+With Layered Comp	Sa slojevitom kompozicijom
+Reload Footage	Ponovo učitaj materijal
+Reveal in Finder	Prikaži u Finderu
+Project Settings...	Postavke projekta...
+Exit	Izlaz
+Edit	Uređivanje
+Undo	Poništi
+Redo	Ponovi
+History	Historija
+Quick Apply...	Brza primjena...
+Cut	Izreži
+Copy	Kopiraj
+Copy with Property Links	Kopiraj sa vezama svojstava
+Copy with Relative Property Links	Kopiraj sa relativnim vezama svojstava
+Copy Expression Only	Kopiraj samo izraz
+Paste	Zalijepi
+Paste Reversed Keyframes	Zalijepi obrnute ključne kadrove
+Paste Text and Match Formatting	Zalijepi tekst i uskladi formatiranje
+Paste Text Formatting Only	Zalijepi samo formatiranje teksta
+Clear	Obriši
+Duplicate	Dupliciraj
+Split Layer	Podijeli sloj
+Lift Work Area	Podigni radno područje
+Extract Work Area	Izdvoji radno područje
+Select All	Označi sve
+Deselect All	Poništi označavanje svega
+Label	Oznaka
+Select Label Group	Označi grupu oznaka
+Red	Crvena
+Yellow	Žuta
+Aqua	Akva
+Pink	Roza
+Lavender	Lavanda
+Peach	Breskva
+Sea Foam	Morska pjena
+Blue	Plava
+Green	Zelena
+Purple	Ljubičasta
+Orange	Narandžasta
+Brown	Smeđa
+Fuchsia	Fuksija
+Cyan	Cijan
+Sandstone	Pješčar
+Dark Green	Tamnozelena
+Edit Label Colors...	Uredi boje oznaka...
+Select Keyframe Label Group	Označi grupu oznaka ključnih kadrova
+On Selected Layers	Na odabranim slojevima
+On All Layers	Na svim slojevima
+Visible Keyframes on Selected Layers	Vidljivi ključni kadrovi na odabranim slojevima
+Visible Keyframes on All Layers	Vidljivi ključni kadrovi na svim slojevima
+Purge	Očisti
+All Cache...	Sav keš...
+All Memory & Disk Cache...	Sva memorijska i diskovna keš...
+All Memory	Sva memorija
+All Disk Cache...	Sav diskovni keš...
+All 3D Cache...	Sav 3D keš...
+Image Cache Memory	Memorija keša slika
+Snapshot	Snimak ekrana
+Edit Original...	Uredi original...
+Templates	Šabloni
+Render Settings...	Postavke renderovanja...
+Output Module...	Modul izlaza...
+Keyboard Shortcuts	Tipkovničke prečice
+Preferences	Postavke
+Composition	Kompozicija
+New Composition...	Nova kompozicija...
+Composition Settings...	Postavke kompozicije...
+Set Poster Time	Postavi vrijeme postera
+Trim Comp to Work Area	Obrezi kompoziciju na radno područje
+Crop Comp to Region of Interest	Izreži kompoziciju na područje interesa
+Crop Comp to Selected Layer(s) Bounds	Izreži kompoziciju na granice odabranih slojeva
+Add Output Module	Dodaj modul izlaza
+Preview	Pregled
+Play Current Preview	Reproduciraj trenutni pregled
+Cache Frames When Idle	Keširaj kadrove u mirovanju
+Audio	Zvuk
+Save Frame As	Sačuvaj kadar kao
+Photoshop Layers...	Photoshop slojevi...
+ProEXR...	ProEXR...
+Copy Frame to Clipboard	Kopiraj kadar u međumemoriju
+Pre-render...	Predrenderuj...
+Save Current Preview...	Sačuvaj trenutni pregled...
+Open in Essential Graphics	Otvori u Osnovnoj grafici
+Responsive Design — Time	Responzivni dizajn — vrijeme
+Create Intro	Kreiraj uvod
+Create Outro	Kreiraj završetak
+Create Protected Region from Work Area	Kreiraj zaštićeno područje iz radnog područja
+Composition Flowchart	Dijagram toka kompozicije
+Composition Mini-Flowchart	Mini dijagram toka kompozicije
+VR	VR
+Create VR Environment...	Kreiraj VR okruženje...
+Extract Cubemap...	Izdvoji kubnu mapu...
+Layer	Sloj
+Text	Tekst
+Light...	Svjetlo...
+Camera...	Kamera...
+Null Object	Null objekat
+Shape Layer	Sloj oblika
+Adjustment Layer	Podesni sloj
+Content-Aware Fill Layer...	Sloj popune prema sadržaju...
+3D Primitive...	3D primitiv...
+Cube	Kocka
+Sphere	Sfera
+Plane	Ravan
+Torus	Torus
+Cone	Konus
+Cylinder	Cilindar
+Layer Settings...	Postavke sloja...
+Open Layer	Otvori sloj
+Open Layer Source	Otvori izvor sloja
+Mask	Maska
+New Mask	Nova maska
+Mask Shape...	Oblik maske...
+Mask Feather...	Omekšavanje maske...
+Mask Opacity...	Neprozirnost maske...
+Mask Expansion...	Proširenje maske...
+Reset Mask	Resetuj masku
+Remove Mask	Ukloni masku
+Remove All Masks	Ukloni sve maske
+Track Mask	Prati masku
+Mode	Način
+Add	Dodaj
+Subtract	Oduzmi
+Intersect	Presjek
+Lighten	Posvijetli
+Darken	Potamni
+Difference	Razlika
+Inverted	Invertovano
+Locked	Zaključano
+Motion Blur	Zamućenje pokreta
+Same As Layer	Isto kao sloj
+On	Uključeno
+Off	Isključeno
+Feather Falloff	Opadanje omekšavanja
+Smooth	Glatko
+Linear	Linearno
+Unlock All Masks	Otključaj sve maske
+Lock Other Masks	Zaključaj ostale maske
+Hide Locked Masks	Sakrij zaključane maske
+Mask and Shape Path	Putanja maske i oblika
+RotoBezier	RotoBezier
+Closed	Zatvoreno
+Convert To Bezier Path	Pretvori u Bezierovu putanju
+Set First Vertex	Postavi prvi vrh
+Free Transform Points	Slobodne tačke transformacije
+Quality	Kvalitet
+Best	Najbolji
+Draft	Nacrt
+Wireframe	Žičani model
+Bilinear	Bilinearno
+Bicubic	Bikubno
+Switches	Prekidači
+Hide Other Video	Sakrij ostali video
+Show All Video	Prikaži sav video
+Unlock All Layers	Otključaj sve slojeve
+Enable Expressions	Omogući izraze
+Disable Expressions	Onemogući izraze
+Shy	Stidljivo
+Lock	Zaključaj
+Video	Video
+Solo	Solo
+Effect	Efekat
+Collapse	Sažmi
+Transform	Transformacija
+Reset	Resetuj
+Anchor Point...	Tačka sidra...
+Position...	Pozicija...
+Scale...	Skala...
+Orientation...	Orijentacija...
+Rotation...	Rotacija...
+Opacity...	Neprozirnost...
+Flip Horizontal	Horizontalno preokreni
+Flip Vertical	Vertikalno preokreni
+Center In View	Centriraj u prikazu
+Center Anchor Point in Layer Content	Centriraj tačku sidra u sadržaju sloja
+Fit to Comp	Uklopi u kompoziciju
+Fit to Comp Width	Uklopi u širinu kompozicije
+Fit to Comp Height	Uklopi u visinu kompozicije
+Auto-Orient...	Automatska orijentacija...
+Time	Vrijeme
+Enable Time Remapping	Omogući preraspodjelu vremena
+Time-Reverse Layer	Obrni vrijeme sloja
+Time Stretch...	Rastezanje vremena...
+Freeze Frame	Zamrzni kadar
+Freeze On Last Frame	Zamrzni na posljednjem kadru
+Align Video to Data	Poravnaj video s podacima
+Frame Blending	Miješanje kadrova
+Frame Mix	Miks kadrova
+Pixel Motion	Pokret piksela
+3D Layer	3D sloj
+Guide Layer	Sloj vodilica
+Environment Layer	Sloj okruženja
+Markers	Markeri
+Add Marker	Dodaj marker
+Update Markers From Source	Ažuriraj markere iz izvora
+Lock Markers	Zaključaj markere
+Delete All Markers	Obriši sve markere
+Preserve Transparency	Zadrži providnost
+Blending Mode	Način miješanja
+Normal	Normalno
+Dissolve	Rastvaranje
+Dancing Dissolve	Plešuće rastvaranje
+Multiply	Množenje
+Color Burn	Potamnjenje boje
+Classic Color Burn	Klasično potamnjenje boje
+Linear Burn	Linearno potamnjenje
+Darker Color	Tamnija boja
+Screen	Screen
+Color Dodge	Posvjetljenje boje
+Classic Color Dodge	Klasično posvjetljenje boje
+Linear Dodge	Linearno posvjetljenje
+Lighter Color	Svjetlija boja
+Overlay	Preklapanje
+Soft Light	Meka svjetlost
+Hard Light	Tvrda svjetlost
+Linear Light	Linearna svjetlost
+Vivid Light	Živa svjetlost
+Pin Light	Svjetlost igle
+Hard Mix	Tvrdo miješanje
+Classic Difference	Klasična razlika
+Exclusion	Isključenje
+Divide	Dijeljenje
+Hue	Nijansa
+Saturation	Zasićenje
+Luminosity	Svjetlina
+Stencil Alpha	Šablon alfa
+Stencil Luma	Šablon luma
+Silhouette Alpha	Silueta alfa
+Silhouette Luma	Silueta luma
+Alpha Add	Dodavanje alfa
+Luminescent Premul	Luminescentni premul
+Next Blending Mode	Sljedeći način miješanja
+Previous Blending Mode	Prethodni način miješanja
+Track Matte	Track matte
+No Track Matte	Bez track mattea
+Alpha Matte	Alfa mat
+Alpha Inverted Matte	Invertovani alfa mat
+Luma Matte	Luma mat
+Luma Inverted Matte	Invertovani luma mat
+Matte with Layer Above	Mat sa slojem iznad
+Matte with Layer Below	Mat sa slojem ispod
+Layer Styles	Stilovi sloja
+Layer Style Options...	Opcije stila sloja...
+Convert to Editable Styles	Pretvori u uređive stilove
+Remove All	Ukloni sve
+Drop Shadow	Sjena
+Inner Shadow	Unutrašnja sjena
+Outer Glow	Vanjski sjaj
+Inner Glow	Unutrašnji sjaj
+Bevel and Emboss	Kosina i reljef
+Satin	Saten
+Color Overlay	Preklapanje boje
+Gradient Overlay	Preklapanje gradijenta
+Stroke	Obrub
+Group Shapes	Grupiši oblike
+Ungroup Shapes	Razgrupiši oblike
+Arrange	Poredaj
+Bring Layer to Front	Dovedi sloj naprijed
+Bring Layer Forward	Pomakni sloj naprijed
+Send Layer Backward	Pomakni sloj nazad
+Send Layer to Back	Pošalji sloj nazad
+Reveal	Prikaži
+Reveal Layer Source in Project	Prikaži izvor sloja u projektu
+Reveal Layer in Project Flowchart	Prikaži sloj u dijagramu toka projekta
+Reveal Composition in Project	Prikaži kompoziciju u projektu
+Reveal Expression Errors	Prikaži greške izraza
+Create	Kreiraj
+Convert to Editable Text	Pretvori u tekst za uređivanje
+Create Shapes from Text	Kreiraj oblike iz teksta
+Create Masks from Text	Kreiraj maske iz teksta
+Create Shapes from Vector Layer	Kreiraj oblike iz vektorskog sloja
+Create Keyframes from Data	Kreiraj ključne kadrove iz podataka
+Null Controllers for Positional Points	Null kontroleri za tačke pozicije
+Null Controllers for Path Points	Null kontroleri za tačke putanje
+Nulls Following Path Points	Null objekti koji prate tačke putanje
+Null Tracing Along Path	Null praćenje duž putanje
+Create 3D Layer Instance	Kreiraj instancu 3D sloja
+Camera	Kamera
+Create Camera from 3D View	Kreiraj kameru iz 3D prikaza
+Create Stereo 3D Rig	Kreiraj stereo 3D postavku
+Create Orbit Null	Kreiraj orbit null
+Create Cameras from 3D Model	Kreiraj kamere iz 3D modela
+Link Focus Distance to Point of Interest	Poveži udaljenost fokusa s tačkom interesa
+Link Focus Distance to Layer	Poveži udaljenost fokusa sa slojem
+Set Focus Distance to Layer	Postavi udaljenost fokusa na sloj
+Camera Settings...	Postavke kamere...
+Reset 3D View	Resetuj 3D prikaz
+Light	Svjetlo
+Create Lights from 3D Model	Kreiraj svjetla iz 3D modela
+Control Light with Camera	Kontroliši svjetlo kamerom
+Create Environment Light Background Layer	Kreiraj sloj pozadine osvjetljenja okruženja
+Material	Materijal
+Reveal Material Source in Project	Prikaži izvor materijala u projektu
+Reset Material	Resetuj materijal
+Duplicate and Assign Material	Dupliciraj i dodijeli materijal
+Auto-trace...	Automatsko praćenje...
+Pre-compose...	Prekompozicija...
+Scene Edit Detection...	Detekcija promjene scene...
+Effect Controls	Kontrole efekta
+Last Effect	Posljednji efekat
+Manage Effects...	Upravljaj efektima...
+Load Effect Plug-in...	Učitaj dodatak efekta...
+Load Plug-ins Through Helper...	Učitaj dodatke preko pomoćnika...
+Scan for Effect Helpers	Potraži pomoćnike za efekte
+Animation	Animacija
+Save Animation Preset...	Sačuvaj unaprijed postavku animacije...
+Apply Animation Preset...	Primijeni unaprijed postavku animacije...
+Recent Animation Presets	Nedavne unaprijed postavke animacije
+Clear Recent Presets	Obriši nedavne unaprijed postavke
+Browse Presets...	Pregledaj unaprijed postavke...
+Text Animation Presets	Unaprijed postavke animacije teksta
+Typewriter	Pisaća mašina
+Fade Up Characters	Pojava znakova odozdo
+Bounce In Words	Ulazak riječi uz odskakanje
+Tracking In	Ulaz praćenja (razmaka)
+Scramble	Premiješaj
+Blur In	Ulazak zamućenjem
+Jitter	Podrhtavanje
+Drop In Lines	Ulazak redova padanjem
+Add Keyframe	Dodaj ključni kadar
+Toggle Hold Keyframe	Uključi/isključi zadržani ključni kadar
+Mute Keyframes	Utišaj ključne kadrove
+Unmute Keyframes	Vrati ključne kadrove
+Keyframe Interpolation...	Interpolacija ključnih kadrova...
+Keyframe Velocity...	Brzina ključnih kadrova...
+Keyframe Assistant	Asistent za ključne kadrove
+Convert Audio to Keyframes	Pretvori zvuk u ključne kadrove
+Convert Expression to Keyframes	Pretvori izraz u ključne kadrove
+Easy Ease	Lagano ublažavanje
+Easy Ease In	Lagano ublažavanje ulaza
+Easy Ease Out	Lagano ublažavanje izlaza
+Exponential Scale	Eksponencijalna skala
+RPF Camera Import	Uvoz RPF kamere
+Sequence Layers...	Poredaj slojeve...
+Time-Reverse Keyframes	Obrni vrijeme ključnih kadrova
+Animate Text	Animiraj tekst
+Enable Per-character 3D	Omogući 3D po znaku
+Anchor Point	Tačka sidra
+Position	Pozicija
+Scale	Skala
+Skew	Iskošenje
+Rotation	Rotacija
+Opacity	Neprozirnost
+All Transform Properties	Sva svojstva transformacije
+Fill Color	Boja ispune
+RGB	RGB
+Brightness	Svjetlina
+Stroke Color	Boja obruba
+Stroke Width	Širina obruba
+Tracking	Razmak (praćenje)
+Line Anchor	Sidro linije
+Line Spacing	Prored
+Character Offset	Pomak znakova
+Character Value	Vrijednost znaka
+Blur	Zamućenje
+Variable Font Axes	Ose promjenljivog fonta
+Add Text Selector	Dodaj selektor teksta
+Range	Opseg
+Wiggly	Talasasto
+Expression	Izraz
+Remove All Text Animators	Ukloni sve animatore teksta
+Add Expression	Dodaj izraz
+Add Property to Essential Graphics	Dodaj svojstvo u Osnovnu grafiku
+Separate Dimensions	Razdvoji dimenzije
+Track Camera	Prati kameru
+Warp Stabilizer VFX	Warp stabilizator VFX
+Track Motion	Prati pokret
+Stabilize Motion	Stabiliziraj pokret
+Track this Property	Prati ovo svojstvo
+Reveal Properties with Keyframes	Prikaži svojstva sa ključnim kadrovima
+Reveal Properties with Animation	Prikaži svojstva sa animacijom
+Reveal All Modified Properties	Prikaži sva izmijenjena svojstva
+View	Prikaz
+New Viewer	Novi prikaz
+Split with New Locked Viewer	Podijeli sa novim zaključanim prikazom
+Zoom In	Uvećaj
+Zoom Out	Umanji
+Resolution	Rezolucija
+Full	Puna
+Half	Polovina
+Third	Trećina
+Quarter	Četvrtina
+Custom...	Prilagođeno...
+Use Display Color Management	Koristi upravljanje bojama ekrana
+Simulate Output	Simuliraj izlaz
+No Output Simulation	Bez simulacije izlaza
+HDTV (Rec. 709)	HDTV (Rec. 709)
+SDTV NTSC	SDTV NTSC
+SDTV PAL	SDTV PAL
+Legacy Macintosh RGB (Gamma 1.8)	Stari Macintosh RGB (gama 1,8)
+Internet Standard RGB (sRGB)	Internet standard RGB (sRGB)
+UHDTV (Rec. 2020)	UHDTV (Rec. 2020)
+Display P3	Display P3
+Linear (1.0 Gamma)	Linearno (gama 1,0)
+My Custom RGB...	Moj prilagođeni RGB...
+Show Rulers	Prikaži lenjire
+Panel Background Color	Boja pozadine panela
+Black	Crna
+Dark Gray	Tamnosiva
+Medium Gray (Default)	Srednje siva (podrazumijevano)
+Light Gray	Svijetlosiva
+White	Bijela
+Custom	Prilagođeno
+Select Custom Background Color...	Odaberi prilagođenu boju pozadine...
+Show Guides	Prikaži vodilice
+Snap to Guides	Privuci vodilicama
+Lock Guides	Zaključaj vodilice
+Add Guide...	Dodaj vodilicu...
+Add Percentage Guide...	Dodaj vodilicu u procentima...
+Convert Guides to Percentage	Pretvori vodilice u procente
+Convert Guides to Pixels	Pretvori vodilice u piksele
+Clear Guides	Obriši vodilice
+Import Guides...	Uvezi vodilice...
+Export Guides...	Izvezi vodilice...
+Show Grid	Prikaži mrežu
+Snap to Grid	Privuci mreži
+Snapping	Privlačenje
+View Options...	Opcije prikaza...
+Show Layer Controls	Prikaži kontrole sloja
+Switch View Layout	Promijeni raspored prikaza
+1 View	1 prikaz
+2 Views	2 prikaza
+4 Views	4 prikaza
+Share View Options	Dijeli opcije prikaza
+Switch 3D View	Promijeni 3D prikaz
+Active Camera	Aktivna kamera
+Default	Podrazumijevano
+Left	Lijevo
+Top	Gore
+Right	Desno
+Bottom	Dolje
+Custom View 1	Prilagođeni prikaz 1
+Custom View 2	Prilagođeni prikaz 2
+Custom View 3	Prilagođeni prikaz 3
+Assign Shortcut to 3D View	Dodijeli prečicu 3D prikazu
+Switch to Last 3D View	Pređi na posljednji 3D prikaz
+Look at Selected Layers	Usmjeri na odabrane slojeve
+Look at All Layers	Usmjeri na sve slojeve
+Go to Time...	Idi na vrijeme...
+Enter Full Screen	Uđi u cijeli ekran
+Window	Prozor
+Workspace	Radni prostor
+Review	Pregled
+Learn	Učenje
+Small Screen	Mali ekran
+Standard	Standardno
+All Panels	Svi paneli
+Effects	Efekti
+Essential Graphics	Osnovna grafika
+Minimal	Minimalno
+Motion Tracking	Praćenje pokreta
+Paint	Slikanje
+Undocked Panels	Otkačeni paneli
+Reset to Saved Layout	Vrati na sačuvani raspored
+Save Changes to this Workspace	Sačuvaj promjene u ovom radnom prostoru
+Save as New Workspace...	Sačuvaj kao novi radni prostor...
+Edit Workspaces...	Uredi radne prostore...
+Assign Shortcut to Workspace	Dodijeli prečicu radnom prostoru
+Align	Poravnaj
+Brushes	Četkice
+Character	Znak
+Content-Aware Fill	Popuna prema sadržaju
+Effects & Presets	Efekti i unaprijed postavke
+Info	Informacije
+Video Scopes	Video skopovi
+Mask Interpolation	Interpolacija maske
+Media Browser	Pretraživač medija
+Metadata	Metapodaci
+Motion Sketch	Skica pokreta
+Paragraph	Pasus
+Progress	Napredak
+Properties	Svojstva
+Script Console	Konzola skripti
+Smoother	Zaglađivač
+Tools	Alati
+Tracker	Praćenje
+Wiggler	Talasač
+Flowchart	Dijagram toka
+Footage	Materijal
+Project	Projekat
+Render Queue	Red za renderovanje
+Timeline	Vremenska linija
+Create Nulls From Paths	Kreiraj null objekte iz putanja
+VR Comp Editor	Uređivač VR kompozicija
+Help	Pomoć
+Pulso Help...	Pomoć za Pulso...
+Scripting Help...	Pomoć za skripte...
+Expression Reference...	Referenca izraza...
+Effect Reference...	Referenca efekata...
+Animation Presets...	Unaprijed postavke animacije...
+Keyboard Shortcuts...	Tipkovničke prečice...
+In-App Tutorials...	Vodiči u aplikaciji...
+Online Tutorials...	Online vodiči...
+System Compatibility Report...	Izvještaj o kompatibilnosti sistema...
+Enable Logging	Omogući zapisivanje
+Reveal Logging File	Prikaži datoteku zapisa
+Provide Feedback...	Pošalji povratne informacije...
+Nodalia Website	Nodalia web stranica
+Pulso Home Page	Početna stranica Pulsa
+Pulso on GitHub	Pulso na GitHubu
+Open Demo Project	Otvori demo projekat
+Quick Set Anchor	Brzo postavi sidro
+Top Left	Gore lijevo
+Top Right	Gore desno
+Center	Centar
+Bottom Left	Dolje lijevo
+Bottom Right	Dolje desno
+Un-precompose	Poništi prekompoziciju
+Install Effect Plug-in...	Instaliraj dodatak efekta...
+Install Effect Plug-in Bundle (Folder)...	Instaliraj paket dodataka efekata (fascikla)...
+Plug-in Library...	Biblioteka dodataka...
+Click to sample color	Klikni za uzorkovanje boje
+Add to favorites	Dodaj u omiljene
+Remove from favorites	Ukloni iz omiljenih
+   OK   	   U redu\s\s\s
+  Delete  	  Obriši\s\s
+ Open Auto-Save 	 Otvori automatsko čuvanje\s
+(missing)	(nedostaje)
+360 View Orientation	Orijentacija 360° prikaza
+3:2 Pulldown: {}	3:2 pulldown: {}
+A clean-room, open-source compositor for motion graphics and visual effects: native on macOS, Windows and Linux, and in the browser. Part of the Nodalia family of creative apps.	Kompozitor otvorenog koda, razvijen od nule, za animiranu grafiku i vizuelne efekte: nativan na macOS, Windows i Linux, te u pregledaču. Dio je porodice kreativnih aplikacija Nodalia.
+About Pulso	O programu Pulso
+About...	O programu...
+Active	Aktivno
+Active Camera ({})	Aktivna kamera ({})
+Alpha	Alfa
+Adapt Feature On Every Frame	Prilagodi karakteristiku na svakom kadru
+Adaptive Sample Limit:	Granica adaptivnih uzoraka:
+Add Animator	Dodaj animator
+Add Comment	Dodaj komentar
+Add Formatting	Dodaj formatiranje
+Add Group	Dodaj grupu
+Add Mirror	Dodaj ogledalo
+Add Selected As	Dodaj odabrano kao
+Add a comment	Dodaj komentar
+Add a shape, fill, stroke or path operation	Dodaj oblik, ispunu, obrub ili operaciju putanje
+Add to Composition	Dodaj u kompoziciju
+Add to Favorites	Dodaj u omiljene
+Add:	Dodaj:
+Adjust Exposure (stops)	Podesi ekspoziciju (stop)
+Adjust composition duration to the time span of the selected layers	Prilagodi trajanje kompozicije vremenskom rasponu odabranih slojeva
+Advanced	Napredno
+Advanced 3D	Napredni 3D
+Align Layers to:	Poravnaj slojeve sa:
+All six face cameras turn together; the scene is not changed.	Svih šest kamera lica se okreće zajedno; scena se ne mijenja.
+Anchor:	Sidro:
+Aperture	Otvor blende
+Appearance Mode	Način izgleda
+Apply Dimensions:	Primijeni dimenzije:
+Apply Motion To:	Primijeni pokret na:
+Assign	Dodijeli
+Auto	Automatski
+Auto-saves	Automatska čuvanja
+Background Color:	Boja pozadine:
+Blend Mode:	Način miješanja:
+Blur Level	Nivo zamućenja
+Boundary	Granica
+Browser Storage	Memorija pregledača
+Browse…	Pregledaj…
+Brush Dynamics	Dinamika četkice
+Caching frames	Keširanje kadrova
+Cancel	Otkaži
+Import Adobe After Effects Project	Uvezi Adobe After Effects projekat
+Some parts of this project cannot be imported exactly (left out or changed):	Neki dijelovi ovog projekta ne mogu se uvesti tačno (izostavljeni ili promijenjeni):
+Import Anyway	Ipak uvezi
+Casts Shadows	Baca sjene
+Change Renderer…	Promijeni renderer…
+Changing a shortcut creates a custom preset; the default stays as it is.	Promjena prečice kreira prilagođenu unaprijed postavku; podrazumijevana ostaje ista.
+Channel	Kanal
+Channel:	Kanal:
+Chapter:	Poglavlje:
+Choose...	Izaberi...
+Classic 3D	Klasični 3D
+Clear list	Obriši listu
+Click a key to see its commands.	Klikni na taster da vidiš njegove komande.
+Click above the bar to add an opacity stop, below it to add a color stop.	Klikni iznad trake da dodaš tačku neprozirnosti, ispod nje da dodaš tačku boje.
+Click adds a point (½ height = no change)	Klik dodaje tačku (½ visine = bez promjene)
+Click adds a point; drag one off to remove	Klik dodaje tačku; povuci jednu van da je ukloniš
+Click to make this viewer active	Klikni da aktiviraš ovaj prikaz
+Click to reveal the expression in the timeline	Klikni da prikažeš izraz na vremenskoj liniji
+Click to show the active composition here	Klikni da ovdje prikažeš aktivnu kompoziciju
+Click, then click in the Composition panel	Klikni, pa klikni u panelu Kompozicija
+Clone Options	Opcije kloniranja
+Clone Source Overlay:	Preklapanje izvora klona:
+Close Panel	Zatvori panel
+Close tutorial	Zatvori vodič
+Color Depth: {}	Dubina boje: {}
+Color:	Boja:
+Colour map	Mapa boja
+Columns	Kolone
+Comment:	Komentar:
+Community	Zajednica
+Composition Name:	Naziv kompozicije:
+Composition Settings ▸ 3D Renderer	Postavke kompozicije ▸ 3D renderer
+Composition Settings…	Postavke kompozicije…
+Composition marker bin: drag a marker to the time ruler	Kanta za markere kompozicije: prevuci marker na vremenski lenjir
+Cone Angle	Ugao konusa
+Cone Feather	Omekšavanje konusa
+Constrain Proportions	Zadrži proporcije
+Continuous (Lock Outgoing to Incoming)	Kontinuirano (zaključaj izlaznu brzinu na ulaznu)
+Cue Point	Tačka okidanja
+Current Render	Trenutno renderovanje
+Dark	Tamno
+Dark Theme	Tamna tema
+Darker	Tamnije
+Default Output:	Podrazumijevani izlaz:
+Default: {}	Podrazumijevano: {}
+Defaults	Podrazumijevano
+Delete	Obriši
+Delete Selected Points	Obriši odabrane tačke
+Delete selected project items	Obriši odabrane stavke projekta
+Delete this template	Obriši ovaj šablon
+Depth of Field	Dubina polja
+Distribute Layers:	Rasporedi slojeve:
+Don't Recover	Ne vraćaj
+Don't Save	Ne čuvaj
+Double-click a layer to open it in the Layer panel	Dvoklik na sloj da ga otvoriš u panelu Sloj
+Double-click footage in the Project panel to open it here	Dvoklik na materijal u panelu Projekat da ga otvoriš ovdje
+Double-click to edit the comment	Dvoklik za uređivanje komentara
+Download	Preuzmi
+Drag properties here from the timeline,\nor use Animation > Add Property to Essential Graphics.	Prevuci svojstva ovdje sa vremenske linije,\nili koristi Animacija > Dodaj svojstvo u Osnovnu grafiku.
+Drag to change	Prevuci za promjenu
+Drag to create a guide	Prevuci da kreiraš vodilicu
+Drag to slip the source	Prevuci da pomjeriš izvor
+Drop Frame	Drop frame
+Edit Value…	Uredi vrijednost…
+Remove Expression	Ukloni izraz
+Duration:	Trajanje:
+Edit Gradient…	Uredi gradijent…
+Edit Target: {}	Cilj uređivanja: {}
+Pulso didn't quit normally last time.	Pulso se prošli put nije normalno zatvorio.
+Effects & Presets options	Opcije efekata i unaprijed postavki
+Copy Presets Folder Path	Kopiraj putanju fascikle unaprijed postavki
+Copy Source Path	Kopiraj putanju izvora
+Effects: {}	Efekti: {}
+EXR Bit Depth: {}	EXR dubina bita: {}
+EXR Compression: {}	EXR kompresija: {}
+EXR Compression: {} (lossy)	EXR kompresija: {} (sa gubicima)
+EXR Compression: {} (uncompressed at float)	EXR kompresija: {} (nekomprimovano u float)
+Empty folder	Prazna fascikla
+Enable Depth of Field	Omogući dubinu polja
+Enable Expression	Omogući izraz
+Enhance	Poboljšaj
+Essential Properties — {}	Osnovna svojstva — {}
+Event	Događaj
+Export Template…	Izvezi šablon…
+Expression Language Menu	Meni jezika izraza
+Expression pick whip: drag onto a property	Alat za izraz: prevuci na svojstvo
+Expression:	Izraz:
+Eyedropper: click, then click in the Composition panel	Kapaljka: klikni, pa klikni u panelu Kompozicija
+Falloff	Opadanje
+Falloff Distance	Udaljenost opadanja
+Favorites	Omiljeno
+Field Render: {}	Renderovanje polja: {}
+Figures	Brojke
+Fill Target	Cilj ispune
+Finished	Završeno
+Flowchart: {}	Dijagram toka: {}
+Focus Distance	Udaljenost fokusa
+Follow Feature Rotation and Scale	Prati rotaciju i skalu karakteristike
+Footage: {}	Materijal: {}
+Format: {}	Format: {}
+Frame Aspect Ratio: {}	Odnos stranica kadra: {}
+Frame Blending: {}	Miješanje kadrova: {}
+Frame Rate:	Brzina kadrova:
+Resolution:	Rezolucija:
+Frame Render Time  {}ms	Vrijeme renderovanja kadra  {}ms
+Frame Target:	Ciljni kadar:
+Freeze	Zamrzni
+Gradient Editor	Uređivač gradijenta
+Grid	Mreža
+Guide Layers: {}	Sloj vodilica: {}
+Guides	Vodilice
+Height:	Visina:
+Hide This	Sakrij ovo
+Histogram	Histogram
+Hold In Place	Zadrži na mjestu
+Home	Početna
+If Confidence is Below	Ako je pouzdanost manja od
+Import and Add to Composition	Uvezi i dodaj u kompoziciju
+Imported media	Uvezeni mediji
+Influence:	Uticaj:
+Install from File…	Instaliraj iz datoteke…
+Intensity	Intenzitet
+Key: {}	Taster: {}
+LEARN	UČI
+Label Colors and Names:	Boje i nazivi oznaka:
+Label:	Oznaka:
+Latest auto-save: {}	Posljednje automatsko čuvanje: {}
+Layer controls	Kontrole sloja
+Layer:	Sloj:
+Layer: {}	Sloj: {}
+Leave all attributes in "{}"	Ostavi sve atribute u "{}"
+Licence: {}	Licenca: {}
+Ligatures	Ligature
+Light Theme	Svijetla tema
+Light Type	Vrsta svjetla
+Lighter	Svjetlije
+Link Selected Property	Poveži odabrano svojstvo
+Location:	Lokacija:
+Lock Aspect Ratio to {}	Zaključaj odnos stranica na {}
+Lock to Zoom	Zaključaj na zumiranje
+Locked: {} — {}	Zaključano: {} — {}
+Log:	Zapis:
+Loop (Trace Path)	Petlja (prati putanju)
+MIT OR Apache-2.0 • Fonts: Inter, JetBrains Mono (OFL)	MIT OR Apache-2.0 • Fontovi: Inter, JetBrains Mono (OFL)
+Magnification ratio popup	Skočni prozor za odnos uvećanja
+Make Comp Size	Postavi veličinu kompozicije
+Masks	Maske
+Maximize Panel	Maksimiziraj panel
+Media Replacement	Zamjena medija
+Mesh:	Mreža:
+Diameter:	Prečnik:
+Method Used: {}    Average Error: {} pixels	Korištena metoda: {}    Prosječna greška: {} piksela
+Models folder: {}	Fascikla modela: {}
+Modifiers:	Modifikatori:
+More	Više
+More Nodalia apps	Više Nodalia aplikacija
+More tutorials	Više vodiča
+Motion Blur: {}	Zamućenje pokreta: {}
+Motion Sketch: drag to record	Skica pokreta: prevuci za snimanje
+Move Down	Pomjeri dolje
+Move Up	Pomjeri gore
+Move to Project Root	Premjesti u korijen projekta
+Name	Naziv
+Name:	Naziv:
+Navigation	Navigacija
+New Comp from Selection	Nova kompozicija iz odabira
+Replace with Precomposition	Zamijeni prekompozicijom
+New Duration:	Novo trajanje:
+New composition name:	Naziv nove kompozicije:
+New from Render Queue item:	Novo iz stavke reda za renderovanje:
+New from Template	Novo iz šablona
+Next	Sljedeće
+Nice work. Pick another tutorial on the Home screen's Learn tab.	Odlično. Odaberi drugi vodič na kartici Učenje na početnom ekranu.
+No VR environments yet. Create one with Composition ▸ VR ▸ Create VR Environment…	Još nema VR okruženja. Kreiraj ga preko Kompozicija ▸ VR ▸ Kreiraj VR okruženje…
+No audio layer selected	Nije odabran zvučni sloj
+No background jobs running	Nema pokrenutih pozadinskih zadataka
+No composition markers	Nema markera kompozicije
+No device list from this host; the system default output is used.	Ovaj host nije dao listu uređaja; koristi se podrazumijevani izlaz sistema.
+No layer selected	Nije odabran sloj
+No matching effects or presets	Nema odgovarajućih efekata ili unaprijed postavki
+No matching fonts	Nema odgovarajućih fontova
+Rescan Fonts	Ponovo skeniraj fontove
+Variable fonts only	Samo promjenljivi fontovi
+No nested compositions	Nema ugniježđenih kompozicija
+No shortcut	Bez prečice
+No unlocked layer selected	Nije odabran otključani sloj
+No video	Nema videa
+Not applied: tick it in the list to add it.	Nije primijenjeno: označi ga na listi da ga dodaš.
+Not assigned	Nije dodijeljeno
+Note: Shadows are only cast from layers with Cast Shadows enabled.	Napomena: Sjene se bacaju samo sa slojeva kod kojih je uključeno Baca sjene.
+Notify	Obavijesti
+OK	U redu
+Offset:	Pomak:
+On ({}) stop:	Na zaustavljanju ({}):
+One-Node Camera	Kamera sa jednim čvorom
+Opacity:	Neprozirnost:
+Open Composition	Otvori kompoziciju
+used once	korišteno jednom
+used {} times	korišteno {} puta
+Compositions that use this item	Kompozicije koje koriste ovu stavku
+Open Last Saved Project	Otvori posljednji sačuvani projekat
+Open New Composition	Otvori novu kompoziciju
+Open Output	Otvori izlaz
+Open a composition to build Essential Graphics	Otvori kompoziciju da kreiraš Osnovnu grafiku
+Open a composition to see its scopes	Otvori kompoziciju da vidiš njene skopove
+Open a composition to track motion.	Otvori kompoziciju da pratiš pokret.
+Opus Tuning: {}	Podešavanje Opusa: {}
+Original Duration:	Originalno trajanje:
+Output Cycle: {}	Ciklus izlaza: {}
+Output To:	Izlaz u:
+Parameter Name:	Naziv parametra:
+Parent pick whip: drag onto a layer	Alat za roditeljski sloj: prevuci na sloj
+Track Matte pick whip: drag onto a layer	Alat za track matte: prevuci na sloj
+Pixel Aspect Ratio:	Odnos stranica piksela:
+Play/Stop	Reprodukuj/zaustavi
+Playing on Video Preview	Reprodukuje se na video pregledu
+Post-Render Action: {}	Radnja nakon renderovanja: {}
+Preserve frame rate when nested or in render queue	Zadrži brzinu kadrova kad je ugniježđeno ili u redu za renderovanje
+Preserve resolution when nested	Zadrži rezoluciju kad je ugniježđeno
+Preset	Unaprijed postavka
+Preset:	Unaprijed postavka:
+Presets	Unaprijed postavke
+Previous	Prethodno
+Primary:	Primarno:
+Process Before Match	Obradi prije poklapanja
+Profile: {}	Profil: {}
+Project color depth: click to cycle 8/16/32 bpc, Alt-click for Project Settings	Dubina boje projekta: klikni za promjenu 8/16/32 bpc, Alt-klik za postavke projekta
+Project: {}	Projekat: {}
+Projects	Projekti
+Property pick whip: drag onto a property	Alat za svojstvo: prevuci na svojstvo
+Protected Region	Zaštićeno područje
+Proxy Use: {}	Upotreba proxyja: {}
+Push All to Comp	Gurni sve u kompoziciju
+Radius	Radijus
+Rate Control: {}	Kontrola brzine: {}
+Recent	Nedavno
+Recording	Snimanje
+Remove	Ukloni
+Rename	Preimenuj
+Render: {} ms  •  UI {} fps{}	Renderovanje: {} ms  •  UI {} fps{}
+Renderer:	Renderer:
+Request Persistent Storage	Zatraži trajnu memoriju
+Reset Labels	Resetuj oznake
+Reset Preset	Resetuj unaprijed postavku
+Reset to Default	Vrati na podrazumijevano
+Resolution/Down Sample Factor Popup	Skočni prozor za rezoluciju/faktor smanjenja uzorkovanja
+Restore Panel Size	Vrati veličinu panela
+Revert All	Vrati sve
+Roman Hanging Punctuation	Latinička viseća interpunkcija
+Roving:	Pomicanje:
+Ruler zero point (drag to move, double-click to reset)	Nulta tačka lenjira (prevuci za pomjeranje, dvoklik za resetovanje)
+Rulers	Lenjiri
+Run	Pokreni
+Sample Format: {}	Format uzorka: {}
+Samples Per Frame:	Uzoraka po kadru:
+Save from #{}	Sačuvaj od #{}
+Saved {}	Sačuvano {}
+Script… (⌘/Ctrl+Enter runs)	Skripta… (⌘/Ctrl+Enter pokreće)
+Search commands or shortcuts	Pretraži komande ili prečice
+Select	Odaberi
+Select a command to change its shortcut.	Odaberi komandu da promijeniš njenu prečicu.
+Select a layer to see its effects	Odaberi sloj da vidiš njegove efekte
+Select a layer to see its properties	Odaberi sloj da vidiš njegova svojstva
+({}) Selected Objects	({}) odabranih objekata
+Select a layer with a mask or shape path (or the path property), or Puppet pins.	Odaberi sloj sa maskom ili putanjom oblika (ili svojstvom putanje), ili pinove lutke.
+Select a text layer	Odaberi tekstualni sloj
+Select an item in the Project panel	Odaberi stavku u panelu Projekat
+Select animated properties to show them in the Graph Editor	Odaberi animirana svojstva da ih prikažeš u uređivaču grafova
+Select the leader pin, then Shift-click the pins that should trail it (hair, cloth, tails)	Odaberi vodeći pin, pa Shift-klikni pinove koji ga treba da prate (kosa, tkanina, repovi)
+Set Ground Plane and Origin	Postavi ravan tla i ishodište
+Set Paint Colors to Black and White (D)	Postavi boje za crtanje na crnu i bijelu (D)
+Settings	Postavke
+Settings Name:	Naziv postavki:
+Shadow Darkness	Tamnoća sjene
+Shadow Diffusion	Difuzija sjene
+Shadows	Sjene
+Shape…	Oblik…
+Show	Prikaži
+Show Layer Name	Prikaži naziv sloja
+Show Source Name	Prikaži naziv izvora
+Show me	Pokaži mi
+Show:	Prikaži:
+Shutter Angle:	Ugao zatvarača:
+Shutter Phase:	Faza zatvarača:
+Size	Veličina
+Skip	Preskoči
+Snapping options	Opcije privlačenja
+Solo Supported Properties	Prikaži samo podržana svojstva
+Solo Switches: {}	Solo prekidači: {}
+Spacing:	Razmak:
+Spatial Interpolation:	Prostorna interpolacija:
+Speed:	Brzina:
+Start Timecode:	Početni timecode:
+Start: {}   Duration: {}	Početak: {}   Trajanje: {}
+Step {} of {}: {}	Korak {} od {}: {}
+Stop	Zaustavi
+Stop {} at {}°	Tačka {} na {}°
+Stored in: {}	Sačuvano u: {}
+Stretch	Rastegni
+Stretch Factor:	Faktor rastezanja:
+Stylistic Sets	Stilski skupovi
+Subpixel Positioning	Pozicioniranje na pod-piksel
+Swap Colors	Zamijeni boje
+Swap Paint Colors (X)	Zamijeni boje za crtanje (X)
+Sync with System	Sinhronizuj sa sistemom
+System Default	Sistemski podrazumijevano
+Template name	Naziv šablona
+Template: {}\n{}	Šablon: {}\n{}
+Temporal Interpolation:	Vremenska interpolacija:
+The Media Browser is not available here (use File ▸ Import)	Pretraživač medija ovdje nije dostupan (koristi Datoteka ▸ Uvoz)
+The OpenEXR layer shown in red, green, blue and alpha	OpenEXR sloj prikazan u crvenoj, zelenoj, plavoj i alfa
+The render queue is empty.	Red za renderovanje je prazan.
+These adjacent keyframes cannot interpolate because their stop counts differ.	Ovi susjedni ključni kadrovi se ne mogu interpolirati jer se broj zaustavljanja razlikuje.
+This ScriptUI panel has closed	Ovaj ScriptUI panel je zatvoren
+This change will create a new solid for this layer.	Ova promjena će kreirati novi čvrsti sloj za ovaj sloj.
+Time Stretch…	Rastezanje vremena…
+Time:	Vrijeme:
+Time: {}	Vrijeme: {}
+Title/Action Safe	Sigurna zona naslova/akcije
+Title/action safe	Sigurna zona naslova/akcije
+Toggle Switches / Modes	Uključi/isključi prekidače / načine
+Track Name:	Naziv praćenja:
+Trained models are available in the desktop app; the browser uses the classic engine.	Trenirani modeli su dostupni u desktop aplikaciji; pregledač koristi klasični motor.
+Transparency grid	Mreža providnosti
+Tutorial complete	Vodič je završen
+Two-Node Camera	Kamera sa dva čvora
+Type	Vrsta
+Type a command or effect…	Upiši komandu ili efekat…
+URL:	URL:
+Undock Panel	Otkači panel
+Move Panel to New Window	Premjesti panel u novi prozor
+Move Panel to Main Window	Premjesti panel u glavni prozor
+Unfreeze	Otkaži zamrzavanje
+Unlink {}	Odvoji {}
+Use this option to place the currently selected layers together into a new intermediate composition.	Koristi ovu opciju da odabrane slojeve smjestiš zajedno u novu srednju kompoziciju.
+VR Environments	VR okruženja
+Value:	Vrijednost:
+Selector: Range	Selektor: Opseg
+Selector: Wiggly	Selektor: Talasasto
+Selector: Expression	Selektor: Izraz
+Property: {}	Svojstvo: {}
+Variable Font Axes: {}	Ose promjenljivog fonta: {}
+Video Codec: {}	Video kodek: {}
+View:	Prikaz:
+Welcome to Pulso	Dobrodošli u Pulso
+Width:	Širina:
+You can undo this.	Ovo možeš poništiti.
+You can't undo this.	Ovo ne možeš poništiti.
+Your changes will be lost if you don't save them.	Tvoje promjene će biti izgubljene ako ih ne sačuvaš.
+Zoom	Zumiranje
+built-in	ugrađeno
+frames per second	kadrova u sekundi
+template name	naziv šablona
+{} x {}, {}MB per 8bpc frame	{} x {}, {} MB po kadru od 8 bpc
+{} — coming soon	{} — uskoro
+{} — double-click to open, {}-click to reveal	{} — dvoklik za otvaranje, {}-klik za prikaz
+⌘/Ctrl-drag a pin to record its motion	⌘/Ctrl-prevuci pin da snimiš njegov pokret
+▣ {}	▣ {}
+⚠ {} is used by:	⚠ {} koristi:
+3D Reference Axes	3D referentne ose
+Affect all layers that use this solid	Utiče na sve slojeve koji koriste ovu čvrstu boju
+Choose grid and guide options	Odaberi opcije mreže i vodilica
+Colorize	Oboji
+Fit	Uklopi
+Fit up to 100%	Uklopi do 100%
+Only this layer uses this solid.	Samo ovaj sloj koristi ovu čvrstu boju.
+Proportional Grid	Proporcionalna mreža
+Region of Interest	Područje interesa
+Reset Exposure	Resetuj ekspoziciju
+Show Channel and Color Management Settings	Prikaži postavke kanala i upravljanja bojama
+Show Snapshot (hold)	Prikaži snimak ekrana (držanje)
+Take Snapshot	Napravi snimak ekrana
+Toggle Mask and Shape Path Visibility	Uključi/isključi vidljivost maske i putanje oblika
+Toggle Transparency Grid	Uključi/isključi mrežu providnosti
+16 bits per channel	16 bita po kanalu
+32 bits per channel (float)	32 bita po kanalu (float)
+8 bits per channel	8 bita po kanalu
+Adaptive Resolution	Adaptivna rezolucija
+Adobe-style built-in	Ugrađeno u Adobe stilu
+Current Settings	Trenutne postavke
+Disable Per-character 3D	Onemogući 3D po znaku
+Fast Draft	Brzi nacrt
+Fast Previews (Draft 3D, Faster Effects)	Brzi pregledi (3D nacrt, brži efekti)
+Import Image Sequence	Uvezi niz slika
+Import PDF / Illustrator File	Uvezi PDF / Illustrator datoteku
+Import Photoshop File	Uvezi Photoshop datoteku
+Interpret Unlabeled Alpha As	Tumači alfa bez oznake kao
+Report an Issue	Prijavi problem
+GPU Acceleration ({})	GPU ubrzanje ({})
+Software Rendering	Renderovanje softverom
+OCIO (built-in ACES config)	OCIO (ugrađena ACES konfiguracija)
+Off (Final Quality)	Isključeno (konačni kvalitet)
+OpenGL (compatibility)	OpenGL (kompatibilnost)
+Opus Bitrate: {} kbps	Opus bitska brzina: {} kbps
+RGB Straight	RGB straight
+Tone map	Mapiranje tonova
+Use In-Window Menu Bar on macOS	Koristi traku menija unutar prozora na macOS-u
+sRGB IEC61966-2.1 (default)	sRGB IEC61966-2.1 (podrazumijevano)
+Open Project…	Otvori projekat…
+Pulso home page	Početna stranica Pulsa
+Motion graphics and visual effects · version {}	Animirana grafika i vizuelni efekti · verzija {}
+New Composition	Nova kompozicija
+Import Footage…	Uvezi materijal…
+Filter recent files	Filtriraj nedavne datoteke
+NAME	NAZIV
+OPENED	OTVORENO
+SIZE	VELIČINA
+KIND	VRSTA
+Your recent files will show here	Tvoje nedavne datoteke će se pojaviti ovdje
+Create a new project, or open the demo project to look around.	Kreiraj novi projekat ili otvori demo projekat da razgledaš.
+No recent files match the filter	Nijedna nedavna datoteka ne odgovara filteru
+Try another name or folder.	Probaj drugi naziv ili fasciklu.
+Just now	Upravo sada
+Yesterday	Juče
+{} minute ago	prije {} minut
+{} minutes ago	prije {} minuta
+{} hour ago	prije {} sat
+{} hours ago	prije {} sata
+{} day ago	prije {} dan
+{} days ago	prije {} dana
+Pulso project	Pulso projekat
+After Effects project	After Effects projekat
+Lottie animation	Lottie animacija
+General	Opšte
+Language	Jezik
+Levels of Undo	Nivoi poništavanja
+Path Point and Handle Size	Veličina tačaka putanje i ručica
+Recent Projects Shown	Prikazano nedavnih projekata
+Options	Opcije
+Show Tool Tips	Prikaži savjete za alate
+Create Layers at Composition Start Time	Kreiraj slojeve u početnom vremenu kompozicije
+Switches Affect Nested Comps	Prekidači utiču na ugniježđene kompozicije
+Default Spatial Interpolation to Linear	Podrazumijevana prostorna interpolacija: linearna
+Preserve Constant Vertex and Feather Point Count when Editing Masks	Zadrži stalan broj vrhova i tačaka omekšavanja pri uređivanju maski
+Synchronize Time of All Related Items	Sinhronizuj vrijeme svih povezanih stavki
+Expression Pick Whip Writes Compact English	Izbor izraza piše kompaktan engleski
+Create Split Layers Above Original Layer	Kreiraj podijeljene slojeve iznad
+Use System Color Picker	Koristi sistemski birač boja
+Pulso always uses its own colour picker (the same on every platform and the web).	Pulso uvijek koristi svoj birač boja (isti na svim platformama i na webu).
+Startup & Repair	Pokretanje i popravka
+Show Home Screen When Launching	Prikaži početni ekran pri pokretanju
+Show the Loading Banner	Prikaži baner za učitavanje
+Keep the banner on screen	Zadrži baner na ekranu
+Until the app is ready	Dok aplikacija ne bude spremna
+At least 1 s	Najmanje 1 s
+At least 2 s	Najmanje 2 s
+At least 3 s	Najmanje 3 s
+At least 5 s	Najmanje 5 s
+Starting…	Pokretanje…
+Show Home Screen When Opening a Project	Prikaži početni ekran pri otvaranju projekta
+Offer to Open the Latest Auto-Save After a Crash	Ponudi otvaranje posljednjeg automatskog čuvanja nakon pada
+Window Graphics	Grafika prozora
+Automatic	Automatski
+Window Graphics applies from the next launch. When the graphics driver stops Pulso as its window opens, the next launch switches to OpenGL.	Grafika prozora se primjenjuje od sljedećeg pokretanja. Ako grafički upravljački program zaustavi Pulso pri otvaranju prozora, sljedeće pokretanje prelazi na OpenGL.
+Repair	Popravi
+Reset Settings	Resetuj postavke
+Reset Keyboard Shortcuts	Resetuj tipkovničke prečice
+Empty Disk Cache	Isprazni disk keš
+New Project Loads Template	Novi projekat učitava šablon
+Template Project	Projekat šablona
+Auto-Save	Automatsko čuvanje
+Automatically Save Projects	Automatski čuvaj projekte
+Save Every	Čuvaj svakih
+Minutes	Minuta
+Maximum Project Versions	Najveći broj verzija projekta
+Auto-Save Location	Lokacija automatskog čuvanja
+Next to Project	Pored projekta
+Custom Location	Prilagođena lokacija
+Save When Starting Render Queue	Sačuvaj pri pokretanju reda za renderovanje
+Save Now	Sačuvaj sada
+Motion Path	Putanja pokreta
+All Keyframes	Svi ključni kadrovi
+No Motion Path	Bez putanje pokreta
+No More Than (Seconds)	Najviše (sekundi)
+No More Than (Keyframes)	Najviše (ključnih kadrova)
+Seconds	Sekundi
+Keyframes	Ključni kadrovi
+Display	Prikaz
+Show Rendering Progress in Info Panel and Flowchart	Prikaži napredak renderovanja u panelu Informacije i dijagramu toka
+Hardware Accelerate Composition, Layer and Footage Panels	Hardverski ubrzaj panele Kompozicija, Sloj i Materijal
+Panels are always drawn by the GPU (wgpu).	Panele uvijek crta GPU (wgpu).
+Previews	Pregledi
+Adaptive Resolution Limit	Granica adaptivne rezolucije
+Show Internal Wireframes	Prikaži unutrašnje žičane modele
+Viewer Zoom Quality	Kvalitet zumiranja prikaza
+Faster	Brže
+More Accurate	Preciznije
+Display Color Space	Prostor boja prikaza
+GPU Information...	Informacije o GPU-u...
+Appearance	Izgled
+UI Scale	Skala korisničkog interfejsa
+Labels and Colors	Oznake i boje
+Use Label Color for Layer Handles and Paths	Koristi boju oznake za ručice i putanje sloja
+Use Label Color for Related Tabs	Koristi boju oznake za povezane kartice
+Cycle Mask Colors	Ciklično mijenjaj boje maski
+Use Gradients	Koristi gradijente
+Menu Bar	Traka menija
+Grids & Guides	Mreže i vodilice
+Gridline Every	Linija mreže svakih
+Subdivisions	Podjele
+Style	Stil
+Lines	Linije
+Dashed Lines	Isprekidane linije
+Dots	Tačke
+Horizontal	Horizontalno
+Vertical	Vertikalno
+Safe Margins	Sigurne margine
+Action-safe	Sigurno za akciju
+Title-safe	Sigurno za naslove
+Labels	Oznake
+Text Engine	Tekstualni motor
+Latin	Latinica
+South Asian and Middle Eastern	Južna Azija i Bliski istok
+Show Font Preview	Prikaži pregled fonta
+Number of Recent Fonts to Display	Broj nedavnih fontova za prikaz
+Show Font Names in English	Prikaži nazive fontova na engleskom
+Still Footage	Nepokretni materijal
+Length of Composition	Dužina kompozicije
+Duration (Seconds)	Trajanje (sekunde)
+Still Duration	Trajanje nepokretne slike
+Sequence Footage	Materijal sekvence
+Report Missing Frames	Prijavi nedostajuće kadrove
+Automatically Reload Footage	Automatski ponovo učitaj materijal
+Non-Sequence Footage	Materijal koji nije sekvenca
+All Footage	Sav materijal
+Ask User	Pitaj korisnika
+Guess	Pogodi
+Ignore	Ignoriši
+Straight	Pravo
+Premultiplied	Premultiplikovano
+Default Drag Import As	Podrazumijevani tip uvoza prevlačenjem
+Composition - Retain Layer Sizes	Kompozicija - zadrži veličine slojeva
+Default Output Folder	Podrazumijevana izlazna fascikla
+Segment Sequences	Podijeli sekvence
+Files per Segment	Datoteka po segmentu
+files	datoteka
+Segment Movie Files	Podijeli filmske datoteke
+Segment Size	Veličina segmenta
+Append Bit Depth to File Name	Dodaj dubinu bita u naziv datoteke
+Audio Hardware	Audio hardver
+Preview Sample Rate	Frekvencija uzorkovanja pregleda
+Audio Output Mapping	Mapiranje audio izlaza
+channel	kanal
+Disk	Disk
+Disk Cache	Disk keš
+Enable Disk Cache	Omogući disk keš
+Maximum Disk Cache Size	Najveća veličina disk keša
+Disk Cache Folder	Fascikla disk keša
+Media Cache	Keš medija
+Database and Cache Folder	Fascikla baze podataka i keša
+Conformed Audio Folder	Fascikla usklađenog zvuka
+Memory & CPU	Memorija i CPU
+RAM Reserved for Other Applications	RAM rezervisan za druge aplikacije
+Cache Budgets	Budžeti keša
+Layer Cache	Keš slojeva
+Footage Frame Cache	Keš kadrova materijala
+Preview (RAM) Cache	Keš pregleda (RAM)
+Reduce Cache Size When System Is Low on Memory	Smanji veličinu keša kad je sistemu malo memorije
+GPU Frames Rendered at Once	GPU kadrovi renderovani odjednom
+Enable Video Preview Output	Omogući izlaz video pregleda
+Video Device	Video uređaj
+Floating Window	Plutajući prozor
+Full Screen	Cijeli ekran
+Video Output During Playback	Izlaz videa tokom reprodukcije
+Mirror on Computer Monitor	Ogledaj na monitoru računara
+Disable Video Output When in Background	Onemogući izlaz videa kad je u pozadini
+Default 3D Renderer	Podrazumijevani 3D renderer
+Show 3D Reference Axes	Prikaži 3D referentne ose
+Extended Viewer	Prošireni prikaz
+Realtime Shadows in Draft	Sjene u realnom vremenu u nacrtu
+Scripting & Expressions	Skripte i izrazi
+Application Scripting	Skriptiranje aplikacije
+Allow Scripts to Write Files and Access Network	Dozvoli skriptama da pišu datoteke i pristupaju mreži
+Warn User When Executing Files	Upozori korisnika pri izvršavanju datoteka
+Enable JavaScript Debugger	Omogući JavaScript debager
+Expressions Editor	Uređivač izraza
+Font Size	Veličina fonta
+Syntax Highlighting	Isticanje sintakse
+Line Numbers	Brojevi redova
+Auto-complete	Automatsko dovršavanje
+Bracket Matching	Podudaranje zagrada
+Word Wrap	Prelamanje riječi
+Show Expression Error Banner	Prikaži traku greške izraza
+Expressions use the JavaScript engine. Script errors report their file and line in the Script Console; there is no step debugger.	Izrazi koriste JavaScript motor. Greške skripti prikazuju svoju datoteku i red u konzoli skripti; nema debagera korak po korak.
+Roto Brush	Roto četkica
+Segmentation Model	Model segmentacije
+Roto Brush 2.0 and 3.0 use the model chosen here (Version 1.0 always uses the classic engine). Models are open source, downloaded only when you ask, and checked against their published SHA-256.	Roto četkica 2.0 i 3.0 koriste model izabran ovdje (verzija 1.0 uvijek koristi klasični motor). Modeli su otvorenog koda, preuzimaju se samo kad to zatražiš i provjeravaju se prema objavljenom SHA-256.
+Face Tracking	Praćenje lica
+Face Model	Model lica
+Face tracking in the Tracker panel (Outline Only and Detailed Features) uses the model chosen here. Models are open source, downloaded only when you ask, and checked against their published SHA-256.	Praćenje lica u panelu Praćenje (Samo obrisi i Detaljne karakteristike) koristi model izabran ovdje. Modeli su otvorenog koda, preuzimaju se samo kad to zatražiš i provjeravaju se prema objavljenom SHA-256.
+Match System	Prema sistemu
+Stored, but not used by Pulso yet	Sačuvano, ali Pulso to još ne koristi
+Total Offset	Ukupni pomak
+Per Layer	Po sloju
+Track	Prati
+Selection Tool	Alat za odabir
+Hand Tool	Alat ruka
+Zoom Tool	Alat za zumiranje
+Orbit Around Cursor Tool	Alat orbita oko kursora
+Pan Under Cursor Tool	Alat pomjeranja pod kursorom
+Dolly Towards Cursor Tool	Alat dolly prema kursoru
+Rotation Tool	Alat za rotaciju
+Pan Behind (Anchor Point) Tool	Alat pomjeranja iza (tačka sidra)
+Rectangle Tool	Alat pravougaonik
+Rounded Rectangle Tool	Alat zaobljeni pravougaonik
+Ellipse Tool	Alat elipsa
+Polygon Tool	Alat poligon
+Star Tool	Alat zvijezda
+Pen Tool	Alat pero
+Add Vertex Tool	Alat za dodavanje vrha
+Delete Vertex Tool	Alat za brisanje vrha
+Convert Vertex Tool	Alat za konverziju vrha
+Mask Feather Tool	Alat za omekšavanje maske
+Horizontal Type Tool	Alat horizontalni tekst
+Vertical Type Tool	Alat vertikalni tekst
+Brush Tool	Alat četkica
+Clone Stamp Tool	Alat žig za kloniranje
+Eraser Tool	Alat gumica
+Roto Brush Tool	Alat Roto četkica
+Refine Edge Tool	Alat za poboljšanje ivice
+Object Matte Tool	Alat mat objekta
+Puppet Position Pin Tool	Alat pin pozicije lutke
+Puppet Starch Pin Tool	Alat pin krutosti lutke
+Puppet Bend Pin Tool	Alat pin savijanja lutke
+Puppet Advanced Pin Tool	Alat napredni pin lutke
+Puppet Overlap Pin Tool	Alat pin preklapanja lutke
+Shortcut	Prečica
+Play From	Reproduciraj od
+Force alphabetical order	Forsiraj abecedni redoslijed
+Frame rate (fps)	Brzina kadrova (fps)
+Import Kind	Vrsta uvoza
+Delay (s)	Kašnjenje (s)
+Amount (%)	Iznos (%)
+Cascade (farther pins trail longer)	Kaskada (udaljeniji pinovi kasne više)
+Speed (%)	Brzina (%)
+Use Draft Deformation	Koristi deformaciju nacrta
+Show Mesh	Prikaži mrežu
+Scale X (%)	Skala X (%)
+Scale Y (%)	Skala Y (%)
+Rotation (degrees)	Rotacija (stepeni)
+Move X	Pomjeri X
+Move Y	Pomjeri Y
+Position (pixels)	Pozicija (pikseli)
+Position (percent of the composition)	Pozicija (procenat kompozicije)
+Use Dimensions From	Koristi dimenzije iz
+Still Duration (seconds)	Trajanje nepokretne slike (sekunde)
+Sequence Layers	Poredaj slojeve
+Duration (seconds)	Trajanje (sekunde)
+Matte color (premultiplied)	Boja mata (premultiplikovano)
+Invert Alpha	Invertuj alfa
+Assume this frame rate	Pretpostavi ovu brzinu kadrova
+Separate Fields	Razdvoji polja
+Pixel Aspect Ratio	Odnos stranica piksela
+Loop (times)	Petlja (puta)
+Assign Profile	Dodijeli profil
+Preserve RGB	Zadrži RGB
+Interpret As Linear Light	Tumači kao linearno svjetlo
+Start Timecode	Početni timecode
+Override Start	Zamijeni početak
+Time display style	Stil prikaza vremena
+Color engine	Motor boja
+Working space	Radni prostor
+Working gamma	Radna gama
+Linearize working space	Linearizuj radni prostor
+Blend colors using 1.0 gamma	Miješaj boje gama vrijednošću 1.0
+Output color space	Prostor boja izlaza
+Video rendering and effects	Renderovanje videa i efekti
+Time Span	Vremenski raspon
+Blur (pixels before auto-trace)	Zamućenje (pikseli prije automatskog praćenja)
+Tolerance (pixels)	Tolerancija (pikseli)
+Threshold (%)	Prag (%)
+Minimum Area (pixels)	Najmanja površina (pikseli)
+Corner Roundness (%)	Zaobljenost ugla (%)
+Apply To New Layer	Primijeni na novi sloj
+Sensitivity threshold (0–1, lower finds more)	Prag osjetljivosti (0–1, niže pronalazi više)
+Time field (empty: automatic)	Polje vremena (prazno: automatski)
+Video start (ISO date-time, hh:mm:ss, timecode; empty: file date)	Početak videa (ISO datum i vrijeme, hh:mm:ss, timecode; prazno: datum datoteke)
+First sample at (comp seconds)	Prvi uzorak u (sekunde kompozicije)
+Frame rate	Brzina kadrova
+Color (#rrggbb)	Boja (#rrggbb)
+Embed footage files	Ugradi datoteke materijala
+Embed up to (MB)	Ugradi do (MB)
+Orient Along Path	Orijentiši duž putanje
+Orient Towards Camera	Orijentiši prema kameri
+Orient Towards Point of Interest	Orijentiši prema tački interesa
+Single Composition	Jedna kompozicija
+Multiple Compositions	Više kompozicija
+Dissolve Front Layer	Rastvori prednji sloj
+Cross Dissolve Front and Back Layers	Unakrsno rastvaranje prednjeg i zadnjeg sloja
+Interpret Straight - Unmatted	Tumači kao pravo: bez mata
+Interpret Premultiplied - Matted With Color	Tumači kao premultiplikovano: mat s bojom
+Upper Field First	Prvo gornje polje
+Lower Field First	Prvo donje polje
+Rec. 2020	Rec. 2020
+Use Source File Timecode	Koristi timecode izvorne datoteke
+Feet + Frames (35mm)	Stope + kadrovi (35 mm)
+Feet + Frames (16mm)	Stope + kadrovi (16 mm)
+Current Frame	Trenutni kadar
+Work Area	Radno područje
+Create Markers	Kreiraj markere
+Split Layers	Podijeli slojeve
+Split and Precompose	Podijeli i prekomponuj
+All layers	Svi slojevi
+None (leave them out)	Nijedan (izostavi ih)
+Nested sequences	Ugniježđeni nizovi
+Solid…	Čvrsti sloj…
+Light…	Svjetlo…
+Camera…	Kamera…
+Layer Settings…	Postavke sloja…
+Pre-compose…	Prekompozicija…
+Continuous Bezier	Kontinuirani Bezier
+Auto Bezier	Automatski Bezier
+Lock To Time	Zaključaj za vrijeme
+Rove Across Time	Prebacuj kroz vrijeme
+Animate:	Animiraj:
+Add property or selector	Dodaj svojstvo ili selektor
+Animate text	Animiraj tekst
+Fill Color: RGB	Boja ispune: RGB
+Fill Color: Hue	Boja ispune: nijansa
+Fill Color: Saturation	Boja ispune: zasićenje
+Fill Color: Brightness	Boja ispune: svjetlina
+Fill Color: Opacity	Boja ispune: neprozirnost
+Stroke Color: RGB	Boja obruba: RGB
+Stroke Color: Hue	Boja obruba: nijansa
+Stroke Color: Saturation	Boja obruba: zasićenje
+Stroke Color: Brightness	Boja obruba: svjetlina
+Stroke Color: Opacity	Boja obruba: neprozirnost
+Front: Color	Prednja: boja
+Bevel: Color	Kosina: boja
+Side: Color	Bočna: boja
+Back: Color	Zadnja: boja
+ScriptUI Panel	ScriptUI panel
+Media Duration	Trajanje medija
+Frame Rate	Brzina kadrova
+Overlays	Preklapanja
+Layer Controls	Kontrole sloja
+Loop	Petlja
+Cache Before Playback	Keširaj prije reprodukcije
+Pre-roll	Pretkadriranje
+Post-roll	Naknadno kadriranje
+If caching, play cached frames	Ako se kešira, reproduciraj keširane kadrove
+File Path	Putanja datoteke
+Create a new Folder	Kreiraj novu fasciklu
+Create a new Composition	Kreiraj novu kompoziciju
+First Frame	Prvi kadar
+Previous Frame	Prethodni kadar
+Next Frame	Sljedeći kadar
+Last Frame	Posljednji kadar
+Nodalia website	Nodalia web stranica
+Source code on GitHub	Izvorni kod na GitHubu
+3D Renderer	3D renderer
+Composition Settings	Postavke kompozicije
+Preset Name	Naziv unaprijed postavke
+Save Preset…	Sačuvaj unaprijed postavku…
+Delete Preset	Obriši unaprijed postavku
+Lock Aspect Ratio	Zaključaj odnos stranica
+Frame Rate presets	Unaprijed postavke brzine kadrova
+Background Color	Boja pozadine
+Basic	Osnovno
+Shutter Angle	Ugao zatvarača
+Shutter Phase	Faza zatvarača
+Samples Per Frame	Uzoraka po kadru
+Adaptive Sample Limit	Granica adaptivnih uzoraka
+X and Y	X i Y
+X only	Samo X
+Y only	Samo Y
+Warp Stabilizer	Stabilizator izobličenja
+Motion Source:	Izvor pokreta:
+Current Track:	Trenutna staza:
+Track Type:	Vrsta praćenja:
+Motion Target:	Cilj pokreta:
+Track Mask:	Maska praćenja:
+Analyze forward	Analiziraj unaprijed
+Analyze backward	Analiziraj unazad
+Continue Tracking	Nastavi praćenje
+Stop Tracking	Zaustavi praćenje
+Adapt Feature	Prilagodi karakteristiku
+Extrapolate Motion	Ekstrapoliraj pokret
+Attach Point	Tačka vezivanja
+Track Name	Naziv praćenja
+Motion Tracker Options	Opcije praćenja pokreta
+Motion Tracker Apply Options	Opcije primjene praćenja pokreta
+Edit Value Graph	Uredi graf vrijednosti
+Edit Speed Graph	Uredi graf brzine
+Show Reference Graph	Prikaži referentni graf
+Auto-Select Graph Type (speed graph for spatial properties, else value graph)	Automatski odaberi tip grafa (graf brzine za prostorna svojstva, inače graf vrijednosti)
+Auto-zoom graph height	Automatski zumiraj visinu grafa
+Fit all graphs to view	Uklopi sve grafove u prikaz
+Fit selection to view	Uklopi odabir u prikaz
+Snap (key drags snap to the current time and other keys)	Privuci (prevučeni ključni kadrovi se privlače trenutnom vremenu i drugim ključnim kadrovima)
+Show Transform Box when multiple keys are selected	Prikaži okvir za transformaciju kad je odabrano više ključnih kadrova
+Separate Dimensions (Position)	Razdvoji dimenzije (pozicija)
+Convert selected keyframes to Hold	Pretvori odabrane ključne kadrove u zadržane
+Convert selected keyframes to Linear	Pretvori odabrane ključne kadrove u linearne
+Convert selected keyframes to Auto Bezier	Pretvori odabrane ključne kadrove u automatski Bezier
+Easy Ease (F9)	Lagano ublažavanje (F9)
+Easy Ease In (Shift+F9)	Lagano ublažavanje ulaza (Shift+F9)
+Easy Ease Out (Ctrl+Shift+F9)	Lagano ublažavanje izlaza (Ctrl+Shift+F9)
+Spatial Path	Prostorna putanja
+Temporal Path	Vremenska putanja
+All the Same	Sve iste
+All Independently	Sve nezavisno
+Noise Type:	Vrsta šuma:
+Apply To:	Primijeni na:
+Temporal Graph	Vremenski graf
+Keyframe Rate:	Brzina ključnih kadrova:
+Capture speed at:	Snimi brzinu na:
+Start Capture	Pokreni snimanje
+Cancel Capture	Otkaži snimanje
+Small Caps	Mala velika slova
+All Small Caps	Sva mala velika slova
+Superscript / Superior	Eksponent / gornji
+Subscript / Inferior	Indeks / donji
+Standard Ligatures	Standardne ligature
+Discretionary Ligatures	Diskrecione ligature
+Contextual Alternates	Kontekstualne alternative
+Stylistic Alternates	Stilske alternative
+Titling Alternates	Alternative za naslove
+Default Figure Style	Podrazumijevani stil brojki
+Tabular Lining	Tabelarne brojke na liniji
+Proportional Oldstyle	Proporcionalne brojke starog stila
+Proportional Lining	Proporcionalne brojke na liniji
+Tabular Oldstyle	Tabelarne brojke starog stila
+Fill Over Stroke	Ispuna preko obruba
+Stroke Over Fill	Obrub preko ispune
+Stroke order	Redoslijed obruba
+Single-line Composer	Slagač jedne linije
+Every-line Composer	Slagač svake linije
+Text direction	Smjer teksta
+Recently Used	Nedavno korišteno
+User Presets	Korisničke unaprijed postavke
+Remove from Favorites	Ukloni iz omiljenih
+Show Animation Presets	Prikaži unaprijed postavke animacije
+    Refresh List	    Osvježi listu
+    Clear Recently Used	    Obriši nedavno korišteno
+Show 32 bpc Effects Only	Prikaži samo efekte 32 bpc
+Show GPU Accelerated Effects Only	Prikaži samo efekte ubrzane GPU-om
+Show Effects for All Color Depths	Prikaži efekte za sve dubine boja
+* Animation Presets	* Unaprijed postavke animacije
+Select a layer to apply to	Odaberi sloj na koji se primjenjuje
+Search effects and presets	Pretraži efekte i unaprijed postavke
+Building waveform…	Izrada talasnog oblika…
+No effects. Drag one from Effects & Presets.	Nema efekata. Prevuci jedan iz Efekata i unaprijed postavki.
+Click the ring to add a colour; Alt-click a stop (or drag it off) to remove it	Klikni prsten da dodaš boju; Alt-klik na zaustavljanje (ili ga prevuci van) da ga ukloniš
+Start from a ready-made project. Opening a template makes an untitled copy.	Počni od gotovog projekta. Otvaranje šablona pravi neimenovanu kopiju.
+Square Pixels	Kvadratni pikseli
+Alpha Expansion:	Proširenje alfe:
+Fill Method:	Način popune:
+Edge Blend	Miješanje ivica
+Entire Duration	Cijelo trajanje
+Reference Frame:	Referentni kadar:
+Use Current Time	Koristi trenutno vrijeme
+Generate Fill Layer	Generiši sloj popune
+Lighting Correction:	Korekcija osvjetljenja:
+Create Text and Camera	Kreiraj tekst i kameru
+Create Solid and Camera	Kreiraj čvrsti sloj i kameru
+Create Null and Camera	Kreiraj null objekat i kameru
+Create Shadow Catcher, Camera and Light	Kreiraj hvatač sjena, kameru i svjetlo
+Unable to solve camera	Kameru nije moguće riješiti
+Waiting to solve	Čeka se rješavanje
+Create Camera	Kreiraj kameru
+track point	tačka praćenja
+Ruler zero point	Nulta tačka lenjira
+Vertical ruler	Vertikalni lenjir
+Horizontal ruler	Horizontalni lenjir
+Viewer controls	Kontrole prikaza
+Resolution/Down Sample Factor	Rezolucija/faktor smanjenja uzorkovanja
+Adjust Exposure	Podesi ekspoziciju
+Snapshot taken	Snimak ekrana napravljen
+Fast Previews	Brzi pregledi
+3D View	3D prikaz
+Current time	Trenutno vrijeme
+Layer Transform	Transformacija sloja
+Reset Transform	Resetuj transformaciju
+Text Animation	Animacija teksta
+Tool Creates Shape	Alat kreira oblik
+Tool Creates Mask	Alat kreira masku
+Blend Mode	Način miješanja
+Show mesh	Prikaži mrežu
+Record Options...	Opcije snimanja...
+Apply	Primijeni
+Analyze	Analiziraj
+Add Point	Dodaj tačku
+Remove Point	Ukloni tačku
+Render	Renderuj
+Save Current as Template…	Sačuvaj trenutni kao šablon…
+New Composition From Footage	Nova kompozicija iz materijala
+All	Sve
+Available	Dostupno
+Missing	Nedostaje
+Filter by footage status	Filtriraj po statusu materijala
+Search project	Pretraži projekat
+Search	Pretraga
+(no composition)	(nema kompozicije)
+per second	po sekundi
+Waveform	Talasni oblik
+steps	koraka
+GPU Acceleration (no GPU: software)	GPU ubrzanje (nema GPU-a: softver)
+Export Scene to Blender...	Izvezi scenu u Blender...
+A built-in preset has this name	Ugrađena unaprijed postavka ima ovaj naziv
+Cannot import dropped files: {}	Nije moguće uvesti prevučene datoteke: {}
+Cannot open dropped project {}: {}	Nije moguće otvoriti prevučeni projekat {}: {}
+Imported footage has an unlabeled alpha channel: choose how to interpret it in File ▸ Interpret Footage ▸ Main…	Uvezeni materijal ima alfa kanal bez oznake. Odaberi kako da ga tumačiš u Datoteka ▸ Tumači materijal ▸ Glavno…
+Skipped {} more file(s) while a dialog is open; import them again after it	Preskočeno još {} datoteka dok je otvoren dijalog; uvezi ih ponovo nakon njega
+Click in the Composition panel to sample text {}	Klikni u panelu Kompozicija da uzorkuješ tekst {}
+Click to sample text {}	Klikni da uzorkuješ tekst {}
+Comment of {}: {}	Komentar za {}: {}
+Drop file to import	Otpusti datoteku za uvoz
+Drop {} files to import	Otpusti {} datoteka za uvoz
+Label of {}: {}	Oznaka za {}: {}
+Only one project can be opened per drop; skipped {} more	Može se otvoriti samo jedan projekat po prevlačenju; preskočeno još {}
+Original color: click to go back to it	Originalna boja: klikni da se vratiš na nju
+Project color depth: {}	Dubina boje projekta: {}
+Replaces your preset with this name	Zamjenjuje tvoju unaprijed postavku ovim nazivom
+Resize floating panel	Promijeni veličinu plutajućeg panela
+Skipped {} dropped file(s) without a local path. Use File ▸ Import ▸ File…	Preskočeno {} prevučenih datoteka bez lokalne putanje. Koristi Datoteka ▸ Uvoz ▸ Datoteka…
+Sort by {}	Sortiraj po {}
+Sort by {}, {}	Sortiraj po {}, {}
+Video preview is off (Preview panel): audio only	Pregled videa je isključen (panel Pregled): samo zvuk
+Video preview off: audio only	Pregled videa isključen: samo zvuk
+Check for Updates	Provjeri ažuriranja
+Close font search	Zatvori pretragu fontova
+Update check is not supported in the web browser.	Provjera ažuriranja nije podržana u web pregledaču.
+Hands-on tutorials that run inside Pulso. Do each step yourself, or press Show me.	Praktični vodiči koji se izvršavaju unutar Pulsa. Uradi svaki korak sam ili pritisni Pokaži mi.
+JavaScript with the After Effects scripting object model — try app.project.numItems	JavaScript sa objektnim modelom skriptiranja After Effects-a — probaj app.project.numItems
+Label {} color	Boja oznake {}
+Label {} name	Naziv oznake {}
+Output file name template	Šablon naziva izlazne datoteke
+Output file: {}	Izlazna datoteka: {}
+Stroke width presets	Unaprijed postavke širine obruba
+Select an item to see its details	Odaberi stavku da vidiš njene detalje
+A/V Features	A/V funkcije
+Keys	Ključni kadrovi
+Layer Name	Naziv sloja
+Source Name	Naziv izvora
+Modes	Načini
+Parent & Link	Roditelj i veza
+In	Ulaz
+Out	Izlaz
+Render every n-th pixel	Renderuj svaki n-ti piksel
+Rename to	Preimenuj u
+Open	Otvori
+Custom Resolution	Prilagođena rezolucija
+New Workspace	Novi radni prostor
+Edit Workspaces	Uredi radne prostore
+A script wants to open a file	Skripta želi otvoriti datoteku
+Null Settings	Postavke null objekta
+Change the frame rate, alpha and start frame later with File ▸ Interpret Footage.	Promijeni brzinu kadrova, alfu i početni kadar kasnije u Datoteka ▸ Tumači materijal.
+Page	Stranica
+Smoothing	Zaglađivanje
+Frame	Kadar
+Orientation	Orijentacija
+Overlap	Preklapanje
+Transition	Prelaz
+Depth	Dubina
+HDR on SDR displays and outputs	HDR na SDR ekranima i izlazima
+Invert	Invertuj
+Action	Radnja
+Data	Podaci
+Writes Final Cut Pro XML (.xml), which Premiere Pro opens with File ▸ Import. Native .prproj files are not written.	Piše Final Cut Pro XML (.xml) koji Premiere Pro otvara preko Datoteka ▸ Uvoz. Nativne .prproj datoteke se ne pišu.
+Format	Format
+Pre-render (ProRes 4444)	Predrenderovanje (ProRes 4444)
+Precomps	Prekompozicije
+Description	Opis
+Category	Kategorija
+Use the sRGB curve (ignore Gamma)	Koristi sRGB krivu (zanemari gamu)
+ICC profile (replaces the numbers)	ICC profil (zamjenjuje brojeve)
+Rectangle	Pravougaonik
+Ellipse	Elipsa
+Embedded / sRGB	Ugrađeno / sRGB
+Timecode	Timecode
+Frames	Kadrovi
+Clip	Isječak
+Compand	Kompandiranje
+Luminance	Luminansa
+CMX 3600 EDL (.edl, V1 only)	CMX 3600 EDL (.edl, samo V1)
+OMF (.omf, audio)	OMF (.omf, zvuk)
+Layers Premiere can't show (text, shapes, effects…)	Slojevi koje Premiere ne može prikazati (tekst, oblici, efekti…)
+Pre-render	Predrenderovanje
+Puppet Follow-Through	Nastavak pokreta lutke
+Puppet Record Options	Opcije snimanja lutke
+Mask Shape	Oblik maske
+Auto-Orientation	Automatska orijentacija
+Go to Time	Idi na vrijeme
+Add Guide	Dodaj vodilicu
+Add Percentage Guide	Dodaj vodilicu u procentima
+New Composition from Selection	Nova kompozicija iz odabira
+Project Settings	Postavke projekta
+Auto-trace	Automatsko praćenje
+Scene Edit Detection	Detekcija promjene scene
+Export Adobe Premiere Pro Project	Izvezi Adobe Premiere Pro projekat
+New Placeholder	Novo rezervisano mjesto
+Solid Settings	Postavke čvrstog sloja
+Save as Template	Sačuvaj kao šablon
+My Custom RGB	Moj prilagođeni RGB
+Start (s)	Početak (s)
+Duration (s)	Trajanje (s)
+Bitrate (kbps)	Bitska brzina (kbps)
+Frames between key frames (0 = every 2 s)	Kadrova između ključnih kadrova (0 = svake 2 s)
+Remove this object's strokes	Ukloni konture ovog objekta
+Object {}	Objekat {}
+Object {} ({})	Objekat {} ({})
+Source	Izvor
+Comment	Komentar
+Duration	Trajanje
+Width	Širina
+Height	Visina
+Shape	Oblik
+Frames per second	Kadrova u sekundi
+Some parts of this project cannot be exported exactly (left out or changed):	Neki dijelovi ovog projekta ne mogu se izvesti tačno (izostavljeni ili promijenjeni):
+Export Anyway	Ipak izvezi
+Partial solve: {} of {} frames solved	Djelimično rješenje: riješeno {} od {} kadrova
+Unpacking this pre-comp layer changes the picture or drops something:	Raspakivanje ovog sloja prekompozicije mijenja sliku ili nešto gubi:
+What the pre-comp layer itself carries is dropped. You can undo this.	Ono što sam sloj prekompozicije nosi se gubi. Ovo možeš poništiti.
+Unpack Anyway	Ipak raspakuj
+Click IDs in the Composition panel: Shift adds, {} removes, Esc ends	Klikni ID-ove u panelu Kompozicija: Shift dodaje, {} uklanja, Esc završava
+Solid	Čvrsti sloj
+{}, {}, uses {}	{}, {}, koristi {}
+{}, {}	{}, {}
+Red: {}	Crvena: {}
+Green: {}	Zelena: {}
+Blue: {}	Plava: {}
+Alpha: {}	Alfa: {}
+X: {}	X: {}
+Y: {}	Y: {}
+Color under the pointer: {}	Boja ispod pokazivača: {}
+Selected layers: {}	Odabrani slojevi: {}
+Resize the Name column	Promijeni veličinu kolone Naziv
+Script Console output	Izlaz konzole skripti
+Disk cache limit in effect: {} MB	Aktivno ograničenje disk keša: {} MB
+Limited by free disk space: Pulso keeps {} GB of this disk free.	Ograničeno slobodnim prostorom na disku: Pulso drži {} GB ovog diska slobodnim.
+Limited by free disk space: Pulso keeps 5% of the disk free (at least {} GB, at most {} GB).	Ograničeno slobodnim prostorom na disku: Pulso drži 5 % diska slobodnim (najmanje {} GB, najviše {} GB).
+No room left: nothing is written to the disk cache until disk space is freed.	Nema mjesta: ništa se ne upisuje u disk keš dok se ne oslobodi prostor.
+The Plug-in Library is available in the desktop app.	Biblioteka dodataka je dostupna u desktop aplikaciji.
+Catalog fetched {} (UTC)	Katalog preuzet {} (UTC)
+Test catalog: {} (Refresh returns to the community catalog)	Probni katalog: {} (Osvježi vraća na katalog zajednice)
+Nothing is downloaded until you fetch the catalog.	Ništa se ne preuzima dok ne preuzmeš katalog.
+The catalog lists no plug-ins yet.	Katalog još nema dodataka.
+No plug-ins match the search.	Nijedan dodatak ne odgovara pretrazi.
+Plug-ins folder: {}	Fascikla dodataka: {}
+Search plug-ins and effects	Pretraži dodatke i efekte
+Refresh	Osvježi
+Fetch Catalog	Preuzmi katalog
+Update All ({})	Ažuriraj sve ({})
+Restart Pulso to finish	Ponovo pokreni Pulso da završiš
+Installed {}: update available	{} instalirano: dostupno je ažuriranje
+Installed {}	{} instalirano
+Needs a newer Pulso	Potreban je noviji Pulso
+By {}	Autor: {}
+Open on GitHub	Otvori na GitHubu
+Watch video	Pogledaj video
+Hide Preview	Sakrij pregled
+Install	Instaliraj
+Update	Ažuriraj
+Rendering a preview in the sandbox…	Renderovanje pregleda u sandboxu…
+Before	Prije
+After	Poslije
+{} ({}) at default settings, on a sample frame	{} ({}) sa podrazumijevanim postavkama, na uzorku kadra
+Parameters: {}	Parametri: {}
+At its default settings this effect leaves the sample frame unchanged.	Sa svojim podrazumijevanim postavkama ovaj efekat ne mijenja uzorak kadra.
+Main Menu	Glavni meni
+Minimize	Minimiziraj
+Maximize	Maksimiziraj
+Restore	Vrati
+Preferences…	Postavke…
+Keyboard Shortcuts…	Tipkovničke prečice…
+Quit	Izlaz
+Version {}	Verzija {}
+Window Controls on Linux	Kontrole prozora na Linuxu
+Desktop's Own	Kontrole radnog okruženja
+Window controls change the next time Pulso starts.	Kontrole prozora se mijenjaju sljedeći put kad se Pulso pokrene.
+Rendering script	Renderovanje skripte
+The script will continue when rendering finishes. Editing is paused to preserve its undo group.	Skripta će nastaviti kad se renderovanje završi. Uređivanje je pauzirano da bi se sačuvala njena grupa poništavanja.
+Stop Render	Zaustavi renderovanje
+{} / {} frames	{} / {} kadrova
+Width: {}% of comp\nHeight: {}% of comp\nFrame Aspect Ratio: {}	Širina: {} % kompozicije\nVisina: {} % kompozicije\nOdnos stranica kadra: {}
+Overridden in this instance	Nadjačano u ovoj instanci
+Follows the source composition	Prati izvornu kompoziciju
+Push	Gurni
+Push to Comp	Gurni u kompoziciju
++ Parameter	+ Parametar
+Add Parameter	Dodaj parametar
+Move all attributes into the new composition	Premjesti sve atribute u novu kompoziciju
+Move all attributes	Premjesti sve atribute
+Use this option to create a new intermediate composition with only "{}" in it. The new composition will become the source to the current layer.	Koristi ovu opciju da kreiraš novu srednju kompoziciju koja sadrži samo "{}". Nova kompozicija postaje izvor trenutnog sloja.
+{} keyframe selected	Odabran {} ključni kadar
+{} keyframes selected	Odabrano {} ključnih kadrova
+Proxy: {} ({})	Proxy: {} ({})
+in use	u upotrebi
+off	isključeno
+Delete Template	Obriši šablon
+Delete the template “{}”?	Obrisati šablon „{}”?
+ pixels	 piksela
+Blur pixels	Zamuti piksele
+Fill Options	Opcije ispune
+Stroke Options	Opcije konture
+Fill	Ispuna
+Hide Shy Layers	Sakrij stidljive slojeve
+Enable Frame Blending	Omogući miješanje kadrova
+Enable Motion Blur	Omogući zamućenje pokreta
+Draft 3D	Nacrt 3D
+View Options…	Opcije prikaza…
+Create Multiple Text Layers and Camera	Kreiraj više tekstualnih slojeva i kameru
+Create Multiple Solids and Camera	Kreiraj više čvrstih slojeva i kameru
+Create Multiple Nulls and Camera	Kreiraj više null objekata i kameru
+Mine	Moje
+{} of {} commands	{} od {} komandi
+Delete the preset “{}”?	Obrisati unaprijed postavku „{}”?
+Z Rotation	Z rotacija
+3D Channel Extract	3D izdvajanje kanala
+3D Layer Instance	Instanca 3D sloja
+Cryptomatte	Cryptomatte
+Depth Matte	Matt dubine
+EXtractoR	EXtractoR
+Fog 3D	Magla 3D
+ID Matte	ID mat
+IDentifier	IDentifier
+Backwards	Unazad
+Bass & Treble	Bas i visoki tonovi
+Compressor	Kompresor
+Delay	Odjek
+Distortion	Izobličenje
+Flange & Chorus	Flanger i koru
+Gate	Gejt
+High-Low Pass	Visoko-niski propusnik
+Modulator	Modulator
+Parametric EQ	Parametarski EQ
+Reverb	Reverb
+Stereo Mixer	Stereo mikser
+Tone	Ton
+Bilateral Blur	Bilateralno zamućenje
+Camera Lens Blur	Zamućenje kamere sočiva
+Camera-Shake Deblur	Uklanjanje podrhtavanja kamere
+Channel Blur	Zamućenje kanala
+Compound Blur	Složeno zamućenje
+Cross Blur	Unakrsno zamućenje
+Directional Blur	Usmjereno zamućenje
+Fast Box Blur	Brzo kutijasto zamućenje
+Fast Radial Blur	Brzo radijalno zamućenje
+Gaussian Blur	Gausovo zamućenje
+Radial Blur	Radijalno zamućenje
+Sharpen	Oštrenje
+Smart Blur	Pametno zamućenje
+Unsharp Mask	Maska za oštrenje
+Variable Radial Blur	Promjenljivo radijalno zamućenje
+Vector Blur	Vektorsko zamućenje
+Arithmetic	Aritmetika
+Blend	Miješaj
+Calculations	Proračuni
+Channel Combiner	Kombinator kanala
+Compound Arithmetic	Složena aritmetika
+Minimax	Minimaks
+Remove Color Matting	Ukloni matiranje boje
+Set Channels	Postavi kanale
+Set Matte	Postavi mat
+Shift Channels	Pomjeri kanale
+Solid Composite	Kompozit čvrste boje
+Source Composite	Kompozit izvora
+Auto Color	Automatska boja
+Auto Contrast	Automatski kontrast
+Auto Levels	Automatski nivoi
+Black & White	Crno-bijelo
+Brightness & Contrast	Svjetlina i kontrast
+Broadcast Colors	Emisione boje
+Change Color	Promijeni boju
+Change to Color	Promijeni u boju
+Channel Mixer	Miješanje kanala
+Channel Offset	Pomak kanala
+Color Balance	Balans boja
+Color Balance (HLS)	Balans boja (HLS)
+Color Grading	Gradacija boja
+Color Link	Veza boja
+Color Neutralizer	Neutralizator boja
+Color Stabilizer	Stabilizator boja
+Colorama	Colorama
+Convolution Kernel	Konvolucijski kernel
+Curves	Krive
+Equalize	Izjednači
+Exposure	Ekspozicija
+Gamma/Pedestal/Gain	Gama/podnožje/pojačanje
+Hue/Saturation	Nijansa/zasićenje
+Leave Color	Ostavi boju
+Levels	Nivoi
+Levels (Individual Controls)	Nivoi (pojedinačne kontrole)
+Multi-Tone Tint	Višetonsko bojenje
+OCIO CDL Transform	OCIO CDL transformacija
+OCIO Color Space Transform	OCIO transformacija prostora boja
+OCIO Display Transform	OCIO transformacija prikaza
+OCIO File Transform	OCIO transformacija datoteke
+OCIO Look Transform	OCIO transformacija izgleda
+PS Arbitrary Map	PS proizvoljna mapa
+Photo Filter	Foto filter
+Selective Color	Selektivna boja
+Shadow/Highlight	Sjena/isticanje
+Tint	Nijansiranje
+Tritone	Tritonski
+Vibrance	Vibrancija
+Video Limiter	Video ograničavač
+Bezier Warp	Bezierovo izobličenje
+Bulge	Ispupčenje
+Corner Pin	Pin za uglove
+Detail-preserving Upscale	Uvećanje koje čuva detalje
+Directional Smear	Usmjereno razmazivanje
+Displacement Map	Mapa pomjeranja
+Dual Lens Warp	Izobličenje dvostrukim sočivom
+Dual Split Warp	Izobličenje dvostrukim podjelom
+Flexible Bend	Fleksibilno savijanje
+Lens Distortion	Izobličenje sočiva
+Liquify	Likvifikacija
+Magnify	Lupa
+Mesh Warp	Izobličenje mreže
+Mirror	Ogledalo
+Offset	Pomak
+Optics Compensation	Optička kompenzacija
+Organic Displacement	Organsko pomjeranje
+Page Curl	Uvijanje stranice
+Perspective Pin	Perspektivni pin
+Polar Coordinates	Polarne koordinate
+Pulsed Ripple	Pulsirajući talas
+Puppet	Lutka
+Reshape	Preoblikovanje
+Ripple	Talasanje
+Rolling Shutter Repair	Ispravka rolling shuttera
+Scaled Tiles	Skalirane pločice
+Slant	Nagib
+Smear	Razmazivanje
+Spherize	Sferizacija
+Split Warp	Izobličenje podjele
+Tile Grid	Mreža pločica
+Turbulent Displace	Turbulentno pomjeranje
+Twirl	Uvijanje
+Twirl (Legacy)	Uvijanje (staro)
+Two-Point Bend	Savijanje u dvije tačke
+Warp	Izobličenje
+Wave Warp	Izobličenje talasima
+3D Point Control	Kontrola 3D tačke
+Angle Control	Kontrola ugla
+Checkbox Control	Kontrola potvrdnog okvira
+Color Control	Kontrola boje
+Dropdown Menu Control	Kontrola padajućeg menija
+Layer Control	Kontrola sloja
+Point Control	Kontrola tačke
+Slider Control	Kontrola klizača
+Stereo 3D Controls	Stereo 3D kontrole
+4-Color Gradient	Gradijent sa 4 boje
+Advanced Lightning	Napredna munja
+Audio Spectrum	Audio spektar
+Audio Waveform	Audio talasni oblik
+Beam	Snop
+Cell Pattern	Uzorak ćelija
+Checkerboard	Šahovska tabla
+Circle	Krug
+Eyedropper Fill	Ispuna kapaljkom
+Fractal	Fraktal
+Gradient Ramp	Gradijentna rampa
+Lens Flare	Sjaj sočiva
+Light Rays	Zrake svjetlosti
+Light Sweep	Svjetlosni prelaz
+Paint Beads	Perlice boje
+Paint Bucket	Kanta za boju
+Radial Light Burst	Radijalni svjetlosni rafal
+Radio Waves	Radio talasi
+Scribble	Čeprkanje
+Vegas	Vegas
+Woven Threads	Isprepletene niti
+Write-on	Pisanje
+VR Blur	VR zamućenje
+VR Chromatic Aberrations	VR hromatske aberacije
+VR Color Gradients	VR gradijenti boja
+VR Converter	VR konverter
+VR De-Noise	VR uklanjanje šuma
+VR Digital Glitch	VR digitalni glitch
+VR Fractal Noise	VR fraktalni šum
+VR Glow	VR sjaj
+VR Plane to Sphere	VR ravan u sferu
+VR Rotate Sphere	VR rotiraj sferu
+VR Sharpen	VR oštrenje
+VR Sphere to Plane	VR sfera u ravan
+Advanced Spill Suppressor	Napredni suzbijač curenja
+Color Difference Key	Ključ razlike boja
+Color Range	Raspon boja
+Difference Matte	Mat razlike
+Extract	Izdvajanje
+Inner/Outer Key	Unutrašnji/vanjski ključ
+Key Cleaner	Čistač ključa
+Line Removal	Uklanjanje linija
+Linear Color Key	Linearni ključ boje
+Screen Color Key	Ključ boje ekrana
+Screen Key	Ključ ekrana
+Unmult	Poništi premultiplikaciju
+Matte Choker	Skraćivanje mata
+Object Matte	Mat objekta
+Refine Hard Matte	Usavršavanje tvrdog mata
+Refine Soft Matte	Usavršavanje mekog mata
+Roto Brush & Refine Edge	Roto četkica i usavršavanje ivice
+Simple Choker	Jednostavno skraćivanje
+Tracked Shape Matte	Mat praćenog oblika
+Add Grain	Dodaj zrno
+Curl Noise	Šum uvijanja
+Dust & Scratches	Prašina i ogrebotine
+Fractal Noise	Fraktalni šum
+Match Grain	Uskladi zrno
+Median	Medijan
+Median (Legacy)	Medijan (staro)
+Noise	Šum
+Noise Alpha	Alfa šum
+Noise HLS	Šum HLS
+Noise HLS Auto	Šum HLS auto
+Remove Grain	Ukloni zrno
+Turbulent Noise	Turbulentni šum
+Basic 3D	Osnovni 3D
+Basic Text	Osnovni tekst
+Color Key	Ključ boje
+Gaussian Blur (Legacy)	Gausovo zamućenje (staro)
+Lightning	Munja
+Luma Key	Ključ lume
+Path Text	Tekst na putanji
+Reduce Interlace Flicker	Smanji treperenje isprepletanja
+Spill Suppressor	Suzbijač curenja
+3D Camera Tracker	3D praćenje kamere
+3D Glasses	3D naočare
+Bevel Alpha	Kosina alfe
+Bevel Edges	Kosina ivica
+Cylinder Wrap	Omotavanje cilindrom
+Environment Map	Mapa okruženja
+Radial Shadow	Radijalna sjena
+Sphere Wrap	Omotavanje sferom
+Surface Spotlight	Površinski reflektor
+Ball Grid	Mreža kuglica
+Bubbles	Mjehurići
+Card Dance	Ples karata
+Caustics	Kaustika
+Foam	Pjena
+Liquid Particles	Tečne čestice
+Particle Emitter 2D	Emiter čestica 2D
+Particle Emitter 3D	Emiter čestica 3D
+Particle Playground	Igralište čestica
+Pixel Scatter	Rasipanje piksela
+Pixel Shatter	Razbijanje piksela
+Rainfall	Kiša
+Shatter	Razbijanje
+Snowfall	Snijeg
+Starfield	Zvjezdano polje
+Surface Fibers	Površinska vlakna
+Water Ripples	Vodeni talasi
+Wave World	Svijet talasa
+Block Reveal	Otkrivanje bloka
+Brush Strokes	Potezi kistom
+Cartoon	Karikatura
+Channel Threshold	Prag kanala
+Color Emboss	Reljef u boji
+Edge Tile Repeat	Ponavljanje ivičnih pločica
+Emboss	Reljef
+Film Burn	Opekotina od filma
+Find Edges	Pronađi ivice
+Glass Relief	Stakleni reljef
+Glow	Sjaj
+Hexagonal Tiles	Šesterokutne pločice
+Kaleidoscope	Kalejdoskop
+Mosaic	Mozaik
+Motion Tile	Pokretne pločice
+Palette Map	Mapa palete
+Plastic Shading	Plastično sjenčenje
+Posterize	Posterizacija
+RGB Threshold	RGB prag
+Roughen Edges	Nazubljivanje ivica
+Scatter	Raspršivanje
+Strobe Light	Stroboskopsko svjetlo
+Texturize	Teksturiranje
+Threshold	Prag
+Vignette	Vinjeta
+Numbers	Brojevi
+Echo	Odjek
+Pixel Motion Blur	Zamućenje pokreta piksela
+Posterize Time	Posterizacija vremena
+Temporal Blend	Vremensko miješanje
+Temporal Motion Blur	Vremensko zamućenje pokreta
+Time Difference	Vremenska razlika
+Time Displacement	Vremensko pomjeranje
+Timewarp	Vremensko izobličenje
+Block Dissolve	Rastvaranje blokova
+Card Wipe	Brisanje karticom
+Glass Wipe	Brisanje staklom
+Gradient Wipe	Brisanje gradijentom
+Grid Wipe	Brisanje mrežom
+Iris Wipe	Brisanje irisom
+Light Wipe	Brisanje svjetlom
+Line Sweep	Brisanje linijom
+Linear Wipe	Linearno brisanje
+Luminance Image Wipe	Brisanje slikom svjetline
+Radial Scale Wipe	Radijalno brisanje skalom
+Radial Wipe	Radijalno brisanje
+Scale Wipe	Brisanje skalom
+Serrated Wipe	Nazubljeno brisanje
+Twist Wipe	Brisanje uvijanjem
+Venetian Blinds	Brisanje žaluzinama
+Warp Dissolve	Rastvaranje izobličenjem
+Apply Color LUT	Primijeni LUT boja
+Cineon Converter	Cineon konverter
+Color Profile Converter	Konverter profila boja
+Face Measurements	Mjerenja lica
+Face Track Points	Tačke praćenja lica
+Grow Bounds	Uvećaj granice
+HDR Compander	HDR kompander
+HDR Highlight Compression	HDR kompresija isticanja
+Out-of-Range Display	Prikaz van opsega
+3D Channel	3D kanal
+Blur & Sharpen	Zamuti i oštri
+Color Correction	Korekcija boje
+Distort	Izobliči
+Expression Controls	Kontrole izraza
+Generate	Generiši
+Immersive Video	Imerzivni video
+Keying	Ključanje
+Matte	Mat
+Noise & Grain	Šum i zrno
+Obsolete	Zastarjelo
+Perspective	Perspektiva
+Simulation	Simulacija
+Stylize	Stilizuj
+Utility	Uslužno
+Assign Shortcut to “{}” Workspace	Dodijeli prečicu radnom prostoru „{}”
+Assign Shortcut to “{}”	Dodijeli prečicu za „{}”
+Reveal in Explorer	Prikaži u Exploreru
+Reveal in File Manager	Prikaži u upravitelju datoteka
+Can't Undo	Ne može se poništiti
+Can't Redo	Ne može se ponovo učiniti

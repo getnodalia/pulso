@@ -1,0 +1,2081 @@
+Front	Etu
+Bevel	Viiste
+Side	Sivu
+Back	Taka
+Color	Väri
+Pulso	Pulso
+About Pulso...	Tietoja Pulsosta...
+Settings...	Asetukset...
+General...	Yleiset...
+Startup & Repair...	Käynnistys ja korjaus...
+Project...	Projekti...
+Composition...	Kompositio...
+Previews...	Esikatselut...
+Appearance...	Ulkoasu...
+Grids & Guides...	Ruudukot ja ohjeviivat...
+Labels...	Tunnisteet...
+Type...	Teksti...
+Import...	Tuo...
+Export...	Vie...
+Audio...	Ääni...
+Disk...	Levy...
+Memory & CPU...	Muisti ja suoritin...
+Video...	Video...
+3D...	3D...
+Scripting & Expressions...	Komentosarjat ja lausekkeet...
+Hide Pulso	Piilota Pulso
+Hide Others	Piilota muut
+Show All	Näytä kaikki
+Quit Pulso	Sulje Pulso
+File	Tiedosto
+New	Uusi
+New Project	Uusi projekti
+New Project from Template...	Uusi projekti mallipohjasta...
+New Folder	Uusi kansio
+Open Project...	Avaa projekti...
+Open Recent	Avaa viimeisin
+Clear Recent Projects	Tyhjennä viimeiset projektit
+Close	Sulje
+Close Project	Sulje projekti
+Save	Tallenna
+Save As	Tallenna nimellä
+Save As...	Tallenna nimellä...
+Save a Copy...	Tallenna kopio...
+Save a Copy As XML...	Tallenna kopio XML-muodossa...
+Save as Template...	Tallenna mallipohjana...
+Increment and Save	Kasvata versionumero ja tallenna
+Revert	Palauta tallennettu
+Import	Tuo
+File...	Tiedosto...
+Multiple Files...	Useita tiedostoja...
+Adobe Premiere Pro Project...	Adobe Premiere Pro -projekti...
+Adobe After Effects Project...	Adobe After Effects -projekti...
+Pulso Project...	Pulso-projekti...
+Placeholder...	Paikkamerkki...
+Solid...	Väritaso...
+Lottie...	Lottie...
+Vanishing Point (.vpe)...	Hävittäjäpiste (.vpe)...
+Essential Graphics Template...	Olennaiset grafiikat -mallipohja...
+Import Recent Footage	Tuo viimeisin materiaali
+Clear Recent Footage	Tyhjennä viimeisin materiaali
+Export	Vie
+Add to Render Queue	Lisää renderointijonoon
+Lottie JSON...	Lottie JSON...
+Find	Etsi
+Add Footage to Comp	Lisää materiaali kompositioon
+New Comp from Selection...	Uusi kompositio valinnasta...
+Dependencies	Riippuvuudet
+Collect Files...	Kerää tiedostot...
+Consolidate All Footage	Yhdistä kaikki materiaali
+Remove Unused Footage	Poista käyttämätön materiaali
+Reduce Project	Pienennä projekti
+Find Missing Effects	Etsi puuttuvat tehosteet
+Find Missing Fonts	Etsi puuttuvat fontit
+Find Missing Footage	Etsi puuttuva materiaali
+Relink Missing Footage...	Linkitä puuttuva materiaali uudelleen...
+Watch Folder...	Valvontakansio...
+Scripts	Komentosarjat
+Install Script File...	Asenna komentosarjatiedosto...
+Install ScriptUI Panel...	Asenna ScriptUI-paneeli...
+Run Script File...	Suorita komentosarjatiedosto...
+Recent Script Files	Viimeisimmät komentosarjatiedostot
+Create Proxy	Luo proxy
+Still...	Still-kuva...
+Movie...	Elokuva...
+Set Proxy	Aseta proxy
+None	Ei mitään
+Interpret Footage	Tulkitse materiaali
+Main...	Pääasetukset...
+Proxy...	Proxy...
+Remember Interpretation	Muista tulkinta
+Apply Interpretation	Käytä tulkintaa
+Replace Footage	Korvaa materiaali
+With Layered Comp	Kerroksellisella kompositiolla
+Reload Footage	Lataa materiaali uudelleen
+Reveal in Finder	Näytä Finderissa
+Project Settings...	Projektin asetukset...
+Exit	Lopeta
+Edit	Muokkaa
+Undo	Kumoa
+Redo	Tee uudelleen
+History	Historia
+Quick Apply...	Pikasovellus...
+Cut	Leikkaa
+Copy	Kopioi
+Copy with Property Links	Kopioi ominaisuuslinkkien kanssa
+Copy with Relative Property Links	Kopioi suhteellisten ominaisuuslinkkien kanssa
+Copy Expression Only	Kopioi vain lauseke
+Paste	Liitä
+Paste Reversed Keyframes	Liitä avainkehykset käänteisesti
+Paste Text and Match Formatting	Liitä teksti ja sovita muotoilu
+Paste Text Formatting Only	Liitä vain tekstin muotoilu
+Clear	Tyhjennä
+Duplicate	Kahdenna
+Split Layer	Jaa kerros
+Lift Work Area	Nosta työalue
+Extract Work Area	Poista työalue
+Select All	Valitse kaikki
+Deselect All	Poista valinnat
+Label	Tunniste
+Select Label Group	Valitse tunnisteryhmä
+Red	Punainen
+Yellow	Keltainen
+Aqua	Vedenvihreä
+Pink	Vaaleanpunainen
+Lavender	Laventeli
+Peach	Persikka
+Sea Foam	Merivaahto
+Blue	Sininen
+Green	Vihreä
+Purple	Violetti
+Orange	Oranssi
+Brown	Ruskea
+Fuchsia	Fuksia
+Cyan	Syaani
+Sandstone	Hiekkakivi
+Dark Green	Tummanvihreä
+Edit Label Colors...	Muokkaa tunnisteiden värejä...
+Select Keyframe Label Group	Valitse avainkehysten tunnisteryhmä
+On Selected Layers	Valituissa kerroksissa
+On All Layers	Kaikissa kerroksissa
+Visible Keyframes on Selected Layers	Näkyvät avainkehykset valituissa kerroksissa
+Visible Keyframes on All Layers	Näkyvät avainkehykset kaikissa kerroksissa
+Purge	Tyhjennä
+All Cache...	Kaikki välimuisti...
+All Memory & Disk Cache...	Kaikki muisti- ja levyvälimuisti...
+All Memory	Kaikki muisti
+All Disk Cache...	Kaikki levyvälimuisti...
+All 3D Cache...	Kaikki 3D-välimuisti...
+Image Cache Memory	Kuvavälimuistin muisti
+Snapshot	Pikakuva
+Edit Original...	Muokkaa alkuperäistä...
+Templates	Mallipohjat
+Render Settings...	Renderointiasetukset...
+Output Module...	Tulostusmoduuli...
+Keyboard Shortcuts	Pikanäppäimet
+Preferences	Asetukset
+Composition	Kompositio
+New Composition...	Uusi kompositio...
+Composition Settings...	Komposition asetukset...
+Set Poster Time	Aseta julisteen aika
+Trim Comp to Work Area	Leikkaa kompositio työalueeseen
+Crop Comp to Region of Interest	Rajaa kompositio kiinnostavalle alueelle
+Crop Comp to Selected Layer(s) Bounds	Rajaa kompositio valittujen kerrosten rajoihin
+Add Output Module	Lisää tulostusmoduuli
+Preview	Esikatselu
+Play Current Preview	Toista nykyinen esikatselu
+Cache Frames When Idle	Tallenna kuvat välimuistiin lepotilassa
+Audio	Ääni
+Save Frame As	Tallenna kuva nimellä
+Photoshop Layers...	Photoshop-kerrokset...
+ProEXR...	ProEXR...
+Copy Frame to Clipboard	Kopioi kuva leikepöydälle
+Pre-render...	Esirenderöi...
+Save Current Preview...	Tallenna nykyinen esikatselu...
+Open in Essential Graphics	Avaa Olennaiset grafiikat -paneelissa
+Responsive Design — Time	Responsiivinen suunnittelu — aika
+Create Intro	Luo johdanto
+Create Outro	Luo lopetus
+Create Protected Region from Work Area	Luo suojattu alue työalueesta
+Composition Flowchart	Komposition vuokaavio
+Composition Mini-Flowchart	Komposition pieni vuokaavio
+VR	VR
+Create VR Environment...	Luo VR-ympäristö...
+Extract Cubemap...	Pura kuutiokartta...
+Layer	Kerros
+Text	Teksti
+Light...	Valo...
+Camera...	Kamera...
+Null Object	Nollaobjekti
+Shape Layer	Muotokerros
+Adjustment Layer	Säätökerros
+Content-Aware Fill Layer...	Sisältötietoinen täyttökerros...
+3D Primitive...	3D-perusmuoto...
+Cube	Kuutio
+Sphere	Pallo
+Plane	Taso
+Torus	Torus
+Cone	Kartio
+Cylinder	Sylinteri
+Layer Settings...	Kerroksen asetukset...
+Open Layer	Avaa kerros
+Open Layer Source	Avaa kerroksen lähde
+Mask	Maski
+New Mask	Uusi maski
+Mask Shape...	Maskin muoto...
+Mask Feather...	Maskin pehmennys...
+Mask Opacity...	Maskin peittävyys...
+Mask Expansion...	Maskin laajennus...
+Reset Mask	Palauta maski
+Remove Mask	Poista maski
+Remove All Masks	Poista kaikki maskit
+Track Mask	Seuraa maskia
+Mode	Tila
+Add	Lisää
+Subtract	Vähennä
+Intersect	Leikkaus
+Lighten	Vaalenna
+Darken	Tummenna
+Difference	Erotus
+Inverted	Käännetty
+Locked	Lukittu
+Motion Blur	Liikesumennus
+Same As Layer	Sama kuin kerros
+On	Päällä
+Off	Pois
+Feather Falloff	Pehmennyksen häivytys
+Smooth	Sileä
+Linear	Lineaarinen
+Unlock All Masks	Avaa kaikkien maskien lukitus
+Lock Other Masks	Lukitse muut maskit
+Hide Locked Masks	Piilota lukitut maskit
+Mask and Shape Path	Maski ja muotopolku
+RotoBezier	RotoBezier
+Closed	Suljettu
+Convert To Bezier Path	Muunna Bézier-polkuksi
+Set First Vertex	Aseta ensimmäinen kärkipiste
+Free Transform Points	Vapaasti muunnettavat pisteet
+Quality	Laatu
+Best	Paras
+Draft	Luonnos
+Wireframe	Rautalankamalli
+Bilinear	Bilineaarinen
+Bicubic	Bikuutio
+Switches	Kytkimet
+Hide Other Video	Piilota muu video
+Show All Video	Näytä kaikki video
+Unlock All Layers	Avaa kaikkien kerrosten lukitus
+Enable Expressions	Ota lausekkeet käyttöön
+Disable Expressions	Poista lausekkeet käytöstä
+Shy	Piilo
+Lock	Lukitse
+Video	Video
+Solo	Solo
+Effect	Tehoste
+Collapse	Tiivistä
+Transform	Muunnos
+Reset	Palauta
+Anchor Point...	Ankkuripiste...
+Position...	Sijainti...
+Scale...	Skaala...
+Orientation...	Suunta...
+Rotation...	Kierto...
+Opacity...	Peittävyys...
+Flip Horizontal	Käännä vaakasuunnassa
+Flip Vertical	Käännä pystysuunnassa
+Center In View	Keskitä näkymään
+Center Anchor Point in Layer Content	Keskitä ankkuripiste kerroksen sisältöön
+Fit to Comp	Sovita kompositioon
+Fit to Comp Width	Sovita komposition leveyteen
+Fit to Comp Height	Sovita komposition korkeuteen
+Auto-Orient...	Automaattinen suunta...
+Time	Aika
+Enable Time Remapping	Ota aikakartoitus käyttöön
+Time-Reverse Layer	Käännä kerroksen aika
+Time Stretch...	Aikavenytys...
+Freeze Frame	Pysäytä kuva
+Freeze On Last Frame	Pysäytä viimeiseen kuvaan
+Align Video to Data	Kohdista video dataan
+Frame Blending	Kuvien yhdistäminen
+Frame Mix	Kuvasekoitus
+Pixel Motion	Pikselin liike
+3D Layer	3D-kerros
+Guide Layer	Ohjekerros
+Environment Layer	Ympäristökerros
+Markers	Merkit
+Add Marker	Lisää merkki
+Update Markers From Source	Päivitä merkit lähteestä
+Lock Markers	Lukitse merkit
+Delete All Markers	Poista kaikki merkit
+Preserve Transparency	Säilytä läpinäkyvyys
+Blending Mode	Sekoitustila
+Normal	Normaali
+Dissolve	Sulautus
+Dancing Dissolve	Vaihteleva sulautus
+Multiply	Kertova
+Color Burn	Värin palaminen
+Classic Color Burn	Klassinen värin palaminen
+Linear Burn	Lineaarinen palaminen
+Darker Color	Tummempi väri
+Screen	Kirkasta
+Color Dodge	Värin kirkastus
+Classic Color Dodge	Klassinen värin kirkastus
+Linear Dodge	Lineaarinen kirkastus
+Lighter Color	Vaaleampi väri
+Overlay	Peitto
+Soft Light	Pehmeä valo
+Hard Light	Kova valo
+Linear Light	Lineaarinen valo
+Vivid Light	Eloisa valo
+Pin Light	Neulavalo
+Hard Mix	Kova sekoitus
+Classic Difference	Klassinen erotus
+Exclusion	Poissulkeminen
+Divide	Jako
+Hue	Sävy
+Saturation	Kylläisyys
+Luminosity	Kirkkaus
+Stencil Alpha	Stencil-alfa
+Stencil Luma	Stencil-luma
+Silhouette Alpha	Siluetti-alfa
+Silhouette Luma	Siluetti-luma
+Alpha Add	Alfa-lisäys
+Luminescent Premul	Hehkuva premul
+Next Blending Mode	Seuraava sekoitustila
+Previous Blending Mode	Edellinen sekoitustila
+Track Matte	Seurantamatte
+No Track Matte	Ei seurantamattea
+Alpha Matte	Alfamatte
+Alpha Inverted Matte	Käännetty alfamatte
+Luma Matte	Luma-matte
+Luma Inverted Matte	Käännetty luma-matte
+Matte with Layer Above	Matte ylemmästä kerroksesta
+Matte with Layer Below	Matte alemmasta kerroksesta
+Layer Styles	Kerrostyylit
+Layer Style Options...	Kerrostyylin asetukset...
+Convert to Editable Styles	Muunna muokattaviksi tyyleiksi
+Remove All	Poista kaikki
+Drop Shadow	Varjo
+Inner Shadow	Sisävarjo
+Outer Glow	Ulkohehku
+Inner Glow	Sisähehku
+Bevel and Emboss	Viiste ja kohokuvio
+Satin	Satiini
+Color Overlay	Värin peitto
+Gradient Overlay	Liukuvärin peitto
+Stroke	Reunaviiva
+Group Shapes	Ryhmitä muodot
+Ungroup Shapes	Pura muotojen ryhmitys
+Arrange	Järjestä
+Bring Layer to Front	Tuo kerros etualalle
+Bring Layer Forward	Tuo kerros eteenpäin
+Send Layer Backward	Vie kerros taaksepäin
+Send Layer to Back	Vie kerros taustalle
+Reveal	Näytä
+Reveal Layer Source in Project	Näytä kerroksen lähde projektissa
+Reveal Layer in Project Flowchart	Näytä kerros projektin vuokaaviossa
+Reveal Composition in Project	Näytä kompositio projektissa
+Reveal Expression Errors	Näytä lausekevirheet
+Create	Luo
+Convert to Editable Text	Muunna muokattavaksi tekstiksi
+Create Shapes from Text	Luo muotoja tekstistä
+Create Masks from Text	Luo maskeja tekstistä
+Create Shapes from Vector Layer	Luo muotoja vektorikerroksesta
+Create Keyframes from Data	Luo avainkehyksiä datasta
+Null Controllers for Positional Points	Nollaohjaimet sijaintipisteille
+Null Controllers for Path Points	Nollaohjaimet polkupisteille
+Nulls Following Path Points	Nollat seuraavat polkupisteitä
+Null Tracing Along Path	Nollan seuranta polkua pitkin
+Create 3D Layer Instance	Luo 3D-kerroksen instanssi
+Camera	Kamera
+Create Camera from 3D View	Luo kamera 3D-näkymästä
+Create Stereo 3D Rig	Luo stereo-3D-valjaat
+Create Orbit Null	Luo kiertävä nolla
+Create Cameras from 3D Model	Luo kamerat 3D-mallista
+Link Focus Distance to Point of Interest	Linkitä tarkennusetäisyys kiinnostuksen kohteeseen
+Link Focus Distance to Layer	Linkitä tarkennusetäisyys kerrokseen
+Set Focus Distance to Layer	Aseta tarkennusetäisyys kerrokseen
+Camera Settings...	Kameran asetukset...
+Reset 3D View	Palauta 3D-näkymä
+Light	Valo
+Create Lights from 3D Model	Luo valot 3D-mallista
+Control Light with Camera	Ohjaa valoa kameralla
+Create Environment Light Background Layer	Luo ympäristövalon taustakerros
+Material	Materiaali
+Reveal Material Source in Project	Näytä materiaalin lähde projektissa
+Reset Material	Palauta materiaali
+Duplicate and Assign Material	Kahdenna ja määritä materiaali
+Auto-trace...	Automaattijäljitys...
+Pre-compose...	Esikomponoi...
+Scene Edit Detection...	Kohtauksen leikkauksen tunnistus...
+Effect Controls	Tehosteohjaimet
+Last Effect	Viimeisin tehoste
+Manage Effects...	Hallitse tehosteita...
+Load Effect Plug-in...	Lataa tehostelisäosa...
+Load Plug-ins Through Helper...	Lataa lisäosat apuohjelman kautta...
+Scan for Effect Helpers	Etsi tehosteapuohjelmia
+Animation	Animaatio
+Save Animation Preset...	Tallenna animaatioesiasetus...
+Apply Animation Preset...	Käytä animaatioesiasetusta...
+Recent Animation Presets	Viimeisimmät animaatioesiasetukset
+Clear Recent Presets	Tyhjennä viimeisimmät esiasetukset
+Browse Presets...	Selaa esiasetuksia...
+Text Animation Presets	Tekstianimaation esiasetukset
+Typewriter	Kirjoituskone
+Fade Up Characters	Merkit häipyvät ylös
+Bounce In Words	Sanat pomppaavat sisään
+Tracking In	Sisään kirjainvälityksellä
+Scramble	Sekoitus
+Blur In	Sisään sumennuksella
+Jitter	Tärinä
+Drop In Lines	Rivit putoavat sisään
+Add Keyframe	Lisää avainkehys
+Toggle Hold Keyframe	Vaihda pitoavainkehys
+Mute Keyframes	Mykistä avainkehykset
+Unmute Keyframes	Poista avainkehysten mykistys
+Keyframe Interpolation...	Avainkehysten interpolointi...
+Keyframe Velocity...	Avainkehysten nopeus...
+Keyframe Assistant	Avainkehysavustaja
+Convert Audio to Keyframes	Muunna ääni avainkehyksiksi
+Convert Expression to Keyframes	Muunna lauseke avainkehyksiksi
+Easy Ease	Helppo pehmennys
+Easy Ease In	Helppo pehmennys sisään
+Easy Ease Out	Helppo pehmennys ulos
+Exponential Scale	Eksponentiaalinen skaala
+RPF Camera Import	RPF-kameran tuonti
+Sequence Layers...	Järjestä kerrokset peräkkäin...
+Time-Reverse Keyframes	Käännä avainkehysten aika
+Animate Text	Animoi teksti
+Enable Per-character 3D	Ota merkkikohtainen 3D käyttöön
+Anchor Point	Ankkuripiste
+Position	Sijainti
+Scale	Skaala
+Skew	Vinous
+Rotation	Kierto
+Opacity	Peittävyys
+All Transform Properties	Kaikki muunnosominaisuudet
+Fill Color	Täyttöväri
+RGB	RGB
+Brightness	Kirkkaus
+Stroke Color	Reunaviivan väri
+Stroke Width	Reunaviivan paksuus
+Tracking	Kirjainväli
+Line Anchor	Rivin ankkuri
+Line Spacing	Riviväli
+Character Offset	Merkin siirtymä
+Character Value	Merkin arvo
+Blur	Sumennus
+Variable Font Axes	Muuttuvan fontin akselit
+Add Text Selector	Lisää tekstivalitsin
+Range	Alue
+Wiggly	Aaltoileva
+Expression	Lauseke
+Remove All Text Animators	Poista kaikki tekstianimaattorit
+Add Expression	Lisää lauseke
+Add Property to Essential Graphics	Lisää ominaisuus Olennaisiin grafiikoihin
+Separate Dimensions	Erota ulottuvuudet
+Track Camera	Seuraa kameraa
+Warp Stabilizer VFX	Vääristymävakain VFX
+Track Motion	Seuraa liikettä
+Stabilize Motion	Vakauta liike
+Track this Property	Seuraa tätä ominaisuutta
+Reveal Properties with Keyframes	Näytä avainkehyksin muokatut ominaisuudet
+Reveal Properties with Animation	Näytä animoidut ominaisuudet
+Reveal All Modified Properties	Näytä kaikki muokatut ominaisuudet
+View	Näytä
+New Viewer	Uusi katselin
+Split with New Locked Viewer	Jaa uudella lukitulla katselimella
+Zoom In	Lähennä
+Zoom Out	Loitonna
+Resolution	Resoluutio
+Full	Täysi
+Half	Puoli
+Third	Kolmannes
+Quarter	Neljännes
+Custom...	Mukautettu...
+Use Display Color Management	Käytä näytön värinhallintaa
+Simulate Output	Simuloi tulostus
+No Output Simulation	Ei tulostussimulointia
+HDTV (Rec. 709)	HDTV (Rec. 709)
+SDTV NTSC	SDTV NTSC
+SDTV PAL	SDTV PAL
+Legacy Macintosh RGB (Gamma 1.8)	Vanha Macintosh-RGB (gamma 1,8)
+Internet Standard RGB (sRGB)	Internetin vakio-RGB (sRGB)
+UHDTV (Rec. 2020)	UHDTV (Rec. 2020)
+Display P3	Display P3
+Linear (1.0 Gamma)	Lineaarinen (gamma 1,0)
+My Custom RGB...	Oma mukautettu RGB...
+Show Rulers	Näytä viivaimet
+Panel Background Color	Paneelin taustaväri
+Black	Musta
+Dark Gray	Tummanharmaa
+Medium Gray (Default)	Keskiharmaa (oletus)
+Light Gray	Vaaleanharmaa
+White	Valkoinen
+Custom	Mukautettu
+Select Custom Background Color...	Valitse mukautettu taustaväri...
+Show Guides	Näytä ohjeviivat
+Snap to Guides	Kohdista ohjeviivoihin
+Lock Guides	Lukitse ohjeviivat
+Add Guide...	Lisää ohjeviiva...
+Add Percentage Guide...	Lisää prosenttiohjeviiva...
+Convert Guides to Percentage	Muunna ohjeviivat prosenteiksi
+Convert Guides to Pixels	Muunna ohjeviivat pikseleiksi
+Clear Guides	Tyhjennä ohjeviivat
+Import Guides...	Tuo ohjeviivat...
+Export Guides...	Vie ohjeviivat...
+Show Grid	Näytä ruudukko
+Snap to Grid	Kohdista ruudukkoon
+Snapping	Kohdistus
+View Options...	Näkymän asetukset...
+Show Layer Controls	Näytä kerroshallinta
+Switch View Layout	Vaihda näkymäasettelua
+1 View	1 näkymä
+2 Views	2 näkymää
+4 Views	4 näkymää
+Share View Options	Jaa näkymäasetukset
+Switch 3D View	Vaihda 3D-näkymää
+Active Camera	Aktiivinen kamera
+Default	Oletus
+Left	Vasen
+Top	Ylä
+Right	Oikea
+Bottom	Ala
+Custom View 1	Mukautettu näkymä 1
+Custom View 2	Mukautettu näkymä 2
+Custom View 3	Mukautettu näkymä 3
+Assign Shortcut to 3D View	Määritä pikanäppäin 3D-näkymälle
+Switch to Last 3D View	Vaihda viimeisimpään 3D-näkymään
+Look at Selected Layers	Katso valittuja kerroksia
+Look at All Layers	Katso kaikkia kerroksia
+Go to Time...	Siirry aikaan...
+Enter Full Screen	Siirry koko näytön tilaan
+Window	Ikkuna
+Workspace	Työtila
+Review	Tarkistus
+Learn	Opi
+Small Screen	Pieni näyttö
+Standard	Vakio
+All Panels	Kaikki paneelit
+Effects	Tehosteet
+Essential Graphics	Olennaiset grafiikat
+Minimal	Minimaalinen
+Motion Tracking	Liikkeenseuranta
+Paint	Maalaus
+Undocked Panels	Irrotetut paneelit
+Reset to Saved Layout	Palauta tallennettu asettelu
+Save Changes to this Workspace	Tallenna muutokset tähän työtilaan
+Save as New Workspace...	Tallenna uutena työtilana...
+Edit Workspaces...	Muokkaa työtiloja...
+Assign Shortcut to Workspace	Määritä pikanäppäin työtilalle
+Align	Tasaa
+Brushes	Siveltimet
+Character	Merkki
+Content-Aware Fill	Sisältötietoinen täyttö
+Effects & Presets	Tehosteet ja esiasetukset
+Info	Tiedot
+Video Scopes	Videovalvonta
+Mask Interpolation	Maskin interpolointi
+Media Browser	Mediaselain
+Metadata	Metatiedot
+Motion Sketch	Liikeluonnos
+Paragraph	Kappale
+Progress	Edistyminen
+Properties	Ominaisuudet
+Script Console	Komentosarjakonsoli
+Smoother	Tasoittaja
+Tools	Työkalut
+Tracker	Seurain
+Wiggler	Värähtelijä
+Flowchart	Vuokaavio
+Footage	Materiaali
+Project	Projekti
+Render Queue	Renderointijono
+Timeline	Aikajana
+Create Nulls From Paths	Luo nollat poluista
+VR Comp Editor	VR-komposition muokkain
+Help	Ohje
+Pulso Help...	Pulson ohje...
+Scripting Help...	Komentosarjojen ohje...
+Expression Reference...	Lausekeviite...
+Effect Reference...	Tehosteviite...
+Animation Presets...	Animaatioesiasetukset...
+Keyboard Shortcuts...	Pikanäppäimet...
+In-App Tutorials...	Sovelluksen sisäiset opetusohjelmat...
+Online Tutorials...	Verkko-opetusohjelmat...
+System Compatibility Report...	Järjestelmän yhteensopivuusraportti...
+Enable Logging	Ota lokitus käyttöön
+Reveal Logging File	Näytä lokitiedosto
+Provide Feedback...	Anna palautetta...
+Nodalia Website	Nodalian verkkosivusto
+Pulso Home Page	Pulson kotisivu
+Pulso on GitHub	Pulso GitHubissa
+Open Demo Project	Avaa esittelyprojekti
+Quick Set Anchor	Pikavalitse ankkuri
+Top Left	Vasen yläkulma
+Top Right	Oikea yläkulma
+Center	Keskus
+Bottom Left	Vasen alakulma
+Bottom Right	Oikea alakulma
+Un-precompose	Pura esikomponointi
+Install Effect Plug-in...	Asenna tehostelisäosa...
+Install Effect Plug-in Bundle (Folder)...	Asenna tehostelisäosapaketti (kansio)...
+Plug-in Library...	Lisäosakirjasto...
+Click to sample color	Napsauta näytteistääksesi väri
+Add to favorites	Lisää suosikkeihin
+Remove from favorites	Poista suosikeista
+   OK   	   OK\s\s\s
+  Delete  	  Poista\s\s
+ Open Auto-Save 	 Avaa automaattitallennus\s
+(missing)	(puuttuu)
+360 View Orientation	360 °:n näkymän suunta
+3:2 Pulldown: {}	3:2-pulldown: {}
+A clean-room, open-source compositor for motion graphics and visual effects: native on macOS, Windows and Linux, and in the browser. Part of the Nodalia family of creative apps.	Avoimen lähdekoodin sovellus liikegrafiikkaan ja visuaalisiin tehosteisiin, joka on suunniteltu puhtaasti alusta alkaen: natiivi macOS-, Windows- ja Linux-järjestelmissä sekä selaimessa. Osa Nodalian luovien sovellusten perhettä.
+About Pulso	Tietoja Pulsosta
+About...	Tietoja...
+Active	Aktiivinen
+Active Camera ({})	Aktiivinen kamera ({})
+Alpha	Alfa
+Adapt Feature On Every Frame	Mukauta piirre jokaiseen kuvaan
+Adaptive Sample Limit:	Mukautuva näytteiden raja:
+Add Animator	Lisää animaattori
+Add Comment	Lisää kommentti
+Add Formatting	Lisää muotoilu
+Add Group	Lisää ryhmä
+Add Mirror	Lisää peili
+Add Selected As	Lisää valitut nimellä
+Add a comment	Lisää kommentti
+Add a shape, fill, stroke or path operation	Lisää muoto, täyttö, reunaviiva tai polkutoiminto
+Add to Composition	Lisää kompositioon
+Add to Favorites	Lisää suosikkeihin
+Add:	Lisää:
+Adjust Exposure (stops)	Säädä valotusta (pysäytykset)
+Adjust composition duration to the time span of the selected layers	Säädä komposition kesto valittujen kerrosten aikaväliin
+Advanced	Lisäasetukset
+Advanced 3D	Laajennettu 3D
+Align Layers to:	Tasaa kerrokset:
+All six face cameras turn together; the scene is not changed.	Kaikki kuusi kasvokameraa kääntyvät yhdessä; kohtausta ei muuteta.
+Anchor:	Ankkuri:
+Aperture	Aukko
+Appearance Mode	Ulkoasutila
+Apply Dimensions:	Käytä mittoja:
+Apply Motion To:	Käytä liike kohteeseen:
+Assign	Määritä
+Auto	Automaattinen
+Auto-saves	Automaattitallennukset
+Background Color:	Taustaväri:
+Blend Mode:	Sekoitustila:
+Blur Level	Sumennustaso
+Boundary	Raja
+Browser Storage	Selaimen tallennustila
+Browse…	Selaa…
+Brush Dynamics	Siveltimen dynamiikka
+Caching frames	Tallennetaan kuvia välimuistiin
+Cancel	Peruuta
+Import Adobe After Effects Project	Tuo Adobe After Effects -projekti
+Some parts of this project cannot be imported exactly (left out or changed):	Osia tästä projektista ei voi tuoda täsmälleen (jätetään pois tai muutetaan):
+Import Anyway	Tuo silti
+Casts Shadows	Heittää varjoja
+Change Renderer…	Vaihda renderöintimoottoria…
+Changing a shortcut creates a custom preset; the default stays as it is.	Pikanäppäimen vaihtaminen luo mukautetun esiasetuksen; oletus pysyy ennallaan.
+Channel	Kanava
+Channel:	Kanava:
+Chapter:	Luku:
+Choose...	Valitse...
+Classic 3D	Klassinen 3D
+Clear list	Tyhjennä luettelo
+Click a key to see its commands.	Napsauta näppäintä nähdäksesi sen komennot.
+Click above the bar to add an opacity stop, below it to add a color stop.	Napsauta palkin yläpuolelle lisätäksesi peittävyyspysäkin, alapuolelle lisätäksesi värin pysäkin.
+Click adds a point (½ height = no change)	Napsautus lisää pisteen (½ korkeus = ei muutosta)
+Click adds a point; drag one off to remove	Napsautus lisää pisteen; vedä piste pois poistaaksesi sen
+Click to make this viewer active	Napsauta aktivoidaksesi tämän katselimen
+Click to reveal the expression in the timeline	Napsauta näyttääksesi lausekkeen aikajanalla
+Click to show the active composition here	Napsauta näyttääksesi aktiivisen kompositio tässä
+Click, then click in the Composition panel	Napsauta ja napsauta sitten Kompositio-paneelissa
+Clone Options	Kloonausasetukset
+Clone Source Overlay:	Kloonauslähteen peitto:
+Close Panel	Sulje paneeli
+Close tutorial	Sulje opetusohjelma
+Color Depth: {}	Väridiepteys: {}
+Color:	Väri:
+Colour map	Värikartta
+Columns	Sarakkeet
+Comment:	Kommentti:
+Community	Yhteisö
+Composition Name:	Komposition nimi:
+Composition Settings ▸ 3D Renderer	Komposition asetukset ▸ 3D-renderöintimoottori
+Composition Settings…	Komposition asetukset…
+Composition marker bin: drag a marker to the time ruler	Komposition merkkisäiliö: vedä merkki aikaviivaan
+Cone Angle	Kartion kulma
+Cone Feather	Kartion pehmennys
+Constrain Proportions	Lukitse suhteet
+Continuous (Lock Outgoing to Incoming)	Jatkuva (lukitse lähtevä tulevaan)
+Cue Point	Viitepiste
+Current Render	Nykyinen renderöinti
+Dark	Tumma
+Dark Theme	Tumma teema
+Darker	Tummempi
+Default Output:	Oletustulostus:
+Default: {}	Oletus: {}
+Defaults	Oletukset
+Delete	Poista
+Delete Selected Points	Poista valitut pisteet
+Delete selected project items	Poista valitut projektikohteet
+Delete this template	Poista tämä mallipohja
+Depth of Field	Syväterävyysalue
+Distribute Layers:	Jaa kerrokset:
+Don't Recover	Älä palauta
+Don't Save	Älä tallenna
+Double-click a layer to open it in the Layer panel	Kaksoisnapsauta kerrosta avataksesi sen Kerros-paneelissa
+Double-click footage in the Project panel to open it here	Kaksoisnapsauta materiaalia Projekti-paneelissa avataksesi sen tässä
+Double-click to edit the comment	Kaksoisnapsauta muokataksesi kommenttia
+Download	Lataa
+Drag properties here from the timeline,\nor use Animation > Add Property to Essential Graphics.	Vedä ominaisuuksia tähän aikajanalta,\ntai käytä Animaatio > Lisää ominaisuus Olennaisiin grafiikoihin.
+Drag to change	Vedä muuttaaksesi
+Drag to create a guide	Vedä luodaksesi ohjeviivan
+Drag to slip the source	Vedä siirtääksesi lähdettä (slip)
+Drop Frame	Pudotuskehys
+Edit Value…	Muokkaa arvoa…
+Remove Expression	Poista lauseke
+Duration:	Kesto:
+Edit Gradient…	Muokkaa liukuvaria…
+Edit Target: {}	Muokkauskohde: {}
+Pulso didn't quit normally last time.	Pulso ei sulkeutunut normaalisti viimeksi.
+Effects & Presets options	Tehosteet ja esiasetukset -asetukset
+Copy Presets Folder Path	Kopioi esiasetuskansion polku
+Copy Source Path	Kopioi lähteen polku
+Effects: {}	Tehosteet: {}
+EXR Bit Depth: {}	EXR-bittisyvyys: {}
+EXR Compression: {}	EXR-pakkaus: {}
+EXR Compression: {} (lossy)	EXR-pakkaus: {} (häviöllinen)
+EXR Compression: {} (uncompressed at float)	EXR-pakkaus: {} (pakkaamaton float-muodossa)
+Empty folder	Tyhjä kansio
+Enable Depth of Field	Ota syväterävyysalue käyttöön
+Enable Expression	Ota lauseke käyttöön
+Enhance	Paranna
+Essential Properties — {}	Olennaiset ominaisuudet — {}
+Event	Tapahtuma
+Export Template…	Vie mallipohja…
+Expression Language Menu	Lauseke-kielen valikko
+Expression pick whip: drag onto a property	Lausekkeen valitsinköysi: vedä ominaisuuteen
+Expression:	Lauseke:
+Eyedropper: click, then click in the Composition panel	Pipetti: napsauta ja napsauta sitten Kompositio-paneelissa
+Falloff	Häivytys
+Falloff Distance	Häivytysetäisyys
+Favorites	Suosikit
+Field Render: {}	Kenttärenderöinti: {}
+Figures	Luvut
+Fill Target	Täyttökohde
+Finished	Valmis
+Flowchart: {}	Vuokaavio: {}
+Focus Distance	Tarkennusetäisyys
+Follow Feature Rotation and Scale	Seuraa piirteen kiertoa ja skaalaa
+Footage: {}	Materiaali: {}
+Format: {}	Muoto: {}
+Frame Aspect Ratio: {}	Kuvasuhde: {}
+Frame Blending: {}	Kuvien yhdistäminen: {}
+Frame Rate:	Kuvanopeus:
+Resolution:	Resoluutio:
+Frame Render Time  {}ms	Kuvan renderointiaika  {} ms
+Frame Target:	Kehyskohde:
+Freeze	Pysäytä
+Gradient Editor	Liukuväri-editori
+Grid	Ruudukko
+Guide Layers: {}	Ohjekerrokset: {}
+Guides	Ohjeviivat
+Height:	Korkeus:
+Hide This	Piilota tämä
+Histogram	Histogrammi
+Hold In Place	Pidä paikallaan
+Home	Koti
+If Confidence is Below	Jos luottamus on alle
+Import and Add to Composition	Tuo ja lisää kompositioon
+Imported media	Tuodut mediat
+Influence:	Vaikutus:
+Install from File…	Asenna tiedostosta…
+Intensity	Voimakkuus
+Key: {}	Näppäin: {}
+LEARN	OPI
+Label Colors and Names:	Tunnisteiden värit ja nimet:
+Label:	Tunniste:
+Latest auto-save: {}	Viimeisin automaattitallennus: {}
+Layer controls	Kerroshallinta
+Layer:	Kerros:
+Layer: {}	Kerros: {}
+Leave all attributes in "{}"	Jätä kaikki attribuutit kohteeseen "{}"
+Licence: {}	Lisenssi: {}
+Ligatures	Ligatuurit
+Light Theme	Vaalea teema
+Light Type	Valon tyyppi
+Lighter	Vaaleampi
+Link Selected Property	Linkitä valittu ominaisuus
+Location:	Sijainti:
+Lock Aspect Ratio to {}	Lukitse kuvasuhde arvoon {}
+Lock to Zoom	Lukitse zoomiin
+Locked: {} — {}	Lukittu: {} — {}
+Log:	Loki:
+Loop (Trace Path)	Silmukka (jäljitä polku)
+MIT OR Apache-2.0 • Fonts: Inter, JetBrains Mono (OFL)	MIT OR Apache-2.0 • Fontit: Inter, JetBrains Mono (OFL)
+Magnification ratio popup	Zoomauksen suhteen ponnahdusvalikko
+Make Comp Size	Aseta komposition koko
+Masks	Maskit
+Maximize Panel	Suurenna paneeli
+Media Replacement	Median korvaaminen
+Mesh:	Verkko:
+Diameter:	Halkaisija:
+Method Used: {}    Average Error: {} pixels	Käytetty menetelmä: {}    Keskimääräinen virhe: {} pikseliä
+Models folder: {}	Mallikansio: {}
+Modifiers:	Muokkaimet:
+More	Lisää
+More Nodalia apps	Lisää Nodalia-sovelluksia
+More tutorials	Lisää opetusohjelmia
+Motion Blur: {}	Liikesumennus: {}
+Motion Sketch: drag to record	Liikeluonnos: vedä tallentaaksesi
+Move Down	Siirrä alas
+Move Up	Siirrä ylös
+Move to Project Root	Siirrä projektin juureen
+Name	Nimi
+Name:	Nimi:
+Navigation	Navigointi
+New Comp from Selection	Uusi kompositio valinnasta
+Replace with Precomposition	Korvaa esikompositiolla
+New Duration:	Uusi kesto:
+New composition name:	Uuden komposition nimi:
+New from Render Queue item:	Uusi renderointijonon kohteesta:
+New from Template	Uusi mallipohjasta
+Next	Seuraava
+Nice work. Pick another tutorial on the Home screen's Learn tab.	Hyvin tehty. Valitse toinen opetusohjelma Koti-näytön Opi-välilehdeltä.
+No VR environments yet. Create one with Composition ▸ VR ▸ Create VR Environment…	VR-ympäristöjä ei ole vielä. Luo yksi valikosta Kompositio ▸ VR ▸ Luo VR-ympäristö…
+No audio layer selected	Ääni-kerrosta ei ole valittu
+No background jobs running	Taustatehtäviä ei ole käynnissä
+No composition markers	Komposition merkkejä ei ole
+No device list from this host; the system default output is used.	Tämä isäntä ei antanut laitelistaa; käytetään järjestelmän oletustulostusta.
+No layer selected	Kerrosta ei ole valittu
+No matching effects or presets	Ei vastaavia tehosteita tai esiasetuksia
+No matching fonts	Ei vastaavia fontteja
+Rescan Fonts	Etsi fontit uudelleen
+Variable fonts only	Vain muuttuvat fontit
+No nested compositions	Ei sisäkkäisiä kompositioita
+No shortcut	Ei pikanäppäintä
+No unlocked layer selected	Lukitsematonta kerrosta ei ole valittu
+No video	Ei videota
+Not applied: tick it in the list to add it.	Ei käytössä: valitse se luettelosta lisätäksesi sen.
+Not assigned	Ei määritetty
+Note: Shadows are only cast from layers with Cast Shadows enabled.	Huomautus: Varjoja heittävät vain kerrokset, joissa Heittää varjoja on käytössä.
+Notify	Ilmoita
+OK	OK
+Offset:	Siirto:
+On ({}) stop:	Pysäytyksessä ({}):
+One-Node Camera	Yksisolmuinen kamera
+Opacity:	Peittävyys:
+Open Composition	Avaa kompositio
+used once	käytetty kerran
+used {} times	käytetty {} kertaa
+Compositions that use this item	Tätä kohdetta käyttävät kompositiot
+Open Last Saved Project	Avaa viimeksi tallennettu projekti
+Open New Composition	Avaa uusi kompositio
+Open Output	Avaa tuloste
+Open a composition to build Essential Graphics	Avaa kompositio Olennaisten grafiikoiden luomiseksi
+Open a composition to see its scopes	Avaa kompositio nähdäksesi sen valvonnat
+Open a composition to track motion.	Avaa kompositio liikkeen seurantaa varten.
+Opus Tuning: {}	Opus-viritys: {}
+Original Duration:	Alkuperäinen kesto:
+Output Cycle: {}	Tulostuksen sykli: {}
+Output To:	Tulosta:
+Parameter Name:	Parametrin nimi:
+Parent pick whip: drag onto a layer	Isäntävalitsinköysi: vedä kerrokseen
+Track Matte pick whip: drag onto a layer	Seurantamatten valitsinköysi: vedä kerrokseen
+Pixel Aspect Ratio:	Pikselin kuvasuhde:
+Play/Stop	Toista/Pysäytä
+Playing on Video Preview	Toistetaan videoesikatselussa
+Post-Render Action: {}	Renderöinnin jälkeinen toiminto: {}
+Preserve frame rate when nested or in render queue	Säilytä kuvanopeus sisäkkäin tai renderointijonossa
+Preserve resolution when nested	Säilytä resoluutio sisäkkäin
+Preset	Esiasetus
+Preset:	Esiasetus:
+Presets	Esiasetukset
+Previous	Edellinen
+Primary:	Ensisijainen:
+Process Before Match	Käsittele ennen vastaavuuden etsintää
+Profile: {}	Profiili: {}
+Project color depth: click to cycle 8/16/32 bpc, Alt-click for Project Settings	Projektin väridiepteys: napsauta vaihtaaksesi 8/16/32 bpc; Alt-napsautus projektin asetuksiin
+Project: {}	Projekti: {}
+Projects	Projektit
+Property pick whip: drag onto a property	Ominaisuuden valitsinköysi: vedä ominaisuuteen
+Protected Region	Suojattu alue
+Proxy Use: {}	Proxyn käyttö: {}
+Push All to Comp	Siirrä kaikki kompositioon
+Radius	Säde
+Rate Control: {}	Nopeudensäätö: {}
+Recent	Viimeisimmät
+Recording	Tallennus
+Remove	Poista
+Rename	Nimeä uudelleen
+Render: {} ms  •  UI {} fps{}	Renderointi: {} ms  •  UI {} fps{}
+Renderer:	Renderöintimoottori:
+Request Persistent Storage	Pyydä pysyvää tallennustilaa
+Reset Labels	Palauta tunnisteet
+Reset Preset	Palauta esiasetus
+Reset to Default	Palauta oletukset
+Resolution/Down Sample Factor Popup	Resoluution/alasnäytteistyskertoimen ponnahdusikkuna
+Restore Panel Size	Palauta paneelin koko
+Revert All	Palauta kaikki
+Roman Hanging Punctuation	Latinalainen riippuva välimerkitys
+Roving:	Liikkuva:
+Ruler zero point (drag to move, double-click to reset)	Viivaimen nollapiste (vedä siirtääksesi, kaksoisnapsauta palauttaaksesi)
+Rulers	Viivaimet
+Run	Suorita
+Sample Format: {}	Näytteen muoto: {}
+Samples Per Frame:	Näytteitä kuvaa kohden:
+Save from #{}	Tallenna kohdasta #{}
+Saved {}	Tallennettu {}
+Script… (⌘/Ctrl+Enter runs)	Komentosarja… (⌘/Ctrl+Enter suorittaa)
+Search commands or shortcuts	Hae komentoja tai pikanäppäimiä
+Select	Valitse
+Select a command to change its shortcut.	Valitse komento muuttaaksesi sen pikanäppäintä.
+Select a layer to see its effects	Valitse kerros nähdäksesi sen tehosteet
+Select a layer to see its properties	Valitse kerros nähdäksesi sen ominaisuudet
+({}) Selected Objects	({}) valittua kohdetta
+Select a layer with a mask or shape path (or the path property), or Puppet pins.	Valitse kerros, jossa on maski tai muotopolku (tai polkuominaisuus), tai nukkenastoja.
+Select a text layer	Valitse tekstikerros
+Select an item in the Project panel	Valitse kohde Projekti-paneelista
+Select animated properties to show them in the Graph Editor	Valitse animoidut ominaisuudet näyttääksesi ne Käyrätietoeditorissa
+Select the leader pin, then Shift-click the pins that should trail it (hair, cloth, tails)	Valitse johtava nasta ja Shift-napsauta sitten niitä nastoja, jotka seuraavat sitä (hius, kangas, hännät)
+Set Ground Plane and Origin	Aseta maatason ja origon sijainti
+Set Paint Colors to Black and White (D)	Aseta maalausvärit mustaksi ja valkoiseksi (D)
+Settings	Asetukset
+Settings Name:	Asetusten nimi:
+Shadow Darkness	Varjon tummuus
+Shadow Diffusion	Varjon hajonta
+Shadows	Varjot
+Shape…	Muoto…
+Show	Näytä
+Show Layer Name	Näytä kerroksen nimi
+Show Source Name	Näytä lähteen nimi
+Show me	Näytä, miten
+Show:	Näytä:
+Shutter Angle:	Suljinkulma:
+Shutter Phase:	Sulkimen vaihe:
+Size	Koko
+Skip	Ohita
+Snapping options	Kohdistusasetukset
+Solo Supported Properties	Näytä vain tuetut ominaisuudet
+Solo Switches: {}	Solo-kytkimet: {}
+Spacing:	Väli:
+Spatial Interpolation:	Tilallinen interpolointi:
+Speed:	Nopeus:
+Start Timecode:	Aloitusaikakoodi:
+Start: {}   Duration: {}	Alku: {}   Kesto: {}
+Step {} of {}: {}	Vaihe {} / {}: {}
+Stop	Pysäytä
+Stop {} at {}°	Pysäytys {} kohdassa {}°
+Stored in: {}	Tallennettu: {}
+Stretch	Venytä
+Stretch Factor:	Venytyskerroin:
+Stylistic Sets	Tyylijoukot
+Subpixel Positioning	Alipikselisijoittelu
+Swap Colors	Vaihda värit
+Swap Paint Colors (X)	Vaihda maalausvärit (X)
+Sync with System	Synkronoi järjestelmän kanssa
+System Default	Järjestelmän oletus
+Template name	Mallipohjan nimi
+Template: {}\n{}	Mallipohja: {}\n{}
+Temporal Interpolation:	Ajallinen interpolointi:
+The Media Browser is not available here (use File ▸ Import)	Mediaselain ei ole käytettävissä täällä (käytä Tiedosto ▸ Tuo)
+The OpenEXR layer shown in red, green, blue and alpha	OpenEXR-kerros, näytetään punaisena, vihreänä, sinisenä ja alfana
+The render queue is empty.	Renderointijono on tyhjä.
+These adjacent keyframes cannot interpolate because their stop counts differ.	Nämä vierekkäiset avainkehykset eivät voi interpoloida, koska niiden pysäytysmäärät eroavat.
+This ScriptUI panel has closed	Tämä ScriptUI-paneeli on suljettu
+This change will create a new solid for this layer.	Tämä muutos luo tälle kerrokselle uuden väritason.
+Time Stretch…	Aikavenytys…
+Time:	Aika:
+Time: {}	Aika: {}
+Title/Action Safe	Otsikon/toiminnon turva-alue
+Title/action safe	Otsikon/toiminnon turva-alue
+Toggle Switches / Modes	Vaihda kytkimet / tilat
+Track Name:	Seurannan nimi:
+Trained models are available in the desktop app; the browser uses the classic engine.	Koulutetut mallit ovat käytettävissä työpöytäsovelluksessa; selain käyttää klassista moottoria.
+Transparency grid	Läpinäkyvyysruudukko
+Tutorial complete	Opetusohjelma valmis
+Two-Node Camera	Kaksisolmuinen kamera
+Type	Tyyppi
+Type a command or effect…	Kirjoita komento tai tehoste…
+URL:	URL:
+Undock Panel	Irrota paneeli
+Move Panel to New Window	Siirrä paneeli uuteen ikkunaan
+Move Panel to Main Window	Siirrä paneeli pääikkunaan
+Unfreeze	Poista pysäytys
+Unlink {}	Irrota {}
+Use this option to place the currently selected layers together into a new intermediate composition.	Käytä tätä vaihtoehtoa sijoittaaksesi valitut kerrokset yhteen uuteen välikompositioon.
+VR Environments	VR-ympäristöt
+Value:	Arvo:
+Selector: Range	Valitsin: Alue
+Selector: Wiggly	Valitsin: Aaltoileva
+Selector: Expression	Valitsin: Lauseke
+Property: {}	Ominaisuus: {}
+Variable Font Axes: {}	Muuttuvan fontin akselit: {}
+Video Codec: {}	Videokoodekki: {}
+View:	Näkymä:
+Welcome to Pulso	Tervetuloa Pulsoon
+Width:	Leveys:
+You can undo this.	Tämän voi kumota.
+You can't undo this.	Tätä ei voi kumota.
+Your changes will be lost if you don't save them.	Muutoksesi menetetään, jos et tallenna niitä.
+Zoom	Zoom
+built-in	sisäänrakennettu
+frames per second	kuvaa sekunnissa
+template name	mallipohjan nimi
+{} x {}, {}MB per 8bpc frame	{} x {}, {} Mt per 8 bpc:n kuva
+{} — coming soon	{} — tulossa pian
+{} — double-click to open, {}-click to reveal	{} — kaksoisnapsauta avataksesi, {}-napsautus näyttääksesi
+⌘/Ctrl-drag a pin to record its motion	⌘/Ctrl-vedä nasta tallentaaksesi sen liikkeen
+▣ {}	▣ {}
+⚠ {} is used by:	⚠ {} on käytössä:
+3D Reference Axes	3D-viiteakselit
+Affect all layers that use this solid	Vaikuta kaikkiin tätä väritasoa käyttäviin kerroksiin
+Choose grid and guide options	Valitse ruudukko- ja ohjeviivavaihtoehdot
+Colorize	Värittäminen
+Fit	Sovita
+Fit up to 100%	Sovita enintään 100 %:iin
+Only this layer uses this solid.	Vain tämä kerros käyttää tätä väritasoa.
+Proportional Grid	Suhteellinen ruudukko
+Region of Interest	Kiinnostava alue
+Reset Exposure	Palauta valotus
+Show Channel and Color Management Settings	Näytä kanava- ja värinhallinta-asetukset
+Show Snapshot (hold)	Näytä pikakuva (pidä painettuna)
+Take Snapshot	Ota pikakuva
+Toggle Mask and Shape Path Visibility	Vaihda maskin ja muotopolun näkyvyys
+Toggle Transparency Grid	Vaihda läpinäkyvyysruudukko
+16 bits per channel	16 bittiä kanavaa kohden
+32 bits per channel (float)	32 bittiä kanavaa kohden (float)
+8 bits per channel	8 bittiä kanavaa kohden
+Adaptive Resolution	Mukautuva resoluutio
+Adobe-style built-in	Adobe-tyylinen sisäänrakennettu
+Current Settings	Nykyiset asetukset
+Disable Per-character 3D	Poista merkkikohtainen 3D käytöstä
+Fast Draft	Nopea luonnos
+Fast Previews (Draft 3D, Faster Effects)	Nopeat esikatselut (luonnos-3D, nopeammat tehosteet)
+Import Image Sequence	Tuo kuvasarja
+Import PDF / Illustrator File	Tuo PDF- / Illustrator-tiedosto
+Import Photoshop File	Tuo Photoshop-tiedosto
+Interpret Unlabeled Alpha As	Tulkitse merkitsemätön alfa:
+Report an Issue	Ilmoita ongelmasta
+GPU Acceleration ({})	GPU-kiihdytys ({})
+Software Rendering	Ohjelmistorenderöinti
+OCIO (built-in ACES config)	OCIO (sisäänrakennettu ACES-asetus)
+Off (Final Quality)	Pois (lopullinen laatu)
+OpenGL (compatibility)	OpenGL (yhteensopivuus)
+Opus Bitrate: {} kbps	Opus-bittinopeus: {} kbps
+RGB Straight	RGB suorana
+Tone map	Sävykartoitus
+Use In-Window Menu Bar on macOS	Käytä ikkunan sisäistä valikkopalkkia macOS:ssä
+sRGB IEC61966-2.1 (default)	sRGB IEC61966-2.1 (oletus)
+Open Project…	Avaa projekti…
+Pulso home page	Pulson kotisivu
+Motion graphics and visual effects · version {}	Liikegrafiikka ja visuaaliset tehosteet · versio {}
+New Composition	Uusi kompositio
+Import Footage…	Tuo materiaalia…
+Filter recent files	Suodata viimeisimmät tiedostot
+NAME	NIMI
+OPENED	AVATTU
+SIZE	KOKO
+KIND	TYYPPI
+Your recent files will show here	Viimeisimmät tiedostosi näkyvät tässä
+Create a new project, or open the demo project to look around.	Luo uusi projekti tai avaa esittelyprojekti tutustuaksesi sovellukseen.
+No recent files match the filter	Mikään viimeisimmistä tiedostoista ei vastaa suodatinta
+Try another name or folder.	Kokeile toista nimeä tai kansiota.
+Just now	Juuri äsken
+Yesterday	Eilen
+{} minute ago	{} minuutti sitten
+{} minutes ago	{} minuuttia sitten
+{} hour ago	{} tunti sitten
+{} hours ago	{} tuntia sitten
+{} day ago	{} päivä sitten
+{} days ago	{} päivää sitten
+Pulso project	Pulso-projekti
+After Effects project	After Effects -projekti
+Lottie animation	Lottie-animaatio
+General	Yleiset
+Language	Kieli
+Levels of Undo	Kumoamistasot
+Path Point and Handle Size	Polkupisteen ja kahvan koko
+Recent Projects Shown	Näytettävät viimeisimmät projektit
+Options	Vaihtoehdot
+Show Tool Tips	Näytä työkaluvihjeet
+Create Layers at Composition Start Time	Luo kerrokset komposition aloitusajassa
+Switches Affect Nested Comps	Kytkimet vaikuttavat sisäkkäisiin kompositioihin
+Default Spatial Interpolation to Linear	Oletusarvoinen tilallinen interpolointi lineaariseksi
+Preserve Constant Vertex and Feather Point Count when Editing Masks	Säilytä vakiomääräiset kärki- ja pehmennyspisteet maskeja muokatessa
+Synchronize Time of All Related Items	Synkronoi kaikkien liittyvien kohteiden aika
+Expression Pick Whip Writes Compact English	Lausekkeen valitsinköysi kirjoittaa tiiviin englannin
+Create Split Layers Above Original Layer	Luo jaetut kerrokset alkuperäisen kerroksen yläpuolelle
+Use System Color Picker	Käytä järjestelmän värinvalitsinta
+Pulso always uses its own colour picker (the same on every platform and the web).	Pulso käyttää aina omaa värinvalitsintaan (sama kaikilla alustoilla ja verkossa).
+Startup & Repair	Käynnistys ja korjaus
+Show Home Screen When Launching	Näytä aloitusnäyttö käynnistettäessä
+Show the Loading Banner	Näytä latausbanneri
+Keep the banner on screen	Pidä banneri näytöllä
+Until the app is ready	Kunnes sovellus on valmis
+At least 1 s	Vähintään 1 s
+At least 2 s	Vähintään 2 s
+At least 3 s	Vähintään 3 s
+At least 5 s	Vähintään 5 s
+Starting…	Käynnistyy…
+Show Home Screen When Opening a Project	Näytä aloitusnäyttö projektia avattaessa
+Offer to Open the Latest Auto-Save After a Crash	Tarjoa viimeisimmän automaattitallennuksen avaamista kaatumisen jälkeen
+Window Graphics	Ikkunan grafiikka
+Automatic	Automaattinen
+Window Graphics applies from the next launch. When the graphics driver stops Pulso as its window opens, the next launch switches to OpenGL.	Ikkunan grafiikka otetaan käyttöön seuraavalla käynnistyksellä. Jos grafiikkaohjain sulkee Pulson sen ikkunan avautuessa, seuraava käynnistys vaihtaa OpenGL:ään.
+Repair	Korjaa
+Reset Settings	Palauta asetukset
+Reset Keyboard Shortcuts	Palauta pikanäppäimet
+Empty Disk Cache	Tyhjennä levyvälimuisti
+New Project Loads Template	Uusi projekti lataa mallipohjan
+Template Project	Mallipohjaprojekti
+Auto-Save	Automaattitallennus
+Automatically Save Projects	Tallenna projektit automaattisesti
+Save Every	Tallenna joka
+Minutes	minuutti
+Maximum Project Versions	Projektin versioiden enimmäismäärä
+Auto-Save Location	Automaattitallennuksen sijainti
+Next to Project	Projektin viereen
+Custom Location	Mukautettu sijainti
+Save When Starting Render Queue	Tallenna renderointijonon käynnistyessä
+Save Now	Tallenna nyt
+Motion Path	Liikepolku
+All Keyframes	Kaikki avainkehykset
+No Motion Path	Ei liikepolkua
+No More Than (Seconds)	Enintään (sekuntia)
+No More Than (Keyframes)	Enintään (avainkehyksiä)
+Seconds	Sekuntia
+Keyframes	Avainkehykset
+Display	Näyttö
+Show Rendering Progress in Info Panel and Flowchart	Näytä renderoinnin edistyminen Tiedot-paneelissa ja vuokaaviossa
+Hardware Accelerate Composition, Layer and Footage Panels	Laitteistokiihdytä Kompositio-, Kerros- ja Materiaali-paneelit
+Panels are always drawn by the GPU (wgpu).	Paneelit piirtää aina GPU (wgpu).
+Previews	Esikatselut
+Adaptive Resolution Limit	Mukautuvan resoluution raja
+Show Internal Wireframes	Näytä sisäiset rautalankamallit
+Viewer Zoom Quality	Katselimen zoomin laatu
+Faster	Nopeampi
+More Accurate	Tarkempi
+Display Color Space	Näytön väriavaruus
+GPU Information...	GPU-tiedot...
+Appearance	Ulkoasu
+UI Scale	Käyttöliittymän skaala
+Labels and Colors	Tunnisteet ja värit
+Use Label Color for Layer Handles and Paths	Käytä tunnisteen väriä kerroskahvoissa ja poluissa
+Use Label Color for Related Tabs	Käytä tunnisteen väriä liittyvissä välilehdissä
+Cycle Mask Colors	Vaihtele maskien värejä
+Use Gradients	Käytä liukuvärejä
+Menu Bar	Valikkopalkki
+Grids & Guides	Ruudukot ja ohjeviivat
+Gridline Every	Ruudukkoviiva joka
+Subdivisions	Jakoja
+Style	Tyyli
+Lines	Viivat
+Dashed Lines	Katkoviivat
+Dots	Pisteet
+Horizontal	Vaakasuora
+Vertical	Pystysuora
+Safe Margins	Turvamarginaalit
+Action-safe	Toiminnon turva-alue
+Title-safe	Otsikon turva-alue
+Labels	Tunnisteet
+Text Engine	Tekstimoottori
+Latin	Latinalainen
+South Asian and Middle Eastern	Etelä-Aasian ja Lähi-idän
+Show Font Preview	Näytä fonttien esikatselu
+Number of Recent Fonts to Display	Näytettävien viimeisimpien fonttien määrä
+Show Font Names in English	Näytä fonttien nimet englanniksi
+Still Footage	Kuvamateriaali (still)
+Length of Composition	Komposition pituus
+Duration (Seconds)	Kesto (sekuntia)
+Still Duration	Kuvan kesto
+Sequence Footage	Kuvasarjamateriaali
+Report Missing Frames	Ilmoita puuttuvista kuvista
+Automatically Reload Footage	Lataa materiaali automaattisesti uudelleen
+Non-Sequence Footage	Muu kuin kuvasarjamateriaali
+All Footage	Kaikki materiaali
+Ask User	Kysy käyttäjältä
+Guess	Arvaa
+Ignore	Jätä huomiotta
+Straight	Suora
+Premultiplied	Esikerrottu
+Default Drag Import As	Vedettäessä oletuksena tuo muodossa
+Composition - Retain Layer Sizes	Kompositio – säilytä kerrosten koot
+Default Output Folder	Oletustulostuskansio
+Segment Sequences	Pilko kuvasarjat
+Files per Segment	Tiedostoja per osa
+files	tiedostoa
+Segment Movie Files	Pilko elokuvatiedostot
+Segment Size	Osan koko
+Append Bit Depth to File Name	Lisää bittisyvyys tiedostonimeen
+Audio Hardware	Äänilaitteisto
+Preview Sample Rate	Esikatselun näytteenottotaajuus
+Audio Output Mapping	Äänilähdön kartoitus
+channel	kanava
+Disk	Levy
+Disk Cache	Levyvälimuisti
+Enable Disk Cache	Ota levyvälimuisti käyttöön
+Maximum Disk Cache Size	Levyvälimuistin enimmäiskoko
+Disk Cache Folder	Levyvälimuistin kansio
+Media Cache	Mediavälimuisti
+Database and Cache Folder	Tietokannan ja välimuistin kansio
+Conformed Audio Folder	Yhdenmukaistetun äänen kansio
+Memory & CPU	Muisti ja suoritin
+RAM Reserved for Other Applications	Muille sovelluksille varattu RAM
+Cache Budgets	Välimuistin budjetit
+Layer Cache	Kerrosvälimuisti
+Footage Frame Cache	Materiaalin kuvavälimuisti
+Preview (RAM) Cache	Esikatselun (RAM) välimuisti
+Reduce Cache Size When System Is Low on Memory	Pienennä välimuistin kokoa, kun järjestelmän muisti on vähissä
+GPU Frames Rendered at Once	GPU-kuvia renderöitynä kerralla
+Enable Video Preview Output	Ota videoesikatselun tulostus käyttöön
+Video Device	Videolaite
+Floating Window	Kelluva ikkuna
+Full Screen	Koko näyttö
+Video Output During Playback	Videotuloste toiston aikana
+Mirror on Computer Monitor	Peilaa tietokoneen näytölle
+Disable Video Output When in Background	Poista videotuloste käytöstä taustalla
+Default 3D Renderer	Oletus 3D-renderöintimoottori
+Show 3D Reference Axes	Näytä 3D-viiteakselit
+Extended Viewer	Laajennettu katselin
+Realtime Shadows in Draft	Reaaliaikaiset varjot luonnoksessa
+Scripting & Expressions	Komentosarjat ja lausekkeet
+Application Scripting	Sovelluksen komentosarjat
+Allow Scripts to Write Files and Access Network	Salli komentosarjojen kirjoittaa tiedostoja ja käyttää verkkoa
+Warn User When Executing Files	Varoita käyttäjää tiedostoja suoritettaessa
+Enable JavaScript Debugger	Ota JavaScript-vianetsijä käyttöön
+Expressions Editor	Lausekemuokkain
+Font Size	Fonttikoko
+Syntax Highlighting	Syntaksin korostus
+Line Numbers	Rivinumerot
+Auto-complete	Automaattinen täydennys
+Bracket Matching	Sulkeiden vastaavuus
+Word Wrap	Rivitys
+Show Expression Error Banner	Näytä lausekkeen virhebanneri
+Expressions use the JavaScript engine. Script errors report their file and line in the Script Console; there is no step debugger.	Lausekkeet käyttävät JavaScript-moottoria. Komentosarjavirheet ilmoittavat tiedostonsa ja rivinsä Komentosarjakonsolissa; askeltavaa vianetsijää ei ole.
+Roto Brush	Rotoharja
+Segmentation Model	Segmentointimalli
+Roto Brush 2.0 and 3.0 use the model chosen here (Version 1.0 always uses the classic engine). Models are open source, downloaded only when you ask, and checked against their published SHA-256.	Rotoharja 2.0 ja 3.0 käyttävät täällä valittua mallia (versio 1.0 käyttää aina klassista moottoria). Mallit ovat avoimen lähdekoodin malleja, ladataan vain pyydettäessä ja tarkistetaan julkaistua SHA-256-tunnistetta vastaan.
+Face Tracking	Kasvojen seuranta
+Face Model	Kasvomalli
+Face tracking in the Tracker panel (Outline Only and Detailed Features) uses the model chosen here. Models are open source, downloaded only when you ask, and checked against their published SHA-256.	Kasvojen seuranta Seurain-paneelissa (Vain ääriviiva ja Yksityiskohtaiset piirteet) käyttää täällä valittua mallia. Mallit ovat avoimen lähdekoodin malleja, ladataan vain pyydettäessä ja tarkistetaan julkaistua SHA-256-tunnistetta vastaan.
+Match System	Vastaa järjestelmää
+Stored, but not used by Pulso yet	Tallennettu, mutta Pulso ei vielä käytä sitä
+Total Offset	Kokonaissiirto
+Per Layer	Kerroskohtainen
+Track	Seuraa
+Selection Tool	Valintatyökalu
+Hand Tool	Käsityökalu
+Zoom Tool	Zoom-työkalu
+Orbit Around Cursor Tool	Kiertotyökalu kohdistimen ympäri
+Pan Under Cursor Tool	Siirtotyökalu kohdistimen alla
+Dolly Towards Cursor Tool	Lähennystyökalu kohdistinta kohti
+Rotation Tool	Kiertotyökalu
+Pan Behind (Anchor Point) Tool	Siirtotyökalu takana (ankkuripiste)
+Rectangle Tool	Suorakulmiotyökalu
+Rounded Rectangle Tool	Pyöristetty suorakulmiotyökalu
+Ellipse Tool	Ellipsityökalu
+Polygon Tool	Monikulmiotyökalu
+Star Tool	Tähtityökalu
+Pen Tool	Kynätyökalu
+Add Vertex Tool	Kärjen lisäystyökalu
+Delete Vertex Tool	Kärjen poistotyökalu
+Convert Vertex Tool	Kärjen muunnostyökalu
+Mask Feather Tool	Maskin pehmennystyökalu
+Horizontal Type Tool	Vaakasuora tekstityökalu
+Vertical Type Tool	Pystysuora tekstityökalu
+Brush Tool	Sivellin
+Clone Stamp Tool	Kloonausleima
+Eraser Tool	Pyyhekumi
+Roto Brush Tool	Rotoharja
+Refine Edge Tool	Reunan tarkennustyökalu
+Object Matte Tool	Kohdematte-työkalu
+Puppet Position Pin Tool	Nukkejärjestelmän sijaintinastatyökalu
+Puppet Starch Pin Tool	Nukkejärjestelmän jäykistysnastatyökalu
+Puppet Bend Pin Tool	Nukkejärjestelmän taivutusnastatyökalu
+Puppet Advanced Pin Tool	Nukkejärjestelmän laajennettu nastatyökalu
+Puppet Overlap Pin Tool	Nukkejärjestelmän päällekkäisyysnastatyökalu
+Shortcut	Pikanäppäin
+Play From	Toista alkaen
+Force alphabetical order	Pakota aakkosjärjestys
+Frame rate (fps)	Kuvanopeus (fps)
+Import Kind	Tuonnin tyyppi
+Delay (s)	Viive (s)
+Amount (%)	Määrä (%)
+Cascade (farther pins trail longer)	Portaittain (kauempana olevat nastat jäljessä pidempään)
+Speed (%)	Nopeus (%)
+Use Draft Deformation	Käytä luonnosmuodonmuutosta
+Show Mesh	Näytä verkko
+Scale X (%)	Skaala X (%)
+Scale Y (%)	Skaala Y (%)
+Rotation (degrees)	Kierto (astetta)
+Move X	Siirto X
+Move Y	Siirto Y
+Position (pixels)	Sijainti (pikseliä)
+Position (percent of the composition)	Sijainti (prosenttia kompositiosta)
+Use Dimensions From	Käytä mittoja lähteestä
+Still Duration (seconds)	Kuvan kesto (sekuntia)
+Sequence Layers	Järjestä kerrokset peräkkäin
+Duration (seconds)	Kesto (sekuntia)
+Matte color (premultiplied)	Mattaväri (esikerrottu)
+Invert Alpha	Käännä alfa
+Assume this frame rate	Oleta tämä kuvanopeus
+Separate Fields	Erota kentät
+Pixel Aspect Ratio	Pikselin kuvasuhde
+Loop (times)	Silmukka (kertaa)
+Assign Profile	Määritä profiili
+Preserve RGB	Säilytä RGB
+Interpret As Linear Light	Tulkitse lineaarisena valona
+Start Timecode	Aloitusaikakoodi
+Override Start	Ohita alku
+Time display style	Ajan näyttötyyli
+Color engine	Värimoottori
+Working space	Työtila
+Working gamma	Työgamma
+Linearize working space	Linearisoi työtila
+Blend colors using 1.0 gamma	Sekoita värit gammalla 1,0
+Output color space	Tulostuksen väriavaruus
+Video rendering and effects	Videon renderöinti ja tehosteet
+Time Span	Aikaväli
+Blur (pixels before auto-trace)	Sumennus (pikseliä ennen automaattijäljitystä)
+Tolerance (pixels)	Toleranssi (pikseliä)
+Threshold (%)	Kynnysarvo (%)
+Minimum Area (pixels)	Vähimmäispinta-ala (pikseliä)
+Corner Roundness (%)	Kulman pyöreys (%)
+Apply To New Layer	Käytä uuteen kerrokseen
+Sensitivity threshold (0–1, lower finds more)	Herkkyyskynnys (0–1, pienempi löytää enemmän)
+Time field (empty: automatic)	Aikakenttä (tyhjä: automaattinen)
+Video start (ISO date-time, hh:mm:ss, timecode; empty: file date)	Videon alku (ISO-päivämäärä ja -aika, hh:mm:ss, aikakoodi; tyhjä: tiedoston päivämäärä)
+First sample at (comp seconds)	Ensimmäinen näyte kohdassa (komposition sekuntia)
+Frame rate	Kuvanopeus
+Color (#rrggbb)	Väri (#rrggbb)
+Embed footage files	Upota materiaalitiedostot
+Embed up to (MB)	Upota enintään (Mt)
+Orient Along Path	Suuntaa polun mukaan
+Orient Towards Camera	Suuntaa kameraa kohti
+Orient Towards Point of Interest	Suuntaa kiinnostuksen kohdetta kohti
+Single Composition	Yksi kompositio
+Multiple Compositions	Useita kompositioita
+Dissolve Front Layer	Sulauta etukerros
+Cross Dissolve Front and Back Layers	Ristisulautus etu- ja taustakerroksen välillä
+Interpret Straight - Unmatted	Tulkitse suorana – ilman mattaa
+Interpret Premultiplied - Matted With Color	Tulkitse esikerrottuna – värillä mattaan
+Upper Field First	Ylempi kenttä ensin
+Lower Field First	Alempi kenttä ensin
+Rec. 2020	Rec. 2020
+Use Source File Timecode	Käytä lähdetiedoston aikakoodia
+Feet + Frames (35mm)	Jalat + kuvat (35 mm)
+Feet + Frames (16mm)	Jalat + kuvat (16 mm)
+Current Frame	Nykyinen kuva
+Work Area	Työalue
+Create Markers	Luo merkit
+Split Layers	Jaa kerrokset
+Split and Precompose	Jaa ja esikomponoi
+All layers	Kaikki kerrokset
+None (leave them out)	Ei mitään (jätä pois)
+Nested sequences	Sisäkkäiset sarjat
+Solid…	Väritaso…
+Light…	Valo…
+Camera…	Kamera…
+Layer Settings…	Kerroksen asetukset…
+Pre-compose…	Esikomponoi…
+Continuous Bezier	Jatkuva Bézier
+Auto Bezier	Automaattinen Bézier
+Lock To Time	Lukitse aikaan
+Rove Across Time	Liiku ajassa
+Animate:	Animoi:
+Add property or selector	Lisää ominaisuus tai valitsin
+Animate text	Animoi teksti
+Fill Color: RGB	Täyttöväri: RGB
+Fill Color: Hue	Täyttöväri: sävy
+Fill Color: Saturation	Täyttöväri: kylläisyys
+Fill Color: Brightness	Täyttöväri: kirkkaus
+Fill Color: Opacity	Täyttöväri: peittävyys
+Stroke Color: RGB	Reunaviivan väri: RGB
+Stroke Color: Hue	Reunaviivan väri: sävy
+Stroke Color: Saturation	Reunaviivan väri: kylläisyys
+Stroke Color: Brightness	Reunaviivan väri: kirkkaus
+Stroke Color: Opacity	Reunaviivan väri: peittävyys
+Front: Color	Etu: väri
+Bevel: Color	Viiste: väri
+Side: Color	Sivu: väri
+Back: Color	Taka: väri
+ScriptUI Panel	ScriptUI-paneeli
+Media Duration	Median kesto
+Frame Rate	Kuvanopeus
+Overlays	Peitot
+Layer Controls	Kerroshallinta
+Loop	Silmukka
+Cache Before Playback	Välimuistita ennen toistoa
+Pre-roll	Esiveto
+Post-roll	Jälkiveto
+If caching, play cached frames	Jos välimuistitetaan, toista välimuistitetut kuvat
+File Path	Tiedostopolku
+Create a new Folder	Luo uusi kansio
+Create a new Composition	Luo uusi kompositio
+First Frame	Ensimmäinen kuva
+Previous Frame	Edellinen kuva
+Next Frame	Seuraava kuva
+Last Frame	Viimeinen kuva
+Nodalia website	Nodalian verkkosivusto
+Source code on GitHub	Lähdekoodi GitHubissa
+3D Renderer	3D-renderöintimoottori
+Composition Settings	Komposition asetukset
+Preset Name	Esiasetuksen nimi
+Save Preset…	Tallenna esiasetus…
+Delete Preset	Poista esiasetus
+Lock Aspect Ratio	Lukitse kuvasuhde
+Frame Rate presets	Kuvanopeuden esiasetukset
+Background Color	Taustaväri
+Basic	Perus
+Shutter Angle	Suljinkulma
+Shutter Phase	Sulkimen vaihe
+Samples Per Frame	Näytteitä kuvaa kohden
+Adaptive Sample Limit	Mukautuva näytteiden raja
+X and Y	X ja Y
+X only	Vain X
+Y only	Vain Y
+Warp Stabilizer	Vääristymävakain
+Motion Source:	Liikkeen lähde:
+Current Track:	Nykyinen seuranta:
+Track Type:	Seurantatyyppi:
+Motion Target:	Liikkeen kohde:
+Track Mask:	Seurantamaski:
+Analyze forward	Analysoi eteenpäin
+Analyze backward	Analysoi taaksepäin
+Continue Tracking	Jatka seurantaa
+Stop Tracking	Lopeta seuranta
+Adapt Feature	Mukauta piirre
+Extrapolate Motion	Ekstrapoloi liike
+Attach Point	Kiinnityspiste
+Track Name	Seurannan nimi
+Motion Tracker Options	Liikkeenseurannan asetukset
+Motion Tracker Apply Options	Liikkeenseurannan käyttöasetukset
+Edit Value Graph	Muokkaa arvokäyrää
+Edit Speed Graph	Muokkaa nopeuskäyrää
+Show Reference Graph	Näytä vertailukäyrä
+Auto-Select Graph Type (speed graph for spatial properties, else value graph)	Valitse käyrätyyppi automaattisesti (nopeuskäyrä tilallisille ominaisuuksille, muuten arvokäyrä)
+Auto-zoom graph height	Zoomaa käyrän korkeus automaattisesti
+Fit all graphs to view	Sovita kaikki käyrät näkymään
+Fit selection to view	Sovita valinta näkymään
+Snap (key drags snap to the current time and other keys)	Kohdistus (vedetyt avainkehykset kohdistuvat nykyiseen aikaan ja muihin avainkehyksiin)
+Show Transform Box when multiple keys are selected	Näytä muunnoslaatikko, kun useita avainkehyksiä on valittuna
+Separate Dimensions (Position)	Erota ulottuvuudet (sijainti)
+Convert selected keyframes to Hold	Muunna valitut avainkehykset pitoon
+Convert selected keyframes to Linear	Muunna valitut avainkehykset lineaarisiksi
+Convert selected keyframes to Auto Bezier	Muunna valitut avainkehykset automaattiseksi Bézieriksi
+Easy Ease (F9)	Helppo pehmennys (F9)
+Easy Ease In (Shift+F9)	Helppo pehmennys sisään (Shift+F9)
+Easy Ease Out (Ctrl+Shift+F9)	Helppo pehmennys ulos (Ctrl+Shift+F9)
+Spatial Path	Tilallinen polku
+Temporal Path	Ajallinen polku
+All the Same	Kaikki samoin
+All Independently	Kaikki itsenäisesti
+Noise Type:	Kohinan tyyppi:
+Apply To:	Käytä kohteeseen:
+Temporal Graph	Ajallinen käyrä
+Keyframe Rate:	Avainkehysnopeus:
+Capture speed at:	Tallenna nopeus:
+Start Capture	Aloita tallennus
+Cancel Capture	Peruuta tallennus
+Small Caps	Kapiteelit
+All Small Caps	Kaikki kapiteelit
+Superscript / Superior	Yläindeksi / ylempi
+Subscript / Inferior	Alaindeksi / alempi
+Standard Ligatures	Vakioligatuurit
+Discretionary Ligatures	Valinnaiset ligatuurit
+Contextual Alternates	Kontekstuaaliset vaihtoehdot
+Stylistic Alternates	Tyylilliset vaihtoehdot
+Titling Alternates	Otsikkovaihtoehdot
+Default Figure Style	Oletusnumerotyyli
+Tabular Lining	Taulukkomaiset versaalinumerot
+Proportional Oldstyle	Suhteelliset vanhatyyliset numerot
+Proportional Lining	Suhteelliset versaalinumerot
+Tabular Oldstyle	Taulukkomaiset vanhatyyliset numerot
+Fill Over Stroke	Täyttö reunaviivan päällä
+Stroke Over Fill	Reunaviiva täytön päällä
+Stroke order	Reunaviivan järjestys
+Single-line Composer	Yhden rivin sommittelija
+Every-line Composer	Kaikkien rivien sommittelija
+Text direction	Tekstin suunta
+Recently Used	Viimeksi käytetyt
+User Presets	Käyttäjän esiasetukset
+Remove from Favorites	Poista suosikeista
+Show Animation Presets	Näytä animaatioesiasetukset
+    Refresh List	    Päivitä luettelo
+    Clear Recently Used	    Tyhjennä viimeksi käytetyt
+Show 32 bpc Effects Only	Näytä vain 32 bpc:n tehosteet
+Show GPU Accelerated Effects Only	Näytä vain GPU-kiihdytetyt tehosteet
+Show Effects for All Color Depths	Näytä tehosteet kaikille väridiepteyksille
+* Animation Presets	* Animaatioesiasetukset
+Select a layer to apply to	Valitse kerros, johon käytetään
+Search effects and presets	Hae tehosteita ja esiasetuksia
+Building waveform…	Rakennetaan aaltomuotoa…
+No effects. Drag one from Effects & Presets.	Ei tehosteita. Vedä yksi Tehosteet ja esiasetukset -paneelista.
+Click the ring to add a colour; Alt-click a stop (or drag it off) to remove it	Lisää väri napsauttamalla rengasta; poista pysäkki Alt-napsautuksella (tai vetämällä se pois)
+Start from a ready-made project. Opening a template makes an untitled copy.	Aloita valmiista projektista. Mallipohjan avaaminen luo nimettömän kopion.
+Square Pixels	Neliömäiset pikselit
+Alpha Expansion:	Alfan laajennus:
+Fill Method:	Täyttötapa:
+Edge Blend	Reunasekoitus
+Entire Duration	Koko kesto
+Reference Frame:	Vertailukuva:
+Use Current Time	Käytä nykyistä aikaa
+Generate Fill Layer	Luo täyttökerros
+Lighting Correction:	Valaistuskorjaus:
+Create Text and Camera	Luo teksti ja kamera
+Create Solid and Camera	Luo väritaso ja kamera
+Create Null and Camera	Luo nolla ja kamera
+Create Shadow Catcher, Camera and Light	Luo varjonkerääjä, kamera ja valo
+Unable to solve camera	Kameraa ei voi ratkaista
+Waiting to solve	Odotetaan ratkaisua
+Create Camera	Luo kamera
+track point	seurantapiste
+Ruler zero point	Viivaimen nollapiste
+Vertical ruler	Pystysuora viivain
+Horizontal ruler	Vaakasuora viivain
+Viewer controls	Katselimen ohjaimet
+Resolution/Down Sample Factor	Resoluutio / alasnäytteistyskerroin
+Adjust Exposure	Säädä valotusta
+Snapshot taken	Pikakuva otettu
+Fast Previews	Nopeat esikatselut
+3D View	3D-näkymä
+Current time	Nykyinen aika
+Layer Transform	Kerroksen muunnos
+Reset Transform	Palauta muunnos
+Text Animation	Tekstianimaatio
+Tool Creates Shape	Työkalu luo muodon
+Tool Creates Mask	Työkalu luo maskin
+Blend Mode	Sekoitustila
+Show mesh	Näytä verkko
+Record Options...	Tallennusasetukset...
+Apply	Käytä
+Analyze	Analysoi
+Add Point	Lisää piste
+Remove Point	Poista piste
+Render	Renderöi
+Save Current as Template…	Tallenna nykyinen mallipohjana…
+New Composition From Footage	Uusi kompositio materiaalista
+All	Kaikki
+Available	Saatavilla
+Missing	Puuttuu
+Filter by footage status	Suodata materiaalin tilan mukaan
+Search project	Hae projektista
+Search	Hae
+(no composition)	(ei komposition)
+per second	sekunnissa
+Waveform	Aaltomuoto
+steps	askelta
+GPU Acceleration (no GPU: software)	GPU-kiihdytys (ei GPU:ta: ohjelmisto)
+Export Scene to Blender...	Vie kohtaus Blenderiin...
+A built-in preset has this name	Sisäänrakennettu esiasetus on tällä nimellä
+Cannot import dropped files: {}	Pudotettuja tiedostoja ei voi tuoda: {}
+Cannot open dropped project {}: {}	Pudotettua projektia {} ei voi avata: {}
+Imported footage has an unlabeled alpha channel: choose how to interpret it in File ▸ Interpret Footage ▸ Main…	Tuodulla materiaalilla on merkitsemätön alfakanava: valitse, miten se tulkitaan kohdassa Tiedosto ▸ Tulkitse materiaali ▸ Pää…
+Skipped {} more file(s) while a dialog is open; import them again after it	Ohitettiin {} tiedosto(a) lisää, kun valintaikkuna oli auki; tuo ne uudelleen sen jälkeen
+Click in the Composition panel to sample text {}	Napsauta Kompositio-paneelissa tekstin {} näytteistämiseksi
+Click to sample text {}	Napsauta tekstin {} näytteistämiseksi
+Comment of {}: {}	{} kommentti: {}
+Drop file to import	Pudota tiedosto tuodaksesi
+Drop {} files to import	Pudota {} tiedostoa tuodaksesi
+Label of {}: {}	{} tunniste: {}
+Only one project can be opened per drop; skipped {} more	Yhden pudotuksen aikana voi avata vain yhden projektin; ohitettiin {} lisää
+Original color: click to go back to it	Alkuperäinen väri: napsauta palataksesi siihen
+Project color depth: {}	Projektin väridiepteys: {}
+Replaces your preset with this name	Korvaa esiasetuksesi tällä nimellä
+Resize floating panel	Muuta kelluvan paneelin kokoa
+Skipped {} dropped file(s) without a local path. Use File ▸ Import ▸ File…	Ohitettiin {} pudotettua tiedostoa ilman paikallista polkua. Käytä Tiedosto ▸ Tuo ▸ Tiedosto…
+Sort by {}	Lajittele: {}
+Sort by {}, {}	Lajittele: {}, {}
+Video preview is off (Preview panel): audio only	Videoesikatselu on pois päältä (Esikatselu-paneeli): vain ääni
+Video preview off: audio only	Videoesikatselu pois: vain ääni
+Check for Updates	Tarkista päivitykset
+Close font search	Sulje fonttihaku
+Update check is not supported in the web browser.	Päivitysten tarkistus ei ole tuettu verkkoselaimessa.
+Hands-on tutorials that run inside Pulso. Do each step yourself, or press Show me.	Käytännön opetusohjelmat, jotka toimivat Pulson sisällä. Tee jokainen vaihe itse tai paina Näytä, miten.
+JavaScript with the After Effects scripting object model — try app.project.numItems	JavaScript, jossa on After Effectsin komentosarjojen objektimalli — kokeile app.project.numItems
+Label {} color	Tunnisteen {} väri
+Label {} name	Tunnisteen {} nimi
+Output file name template	Tulostetiedoston nimimalli
+Output file: {}	Tulostetiedosto: {}
+Stroke width presets	Reunaviivan paksuuden esiasetukset
+Select an item to see its details	Valitse kohde nähdäksesi sen tiedot
+A/V Features	A/V-ominaisuudet
+Keys	Avainkehykset
+Layer Name	Kerroksen nimi
+Source Name	Lähteen nimi
+Modes	Tilat
+Parent & Link	Isäntä ja linkki
+In	Sisään
+Out	Ulos
+Render every n-th pixel	Renderöi joka n:s pikseli
+Rename to	Nimeä uudelleen:
+Open	Avaa
+Custom Resolution	Mukautettu resoluutio
+New Workspace	Uusi työtila
+Edit Workspaces	Muokkaa työtiloja
+A script wants to open a file	Komentosarja haluaa avata tiedoston
+Null Settings	Nollaobjektin asetukset
+Change the frame rate, alpha and start frame later with File ▸ Interpret Footage.	Vaihda kuvanopeus, alfa ja aloituskuva myöhemmin kohdassa Tiedosto ▸ Tulkitse materiaali.
+Page	Sivu
+Smoothing	Tasoitus
+Frame	Kuva
+Orientation	Suunta
+Overlap	Päällekkäisyys
+Transition	Siirtymä
+Depth	Syvyys
+HDR on SDR displays and outputs	HDR SDR-näytöillä ja -tulosteissa
+Invert	Käännä
+Action	Toiminto
+Data	Data
+Writes Final Cut Pro XML (.xml), which Premiere Pro opens with File ▸ Import. Native .prproj files are not written.	Kirjoittaa Final Cut Pro XML -tiedoston (.xml), jonka Premiere Pro avaa kohdassa Tiedosto ▸ Tuo. Natiiveja .prproj-tiedostoja ei kirjoiteta.
+Format	Muoto
+Pre-render (ProRes 4444)	Esirenderöi (ProRes 4444)
+Precomps	Esikompositiot
+Description	Kuvaus
+Category	Luokka
+Use the sRGB curve (ignore Gamma)	Käytä sRGB-käyrää (ohita gamma)
+ICC profile (replaces the numbers)	ICC-profiili (korvaa luvut)
+Rectangle	Suorakulmio
+Ellipse	Ellipsi
+Embedded / sRGB	Upotettu / sRGB
+Timecode	Aikakoodi
+Frames	Kuvat
+Clip	Leikkaa
+Compand	Kompandoi
+Luminance	Luminanssi
+CMX 3600 EDL (.edl, V1 only)	CMX 3600 EDL (.edl, vain V1)
+OMF (.omf, audio)	OMF (.omf, ääni)
+Layers Premiere can't show (text, shapes, effects…)	Kerrokset, joita Premiere ei voi näyttää (teksti, muodot, tehosteet…)
+Pre-render	Esirenderöi
+Puppet Follow-Through	Nukkejärjestelmän jälkiliike
+Puppet Record Options	Nukkejärjestelmän tallennusasetukset
+Mask Shape	Maskin muoto
+Auto-Orientation	Automaattinen suunta
+Go to Time	Siirry aikaan
+Add Guide	Lisää ohjeviiva
+Add Percentage Guide	Lisää prosenttiohjeviiva
+New Composition from Selection	Uusi kompositio valinnasta
+Project Settings	Projektin asetukset
+Auto-trace	Automaattijäljitys
+Scene Edit Detection	Kohtauksen leikkauksen tunnistus
+Export Adobe Premiere Pro Project	Vie Adobe Premiere Pro -projekti
+New Placeholder	Uusi paikkamerkki
+Solid Settings	Väritason asetukset
+Save as Template	Tallenna mallipohjana
+My Custom RGB	Oma mukautettu RGB
+Start (s)	Alku (s)
+Duration (s)	Kesto (s)
+Bitrate (kbps)	Bittinopeus (kbps)
+Frames between key frames (0 = every 2 s)	Kuvat avainkuvien välillä (0 = joka 2 s)
+Remove this object's strokes	Poista tämän kohteen reunaviivat
+Object {}	Kohde {}
+Object {} ({})	Kohde {} ({})
+Source	Lähde
+Comment	Kommentti
+Duration	Kesto
+Width	Leveys
+Height	Korkeus
+Shape	Muoto
+Frames per second	Kuvaa sekunnissa
+Some parts of this project cannot be exported exactly (left out or changed):	Osia tästä projektista ei voi viedä täsmälleen (jätetään pois tai muutetaan):
+Export Anyway	Vie silti
+Partial solve: {} of {} frames solved	Osittainen ratkaisu: {} / {} kuvaa ratkaistu
+Unpacking this pre-comp layer changes the picture or drops something:	Tämän esikompositiokerroksen purkaminen muuttaa kuvaa tai pudottaa jotakin:
+What the pre-comp layer itself carries is dropped. You can undo this.	Esikompositiokerroksen oma sisältö pudotetaan. Tämän voi kumota.
+Unpack Anyway	Pura silti
+Click IDs in the Composition panel: Shift adds, {} removes, Esc ends	Napsauta tunnuksia Kompositio-paneelissa: Shift lisää, {} poistaa, Esc lopettaa
+Solid	Väritaso
+{}, {}, uses {}	{}, {}, käyttää {}
+{}, {}	{}, {}
+Red: {}	Punainen: {}
+Green: {}	Vihreä: {}
+Blue: {}	Sininen: {}
+Alpha: {}	Alfa: {}
+X: {}	X: {}
+Y: {}	Y: {}
+Color under the pointer: {}	Osoittimen alla oleva väri: {}
+Selected layers: {}	Valitut kerrokset: {}
+Resize the Name column	Muuta Nimi-sarakkeen kokoa
+Script Console output	Komentosarjakonsolin tuloste
+Disk cache limit in effect: {} MB	Levyvälimuistin raja käytössä: {} Mt
+Limited by free disk space: Pulso keeps {} GB of this disk free.	Rajoitettu vapaan levytilan mukaan: Pulso pitää {} Gt tästä levystä vapaana.
+Limited by free disk space: Pulso keeps 5% of the disk free (at least {} GB, at most {} GB).	Rajoitettu vapaan levytilan mukaan: Pulso pitää 5 % levystä vapaana (vähintään {} Gt, enintään {} Gt).
+No room left: nothing is written to the disk cache until disk space is freed.	Tilaa ei ole jäljellä: levyvälimuistiin ei kirjoiteta mitään, ennen kuin levytilaa vapautetaan.
+The Plug-in Library is available in the desktop app.	Lisäosakirjasto on käytettävissä työpöytäsovelluksessa.
+Catalog fetched {} (UTC)	Luettelo haettu {} (UTC)
+Test catalog: {} (Refresh returns to the community catalog)	Testiluettelo: {} (Päivitys palaa yhteisön luetteloon)
+Nothing is downloaded until you fetch the catalog.	Mitään ei ladata ennen kuin haet luettelon.
+The catalog lists no plug-ins yet.	Luettelossa ei ole vielä lisäosia.
+No plug-ins match the search.	Mikään lisäosa ei vastaa hakua.
+Plug-ins folder: {}	Lisäosakansio: {}
+Search plug-ins and effects	Hae lisäosia ja tehosteita
+Refresh	Päivitä
+Fetch Catalog	Hae luettelo
+Update All ({})	Päivitä kaikki ({})
+Restart Pulso to finish	Käynnistä Pulso uudelleen loppuun saattamiseksi
+Installed {}: update available	{} asennettu: päivitys saatavilla
+Installed {}	{} asennettu
+Needs a newer Pulso	Vaatii uudemman Pulson
+By {}	Tekijä: {}
+Open on GitHub	Avaa GitHubissa
+Watch video	Katso video
+Hide Preview	Piilota esikatselu
+Install	Asenna
+Update	Päivitä
+Rendering a preview in the sandbox…	Renderöidään esikatselua hiekkalaatikossa…
+Before	Ennen
+After	Jälkeen
+{} ({}) at default settings, on a sample frame	{} ({}) oletusasetuksilla näytekuvassa
+Parameters: {}	Parametrit: {}
+At its default settings this effect leaves the sample frame unchanged.	Oletusasetuksillaan tämä tehoste ei muuta näytekuvaa.
+Main Menu	Päävalikko
+Minimize	Pienennä
+Maximize	Suurenna
+Restore	Palauta koko
+Preferences…	Asetukset…
+Keyboard Shortcuts…	Pikanäppäimet…
+Quit	Lopeta
+Version {}	Versio {}
+Window Controls on Linux	Ikkunan säätimet Linuxissa
+Desktop's Own	Työpöydän omat
+Window controls change the next time Pulso starts.	Ikkunan säätimet muuttuvat seuraavan Pulso-käynnistyksen yhteydessä.
+Rendering script	Renderoidaan komentosarjaa
+The script will continue when rendering finishes. Editing is paused to preserve its undo group.	Komentosarja jatkuu, kun renderöinti on valmis. Muokkaus on keskeytetty, jotta sen kumoamisryhmä säilyy.
+Stop Render	Pysäytä renderöinti
+{} / {} frames	{} / {} kuvaa
+Width: {}% of comp\nHeight: {}% of comp\nFrame Aspect Ratio: {}	Leveys: {} % kompositiosta\nKorkeus: {} % kompositiosta\nKuvasuhde: {}
+Overridden in this instance	Ohitettu tässä instanssissa
+Follows the source composition	Seuraa lähdekompositiota
+Push	Työnnä
+Push to Comp	Työnnä kompositioon
++ Parameter	+ Parametri
+Add Parameter	Lisää parametri
+Move all attributes into the new composition	Siirrä kaikki attribuutit uuteen kompositioon
+Move all attributes	Siirrä kaikki attribuutit
+Use this option to create a new intermediate composition with only "{}" in it. The new composition will become the source to the current layer.	Käytä tätä vaihtoehtoa luodaksesi uuden välikompositio, jossa on vain "{}". Uudesta kompositiosta tulee nykyisen kerroksen lähde.
+{} keyframe selected	{} avainkehys valittu
+{} keyframes selected	{} avainkehystä valittu
+Proxy: {} ({})	Proxy: {} ({})
+in use	käytössä
+off	pois
+Delete Template	Poista mallipohja
+Delete the template “{}”?	Poistetaanko mallipohja “{}”?
+ pixels	 pikseliä
+Blur pixels	Sumenna pikseleitä
+Fill Options	Täyttöasetukset
+Stroke Options	Reunaviivan asetukset
+Fill	Täyttö
+Hide Shy Layers	Piilota piilokerrokset
+Enable Frame Blending	Ota kuvien yhdistäminen käyttöön
+Enable Motion Blur	Ota liikesumennus käyttöön
+Draft 3D	Luonnos-3D
+View Options…	Näkymän asetukset…
+Create Multiple Text Layers and Camera	Luo useita tekstikerroksia ja kamera
+Create Multiple Solids and Camera	Luo useita väritasoja ja kamera
+Create Multiple Nulls and Camera	Luo useita nollia ja kamera
+Mine	Oma
+{} of {} commands	{} / {} komentoa
+Delete the preset “{}”?	Poistetaanko esiasetus «{}»?
+Z Rotation	Z-kierto
+3D Channel Extract	3D-kanavan poiminta
+3D Layer Instance	3D-kerroksen instanssi
+Cryptomatte	Cryptomatte
+Depth Matte	Syvyysmatte
+EXtractoR	EXtractoR
+Fog 3D	Sumu 3D
+ID Matte	ID-matte
+IDentifier	IDentifier
+Backwards	Taaksepäin
+Bass & Treble	Basso ja diskantti
+Compressor	Kompressori
+Delay	Viive
+Distortion	Vääristymä
+Flange & Chorus	Flanger ja kuoro
+Gate	Portti
+High-Low Pass	Ylä- ja alipäästö
+Modulator	Modulaattori
+Parametric EQ	Parametrinen taajuuskorjain
+Reverb	Kaiku
+Stereo Mixer	Stereosekoitin
+Tone	Sävy
+Bilateral Blur	Kaksisuuntainen sumennus
+Camera Lens Blur	Kameran linssisumennus
+Camera-Shake Deblur	Kamerantärinän terävöitys
+Channel Blur	Kanavasumennus
+Compound Blur	Yhdistetty sumennus
+Cross Blur	Ristisumennus
+Directional Blur	Suunnattu sumennus
+Fast Box Blur	Nopea laatikkosumennus
+Fast Radial Blur	Nopea säteittäinen sumennus
+Gaussian Blur	Gaussin sumennus
+Radial Blur	Säteittäinen sumennus
+Sharpen	Terävöitä
+Smart Blur	Älykäs sumennus
+Unsharp Mask	Epäterävä maski
+Variable Radial Blur	Muuttuva säteittäinen sumennus
+Vector Blur	Vektorisumennus
+Arithmetic	Aritmetiikka
+Blend	Sekoitus
+Calculations	Laskutoimitukset
+Channel Combiner	Kanavayhdistin
+Compound Arithmetic	Yhdistetty aritmetiikka
+Minimax	Minimax
+Remove Color Matting	Poista värimatte
+Set Channels	Aseta kanavat
+Set Matte	Aseta matte
+Shift Channels	Siirrä kanavia
+Solid Composite	Väritason yhdistäminen
+Source Composite	Lähteen yhdistäminen
+Auto Color	Automaattinen väri
+Auto Contrast	Automaattinen kontrasti
+Auto Levels	Automaattiset tasot
+Black & White	Musta ja valkoinen
+Brightness & Contrast	Kirkkaus ja kontrasti
+Broadcast Colors	Lähetysvärit
+Change Color	Vaihda väri
+Change to Color	Muuta väriksi
+Channel Mixer	Kanavasekoitin
+Channel Offset	Kanavan siirto
+Color Balance	Värisävy
+Color Balance (HLS)	Värisävy (HLS)
+Color Grading	Värikorjaus
+Color Link	Värilinkki
+Color Neutralizer	Värineutraloija
+Color Stabilizer	Värivakain
+Colorama	Colorama
+Convolution Kernel	Konvoluutioydin
+Curves	Käyrät
+Equalize	Tasoita
+Exposure	Valotus
+Gamma/Pedestal/Gain	Gamma/jalusta/vahvistus
+Hue/Saturation	Sävy/kylläisyys
+Leave Color	Jätä väri
+Levels	Tasot
+Levels (Individual Controls)	Tasot (yksittäiset säätimet)
+Multi-Tone Tint	Monisävyinen sävytys
+OCIO CDL Transform	OCIO CDL -muunnos
+OCIO Color Space Transform	OCIO-väriavaruusmuunnos
+OCIO Display Transform	OCIO-näyttömuunnos
+OCIO File Transform	OCIO-tiedostomuunnos
+OCIO Look Transform	OCIO-ilmeen muunnos
+PS Arbitrary Map	PS-vapaa kartta
+Photo Filter	Valokuvasuodatin
+Selective Color	Valikoiva väri
+Shadow/Highlight	Varjo/kohokohta
+Tint	Sävytys
+Tritone	Kolmisävy
+Vibrance	Eloisuus
+Video Limiter	Videorajoitin
+Bezier Warp	Bézier-vääristys
+Bulge	Pullistuma
+Corner Pin	Kulmanasta
+Detail-preserving Upscale	Yksityiskohtia säilyttävä skaalaus
+Directional Smear	Suunnattu levitys
+Displacement Map	Siirtymäkartta
+Dual Lens Warp	Kaksoislinssin vääristys
+Dual Split Warp	Kaksoisjakovääristys
+Flexible Bend	Joustava taivutus
+Lens Distortion	Linssivääristys
+Liquify	Nesteytä
+Magnify	Suurenna
+Mesh Warp	Verkkovääristys
+Mirror	Peili
+Offset	Siirto
+Optics Compensation	Optiikan korjaus
+Organic Displacement	Orgaaninen siirto
+Page Curl	Sivun käyristys
+Perspective Pin	Perspektiivinasta
+Polar Coordinates	Napakoordinaatit
+Pulsed Ripple	Pulssiaaltoilu
+Puppet	Nukke
+Reshape	Muovaa
+Ripple	Aaltoilu
+Rolling Shutter Repair	Vierivän sulkimen korjaus
+Scaled Tiles	Skaalatut laatat
+Slant	Vinous
+Smear	Levitys
+Spherize	Pallomaisuus
+Split Warp	Jakovääristys
+Tile Grid	Laattaruudukko
+Turbulent Displace	Turbulenttinen siirto
+Twirl	Pyörre
+Twirl (Legacy)	Pyörre (vanha)
+Two-Point Bend	Kaksipisteinen taivutus
+Warp	Vääristys
+Wave Warp	Aaltovääristys
+3D Point Control	3D-pisteen ohjain
+Angle Control	Kulman ohjain
+Checkbox Control	Valintaruudun ohjain
+Color Control	Värin ohjain
+Dropdown Menu Control	Pudotusvalikon ohjain
+Layer Control	Kerroksen ohjain
+Point Control	Pisteen ohjain
+Slider Control	Liukusäätimen ohjain
+Stereo 3D Controls	Stereo-3D-ohjaimet
+4-Color Gradient	4-värinen liukuväri
+Advanced Lightning	Laajennettu salama
+Audio Spectrum	Äänispektri
+Audio Waveform	Ääniaaltomuoto
+Beam	Säde
+Cell Pattern	Solukuvio
+Checkerboard	Shakkiruutu
+Circle	Ympyrä
+Eyedropper Fill	Pipettitäyttö
+Fractal	Fraktaali
+Gradient Ramp	Liukuvärin rampi
+Lens Flare	Linssiheijastus
+Light Rays	Valonsäteet
+Light Sweep	Valon pyyhkäisy
+Paint Beads	Maalihelmet
+Paint Bucket	Maalikauha
+Radial Light Burst	Säteittäinen valonpurkaus
+Radio Waves	Radioaallot
+Scribble	Raapustus
+Vegas	Vegas
+Woven Threads	Kudotut langat
+Write-on	Kirjoitus
+VR Blur	VR-sumennus
+VR Chromatic Aberrations	VR-kromaattiset aberraatiot
+VR Color Gradients	VR-värin liukuvärit
+VR Converter	VR-muunnin
+VR De-Noise	VR-kohinanpoisto
+VR Digital Glitch	VR-digitaalinen häiriö
+VR Fractal Noise	VR-fraktaalikohina
+VR Glow	VR-hehku
+VR Plane to Sphere	VR-taso palloksi
+VR Rotate Sphere	VR-pallon kierto
+VR Sharpen	VR-terävöitys
+VR Sphere to Plane	VR-pallo tasoksi
+Advanced Spill Suppressor	Laajennettu valumisen poistaja
+Color Difference Key	Värierotusavain
+Color Range	Värialue
+Difference Matte	Erotusmatte
+Extract	Poimi
+Inner/Outer Key	Sisä-/ulkoavain
+Key Cleaner	Avaimen puhdistaja
+Line Removal	Viivanpoisto
+Linear Color Key	Lineaarinen väriavain
+Screen Color Key	Näytön väriavain
+Screen Key	Näyttöavain
+Unmult	Kumoa esikerrotus
+Matte Choker	Matten kaventaja
+Object Matte	Kohdematte
+Refine Hard Matte	Tarkenna kova matte
+Refine Soft Matte	Tarkenna pehmeä matte
+Roto Brush & Refine Edge	Rotoharja ja reunan tarkennus
+Simple Choker	Yksinkertainen kaventaja
+Tracked Shape Matte	Seurattu muotomatte
+Add Grain	Lisää rakeisuus
+Curl Noise	Kiertokohina
+Dust & Scratches	Pöly ja naarmut
+Fractal Noise	Fraktaalikohina
+Match Grain	Sovita rakeisuus
+Median	Mediaani
+Median (Legacy)	Mediaani (vanha)
+Noise	Kohina
+Noise Alpha	Kohina-alfa
+Noise HLS	Kohina HLS
+Noise HLS Auto	Kohina HLS auto
+Remove Grain	Poista rakeisuus
+Turbulent Noise	Turbulenttinen kohina
+Basic 3D	Perus 3D
+Basic Text	Perusteksti
+Color Key	Väriavain
+Gaussian Blur (Legacy)	Gaussin sumennus (vanha)
+Lightning	Salama
+Luma Key	Luma-avain
+Path Text	Polkuteksti
+Reduce Interlace Flicker	Vähennä lomitusvälkettä
+Spill Suppressor	Valumisen poistaja
+3D Camera Tracker	3D-kamerantseuraaja
+3D Glasses	3D-lasit
+Bevel Alpha	Viiste alfa
+Bevel Edges	Viistä reunat
+Cylinder Wrap	Sylinterikääre
+Environment Map	Ympäristökartta
+Radial Shadow	Säteittäinen varjo
+Sphere Wrap	Pallokääre
+Surface Spotlight	Pinnan valonheitin
+Ball Grid	Pallohila
+Bubbles	Kuplat
+Card Dance	Korttitanssi
+Caustics	Kaustiikka
+Foam	Vaahto
+Liquid Particles	Nestehiukkaset
+Particle Emitter 2D	Hiukkaslähde 2D
+Particle Emitter 3D	Hiukkaslähde 3D
+Particle Playground	Hiukkasleikkikenttä
+Pixel Scatter	Pikselin hajotus
+Pixel Shatter	Pikselin sirottelu
+Rainfall	Sadekuuro
+Shatter	Sirpaloituminen
+Snowfall	Lumisade
+Starfield	Tähtikenttä
+Surface Fibers	Pinnan kuidut
+Water Ripples	Vesirenkaat
+Wave World	Aaltomaailma
+Block Reveal	Lohkopaljastus
+Brush Strokes	Siveltimen vedot
+Cartoon	Sarjakuva
+Channel Threshold	Kanavan kynnys
+Color Emboss	Värikohokuvio
+Edge Tile Repeat	Reunalaattojen toisto
+Emboss	Kohokuvio
+Film Burn	Filmin palaminen
+Find Edges	Etsi reunat
+Glass Relief	Lasikohokuvio
+Glow	Hehku
+Hexagonal Tiles	Kuusikulmaiset laatat
+Kaleidoscope	Kaleidoskooppi
+Mosaic	Mosaiikki
+Motion Tile	Liikelaatta
+Palette Map	Paletin kartta
+Plastic Shading	Muovin varjostus
+Posterize	Posterisoi
+RGB Threshold	RGB-kynnys
+Roughen Edges	Karhenna reunat
+Scatter	Hajotus
+Strobe Light	Stroboskooppivalo
+Texturize	Tekstuuri
+Threshold	Kynnys
+Vignette	Vinjetti
+Numbers	Numerot
+Echo	Kaiku
+Pixel Motion Blur	Pikselin liikesumennus
+Posterize Time	Posterisoi aika
+Temporal Blend	Ajallinen sekoitus
+Temporal Motion Blur	Ajallinen liikesumennus
+Time Difference	Aikaero
+Time Displacement	Ajan siirto
+Timewarp	Ajan vääristys
+Block Dissolve	Lohkosulautus
+Card Wipe	Korttipyyhkäisy
+Glass Wipe	Lasipyyhkäisy
+Gradient Wipe	Liukuvärin pyyhkäisy
+Grid Wipe	Ruudukkopyyhkäisy
+Iris Wipe	Iriksen pyyhkäisy
+Light Wipe	Valopyyhkäisy
+Line Sweep	Viivapyyhkäisy
+Linear Wipe	Lineaarinen pyyhkäisy
+Luminance Image Wipe	Luminanssikuvan pyyhkäisy
+Radial Scale Wipe	Säteittäinen skaalapyyhkäisy
+Radial Wipe	Säteittäinen pyyhkäisy
+Scale Wipe	Skaalapyyhkäisy
+Serrated Wipe	Hammastettu pyyhkäisy
+Twist Wipe	Kierrepyyhkäisy
+Venetian Blinds	Venetsialaiset sälekaihtimet
+Warp Dissolve	Vääristyssulautus
+Apply Color LUT	Käytä värin LUT:ia
+Cineon Converter	Cineon-muunnin
+Color Profile Converter	Väriprofiilin muunnin
+Face Measurements	Kasvomittaukset
+Face Track Points	Kasvojen seurantapisteet
+Grow Bounds	Kasvata rajoja
+HDR Compander	HDR-kompandaattori
+HDR Highlight Compression	HDR-kohokohtien pakkaus
+Out-of-Range Display	Alueen ulkopuolinen näyttö
+3D Channel	3D-kanava
+Blur & Sharpen	Sumennus ja terävöinti
+Color Correction	Värikorjaus
+Distort	Vääristä
+Expression Controls	Lausekeohjaimet
+Generate	Luo
+Immersive Video	Immersiivinen video
+Keying	Avainnys
+Matte	Matte
+Noise & Grain	Kohina ja rakeisuus
+Obsolete	Vanhentunut
+Perspective	Perspektiivi
+Simulation	Simulaatio
+Stylize	Tyylittele
+Utility	Apuohjelma
+Assign Shortcut to “{}” Workspace	Määritä pikanäppäin “{}”-työtilalle
+Assign Shortcut to “{}”	Määritä pikanäppäin “{}”
+Reveal in Explorer	Näytä Resurssienhallinnassa
+Reveal in File Manager	Näytä tiedostonhallinnassa
+Can't Undo	Ei voi kumota
+Can't Redo	Ei voi tehdä uudelleen

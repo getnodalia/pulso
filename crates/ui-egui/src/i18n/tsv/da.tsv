@@ -1,0 +1,2081 @@
+Front	Forside
+Bevel	Facet
+Side	Side
+Back	Bagside
+Color	Farve
+Pulso	Pulso
+About Pulso...	Om Pulso...
+Settings...	Indstillinger...
+General...	Generelt...
+Startup & Repair...	Opstart og reparation...
+Project...	Projekt...
+Composition...	Komposition...
+Previews...	Forhåndsvisninger...
+Appearance...	Udseende...
+Grids & Guides...	Gitter og hjælpelinjer...
+Labels...	Etiketter...
+Type...	Skrift...
+Import...	Importér...
+Export...	Eksportér...
+Audio...	Lyd...
+Disk...	Disk...
+Memory & CPU...	Hukommelse og CPU...
+Video...	Video...
+3D...	3D...
+Scripting & Expressions...	Scripting og udtryk...
+Hide Pulso	Skjul Pulso
+Hide Others	Skjul andre
+Show All	Vis alle
+Quit Pulso	Afslut Pulso
+File	Fil
+New	Ny
+New Project	Nyt projekt
+New Project from Template...	Nyt projekt fra skabelon...
+New Folder	Ny mappe
+Open Project...	Åbn projekt...
+Open Recent	Åbn seneste
+Clear Recent Projects	Ryd seneste projekter
+Close	Luk
+Close Project	Luk projekt
+Save	Gem
+Save As	Gem som
+Save As...	Gem som...
+Save a Copy...	Gem en kopi...
+Save a Copy As XML...	Gem en kopi som XML...
+Save as Template...	Gem som skabelon...
+Increment and Save	Forøg og gem
+Revert	Gendan
+Import	Importér
+File...	Fil...
+Multiple Files...	Flere filer...
+Adobe Premiere Pro Project...	Adobe Premiere Pro-projekt...
+Adobe After Effects Project...	Adobe After Effects-projekt...
+Pulso Project...	Pulso-projekt...
+Placeholder...	Pladsholder...
+Solid...	Solid...
+Lottie...	Lottie...
+Vanishing Point (.vpe)...	Forsvindingspunkt (.vpe)...
+Essential Graphics Template...	Essential Graphics-skabelon...
+Import Recent Footage	Importér seneste optagelser
+Clear Recent Footage	Ryd seneste optagelser
+Export	Eksportér
+Add to Render Queue	Tilføj til renderingskø
+Lottie JSON...	Lottie JSON...
+Find	Find
+Add Footage to Comp	Tilføj optagelse til komposition
+New Comp from Selection...	Ny komposition fra markering...
+Dependencies	Afhængigheder
+Collect Files...	Saml filer...
+Consolidate All Footage	Konsolidér alle optagelser
+Remove Unused Footage	Fjern ubrugte optagelser
+Reduce Project	Reducér projekt
+Find Missing Effects	Find manglende effekter
+Find Missing Fonts	Find manglende skrifttyper
+Find Missing Footage	Find manglende optagelser
+Relink Missing Footage...	Genlink manglende optagelser...
+Watch Folder...	Overvågningsmappe...
+Scripts	Scripts
+Install Script File...	Installér scriptfil...
+Install ScriptUI Panel...	Installér ScriptUI-panel...
+Run Script File...	Kør scriptfil...
+Recent Script Files	Seneste scriptfiler
+Create Proxy	Opret proxy
+Still...	Stillbillede...
+Movie...	Film...
+Set Proxy	Angiv proxy
+None	Ingen
+Interpret Footage	Fortolk optagelse
+Main...	Hoved...
+Proxy...	Proxy...
+Remember Interpretation	Husk fortolkning
+Apply Interpretation	Anvend fortolkning
+Replace Footage	Erstat optagelse
+With Layered Comp	Med lagdelt komposition
+Reload Footage	Genindlæs optagelse
+Reveal in Finder	Vis i Finder
+Project Settings...	Projektindstillinger...
+Exit	Afslut
+Edit	Redigér
+Undo	Fortryd
+Redo	Gentag
+History	Historik
+Quick Apply...	Hurtig anvendelse...
+Cut	Klip
+Copy	Kopiér
+Copy with Property Links	Kopiér med egenskabslinks
+Copy with Relative Property Links	Kopiér med relative egenskabslinks
+Copy Expression Only	Kopiér kun udtrykket
+Paste	Indsæt
+Paste Reversed Keyframes	Indsæt omvendte nøglebilleder
+Paste Text and Match Formatting	Indsæt tekst og tilpas formatering
+Paste Text Formatting Only	Indsæt kun tekstformatering
+Clear	Ryd
+Duplicate	Dublér
+Split Layer	Del lag
+Lift Work Area	Løft arbejdsområde
+Extract Work Area	Udtræk arbejdsområde
+Select All	Vælg alle
+Deselect All	Fravælg alle
+Label	Etiket
+Select Label Group	Vælg etiketgruppe
+Red	Rød
+Yellow	Gul
+Aqua	Aqua
+Pink	Pink
+Lavender	Lavendel
+Peach	Ferskner
+Sea Foam	Havskum
+Blue	Blå
+Green	Grøn
+Purple	Lilla
+Orange	Orange
+Brown	Brun
+Fuchsia	Fuchsia
+Cyan	Cyan
+Sandstone	Sandsten
+Dark Green	Mørkegrøn
+Edit Label Colors...	Redigér etiketfarver...
+Select Keyframe Label Group	Vælg nøglebilledeetiketgruppe
+On Selected Layers	På valgte lag
+On All Layers	På alle lag
+Visible Keyframes on Selected Layers	Synlige nøglebilleder på valgte lag
+Visible Keyframes on All Layers	Synlige nøglebilleder på alle lag
+Purge	Rens
+All Cache...	Al cache...
+All Memory & Disk Cache...	Al hukommelses- og diskcache...
+All Memory	Al hukommelse
+All Disk Cache...	Al diskcache...
+All 3D Cache...	Al 3D-cache...
+Image Cache Memory	Billedcachehukommelse
+Snapshot	Øjebliksbillede
+Edit Original...	Redigér original...
+Templates	Skabeloner
+Render Settings...	Renderingsindstillinger...
+Output Module...	Outputmodul...
+Keyboard Shortcuts	Tastaturgenveje
+Preferences	Præferencer
+Composition	Komposition
+New Composition...	Ny komposition...
+Composition Settings...	Kompositionsindstillinger...
+Set Poster Time	Angiv plakattid
+Trim Comp to Work Area	Beskær komposition til arbejdsområde
+Crop Comp to Region of Interest	Beskær komposition til interesseområde
+Crop Comp to Selected Layer(s) Bounds	Beskær komposition til valgte lags omrids
+Add Output Module	Tilføj outputmodul
+Preview	Forhåndsvisning
+Play Current Preview	Afspil aktuel forhåndsvisning
+Cache Frames When Idle	Cache billeder i hvilemodus
+Audio	Lyd
+Save Frame As	Gem billede som
+Photoshop Layers...	Photoshop-lag...
+ProEXR...	ProEXR...
+Copy Frame to Clipboard	Kopiér billede til udklipsholder
+Pre-render...	Forrender...
+Save Current Preview...	Gem aktuel forhåndsvisning...
+Open in Essential Graphics	Åbn i Essential Graphics
+Responsive Design — Time	Responsivt design — tid
+Create Intro	Opret intro
+Create Outro	Opret outro
+Create Protected Region from Work Area	Opret beskyttet område fra arbejdsområde
+Composition Flowchart	Flowchart for komposition
+Composition Mini-Flowchart	Mini-flowchart for komposition
+VR	VR
+Create VR Environment...	Opret VR-miljø...
+Extract Cubemap...	Udtræk kubemap...
+Layer	Lag
+Text	Tekst
+Light...	Lys...
+Camera...	Kamera...
+Null Object	Nulobjekt
+Shape Layer	Formlag
+Adjustment Layer	Justeringslag
+Content-Aware Fill Layer...	Indholdsbevidst udfyldningslag...
+3D Primitive...	3D-primitiv...
+Cube	Kube
+Sphere	Kugle
+Plane	Plan
+Torus	Torus
+Cone	Kegle
+Cylinder	Cylinder
+Layer Settings...	Lagindstillinger...
+Open Layer	Åbn lag
+Open Layer Source	Åbn lagkilde
+Mask	Maske
+New Mask	Ny maske
+Mask Shape...	Maskeform...
+Mask Feather...	Maskefjer...
+Mask Opacity...	Maskeopacitet...
+Mask Expansion...	Maskeudvidelse...
+Reset Mask	Nulstil maske
+Remove Mask	Fjern maske
+Remove All Masks	Fjern alle masker
+Track Mask	Sporingsmaske
+Mode	Tilstand
+Add	Tilføj
+Subtract	Træk fra
+Intersect	Skær
+Lighten	Lysn
+Darken	Mørkn
+Difference	Differens
+Inverted	Inverteret
+Locked	Låst
+Motion Blur	Bevægelsessløring
+Same As Layer	Samme som lag
+On	Til
+Off	Fra
+Feather Falloff	Fjerfald
+Smooth	Glat
+Linear	Lineær
+Unlock All Masks	Lås alle masker op
+Lock Other Masks	Lås andre masker
+Hide Locked Masks	Skjul låste masker
+Mask and Shape Path	Maske- og formsti
+RotoBezier	RotoBezier
+Closed	Lukket
+Convert To Bezier Path	Konvertér til Bézier-sti
+Set First Vertex	Angiv første hjørne
+Free Transform Points	Transformér punkter frit
+Quality	Kvalitet
+Best	Bedst
+Draft	Udkast
+Wireframe	Trådmodel
+Bilinear	Bilineær
+Bicubic	Bikubisk
+Switches	Kontakter
+Hide Other Video	Skjul anden video
+Show All Video	Vis al video
+Unlock All Layers	Lås alle lag op
+Enable Expressions	Aktivér udtryk
+Disable Expressions	Deaktivér udtryk
+Shy	Shy
+Lock	Lås
+Video	Video
+Solo	Solo
+Effect	Effekt
+Collapse	Sammenfold
+Transform	Transformér
+Reset	Nulstil
+Anchor Point...	Ankerpunkt...
+Position...	Position...
+Scale...	Skala...
+Orientation...	Orientering...
+Rotation...	Rotation...
+Opacity...	Opacitet...
+Flip Horizontal	Spejl vandret
+Flip Vertical	Spejl lodret
+Center In View	Centrer i visning
+Center Anchor Point in Layer Content	Centrer ankerpunkt i lagindhold
+Fit to Comp	Tilpas til komposition
+Fit to Comp Width	Tilpas til kompositionens bredde
+Fit to Comp Height	Tilpas til kompositionens højde
+Auto-Orient...	Automatisk orientering...
+Time	Tid
+Enable Time Remapping	Aktivér tidsomkortning
+Time-Reverse Layer	Omvendt tid for lag
+Time Stretch...	Tidsstræk...
+Freeze Frame	Frys billede
+Freeze On Last Frame	Frys på sidste billede
+Align Video to Data	Justér video til data
+Frame Blending	Billedblanding
+Frame Mix	Billedmiks
+Pixel Motion	Pixelbevægelse
+3D Layer	3D-lag
+Guide Layer	Hjælpelag
+Environment Layer	Miljølag
+Markers	Markører
+Add Marker	Tilføj markør
+Update Markers From Source	Opdatér markører fra kilde
+Lock Markers	Lås markører
+Delete All Markers	Slet alle markører
+Preserve Transparency	Bevar gennemsigtighed
+Blending Mode	Blandingstilstand
+Normal	Normal
+Dissolve	Opløs
+Dancing Dissolve	Dansende opløsning
+Multiply	Multiplicér
+Color Burn	Farvebrænding
+Classic Color Burn	Klassisk farvebrænding
+Linear Burn	Lineær brænding
+Darker Color	Mørkere farve
+Screen	Skærm
+Color Dodge	Farveudbrænding
+Classic Color Dodge	Klassisk farveudbrænding
+Linear Dodge	Lineær udbrænding
+Lighter Color	Lysere farve
+Overlay	Overlay
+Soft Light	Blødt lys
+Hard Light	Hårdt lys
+Linear Light	Lineært lys
+Vivid Light	Kraftigt lys
+Pin Light	Nållys
+Hard Mix	Hård miks
+Classic Difference	Klassisk differens
+Exclusion	Udelukkelse
+Divide	Divider
+Hue	Nuance
+Saturation	Mætning
+Luminosity	Lysstyrke
+Stencil Alpha	Stencil-alfa
+Stencil Luma	Stencil-luma
+Silhouette Alpha	Silhuet-alfa
+Silhouette Luma	Silhuet-luma
+Alpha Add	Alfa-addition
+Luminescent Premul	Lysende præmultipliceret
+Next Blending Mode	Næste blandingstilstand
+Previous Blending Mode	Forrige blandingstilstand
+Track Matte	Sporingsmat
+No Track Matte	Ingen sporingsmat
+Alpha Matte	Alfamat
+Alpha Inverted Matte	Inverteret alfamat
+Luma Matte	Lumamat
+Luma Inverted Matte	Inverteret lumamat
+Matte with Layer Above	Mat med lag ovenfor
+Matte with Layer Below	Mat med lag nedenfor
+Layer Styles	Lagstile
+Layer Style Options...	Lagstilindstillinger...
+Convert to Editable Styles	Konvertér til redigerbare stile
+Remove All	Fjern alle
+Drop Shadow	Slagskygge
+Inner Shadow	Indre skygge
+Outer Glow	Ydre glød
+Inner Glow	Indre glød
+Bevel and Emboss	Facet og relief
+Satin	Satin
+Color Overlay	Farveoverlay
+Gradient Overlay	Gradientoverlay
+Stroke	Streg
+Group Shapes	Gruppér former
+Ungroup Shapes	Fjern gruppering af former
+Arrange	Arrangér
+Bring Layer to Front	Bring lag forrest
+Bring Layer Forward	Bring lag frem
+Send Layer Backward	Send lag tilbage
+Send Layer to Back	Send lag bagerst
+Reveal	Vis
+Reveal Layer Source in Project	Vis lagkilde i projekt
+Reveal Layer in Project Flowchart	Vis lag i projektets flowchart
+Reveal Composition in Project	Vis komposition i projekt
+Reveal Expression Errors	Vis udtryksfejl
+Create	Opret
+Convert to Editable Text	Konvertér til redigerbar tekst
+Create Shapes from Text	Opret former fra tekst
+Create Masks from Text	Opret masker fra tekst
+Create Shapes from Vector Layer	Opret former fra vektorlag
+Create Keyframes from Data	Opret nøglebilleder fra data
+Null Controllers for Positional Points	Nulcontrollere til positionspunkter
+Null Controllers for Path Points	Nulcontrollere til stipunkter
+Nulls Following Path Points	Nuller der følger stipunkter
+Null Tracing Along Path	Nulsporing langs sti
+Create 3D Layer Instance	Opret 3D-lagforekomst
+Camera	Kamera
+Create Camera from 3D View	Opret kamera fra 3D-visning
+Create Stereo 3D Rig	Opret stereo 3D-rig
+Create Orbit Null	Opret kredsningsnul
+Create Cameras from 3D Model	Opret kameraer fra 3D-model
+Link Focus Distance to Point of Interest	Forbind fokusafstand til interesse punkt
+Link Focus Distance to Layer	Forbind fokusafstand til lag
+Set Focus Distance to Layer	Angiv fokusafstand til lag
+Camera Settings...	Kameraindstillinger...
+Reset 3D View	Nulstil 3D-visning
+Light	Lys
+Create Lights from 3D Model	Opret lys fra 3D-model
+Control Light with Camera	Styr lys med kamera
+Create Environment Light Background Layer	Opret baggrundslag med miljølys
+Material	Materiale
+Reveal Material Source in Project	Vis materialekilde i projekt
+Reset Material	Nulstil materiale
+Duplicate and Assign Material	Dublér og tildel materiale
+Auto-trace...	Autosporing...
+Pre-compose...	Forkomponér...
+Scene Edit Detection...	Registrering af scenerediger...
+Effect Controls	Effektkontrol
+Last Effect	Seneste effekt
+Manage Effects...	Administrér effekter...
+Load Effect Plug-in...	Indlæs effektplugin...
+Load Plug-ins Through Helper...	Indlæs plugins via hjælper...
+Scan for Effect Helpers	Søg efter effekthjælpere
+Animation	Animation
+Save Animation Preset...	Gem animationsforudindstilling...
+Apply Animation Preset...	Anvend animationsforudindstilling...
+Recent Animation Presets	Seneste animationsforudindstillinger
+Clear Recent Presets	Ryd seneste forudindstillinger
+Browse Presets...	Gennemse forudindstillinger...
+Text Animation Presets	Tekstanimationsforudindstillinger
+Typewriter	Skrivemaskine
+Fade Up Characters	Tegn op fra neden
+Bounce In Words	Ord hopper ind
+Tracking In	Sporing ind
+Scramble	Scramble
+Blur In	Sløring ind
+Jitter	Jitter
+Drop In Lines	Linjer falder ind
+Add Keyframe	Tilføj nøglebillede
+Toggle Hold Keyframe	Skift holdt nøglebillede
+Mute Keyframes	Dæmp nøglebilleder
+Unmute Keyframes	Ophæv dæmpning af nøglebilleder
+Keyframe Interpolation...	Nøglebilledinterpolation...
+Keyframe Velocity...	Nøglebilledhastighed...
+Keyframe Assistant	Nøglebilledassistent
+Convert Audio to Keyframes	Konvertér lyd til nøglebilleder
+Convert Expression to Keyframes	Konvertér udtryk til nøglebilleder
+Easy Ease	Blød ind/ud
+Easy Ease In	Blød ind
+Easy Ease Out	Blød ud
+Exponential Scale	Eksponentiel skala
+RPF Camera Import	RPF-kameraimport
+Sequence Layers...	Sekvensér lag...
+Time-Reverse Keyframes	Omvendt tid for nøglebilleder
+Animate Text	Animér tekst
+Enable Per-character 3D	Aktivér 3D pr. tegn
+Anchor Point	Ankerpunkt
+Position	Position
+Scale	Skala
+Skew	Skæv
+Rotation	Rotation
+Opacity	Opacitet
+All Transform Properties	Alle transformationsegenskaber
+Fill Color	Fyldfarve
+RGB	RGB
+Brightness	Lysstyrke
+Stroke Color	Stregfarve
+Stroke Width	Stregbredde
+Tracking	Sporing
+Line Anchor	Linjeankerpunkt
+Line Spacing	Linjeafstand
+Character Offset	Tegnforskydning
+Character Value	Tegnværdi
+Blur	Sløring
+Variable Font Axes	Variable skriftakser
+Add Text Selector	Tilføj tekstvælger
+Range	Område
+Wiggly	Bølget
+Expression	Udtryk
+Remove All Text Animators	Fjern alle tekstanimatorer
+Add Expression	Tilføj udtryk
+Add Property to Essential Graphics	Tilføj egenskab til Essential Graphics
+Separate Dimensions	Adskil dimensioner
+Track Camera	Spor kamera
+Warp Stabilizer VFX	Warp Stabilizer VFX
+Track Motion	Spor bevægelse
+Stabilize Motion	Stabilisér bevægelse
+Track this Property	Spor denne egenskab
+Reveal Properties with Keyframes	Vis egenskaber med nøglebilleder
+Reveal Properties with Animation	Vis egenskaber med animation
+Reveal All Modified Properties	Vis alle ændrede egenskaber
+View	Vis
+New Viewer	Ny visning
+Split with New Locked Viewer	Del med ny låst visning
+Zoom In	Zoom ind
+Zoom Out	Zoom ud
+Resolution	Opløsning
+Full	Fuld
+Half	Halv
+Third	Tredjedel
+Quarter	Kvart
+Custom...	Brugerdefineret...
+Use Display Color Management	Brug skærmens farvestyring
+Simulate Output	Simulér output
+No Output Simulation	Ingen outputsimulering
+HDTV (Rec. 709)	HDTV (Rec. 709)
+SDTV NTSC	SDTV NTSC
+SDTV PAL	SDTV PAL
+Legacy Macintosh RGB (Gamma 1.8)	Ældre Macintosh-RGB (gamma 1,8)
+Internet Standard RGB (sRGB)	Internetstandard-RGB (sRGB)
+UHDTV (Rec. 2020)	UHDTV (Rec. 2020)
+Display P3	Display P3
+Linear (1.0 Gamma)	Lineær (gamma 1,0)
+My Custom RGB...	Min brugerdefinerede RGB...
+Show Rulers	Vis linealer
+Panel Background Color	Panelbaggrundsfarve
+Black	Sort
+Dark Gray	Mørkegrå
+Medium Gray (Default)	Mellemgrå (standard)
+Light Gray	Lysegrå
+White	Hvid
+Custom	Brugerdefineret
+Select Custom Background Color...	Vælg brugerdefineret baggrundsfarve...
+Show Guides	Vis hjælpelinjer
+Snap to Guides	Fastgør til hjælpelinjer
+Lock Guides	Lås hjælpelinjer
+Add Guide...	Tilføj hjælpelinje...
+Add Percentage Guide...	Tilføj procenthjælpelinje...
+Convert Guides to Percentage	Konvertér hjælpelinjer til procent
+Convert Guides to Pixels	Konvertér hjælpelinjer til pixels
+Clear Guides	Ryd hjælpelinjer
+Import Guides...	Importér hjælpelinjer...
+Export Guides...	Eksportér hjælpelinjer...
+Show Grid	Vis gitter
+Snap to Grid	Fastgør til gitter
+Snapping	Fastgørelse
+View Options...	Visningsindstillinger...
+Show Layer Controls	Vis lagkontroller
+Switch View Layout	Skift visningslayout
+1 View	1 visning
+2 Views	2 visninger
+4 Views	4 visninger
+Share View Options	Del visningsindstillinger
+Switch 3D View	Skift 3D-visning
+Active Camera	Aktivt kamera
+Default	Standard
+Left	Venstre
+Top	Top
+Right	Højre
+Bottom	Bund
+Custom View 1	Brugerdefineret visning 1
+Custom View 2	Brugerdefineret visning 2
+Custom View 3	Brugerdefineret visning 3
+Assign Shortcut to 3D View	Tildel genvej til 3D-visning
+Switch to Last 3D View	Skift til sidste 3D-visning
+Look at Selected Layers	Se på valgte lag
+Look at All Layers	Se på alle lag
+Go to Time...	Gå til tid...
+Enter Full Screen	Gå til fuld skærm
+Window	Vindue
+Workspace	Arbejdsopsætning
+Review	Gennemgang
+Learn	Lær
+Small Screen	Lille skærm
+Standard	Standard
+All Panels	Alle paneler
+Effects	Effekter
+Essential Graphics	Essential Graphics
+Minimal	Minimal
+Motion Tracking	Bevægelsessporing
+Paint	Maling
+Undocked Panels	Løsrevne paneler
+Reset to Saved Layout	Nulstil til gemt layout
+Save Changes to this Workspace	Gem ændringer i denne arbejdsopsætning
+Save as New Workspace...	Gem som ny arbejdsopsætning...
+Edit Workspaces...	Redigér arbejdsopsætninger...
+Assign Shortcut to Workspace	Tildel genvej til arbejdsopsætning
+Align	Juster
+Brushes	Pensler
+Character	Tegn
+Content-Aware Fill	Indholdsbevidst udfyldning
+Effects & Presets	Effekter og forudindstillinger
+Info	Info
+Video Scopes	Videoskoper
+Mask Interpolation	Maskeinterpolation
+Media Browser	Medie-browser
+Metadata	Metadata
+Motion Sketch	Bevægelsesskitse
+Paragraph	Afsnit
+Progress	Forløb
+Properties	Egenskaber
+Script Console	Scriptkonsol
+Smoother	Udjævner
+Tools	Værktøjer
+Tracker	Sporer
+Wiggler	Vibrator
+Flowchart	Flowchart
+Footage	Optagelser
+Project	Projekt
+Render Queue	Renderingskø
+Timeline	Tidslinje
+Create Nulls From Paths	Opret nulobjekter fra stier
+VR Comp Editor	VR-kompositionseditor
+Help	Hjælp
+Pulso Help...	Pulso-hjælp...
+Scripting Help...	Scripting-hjælp...
+Expression Reference...	Udtrykshenvisning...
+Effect Reference...	Effekthenvisning...
+Animation Presets...	Animationsforudindstillinger...
+Keyboard Shortcuts...	Tastaturgenveje...
+In-App Tutorials...	Vejledninger i appen...
+Online Tutorials...	Online-vejledninger...
+System Compatibility Report...	Rapport om systemkompatibilitet...
+Enable Logging	Aktivér logning
+Reveal Logging File	Vis logfil
+Provide Feedback...	Giv feedback...
+Nodalia Website	Nodalia-websted
+Pulso Home Page	Pulso-startside
+Pulso on GitHub	Pulso på GitHub
+Open Demo Project	Åbn demoprojekt
+Quick Set Anchor	Hurtig angivelse af anker
+Top Left	Øverst til venstre
+Top Right	Øverst til højre
+Center	Midt
+Bottom Left	Nederst til venstre
+Bottom Right	Nederst til højre
+Un-precompose	Fjern forkomposition
+Install Effect Plug-in...	Installér effektplugin...
+Install Effect Plug-in Bundle (Folder)...	Installér effektpluginpakke (mappe)...
+Plug-in Library...	Pluginbibliotek...
+Click to sample color	Klik for at udtage farve
+Add to favorites	Tilføj til favoritter
+Remove from favorites	Fjern fra favoritter
+   OK   	   OK\s\s\s
+  Delete  	  Slet\s\s
+ Open Auto-Save 	 Åbn automatisk gemning\s
+(missing)	(mangler)
+360 View Orientation	Orientering af 360°-visning
+3:2 Pulldown: {}	3:2 pulldown: {}
+A clean-room, open-source compositor for motion graphics and visual effects: native on macOS, Windows and Linux, and in the browser. Part of the Nodalia family of creative apps.	Et clean-room, open source-kompositionsprogram til motion graphics og visuelle effekter: indbygget på macOS, Windows og Linux og i browseren. Del af Nodalia-familien af kreative apps.
+About Pulso	Om Pulso
+About...	Om...
+Active	Aktiv
+Active Camera ({})	Aktivt kamera ({})
+Alpha	Alfa
+Adapt Feature On Every Frame	Tilpas funktion på hvert billede
+Adaptive Sample Limit:	Adaptiv prøvegrænse:
+Add Animator	Tilføj animator
+Add Comment	Tilføj kommentar
+Add Formatting	Tilføj formatering
+Add Group	Tilføj gruppe
+Add Mirror	Tilføj spejl
+Add Selected As	Tilføj valgte som
+Add a comment	Tilføj en kommentar
+Add a shape, fill, stroke or path operation	Tilføj en form, fyld, streg eller stioperation
+Add to Composition	Tilføj til komposition
+Add to Favorites	Tilføj til favoritter
+Add:	Tilføj:
+Adjust Exposure (stops)	Justér eksponering (trin)
+Adjust composition duration to the time span of the selected layers	Justér kompositionens varighed til valgte lags tidsspænd
+Advanced	Avanceret
+Advanced 3D	Avanceret 3D
+Align Layers to:	Juster lag til:
+All six face cameras turn together; the scene is not changed.	Alle seks flade kameraer drejer sammen; scenen ændres ikke.
+Anchor:	Anker:
+Aperture	Blænde
+Appearance Mode	Udseendetilstand
+Apply Dimensions:	Anvend dimensioner:
+Apply Motion To:	Anvend bevægelse på:
+Assign	Tildel
+Auto	Auto
+Auto-saves	Automatiske gemninger
+Background Color:	Baggrundsfarve:
+Blend Mode:	Blandingstilstand:
+Blur Level	Sløringsniveau
+Boundary	Grænse
+Browser Storage	Browserlager
+Browse…	Gennemse…
+Brush Dynamics	Pensel-dynamik
+Caching frames	Cacher billeder
+Cancel	Annullér
+Import Adobe After Effects Project	Importér Adobe After Effects-projekt
+Some parts of this project cannot be imported exactly (left out or changed):	Nogle dele af dette projekt kan ikke importeres præcist (udelades eller ændres):
+Import Anyway	Importér alligevel
+Casts Shadows	Kaster skygger
+Change Renderer…	Skift renderer…
+Changing a shortcut creates a custom preset; the default stays as it is.	Ændring af en genvej opretter en brugerdefineret forudindstilling; standarden forbliver uændret.
+Channel	Kanal
+Channel:	Kanal:
+Chapter:	Kapitel:
+Choose...	Vælg...
+Classic 3D	Klassisk 3D
+Clear list	Ryd liste
+Click a key to see its commands.	Klik på en tast for at se dens kommandoer.
+Click above the bar to add an opacity stop, below it to add a color stop.	Klik over linjen for at tilføje et opacitetsstop, under den for at tilføje et farvestop.
+Click adds a point (½ height = no change)	Klik tilføjer et punkt (½ højde = ingen ændring)
+Click adds a point; drag one off to remove	Klik tilføjer et punkt; træk et væk for at fjerne det
+Click to make this viewer active	Klik for at gøre denne visning aktiv
+Click to reveal the expression in the timeline	Klik for at vise udtrykket i tidslinjen
+Click to show the active composition here	Klik for at vise den aktive komposition her
+Click, then click in the Composition panel	Klik, og klik derefter i Komposition-panelet
+Clone Options	Klonemuligheder
+Clone Source Overlay:	Overlay for klonekilde:
+Close Panel	Luk panel
+Close tutorial	Luk vejledning
+Color Depth: {}	Farvedybde: {}
+Color:	Farve:
+Colour map	Farvekort
+Columns	Kolonner
+Comment:	Kommentar:
+Community	Fællesskab
+Composition Name:	Kompositionsnavn:
+Composition Settings ▸ 3D Renderer	Kompositionsindstillinger ▸ 3D-renderer
+Composition Settings…	Kompositionsindstillinger…
+Composition marker bin: drag a marker to the time ruler	Kompositionsmarkørbeholder: træk en markør til tidslinjen
+Cone Angle	Keglevinkel
+Cone Feather	Keglefjer
+Constrain Proportions	Lås proportioner
+Continuous (Lock Outgoing to Incoming)	Kontinuerlig (lås udgående til indgående)
+Cue Point	Cue-punkt
+Current Render	Aktuel rendering
+Dark	Mørk
+Dark Theme	Mørkt tema
+Darker	Mørkere
+Default Output:	Standardoutput:
+Default: {}	Standard: {}
+Defaults	Standardindstillinger
+Delete	Slet
+Delete Selected Points	Slet valgte punkter
+Delete selected project items	Slet valgte projektelementer
+Delete this template	Slet denne skabelon
+Depth of Field	Dybdeskarphed
+Distribute Layers:	Fordel lag:
+Don't Recover	Gendan ikke
+Don't Save	Gem ikke
+Double-click a layer to open it in the Layer panel	Dobbeltklik på et lag for at åbne det i Lag-panelet
+Double-click footage in the Project panel to open it here	Dobbeltklik på optagelse i Projekt-panelet for at åbne den her
+Double-click to edit the comment	Dobbeltklik for at redigere kommentaren
+Download	Download
+Drag properties here from the timeline,\nor use Animation > Add Property to Essential Graphics.	Træk egenskaber hertil fra tidslinjen,\neller brug Animation > Tilføj egenskab til Essential Graphics.
+Drag to change	Træk for at ændre
+Drag to create a guide	Træk for at oprette en hjælpelinje
+Drag to slip the source	Træk for at glide kilden
+Drop Frame	Drop-billede
+Edit Value…	Redigér værdi…
+Remove Expression	Fjern udtryk
+Duration:	Varighed:
+Edit Gradient…	Redigér gradient…
+Edit Target: {}	Redigeringsmål: {}
+Pulso didn't quit normally last time.	Pulso blev ikke lukket normalt sidst.
+Effects & Presets options	Indstillinger for effekter og forudindstillinger
+Copy Presets Folder Path	Kopiér sti til forudindstillingsmappen
+Copy Source Path	Kopiér kildesti
+Effects: {}	Effekter: {}
+EXR Bit Depth: {}	EXR-bitdybde: {}
+EXR Compression: {}	EXR-komprimering: {}
+EXR Compression: {} (lossy)	EXR-komprimering: {} (tabsbehæftet)
+EXR Compression: {} (uncompressed at float)	EXR-komprimering: {} (ukomprimeret i float)
+Empty folder	Tom mappe
+Enable Depth of Field	Aktivér dybdeskarphed
+Enable Expression	Aktivér udtryk
+Enhance	Forbedr
+Essential Properties — {}	Væsentlige egenskaber — {}
+Event	Begivenhed
+Export Template…	Eksportér skabelon…
+Expression Language Menu	Menu for udtryksprog
+Expression pick whip: drag onto a property	Udtrykspisk-vælger: træk til en egenskab
+Expression:	Udtryk:
+Eyedropper: click, then click in the Composition panel	Pipette: klik, og klik derefter i Komposition-panelet
+Falloff	Falloff
+Falloff Distance	Falloff-afstand
+Favorites	Favoritter
+Field Render: {}	Feltrendering: {}
+Figures	Figurer
+Fill Target	Fyldmål
+Finished	Færdig
+Flowchart: {}	Flowchart: {}
+Focus Distance	Fokusafstand
+Follow Feature Rotation and Scale	Følg funktionens rotation og skala
+Footage: {}	Optagelse: {}
+Format: {}	Format: {}
+Frame Aspect Ratio: {}	Billedformat: {}
+Frame Blending: {}	Billedblanding: {}
+Frame Rate:	Billedhastighed:
+Resolution:	Opløsning:
+Frame Render Time  {}ms	Renderingstid pr. billede  {} ms
+Frame Target:	Billedmål:
+Freeze	Frys
+Gradient Editor	Gradientredigering
+Grid	Gitter
+Guide Layers: {}	Hjælpelag: {}
+Guides	Hjælpelinjer
+Height:	Højde:
+Hide This	Skjul denne
+Histogram	Histogram
+Hold In Place	Hold på plads
+Home	Hjem
+If Confidence is Below	Hvis konfidensen er under
+Import and Add to Composition	Importér og tilføj til komposition
+Imported media	Importerede medier
+Influence:	Indflydelse:
+Install from File…	Installér fra fil…
+Intensity	Intensitet
+Key: {}	Tast: {}
+LEARN	LÆR
+Label Colors and Names:	Etikettfarver og navne:
+Label:	Etiket:
+Latest auto-save: {}	Seneste automatiske gemning: {}
+Layer controls	Lagkontroller
+Layer:	Lag:
+Layer: {}	Lag: {}
+Leave all attributes in "{}"	Lad alle attributter være i "{}"
+Licence: {}	Licens: {}
+Ligatures	Ligaturer
+Light Theme	Lyst tema
+Light Type	Lystype
+Lighter	Lysere
+Link Selected Property	Forbind valgt egenskab
+Location:	Placering:
+Lock Aspect Ratio to {}	Lås billedformat til {}
+Lock to Zoom	Lås til zoom
+Locked: {} — {}	Låst: {} — {}
+Log:	Log:
+Loop (Trace Path)	Gentag (spor sti)
+MIT OR Apache-2.0 • Fonts: Inter, JetBrains Mono (OFL)	MIT OR Apache-2.0 • Skrifttyper: Inter, JetBrains Mono (OFL)
+Magnification ratio popup	Pop-up for forstørrelsesforhold
+Make Comp Size	Gør komposition til størrelse
+Masks	Masker
+Maximize Panel	Maksimér panel
+Media Replacement	Medieudskiftning
+Mesh:	Net:
+Diameter:	Diameter:
+Method Used: {}    Average Error: {} pixels	Anvendt metode: {}    Gennemsnitlig fejl: {} pixels
+Models folder: {}	Modelmappe: {}
+Modifiers:	Modifikatorer:
+More	Mere
+More Nodalia apps	Flere Nodalia-apps
+More tutorials	Flere vejledninger
+Motion Blur: {}	Bevægelsessløring: {}
+Motion Sketch: drag to record	Bevægelsesskitse: træk for at optage
+Move Down	Flyt ned
+Move Up	Flyt op
+Move to Project Root	Flyt til projektrod
+Name	Navn
+Name:	Navn:
+Navigation	Navigation
+New Comp from Selection	Ny komposition fra markering
+Replace with Precomposition	Erstat med forkomposition
+New Duration:	Ny varighed:
+New composition name:	Navn på ny komposition:
+New from Render Queue item:	Ny fra renderingskøelement:
+New from Template	Ny fra skabelon
+Next	Næste
+Nice work. Pick another tutorial on the Home screen's Learn tab.	Godt arbejde. Vælg en anden vejledning på fanen Lær på startskærmen.
+No VR environments yet. Create one with Composition ▸ VR ▸ Create VR Environment…	Ingen VR-miljøer endnu. Opret et med Komposition ▸ VR ▸ Opret VR-miljø…
+No audio layer selected	Intet lydlag valgt
+No background jobs running	Ingen baggrundsopgaver kører
+No composition markers	Ingen kompositionsmarkører
+No device list from this host; the system default output is used.	Ingen enhedsliste fra denne vært; systemets standardoutput bruges.
+No layer selected	Intet lag valgt
+No matching effects or presets	Ingen matchende effekter eller forudindstillinger
+No matching fonts	Ingen matchende skrifttyper
+Rescan Fonts	Gennemsøg skrifttyper igen
+Variable fonts only	Kun variable skrifttyper
+No nested compositions	Ingen indlejrede kompositioner
+No shortcut	Ingen genvej
+No unlocked layer selected	Intet ulåst lag valgt
+No video	Ingen video
+Not applied: tick it in the list to add it.	Ikke anvendt: sæt flueben i listen for at tilføje den.
+Not assigned	Ikke tildelt
+Note: Shadows are only cast from layers with Cast Shadows enabled.	Bemærk: Skygger kastes kun fra lag, hvor Kast skygger er aktiveret.
+Notify	Underret
+OK	OK
+Offset:	Forskydning:
+On ({}) stop:	Ved stop ({}):
+One-Node Camera	Kamera med ét punkt
+Opacity:	Opacitet:
+Open Composition	Åbn komposition
+used once	brugt én gang
+used {} times	brugt {} gange
+Compositions that use this item	Kompositioner, der bruger dette element
+Open Last Saved Project	Åbn sidst gemte projekt
+Open New Composition	Åbn ny komposition
+Open Output	Åbn output
+Open a composition to build Essential Graphics	Åbn en komposition for at oprette Essential Graphics
+Open a composition to see its scopes	Åbn en komposition for at se dens skopes
+Open a composition to track motion.	Åbn en komposition for at spore bevægelse.
+Opus Tuning: {}	Opus-justering: {}
+Original Duration:	Oprindelig varighed:
+Output Cycle: {}	Outputcyklus: {}
+Output To:	Output til:
+Parameter Name:	Parameternavn:
+Parent pick whip: drag onto a layer	Forælder-pisk-vælger: træk til et lag
+Track Matte pick whip: drag onto a layer	Sporingsmat-pisk-vælger: træk til et lag
+Pixel Aspect Ratio:	Pixelforhold:
+Play/Stop	Afspil/stop
+Playing on Video Preview	Afspilles i videoforhåndsvisning
+Post-Render Action: {}	Handling efter rendering: {}
+Preserve frame rate when nested or in render queue	Bevar billedhastighed, når indlejret eller i renderingskø
+Preserve resolution when nested	Bevar opløsning ved indlejring
+Preset	Forudindstilling
+Preset:	Forudindstilling:
+Presets	Forudindstillinger
+Previous	Forrige
+Primary:	Primær:
+Process Before Match	Behandl før match
+Profile: {}	Profil: {}
+Project color depth: click to cycle 8/16/32 bpc, Alt-click for Project Settings	Projektets farvedybde: klik for at skifte mellem 8/16/32 bpc, Alt-klik for projektindstillinger
+Project: {}	Projekt: {}
+Projects	Projekter
+Property pick whip: drag onto a property	Egenskabspisk-vælger: træk til en egenskab
+Protected Region	Beskyttet område
+Proxy Use: {}	Proxy-brug: {}
+Push All to Comp	Send alt til komposition
+Radius	Radius
+Rate Control: {}	Hastighedskontrol: {}
+Recent	Seneste
+Recording	Optager
+Remove	Fjern
+Rename	Omdøb
+Render: {} ms  •  UI {} fps{}	Rendering: {} ms  •  UI {} fps{}
+Renderer:	Renderer:
+Request Persistent Storage	Anmod om vedvarende lager
+Reset Labels	Nulstil etiketter
+Reset Preset	Nulstil forudindstilling
+Reset to Default	Gendan standard
+Resolution/Down Sample Factor Popup	Pop-up for opløsning/nedsampling
+Restore Panel Size	Gendan panelstørrelse
+Revert All	Gendan alt
+Roman Hanging Punctuation	Romersk hængende tegnsætning
+Roving:	Vandrende:
+Ruler zero point (drag to move, double-click to reset)	Linealens nulpunkt (træk for at flytte, dobbeltklik for at nulstille)
+Rulers	Linealer
+Run	Kør
+Sample Format: {}	Samplingsformat: {}
+Samples Per Frame:	Samples pr. billede:
+Save from #{}	Gem fra #{}
+Saved {}	Gemt {}
+Script… (⌘/Ctrl+Enter runs)	Script… (⌘/Ctrl+Enter kører)
+Search commands or shortcuts	Søg efter kommandoer eller genveje
+Select	Vælg
+Select a command to change its shortcut.	Vælg en kommando for at ændre dens genvej.
+Select a layer to see its effects	Vælg et lag for at se dets effekter
+Select a layer to see its properties	Vælg et lag for at se dets egenskaber
+({}) Selected Objects	({}) valgte objekter
+Select a layer with a mask or shape path (or the path property), or Puppet pins.	Vælg et lag med en maske eller formsti (eller stiegenskaben) eller Puppet-nåle.
+Select a text layer	Vælg et tekstlag
+Select an item in the Project panel	Vælg et element i Projekt-panelet
+Select animated properties to show them in the Graph Editor	Vælg animerede egenskaber for at vise dem i grafeditoren
+Select the leader pin, then Shift-click the pins that should trail it (hair, cloth, tails)	Vælg lednålen, og Shift-klik derefter på de nåle, der skal følge efter (hår, stof, haler)
+Set Ground Plane and Origin	Angiv jordplan og origo
+Set Paint Colors to Black and White (D)	Angiv malingsfarver til sort og hvid (D)
+Settings	Indstillinger
+Settings Name:	Navn på indstillinger:
+Shadow Darkness	Skyggemørke
+Shadow Diffusion	Skyggediffusion
+Shadows	Skygger
+Shape…	Form…
+Show	Vis
+Show Layer Name	Vis lagnavn
+Show Source Name	Vis kildenavn
+Show me	Vis mig
+Show:	Vis:
+Shutter Angle:	Lukkervinkel:
+Shutter Phase:	Lukkerfase:
+Size	Størrelse
+Skip	Spring over
+Snapping options	Fastgørelsesmuligheder
+Solo Supported Properties	Solo understøttede egenskaber
+Solo Switches: {}	Solo-kontakter: {}
+Spacing:	Afstand:
+Spatial Interpolation:	Rumlig interpolation:
+Speed:	Hastighed:
+Start Timecode:	Starttidskode:
+Start: {}   Duration: {}	Start: {}   Varighed: {}
+Step {} of {}: {}	Trin {} af {}: {}
+Stop	Stop
+Stop {} at {}°	Stop {} ved {}°
+Stored in: {}	Gemt i: {}
+Stretch	Stræk
+Stretch Factor:	Strækfaktor:
+Stylistic Sets	Stilsæt
+Subpixel Positioning	Subpixel-positionering
+Swap Colors	Byt farver
+Swap Paint Colors (X)	Byt malingsfarver (X)
+Sync with System	Synkronisér med system
+System Default	Systemstandard
+Template name	Skabelonnavn
+Template: {}\n{}	Skabelon: {}\n{}
+Temporal Interpolation:	Tidsmæssig interpolation:
+The Media Browser is not available here (use File ▸ Import)	Mediebrowseren er ikke tilgængelig her (brug Fil ▸ Importér)
+The OpenEXR layer shown in red, green, blue and alpha	OpenEXR-laget vist i rød, grøn, blå og alfa
+The render queue is empty.	Renderingskøen er tom.
+These adjacent keyframes cannot interpolate because their stop counts differ.	Disse tilstødende nøglebilleder kan ikke interpoleres, fordi deres antal stop er forskelligt.
+This ScriptUI panel has closed	Dette ScriptUI-panel er lukket
+This change will create a new solid for this layer.	Denne ændring opretter et nyt solid til dette lag.
+Time Stretch…	Tidsstræk…
+Time:	Tid:
+Time: {}	Tid: {}
+Title/Action Safe	Sikkert område for titel/handling
+Title/action safe	Sikkert område for titel/handling
+Toggle Switches / Modes	Skift kontakter / tilstande
+Track Name:	Sporingsnavn:
+Trained models are available in the desktop app; the browser uses the classic engine.	Trænede modeller er tilgængelige i desktopappen; browseren bruger den klassiske motor.
+Transparency grid	Gennemsigtighedsgitter
+Tutorial complete	Vejledning fuldført
+Two-Node Camera	Kamera med to punkter
+Type	Type
+Type a command or effect…	Skriv en kommando eller effekt…
+URL:	URL:
+Undock Panel	Løsrev panel
+Move Panel to New Window	Flyt panel til nyt vindue
+Move Panel to Main Window	Flyt panel til hovedvindue
+Unfreeze	Ophæv frysning
+Unlink {}	Fjern forbindelse til {}
+Use this option to place the currently selected layers together into a new intermediate composition.	Brug denne indstilling til at placere de valgte lag sammen i en ny mellemkomposition.
+VR Environments	VR-miljøer
+Value:	Værdi:
+Selector: Range	Vælger: område
+Selector: Wiggly	Vælger: bølget
+Selector: Expression	Vælger: udtryk
+Property: {}	Egenskab: {}
+Variable Font Axes: {}	Akser for variabel skrifttype: {}
+Video Codec: {}	Videokodek: {}
+View:	Visning:
+Welcome to Pulso	Velkommen til Pulso
+Width:	Bredde:
+You can undo this.	Du kan fortryde dette.
+You can't undo this.	Du kan ikke fortryde dette.
+Your changes will be lost if you don't save them.	Dine ændringer går tabt, hvis du ikke gemmer dem.
+Zoom	Zoom
+built-in	indbygget
+frames per second	billeder per sekund
+template name	skabelonnavn
+{} x {}, {}MB per 8bpc frame	{} x {}, {} MB pr. 8 bpc-billede
+{} — coming soon	{} — kommer snart
+{} — double-click to open, {}-click to reveal	{} — dobbeltklik for at åbne, {}-klik for at vise
+⌘/Ctrl-drag a pin to record its motion	⌘/Ctrl-træk en nål for at optage dens bevægelse
+▣ {}	▣ {}
+⚠ {} is used by:	⚠ {} bruges af:
+3D Reference Axes	3D-referenceakser
+Affect all layers that use this solid	Påvirk alle lag, der bruger dette solid
+Choose grid and guide options	Vælg indstillinger for gitter og hjælpelinjer
+Colorize	Farvelæg
+Fit	Tilpas
+Fit up to 100%	Tilpas op til 100 %
+Only this layer uses this solid.	Kun dette lag bruger dette solid.
+Proportional Grid	Proportionelt gitter
+Region of Interest	Interesseområde
+Reset Exposure	Nulstil eksponering
+Show Channel and Color Management Settings	Vis indstillinger for kanal og farvestyring
+Show Snapshot (hold)	Vis øjebliksbillede (hold)
+Take Snapshot	Tag øjebliksbillede
+Toggle Mask and Shape Path Visibility	Skift synlighed for maske og formsti
+Toggle Transparency Grid	Skift gennemsigtighedsgitter
+16 bits per channel	16 bit pr. kanal
+32 bits per channel (float)	32 bit pr. kanal (flydende komma)
+8 bits per channel	8 bit pr. kanal
+Adaptive Resolution	Adaptiv opløsning
+Adobe-style built-in	Indbygget i Adobe-stil
+Current Settings	Aktuelle indstillinger
+Disable Per-character 3D	Deaktivér 3D pr. tegn
+Fast Draft	Hurtigt udkast
+Fast Previews (Draft 3D, Faster Effects)	Hurtige forhåndsvisninger (3D-udkast, hurtigere effekter)
+Import Image Sequence	Importér billedsekvens
+Import PDF / Illustrator File	Importér PDF / Illustrator-fil
+Import Photoshop File	Importér Photoshop-fil
+Interpret Unlabeled Alpha As	Fortolk umærket alfa som
+Report an Issue	Rapportér et problem
+GPU Acceleration ({})	GPU-acceleration ({})
+Software Rendering	Softwarerendering
+OCIO (built-in ACES config)	OCIO (indbygget ACES-konfiguration)
+Off (Final Quality)	Fra (endelig kvalitet)
+OpenGL (compatibility)	OpenGL (kompatibilitet)
+Opus Bitrate: {} kbps	Opus-bitrate: {} kbps
+RGB Straight	RGB ikke-præmultipliceret
+Tone map	Tonemapping
+Use In-Window Menu Bar on macOS	Brug menulinje i vinduet på macOS
+sRGB IEC61966-2.1 (default)	sRGB IEC61966-2.1 (standard)
+Open Project…	Åbn projekt…
+Pulso home page	Pulso-startside
+Motion graphics and visual effects · version {}	Motion graphics og visuelle effekter · version {}
+New Composition	Ny komposition
+Import Footage…	Importér optagelser…
+Filter recent files	Filtrér seneste filer
+NAME	NAVN
+OPENED	ÅBNET
+SIZE	STØRRELSE
+KIND	TYPE
+Your recent files will show here	Dine seneste filer vises her
+Create a new project, or open the demo project to look around.	Opret et nyt projekt, eller åbn demoprojektet for at udforske.
+No recent files match the filter	Ingen seneste filer matcher filteret
+Try another name or folder.	Prøv et andet navn eller en anden mappe.
+Just now	Lige nu
+Yesterday	I går
+{} minute ago	For {} minut siden
+{} minutes ago	For {} minutter siden
+{} hour ago	For {} time siden
+{} hours ago	For {} timer siden
+{} day ago	For {} dag siden
+{} days ago	For {} dage siden
+Pulso project	Pulso-projekt
+After Effects project	After Effects-projekt
+Lottie animation	Lottie-animation
+General	Generelt
+Language	Sprog
+Levels of Undo	Antal fortryd-trin
+Path Point and Handle Size	Størrelse på stipunkter og håndtag
+Recent Projects Shown	Viste seneste projekter
+Options	Indstillinger
+Show Tool Tips	Vis værktøjstips
+Create Layers at Composition Start Time	Opret lag ved kompositionens starttid
+Switches Affect Nested Comps	Kontakter påvirker indlejrede kompositioner
+Default Spatial Interpolation to Linear	Standard rumlig interpolation til lineær
+Preserve Constant Vertex and Feather Point Count when Editing Masks	Bevar konstant antal hjørne- og fjerpunkter ved redigering af masker
+Synchronize Time of All Related Items	Synkronisér tid for alle relaterede elementer
+Expression Pick Whip Writes Compact English	Udtryks-pisk-vælgeren skriver kompakt engelsk
+Create Split Layers Above Original Layer	Opret delte lag over originallaget
+Use System Color Picker	Brug systemets farvevælger
+Pulso always uses its own colour picker (the same on every platform and the web).	Pulso bruger altid sin egen farvevælger (den samme på alle platforme og på nettet).
+Startup & Repair	Opstart og reparation
+Show Home Screen When Launching	Vis startskærm ved opstart
+Show the Loading Banner	Vis indlæsningsbanneret
+Keep the banner on screen	Hold banneret på skærmen
+Until the app is ready	Indtil appen er klar
+At least 1 s	Mindst 1 s
+At least 2 s	Mindst 2 s
+At least 3 s	Mindst 3 s
+At least 5 s	Mindst 5 s
+Starting…	Starter…
+Show Home Screen When Opening a Project	Vis startskærm, når et projekt åbnes
+Offer to Open the Latest Auto-Save After a Crash	Tilbyd at åbne seneste automatiske gemning efter et nedbrud
+Window Graphics	Vinduesgrafik
+Automatic	Automatisk
+Window Graphics applies from the next launch. When the graphics driver stops Pulso as its window opens, the next launch switches to OpenGL.	Vinduesgrafik træder i kraft ved næste opstart. Hvis grafikdriveren stopper Pulso, når dets vindue åbnes, skifter næste opstart til OpenGL.
+Repair	Reparation
+Reset Settings	Nulstil indstillinger
+Reset Keyboard Shortcuts	Nulstil tastaturgenveje
+Empty Disk Cache	Tøm diskcache
+New Project Loads Template	Nyt projekt indlæser en skabelon
+Template Project	Skabelonprojekt
+Auto-Save	Automatisk gemning
+Automatically Save Projects	Gem projekter automatisk
+Save Every	Gem hvert
+Minutes	minutter
+Maximum Project Versions	Maksimalt antal projektversioner
+Auto-Save Location	Placering af automatisk gemning
+Next to Project	Ved siden af projektet
+Custom Location	Brugerdefineret placering
+Save When Starting Render Queue	Gem når renderingskøen startes
+Save Now	Gem nu
+Motion Path	Bevægelsessti
+All Keyframes	Alle nøglebilleder
+No Motion Path	Ingen bevægelsessti
+No More Than (Seconds)	Højst (sekunder)
+No More Than (Keyframes)	Højst (nøglebilleder)
+Seconds	Sekunder
+Keyframes	Nøglebilleder
+Display	Visning
+Show Rendering Progress in Info Panel and Flowchart	Vis renderingsfremskridt i Info-panelet og flowchartet
+Hardware Accelerate Composition, Layer and Footage Panels	Hardwareaccelerér Komposition-, Lag- og Optagelse-paneler
+Panels are always drawn by the GPU (wgpu).	Paneler tegnes altid af GPU'en (wgpu).
+Previews	Forhåndsvisninger
+Adaptive Resolution Limit	Grænse for adaptiv opløsning
+Show Internal Wireframes	Vis interne trådmodeller
+Viewer Zoom Quality	Zoomkvalitet i visning
+Faster	Hurtigere
+More Accurate	Mere præcis
+Display Color Space	Farverum for visning
+GPU Information...	GPU-oplysninger...
+Appearance	Udseende
+UI Scale	Grænsefladeskala
+Labels and Colors	Etiketter og farver
+Use Label Color for Layer Handles and Paths	Brug etiketfarve til lagets håndtag og stier
+Use Label Color for Related Tabs	Brug etiketfarve til relaterede faner
+Cycle Mask Colors	Skift maskefarver
+Use Gradients	Brug gradienter
+Menu Bar	Menulinje
+Grids & Guides	Gitter og hjælpelinjer
+Gridline Every	Gitterlinje hver
+Subdivisions	Underinddelinger
+Style	Stil
+Lines	Linjer
+Dashed Lines	Stiplede linjer
+Dots	Prikker
+Horizontal	Vandret
+Vertical	Lodret
+Safe Margins	Sikre marginer
+Action-safe	Handlingssikker
+Title-safe	Titelsikker
+Labels	Etiketter
+Text Engine	Tekstmotor
+Latin	Latinsk
+South Asian and Middle Eastern	Sydasiatisk og mellemøstlig
+Show Font Preview	Vis skriftforhåndsvisning
+Number of Recent Fonts to Display	Antal nylige skrifttyper, der vises
+Show Font Names in English	Vis skriftnavne på engelsk
+Still Footage	Stillbilledoptagelse
+Length of Composition	Kompositionens længde
+Duration (Seconds)	Varighed (sekunder)
+Still Duration	Varighed for stillbillede
+Sequence Footage	Sekvensoptagelse
+Report Missing Frames	Rapportér manglende billeder
+Automatically Reload Footage	Genindlæs optagelser automatisk
+Non-Sequence Footage	Ikke-sekvensoptagelse
+All Footage	Alle optagelser
+Ask User	Spørg brugeren
+Guess	Gæt
+Ignore	Ignorér
+Straight	Lige
+Premultiplied	Præmultipliceret
+Default Drag Import As	Standard ved træk-og-slip-import som
+Composition - Retain Layer Sizes	Komposition - bevar lagstørrelser
+Default Output Folder	Standard outputmappe
+Segment Sequences	Opdel sekvenser
+Files per Segment	Filer pr. segment
+files	filer
+Segment Movie Files	Opdel filmfiler
+Segment Size	Segmentstørrelse
+Append Bit Depth to File Name	Tilføj bitdybde til filnavn
+Audio Hardware	Lydhardware
+Preview Sample Rate	Samplingsfrekvens for forhåndsvisning
+Audio Output Mapping	Lydudgangstilknytning
+channel	kanal
+Disk	Disk
+Disk Cache	Diskcache
+Enable Disk Cache	Aktivér diskcache
+Maximum Disk Cache Size	Maksimal størrelse på diskcache
+Disk Cache Folder	Mappe til diskcache
+Media Cache	Medie-cache
+Database and Cache Folder	Mappe til database og cache
+Conformed Audio Folder	Mappe til konformeret lyd
+Memory & CPU	Hukommelse og CPU
+RAM Reserved for Other Applications	RAM reserveret til andre programmer
+Cache Budgets	Cachebudgetter
+Layer Cache	Lagcache
+Footage Frame Cache	Cache for optagelsesbilleder
+Preview (RAM) Cache	Forhåndsvisnings-cache (RAM)
+Reduce Cache Size When System Is Low on Memory	Reducér cachestørrelse, når systemet har lidt hukommelse
+GPU Frames Rendered at Once	GPU-billeder renderet samtidig
+Enable Video Preview Output	Aktivér videoforhåndsvisningsoutput
+Video Device	Videoenhed
+Floating Window	Flydende vindue
+Full Screen	Fuld skærm
+Video Output During Playback	Videooutput under afspilning
+Mirror on Computer Monitor	Spejl på computerskærm
+Disable Video Output When in Background	Deaktivér videooutput, når i baggrunden
+Default 3D Renderer	Standard 3D-renderer
+Show 3D Reference Axes	Vis 3D-referenceakser
+Extended Viewer	Udvidet visning
+Realtime Shadows in Draft	Realtidsskygger i udkast
+Scripting & Expressions	Scripting og udtryk
+Application Scripting	Applikationsscripting
+Allow Scripts to Write Files and Access Network	Tillad scripts at skrive filer og få netværksadgang
+Warn User When Executing Files	Advar brugeren, når filer køres
+Enable JavaScript Debugger	Aktivér JavaScript-debugger
+Expressions Editor	Udtrykseditor
+Font Size	Skriftstørrelse
+Syntax Highlighting	Syntaksfremhævning
+Line Numbers	Linjenumre
+Auto-complete	Autofuldførelse
+Bracket Matching	Parentesmatchning
+Word Wrap	Tekstombrydning
+Show Expression Error Banner	Vis banner for udtrykksfejl
+Expressions use the JavaScript engine. Script errors report their file and line in the Script Console; there is no step debugger.	Udtryk bruger JavaScript-motoren. Scriptfejl angiver deres fil og linje i scriptkonsollen; der findes ingen trinvis debugger.
+Roto Brush	Rotopensel
+Segmentation Model	Segmenteringsmodel
+Roto Brush 2.0 and 3.0 use the model chosen here (Version 1.0 always uses the classic engine). Models are open source, downloaded only when you ask, and checked against their published SHA-256.	Rotopensel 2.0 og 3.0 bruger den model, der vælges her (version 1.0 bruger altid den klassiske motor). Modellerne er open source, hentes kun, når du beder om det, og kontrolleres mod deres offentliggjorte SHA-256.
+Face Tracking	Ansigtssporing
+Face Model	Ansigtsmodel
+Face tracking in the Tracker panel (Outline Only and Detailed Features) uses the model chosen here. Models are open source, downloaded only when you ask, and checked against their published SHA-256.	Ansigtssporing i Sporer-panelet (Kun kontur og Detaljerede træk) bruger den model, der vælges her. Modellerne er open source, hentes kun, når du beder om det, og kontrolleres mod deres offentliggjorte SHA-256.
+Match System	Match system
+Stored, but not used by Pulso yet	Gemt, men ikke brugt af Pulso endnu
+Total Offset	Samlet forskydning
+Per Layer	Pr. lag
+Track	Spor
+Selection Tool	Valgværktøj
+Hand Tool	Håndværktøj
+Zoom Tool	Zoomværktøj
+Orbit Around Cursor Tool	Kredsværktøj om markør
+Pan Under Cursor Tool	Panorér under markør-værktøj
+Dolly Towards Cursor Tool	Dolly mod markør-værktøj
+Rotation Tool	Rotationsværktøj
+Pan Behind (Anchor Point) Tool	Panorér bagved (ankerpunkt)-værktøj
+Rectangle Tool	Rektangelværktøj
+Rounded Rectangle Tool	Afrundet rektangel-værktøj
+Ellipse Tool	Ellipseværktøj
+Polygon Tool	Polygonværktøj
+Star Tool	Stjerneværktøj
+Pen Tool	Pen-værktøj
+Add Vertex Tool	Tilføj hjørne-værktøj
+Delete Vertex Tool	Slet hjørne-værktøj
+Convert Vertex Tool	Konvertér hjørne-værktøj
+Mask Feather Tool	Maskefjer-værktøj
+Horizontal Type Tool	Vandret tekstværktøj
+Vertical Type Tool	Lodret tekstværktøj
+Brush Tool	Pensel
+Clone Stamp Tool	Klonestempel
+Eraser Tool	Viskelæder
+Roto Brush Tool	Rotopensel-værktøj
+Refine Edge Tool	Forbedr kant-værktøj
+Object Matte Tool	Objektmat-værktøj
+Puppet Position Pin Tool	Puppet positionsnål-værktøj
+Puppet Starch Pin Tool	Puppet stivelsesnål-værktøj
+Puppet Bend Pin Tool	Puppet bøjningsnål-værktøj
+Puppet Advanced Pin Tool	Puppet avanceret nål-værktøj
+Puppet Overlap Pin Tool	Puppet overlapningsnål-værktøj
+Shortcut	Genvej
+Play From	Afspil fra
+Force alphabetical order	Tving alfabetisk rækkefølge
+Frame rate (fps)	Billedhastighed (fps)
+Import Kind	Importtype
+Delay (s)	Forsinkelse (s)
+Amount (%)	Mængde (%)
+Cascade (farther pins trail longer)	Kaskade (længere væk nåle følger længere efter)
+Speed (%)	Hastighed (%)
+Use Draft Deformation	Brug udkast-deformation
+Show Mesh	Vis net
+Scale X (%)	Skala X (%)
+Scale Y (%)	Skala Y (%)
+Rotation (degrees)	Rotation (grader)
+Move X	Flyt X
+Move Y	Flyt Y
+Position (pixels)	Position (pixels)
+Position (percent of the composition)	Position (procent af komposition)
+Use Dimensions From	Brug dimensioner fra
+Still Duration (seconds)	Varighed for stillbillede (sekunder)
+Sequence Layers	Sekvensér lag
+Duration (seconds)	Varighed (sekunder)
+Matte color (premultiplied)	Mat-farve (præmultipliceret)
+Invert Alpha	Inverter alfa
+Assume this frame rate	Antag denne billedhastighed
+Separate Fields	Adskil felter
+Pixel Aspect Ratio	Pixelforhold
+Loop (times)	Gentag (gange)
+Assign Profile	Tildel profil
+Preserve RGB	Bevar RGB
+Interpret As Linear Light	Fortolk som lineært lys
+Start Timecode	Starttidskode
+Override Start	Tilsidesæt start
+Time display style	Tidsvisningsstil
+Color engine	Farvemotor
+Working space	Arbejdsrum
+Working gamma	Arbejdsgamma
+Linearize working space	Lineariser arbejdsrum
+Blend colors using 1.0 gamma	Bland farver med gamma 1,0
+Output color space	Outputfarverum
+Video rendering and effects	Videorendering og effekter
+Time Span	Tidsspænd
+Blur (pixels before auto-trace)	Sløring (pixels før autosporing)
+Tolerance (pixels)	Tolerance (pixels)
+Threshold (%)	Tærskel (%)
+Minimum Area (pixels)	Minimumsareal (pixels)
+Corner Roundness (%)	Hjørnerundhed (%)
+Apply To New Layer	Anvend på nyt lag
+Sensitivity threshold (0–1, lower finds more)	Følsomhedstærskel (0–1, lavere finder mere)
+Time field (empty: automatic)	Tidsfelt (tomt: automatisk)
+Video start (ISO date-time, hh:mm:ss, timecode; empty: file date)	Videostart (ISO-dato og -tid, tt:mm:ss, tidskode; tomt: filens dato)
+First sample at (comp seconds)	Første prøve ved (komposition-sekunder)
+Frame rate	Billedhastighed
+Color (#rrggbb)	Farve (#rrggbb)
+Embed footage files	Indlejr optagelsesfiler
+Embed up to (MB)	Indlejr op til (MB)
+Orient Along Path	Orientér langs sti
+Orient Towards Camera	Orientér mod kamera
+Orient Towards Point of Interest	Orientér mod interessepunkt
+Single Composition	Enkelt komposition
+Multiple Compositions	Flere kompositioner
+Dissolve Front Layer	Opløs forreste lag
+Cross Dissolve Front and Back Layers	Krydsopløs for- og baglag
+Interpret Straight - Unmatted	Fortolk ikke-præmultipliceret – uden mat
+Interpret Premultiplied - Matted With Color	Fortolk præmultipliceret – med farvemat
+Upper Field First	Øverste felt først
+Lower Field First	Nederste felt først
+Rec. 2020	Rec. 2020
+Use Source File Timecode	Brug kildefilens tidskode
+Feet + Frames (35mm)	Fod + billeder (35 mm)
+Feet + Frames (16mm)	Fod + billeder (16 mm)
+Current Frame	Aktuelt billede
+Work Area	Arbejdsområde
+Create Markers	Opret markører
+Split Layers	Del lag
+Split and Precompose	Del og forkomponér
+All layers	Alle lag
+None (leave them out)	Ingen (udelad dem)
+Nested sequences	Indlejrede sekvenser
+Solid…	Solid…
+Light…	Lys…
+Camera…	Kamera…
+Layer Settings…	Lagindstillinger…
+Pre-compose…	Forkomponér…
+Continuous Bezier	Kontinuerlig Bézier
+Auto Bezier	Auto-Bézier
+Lock To Time	Lås til tid
+Rove Across Time	Vandr over tid
+Animate:	Animér:
+Add property or selector	Tilføj egenskab eller vælger
+Animate text	Animér tekst
+Fill Color: RGB	Fyldfarve: RGB
+Fill Color: Hue	Fyldfarve: nuance
+Fill Color: Saturation	Fyldfarve: mætning
+Fill Color: Brightness	Fyldfarve: lysstyrke
+Fill Color: Opacity	Fyldfarve: opacitet
+Stroke Color: RGB	Stregfarve: RGB
+Stroke Color: Hue	Stregfarve: nuance
+Stroke Color: Saturation	Stregfarve: mætning
+Stroke Color: Brightness	Stregfarve: lysstyrke
+Stroke Color: Opacity	Stregfarve: opacitet
+Front: Color	Forside: farve
+Bevel: Color	Facet: farve
+Side: Color	Side: farve
+Back: Color	Bagside: farve
+ScriptUI Panel	ScriptUI-panel
+Media Duration	Medievarighed
+Frame Rate	Billedhastighed
+Overlays	Overlays
+Layer Controls	Lagkontroller
+Loop	Gentag
+Cache Before Playback	Cache før afspilning
+Pre-roll	Pre-roll
+Post-roll	Post-roll
+If caching, play cached frames	Hvis caching, afspil cachede billeder
+File Path	Filsti
+Create a new Folder	Opret en ny mappe
+Create a new Composition	Opret en ny komposition
+First Frame	Første billede
+Previous Frame	Forrige billede
+Next Frame	Næste billede
+Last Frame	Sidste billede
+Nodalia website	Nodalia-websted
+Source code on GitHub	Kildekode på GitHub
+3D Renderer	3D-renderer
+Composition Settings	Kompositionsindstillinger
+Preset Name	Navn på forudindstilling
+Save Preset…	Gem forudindstilling…
+Delete Preset	Slet forudindstilling
+Lock Aspect Ratio	Lås billedformat
+Frame Rate presets	Forudindstillinger for billedhastighed
+Background Color	Baggrundsfarve
+Basic	Grundlæggende
+Shutter Angle	Lukkervinkel
+Shutter Phase	Lukkerfase
+Samples Per Frame	Samples pr. billede
+Adaptive Sample Limit	Adaptiv samplegrænse
+X and Y	X og Y
+X only	Kun X
+Y only	Kun Y
+Warp Stabilizer	Warp Stabilizer
+Motion Source:	Bevægelseskilde:
+Current Track:	Aktuelt spor:
+Track Type:	Sportype:
+Motion Target:	Bevægelsesmål:
+Track Mask:	Sporingsmaske:
+Analyze forward	Analysér fremad
+Analyze backward	Analysér baglæns
+Continue Tracking	Fortsæt sporing
+Stop Tracking	Stop sporing
+Adapt Feature	Tilpas funktion
+Extrapolate Motion	Ekstrapolér bevægelse
+Attach Point	Fastgørelsespunkt
+Track Name	Sporingsnavn
+Motion Tracker Options	Indstillinger for bevægelsessporer
+Motion Tracker Apply Options	Anvendelsesindstillinger for bevægelsessporer
+Edit Value Graph	Redigér værdigraf
+Edit Speed Graph	Redigér hastighedsgraf
+Show Reference Graph	Vis referencegraf
+Auto-Select Graph Type (speed graph for spatial properties, else value graph)	Vælg graftype automatisk (hastighedsgraf for rumlige egenskaber, ellers værdigraf)
+Auto-zoom graph height	Automatisk zoom af grafhøjde
+Fit all graphs to view	Tilpas alle grafer til visning
+Fit selection to view	Tilpas markering til visning
+Snap (key drags snap to the current time and other keys)	Fastgør (trukne nøglebilleder fastgøres til aktuel tid og andre nøglebilleder)
+Show Transform Box when multiple keys are selected	Vis transformationsboks, når flere nøgler er valgt
+Separate Dimensions (Position)	Adskil dimensioner (position)
+Convert selected keyframes to Hold	Konvertér valgte nøglebilleder til hold
+Convert selected keyframes to Linear	Konvertér valgte nøglebilleder til lineære
+Convert selected keyframes to Auto Bezier	Konvertér valgte nøglebilleder til auto-Bézier
+Easy Ease (F9)	Blød ind/ud (F9)
+Easy Ease In (Shift+F9)	Blød ind (Shift+F9)
+Easy Ease Out (Ctrl+Shift+F9)	Blød ud (Ctrl+Shift+F9)
+Spatial Path	Rumlig sti
+Temporal Path	Tidsmæssig sti
+All the Same	Alle ens
+All Independently	Alle uafhængigt
+Noise Type:	Støjtype:
+Apply To:	Anvend på:
+Temporal Graph	Tidsgraf
+Keyframe Rate:	Nøglebilledfrekvens:
+Capture speed at:	Optag hastighed ved:
+Start Capture	Start optagelse
+Cancel Capture	Annullér optagelse
+Small Caps	Kapitæler
+All Small Caps	Alle kapitæler
+Superscript / Superior	Hævet / overskrift
+Subscript / Inferior	Sænket / under
+Standard Ligatures	Standardligaturer
+Discretionary Ligatures	Valgfrie ligaturer
+Contextual Alternates	Kontekstuelle alternativer
+Stylistic Alternates	Stilistiske alternativer
+Titling Alternates	Titel-alternativer
+Default Figure Style	Standard tal-stil
+Tabular Lining	Tabulære versaltal
+Proportional Oldstyle	Proportionale gammelstil-tal
+Proportional Lining	Proportionale versaltal
+Tabular Oldstyle	Tabulære gammelstil-tal
+Fill Over Stroke	Fyld over streg
+Stroke Over Fill	Streg over fyld
+Stroke order	Stregrækkefølge
+Single-line Composer	Enlinjet sammensætning
+Every-line Composer	Sammensætning af alle linjer
+Text direction	Tekstretning
+Recently Used	Senest brugt
+User Presets	Brugerforudindstillinger
+Remove from Favorites	Fjern fra favoritter
+Show Animation Presets	Vis animationsforudindstillinger
+    Refresh List	    Opdatér liste
+    Clear Recently Used	    Ryd senest brugt
+Show 32 bpc Effects Only	Vis kun effekter i 32 bpc
+Show GPU Accelerated Effects Only	Vis kun GPU-accelererede effekter
+Show Effects for All Color Depths	Vis effekter for alle farvedybder
+* Animation Presets	* Animationsforudindstillinger
+Select a layer to apply to	Vælg et lag at anvende på
+Search effects and presets	Søg efter effekter og forudindstillinger
+Building waveform…	Opbygger bølgeform…
+No effects. Drag one from Effects & Presets.	Ingen effekter. Træk en fra Effekter og forudindstillinger.
+Click the ring to add a colour; Alt-click a stop (or drag it off) to remove it	Klik på ringen for at tilføje en farve; Alt-klik på et stop (eller træk det væk) for at fjerne det
+Start from a ready-made project. Opening a template makes an untitled copy.	Start fra et færdigt projekt. Åbning af en skabelon laver en kopi uden titel.
+Square Pixels	Kvadratiske pixels
+Alpha Expansion:	Alfaudvidelse:
+Fill Method:	Udfyldningsmetode:
+Edge Blend	Kantblanding
+Entire Duration	Hele varigheden
+Reference Frame:	Referencebillede:
+Use Current Time	Brug aktuel tid
+Generate Fill Layer	Generér udfyldningslag
+Lighting Correction:	Lyskorrektion:
+Create Text and Camera	Opret tekst og kamera
+Create Solid and Camera	Opret solid og kamera
+Create Null and Camera	Opret nulobjekt og kamera
+Create Shadow Catcher, Camera and Light	Opret skyggefanger, kamera og lys
+Unable to solve camera	Kan ikke løse kameraet
+Waiting to solve	Venter på løsning
+Create Camera	Opret kamera
+track point	sporingspunkt
+Ruler zero point	Linealens nulpunkt
+Vertical ruler	Lodret lineal
+Horizontal ruler	Vandret lineal
+Viewer controls	Visningskontroller
+Resolution/Down Sample Factor	Opløsning/nedsamplingsfaktor
+Adjust Exposure	Juster eksponering
+Snapshot taken	Øjebliksbillede taget
+Fast Previews	Hurtige forhåndsvisninger
+3D View	3D-visning
+Current time	Aktuel tid
+Layer Transform	Lagtransformation
+Reset Transform	Nulstil transformation
+Text Animation	Tekstanimation
+Tool Creates Shape	Værktøjet opretter en form
+Tool Creates Mask	Værktøjet opretter en maske
+Blend Mode	Blandingstilstand
+Show mesh	Vis net
+Record Options...	Optagelsesindstillinger...
+Apply	Anvend
+Analyze	Analysér
+Add Point	Tilføj punkt
+Remove Point	Fjern punkt
+Render	Rendér
+Save Current as Template…	Gem aktuel som skabelon…
+New Composition From Footage	Ny komposition fra optagelse
+All	Alle
+Available	Tilgængelig
+Missing	Mangler
+Filter by footage status	Filtrér efter optagelsesstatus
+Search project	Søg i projektet
+Search	Søg
+(no composition)	(ingen komposition)
+per second	pr. sekund
+Waveform	Bølgeform
+steps	trin
+GPU Acceleration (no GPU: software)	GPU-acceleration (ingen GPU: software)
+Export Scene to Blender...	Eksportér scene til Blender...
+A built-in preset has this name	En indbygget forudindstilling har dette navn
+Cannot import dropped files: {}	Kan ikke importere de trukne filer: {}
+Cannot open dropped project {}: {}	Kan ikke åbne det trukne projekt {}: {}
+Imported footage has an unlabeled alpha channel: choose how to interpret it in File ▸ Interpret Footage ▸ Main…	Den importerede optagelse har en umærket alfakanal: vælg, hvordan den skal fortolkes under Fil ▸ Fortolk optagelse ▸ Hoved…
+Skipped {} more file(s) while a dialog is open; import them again after it	Sprang {} flere fil(er) over, mens en dialog var åben; importér dem igen bagefter
+Click in the Composition panel to sample text {}	Klik i Komposition-panelet for at udtage tekst {}
+Click to sample text {}	Klik for at udtage tekst {}
+Comment of {}: {}	Kommentar til {}: {}
+Drop file to import	Slip filen for at importere
+Drop {} files to import	Slip {} filer for at importere
+Label of {}: {}	Etiket for {}: {}
+Only one project can be opened per drop; skipped {} more	Kun ét projekt kan åbnes pr. slip; sprang {} flere over
+Original color: click to go back to it	Oprindelig farve: klik for at gå tilbage til den
+Project color depth: {}	Projektets farvedybde: {}
+Replaces your preset with this name	Erstatter din forudindstilling med dette navn
+Resize floating panel	Ændr størrelse på flydende panel
+Skipped {} dropped file(s) without a local path. Use File ▸ Import ▸ File…	Sprang {} trukne fil(er) over uden lokal sti. Brug Fil ▸ Importér ▸ Fil…
+Sort by {}	Sortér efter {}
+Sort by {}, {}	Sortér efter {}, {}
+Video preview is off (Preview panel): audio only	Videoforhåndsvisning er slået fra (Forhåndsvisning-panelet): kun lyd
+Video preview off: audio only	Videoforhåndsvisning fra: kun lyd
+Check for Updates	Søg efter opdateringer
+Close font search	Luk skriftsøgning
+Update check is not supported in the web browser.	Opdateringssøgning understøttes ikke i webbrowseren.
+Hands-on tutorials that run inside Pulso. Do each step yourself, or press Show me.	Praktiske vejledninger, der kører i Pulso. Lav hvert trin selv, eller tryk Vis mig.
+JavaScript with the After Effects scripting object model — try app.project.numItems	JavaScript med After Effects' scriptobjektmodel — prøv app.project.numItems
+Label {} color	Farve for etiket {}
+Label {} name	Navn på etiket {}
+Output file name template	Skabelon for outputfilnavn
+Output file: {}	Outputfil: {}
+Stroke width presets	Forudindstillinger for streg-bredde
+Select an item to see its details	Vælg et element for at se detaljer
+A/V Features	A/V-funktioner
+Keys	Taster
+Layer Name	Lagnavn
+Source Name	Kildenavn
+Modes	Tilstande
+Parent & Link	Forælder og link
+In	Ind
+Out	Ud
+Render every n-th pixel	Render hver n. pixel
+Rename to	Omdøb til
+Open	Åbn
+Custom Resolution	Brugerdefineret opløsning
+New Workspace	Ny arbejdsopsætning
+Edit Workspaces	Redigér arbejdsopsætninger
+A script wants to open a file	Et script vil åbne en fil
+Null Settings	Nulobjekt-indstillinger
+Change the frame rate, alpha and start frame later with File ▸ Interpret Footage.	Ændr billedhastighed, alfa og startbillede senere med Fil ▸ Fortolk optagelse.
+Page	Side
+Smoothing	Udjævning
+Frame	Billede
+Orientation	Orientering
+Overlap	Overlap
+Transition	Overgang
+Depth	Dybde
+HDR on SDR displays and outputs	HDR på SDR-skærme og -output
+Invert	Inverter
+Action	Handling
+Data	Data
+Writes Final Cut Pro XML (.xml), which Premiere Pro opens with File ▸ Import. Native .prproj files are not written.	Skriver Final Cut Pro XML (.xml), som Premiere Pro åbner med Fil ▸ Importér. Native .prproj-filer skrives ikke.
+Format	Format
+Pre-render (ProRes 4444)	Forrender (ProRes 4444)
+Precomps	Forkompositioner
+Description	Beskrivelse
+Category	Kategori
+Use the sRGB curve (ignore Gamma)	Brug sRGB-kurven (ignorér gamma)
+ICC profile (replaces the numbers)	ICC-profil (erstatter tallene)
+Rectangle	Rektangel
+Ellipse	Ellipse
+Embedded / sRGB	Indlejret / sRGB
+Timecode	Tidskode
+Frames	Billeder
+Clip	Klip
+Compand	Kompander
+Luminance	Luminans
+CMX 3600 EDL (.edl, V1 only)	CMX 3600 EDL (.edl, kun V1)
+OMF (.omf, audio)	OMF (.omf, lyd)
+Layers Premiere can't show (text, shapes, effects…)	Lag Premiere ikke kan vise (tekst, former, effekter…)
+Pre-render	Forrender
+Puppet Follow-Through	Puppet-efterfølgning
+Puppet Record Options	Puppet-optagelsesindstillinger
+Mask Shape	Maskeform
+Auto-Orientation	Automatisk orientering
+Go to Time	Gå til tid
+Add Guide	Tilføj hjælpelinje
+Add Percentage Guide	Tilføj procenthjælpelinje
+New Composition from Selection	Ny komposition fra markering
+Project Settings	Projektindstillinger
+Auto-trace	Autosporing
+Scene Edit Detection	Registrering af scenerediger
+Export Adobe Premiere Pro Project	Eksportér Adobe Premiere Pro-projekt
+New Placeholder	Ny pladsholder
+Solid Settings	Solidindstillinger
+Save as Template	Gem som skabelon
+My Custom RGB	Min brugerdefinerede RGB
+Start (s)	Start (s)
+Duration (s)	Varighed (s)
+Bitrate (kbps)	Bitrate (kbps)
+Frames between key frames (0 = every 2 s)	Billeder mellem nøglebilleder (0 = hvert 2. sekund)
+Remove this object's strokes	Fjern dette objekts streger
+Object {}	Objekt {}
+Object {} ({})	Objekt {} ({})
+Source	Kilde
+Comment	Kommentar
+Duration	Varighed
+Width	Bredde
+Height	Højde
+Shape	Form
+Frames per second	Billeder per sekund
+Some parts of this project cannot be exported exactly (left out or changed):	Nogle dele af dette projekt kan ikke eksporteres præcist (udelades eller ændres):
+Export Anyway	Eksportér alligevel
+Partial solve: {} of {} frames solved	Delvis løsning: {} af {} billeder løst
+Unpacking this pre-comp layer changes the picture or drops something:	Udpakning af dette forkompositionslag ændrer billedet eller mister noget:
+What the pre-comp layer itself carries is dropped. You can undo this.	Det, som selve forkompositionslaget bærer, fjernes. Du kan fortryde dette.
+Unpack Anyway	Udpak alligevel
+Click IDs in the Composition panel: Shift adds, {} removes, Esc ends	Klik ID'er i Komposition-panelet: Shift tilføjer, {} fjerner, Esc afslutter
+Solid	Solid
+{}, {}, uses {}	{}, {}, bruger {}
+{}, {}	{}, {}
+Red: {}	Rød: {}
+Green: {}	Grøn: {}
+Blue: {}	Blå: {}
+Alpha: {}	Alfa: {}
+X: {}	X: {}
+Y: {}	Y: {}
+Color under the pointer: {}	Farve under markøren: {}
+Selected layers: {}	Valgte lag: {}
+Resize the Name column	Ændr størrelse på navnekolonnen
+Script Console output	Output fra scriptkonsollen
+Disk cache limit in effect: {} MB	Gældende grænse for diskcache: {} MB
+Limited by free disk space: Pulso keeps {} GB of this disk free.	Begrænset af ledig diskplads: Pulso holder {} GB af disken ledig.
+Limited by free disk space: Pulso keeps 5% of the disk free (at least {} GB, at most {} GB).	Begrænset af ledig diskplads: Pulso holder 5 % af disken ledig (mindst {} GB, højst {} GB).
+No room left: nothing is written to the disk cache until disk space is freed.	Ingen plads tilbage: intet skrives til diskcachen, før der frigøres diskplads.
+The Plug-in Library is available in the desktop app.	Pluginbiblioteket er tilgængeligt i desktopappen.
+Catalog fetched {} (UTC)	Katalog hentet {} (UTC)
+Test catalog: {} (Refresh returns to the community catalog)	Testkatalog: {} (Opdater vender tilbage til fællesskabskataloget)
+Nothing is downloaded until you fetch the catalog.	Intet downloades, før du henter kataloget.
+The catalog lists no plug-ins yet.	Kataloget viser endnu ingen plugins.
+No plug-ins match the search.	Ingen plugins matcher søgningen.
+Plug-ins folder: {}	Plugin-mappe: {}
+Search plug-ins and effects	Søg i plugins og effekter
+Refresh	Opdatér
+Fetch Catalog	Hent katalog
+Update All ({})	Opdatér alle ({})
+Restart Pulso to finish	Genstart Pulso for at afslutte
+Installed {}: update available	{} installeret: opdatering tilgængelig
+Installed {}	{} installeret
+Needs a newer Pulso	Kræver en nyere Pulso
+By {}	Af {}
+Open on GitHub	Åbn på GitHub
+Watch video	Se video
+Hide Preview	Skjul forhåndsvisning
+Install	Installér
+Update	Opdatér
+Rendering a preview in the sandbox…	Renderer en forhåndsvisning i sandkassen…
+Before	Før
+After	Efter
+{} ({}) at default settings, on a sample frame	{} ({}) med standardindstillinger, på et eksempelbillede
+Parameters: {}	Parametre: {}
+At its default settings this effect leaves the sample frame unchanged.	Med sine standardindstillinger lader denne effekt eksempelbilledet være uændret.
+Main Menu	Hovedmenu
+Minimize	Minimér
+Maximize	Maksimér
+Restore	Gendan
+Preferences…	Indstillinger…
+Keyboard Shortcuts…	Tastaturgenveje…
+Quit	Afslut
+Version {}	Version {}
+Window Controls on Linux	Vinduesknapper på Linux
+Desktop's Own	Skrivebordets egne
+Window controls change the next time Pulso starts.	Vinduesknapperne ændres næste gang Pulso starter.
+Rendering script	Renderer script
+The script will continue when rendering finishes. Editing is paused to preserve its undo group.	Scriptet fortsætter, når renderingen er færdig. Redigering er sat på pause for at bevare dets fortrydelsesgruppe.
+Stop Render	Stop rendering
+{} / {} frames	{} / {} billeder
+Width: {}% of comp\nHeight: {}% of comp\nFrame Aspect Ratio: {}	Bredde: {} % af komposition\nHøjde: {} % af komposition\nBilledformat: {}
+Overridden in this instance	Tilsidesat i denne forekomst
+Follows the source composition	Følger kildekompositionen
+Push	Skub
+Push to Comp	Skub til komposition
++ Parameter	+ Parameter
+Add Parameter	Tilføj parameter
+Move all attributes into the new composition	Flyt alle attributter til den nye komposition
+Move all attributes	Flyt alle attributter
+Use this option to create a new intermediate composition with only "{}" in it. The new composition will become the source to the current layer.	Brug denne indstilling til at oprette en ny mellemkomposition, der kun indeholder "{}". Den nye komposition bliver kilden til det aktuelle lag.
+{} keyframe selected	{} nøglebillede valgt
+{} keyframes selected	{} nøglebilleder valgt
+Proxy: {} ({})	Proxy: {} ({})
+in use	i brug
+off	fra
+Delete Template	Slet skabelon
+Delete the template “{}”?	Slet skabelonen „{}”?
+ pixels	 pixels
+Blur pixels	Slør pixels
+Fill Options	Fyldindstillinger
+Stroke Options	Stregindstillinger
+Fill	Fyld
+Hide Shy Layers	Skjul Shy-lag
+Enable Frame Blending	Aktivér billedblanding
+Enable Motion Blur	Aktivér bevægelsessløring
+Draft 3D	3D-udkast
+View Options…	Visningsindstillinger…
+Create Multiple Text Layers and Camera	Opret flere tekstlag og kamera
+Create Multiple Solids and Camera	Opret flere solider og kamera
+Create Multiple Nulls and Camera	Opret flere nulobjekter og kamera
+Mine	Mine
+{} of {} commands	{} af {} kommandoer
+Delete the preset “{}”?	Slette forudindstillingen „{}”?
+Z Rotation	Z-rotation
+3D Channel Extract	3D-kanaludtræk
+3D Layer Instance	3D-lagforekomst
+Cryptomatte	Cryptomatte
+Depth Matte	Dybdemat
+EXtractoR	EXtractoR
+Fog 3D	Tåge 3D
+ID Matte	ID-mat
+IDentifier	IDentifier
+Backwards	Baglæns
+Bass & Treble	Bas og diskant
+Compressor	Kompressor
+Delay	Forsinkelse
+Distortion	Forvrængning
+Flange & Chorus	Flanger og kor
+Gate	Gate
+High-Low Pass	Højpas-/lavpasfilter
+Modulator	Modulator
+Parametric EQ	Parametrisk EQ
+Reverb	Efterklang
+Stereo Mixer	Stereomikser
+Tone	Tone
+Bilateral Blur	Bilateral sløring
+Camera Lens Blur	Kameralinse-sløring
+Camera-Shake Deblur	Kamerarystelse-fjernelse af sløring
+Channel Blur	Kanalsløring
+Compound Blur	Sammensat sløring
+Cross Blur	Krydssløring
+Directional Blur	Retningssløring
+Fast Box Blur	Hurtig boksesløring
+Fast Radial Blur	Hurtig radial sløring
+Gaussian Blur	Gaussisk sløring
+Radial Blur	Radial sløring
+Sharpen	Skarpgør
+Smart Blur	Smart sløring
+Unsharp Mask	Uskarp maske
+Variable Radial Blur	Variabel radial sløring
+Vector Blur	Vektorsløring
+Arithmetic	Aritmetik
+Blend	Bland
+Calculations	Beregninger
+Channel Combiner	Kanalkombinator
+Compound Arithmetic	Sammensat aritmetik
+Minimax	Minimaks
+Remove Color Matting	Fjern farvemat
+Set Channels	Angiv kanaler
+Set Matte	Angiv mat
+Shift Channels	Forskyd kanaler
+Solid Composite	Solid komposit
+Source Composite	Kildekomposit
+Auto Color	Automatisk farve
+Auto Contrast	Automatisk kontrast
+Auto Levels	Automatiske niveauer
+Black & White	Sort/hvid
+Brightness & Contrast	Lysstyrke og kontrast
+Broadcast Colors	Udsendelsesfarver
+Change Color	Skift farve
+Change to Color	Skift til farve
+Channel Mixer	Kanalmikser
+Channel Offset	Kanalforskydning
+Color Balance	Farvebalance
+Color Balance (HLS)	Farvebalance (HLS)
+Color Grading	Farvegradering
+Color Link	Farvelink
+Color Neutralizer	Farveneutralisator
+Color Stabilizer	Farvestabilisator
+Colorama	Colorama
+Convolution Kernel	Konvolutionskerne
+Curves	Kurver
+Equalize	Udjævn
+Exposure	Eksponering
+Gamma/Pedestal/Gain	Gamma/sokkel/forstærkning
+Hue/Saturation	Nuance/mætning
+Leave Color	Behold farve
+Levels	Niveauer
+Levels (Individual Controls)	Niveauer (individuelle kontroller)
+Multi-Tone Tint	Flerfarvet toning
+OCIO CDL Transform	OCIO CDL-transformation
+OCIO Color Space Transform	OCIO-farverumstransformation
+OCIO Display Transform	OCIO-skærmtransformation
+OCIO File Transform	OCIO-filtransformation
+OCIO Look Transform	OCIO-looktransformation
+PS Arbitrary Map	PS vilkårligt kort
+Photo Filter	Fotofilter
+Selective Color	Selektiv farve
+Shadow/Highlight	Skygge/højlys
+Tint	Toning
+Tritone	Tritone
+Vibrance	Vibrance
+Video Limiter	Videobegrænser
+Bezier Warp	Bézier-forvrængning
+Bulge	Udbuling
+Corner Pin	Hjørnenål
+Detail-preserving Upscale	Detaljebevarende opskalering
+Directional Smear	Retningsudsmøring
+Displacement Map	Forskydningskort
+Dual Lens Warp	Dobbelt linseforvrængning
+Dual Split Warp	Dobbelt delt forvrængning
+Flexible Bend	Fleksibel bøjning
+Lens Distortion	Linseforvrængning
+Liquify	Flydende
+Magnify	Forstør
+Mesh Warp	Nætforvrængning
+Mirror	Spejl
+Offset	Forskydning
+Optics Compensation	Optisk kompensation
+Organic Displacement	Organisk forskydning
+Page Curl	Sidekrølning
+Perspective Pin	Perspektivnål
+Polar Coordinates	Polære koordinater
+Pulsed Ripple	Pulserende krusning
+Puppet	Puppet
+Reshape	Omformning
+Ripple	Krusning
+Rolling Shutter Repair	Reparation af rullende lukker
+Scaled Tiles	Skalerede fliser
+Slant	Skråstilling
+Smear	Udsmøring
+Spherize	Sfærisering
+Split Warp	Delt forvrængning
+Tile Grid	Fliserutnet
+Turbulent Displace	Turbulent forskydning
+Twirl	Hvirvel
+Twirl (Legacy)	Hvirvel (ældre)
+Two-Point Bend	To-punkts bøjning
+Warp	Forvrængning
+Wave Warp	Bølgeforvrængning
+3D Point Control	3D-punktkontrol
+Angle Control	Vinkelkontrol
+Checkbox Control	Afkrydsningsfeltkontrol
+Color Control	Farvekontrol
+Dropdown Menu Control	Rullemenukontrol
+Layer Control	Lagkontrol
+Point Control	Punktkontrol
+Slider Control	Glidekontrol
+Stereo 3D Controls	Stereo 3D-kontroller
+4-Color Gradient	4-farvet gradient
+Advanced Lightning	Avanceret lyn
+Audio Spectrum	Lydspektrum
+Audio Waveform	Lydbølgeform
+Beam	Stråle
+Cell Pattern	Cellemønster
+Checkerboard	Skakbræt
+Circle	Cirkel
+Eyedropper Fill	Pipettefyld
+Fractal	Fraktal
+Gradient Ramp	Gradientrampe
+Lens Flare	Linseflare
+Light Rays	Lysstråler
+Light Sweep	Lysfejning
+Paint Beads	Malingsperler
+Paint Bucket	Malingsspand
+Radial Light Burst	Radialt lysudbrud
+Radio Waves	Radiobølger
+Scribble	Krusedulle
+Vegas	Vegas
+Woven Threads	Vævede tråde
+Write-on	Skriv-på
+VR Blur	VR-sløring
+VR Chromatic Aberrations	VR-kromatiske aberrationer
+VR Color Gradients	VR-farvegradienter
+VR Converter	VR-konverter
+VR De-Noise	VR-støjreduktion
+VR Digital Glitch	VR digital glitch
+VR Fractal Noise	VR fraktalstøj
+VR Glow	VR-glød
+VR Plane to Sphere	VR plan til kugle
+VR Rotate Sphere	VR roter kugle
+VR Sharpen	VR-skarpgørelse
+VR Sphere to Plane	VR kugle til plan
+Advanced Spill Suppressor	Avanceret spildundertrykker
+Color Difference Key	Farveforskelsnøgle
+Color Range	Farveområde
+Difference Matte	Differensmat
+Extract	Udtræk
+Inner/Outer Key	Indre/ydre nøgle
+Key Cleaner	Nøglerenser
+Line Removal	Linjefjernelse
+Linear Color Key	Lineær farvenøgle
+Screen Color Key	Skærmfarvenøgle
+Screen Key	Skærmnøgle
+Unmult	Fjern multiplikation
+Matte Choker	Mat-indsnævrer
+Object Matte	Objektmat
+Refine Hard Matte	Forbedr hård mat
+Refine Soft Matte	Forbedr blød mat
+Roto Brush & Refine Edge	Rotopensel og forbedr kant
+Simple Choker	Simpel indsnævrer
+Tracked Shape Matte	Sporet formmat
+Add Grain	Tilføj korn
+Curl Noise	Krølstøj
+Dust & Scratches	Støv og ridser
+Fractal Noise	Fraktalstøj
+Match Grain	Tilpas korn
+Median	Median
+Median (Legacy)	Median (ældre)
+Noise	Støj
+Noise Alpha	Støj-alfa
+Noise HLS	Støj HLS
+Noise HLS Auto	Støj HLS auto
+Remove Grain	Fjern korn
+Turbulent Noise	Turbulent støj
+Basic 3D	Grundlæggende 3D
+Basic Text	Grundlæggende tekst
+Color Key	Farvenøgle
+Gaussian Blur (Legacy)	Gaussisk sløring (ældre)
+Lightning	Lyn
+Luma Key	Lumanøgle
+Path Text	Stitekst
+Reduce Interlace Flicker	Reducér flimren fra interlace
+Spill Suppressor	Spildundertrykker
+3D Camera Tracker	3D-kamerasporer
+3D Glasses	3D-briller
+Bevel Alpha	Facet alfa
+Bevel Edges	Facetkanter
+Cylinder Wrap	Cylinderindpakning
+Environment Map	Miljøkort
+Radial Shadow	Radial skygge
+Sphere Wrap	Kugleindpakning
+Surface Spotlight	Overfladespotlys
+Ball Grid	Kugle-gitter
+Bubbles	Bobler
+Card Dance	Kortdans
+Caustics	Kaustik
+Foam	Skum
+Liquid Particles	Væskepartikler
+Particle Emitter 2D	Partikelemitter 2D
+Particle Emitter 3D	Partikelemitter 3D
+Particle Playground	Partikellegeplads
+Pixel Scatter	Pixel-spredning
+Pixel Shatter	Pixel-splintring
+Rainfall	Regn
+Shatter	Splintring
+Snowfall	Snefald
+Starfield	Stjernefelt
+Surface Fibers	Overfladefibre
+Water Ripples	Vandrender
+Wave World	Bølgeverden
+Block Reveal	Blokafsløring
+Brush Strokes	Penselstrøg
+Cartoon	Tegneserie
+Channel Threshold	Kanaltærskel
+Color Emboss	Farvepræg
+Edge Tile Repeat	Kantflise-gentagelse
+Emboss	Præg
+Film Burn	Filmbrænding
+Find Edges	Find kanter
+Glass Relief	Glasrelief
+Glow	Glød
+Hexagonal Tiles	Sekskantede fliser
+Kaleidoscope	Kalejdoskop
+Mosaic	Mosaik
+Motion Tile	Bevægelsesflise
+Palette Map	Palet-kort
+Plastic Shading	Plastikskygge
+Posterize	Posterisér
+RGB Threshold	RGB-tærskel
+Roughen Edges	Gør kanter ru
+Scatter	Spredning
+Strobe Light	Stroboskoplys
+Texturize	Teksturér
+Threshold	Tærskel
+Vignette	Vignet
+Numbers	Tal
+Echo	Ekko
+Pixel Motion Blur	Pixel-bevægelsessløring
+Posterize Time	Posterisér tid
+Temporal Blend	Tidsmæssig blanding
+Temporal Motion Blur	Tidsmæssig bevægelsessløring
+Time Difference	Tidsdifferens
+Time Displacement	Tidsforskydning
+Timewarp	Tidsforvrængning
+Block Dissolve	Blokopløsning
+Card Wipe	Kortviskning
+Glass Wipe	Glasviskning
+Gradient Wipe	Gradientviskning
+Grid Wipe	Gitterviskning
+Iris Wipe	Blændeviskning
+Light Wipe	Lysviskning
+Line Sweep	Linjefejning
+Linear Wipe	Lineær viskning
+Luminance Image Wipe	Luminansbilledviskning
+Radial Scale Wipe	Radial skalaviskning
+Radial Wipe	Radial viskning
+Scale Wipe	Skalaviskning
+Serrated Wipe	Takket viskning
+Twist Wipe	Drejeviskning
+Venetian Blinds	Persienner
+Warp Dissolve	Forvrængningsopløsning
+Apply Color LUT	Anvend farve-LUT
+Cineon Converter	Cineon-konverter
+Color Profile Converter	Farveprofil-konverter
+Face Measurements	Ansigtsmålinger
+Face Track Points	Ansigtssporingspunkter
+Grow Bounds	Udvid grænser
+HDR Compander	HDR-kompander
+HDR Highlight Compression	HDR-højlyskomprimering
+Out-of-Range Display	Visning uden for område
+3D Channel	3D-kanal
+Blur & Sharpen	Sløring og skarphed
+Color Correction	Farvekorrektion
+Distort	Forvrængning
+Expression Controls	Udtrykskontroller
+Generate	Generér
+Immersive Video	Immersiv video
+Keying	Nøgling
+Matte	Mat
+Noise & Grain	Støj og korn
+Obsolete	Forældet
+Perspective	Perspektiv
+Simulation	Simulering
+Stylize	Stilisér
+Utility	Værktøj
+Assign Shortcut to “{}” Workspace	Tildel genvej til arbejdsopsætningen „{}”
+Assign Shortcut to “{}”	Tildel genvej til „{}”
+Reveal in Explorer	Vis i Stifinder
+Reveal in File Manager	Vis i filhåndtering
+Can't Undo	Kan ikke fortrydes
+Can't Redo	Kan ikke gentages

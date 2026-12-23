@@ -1,0 +1,2081 @@
+Front	קדמי
+Bevel	שיפוע
+Side	צד
+Back	אחורי
+Color	צבע
+Pulso	Pulso
+About Pulso...	אודות Pulso...
+Settings...	הגדרות...
+General...	כללי...
+Startup & Repair...	הפעלה ותיקון...
+Project...	פרויקט...
+Composition...	הרכבה...
+Previews...	תצוגות מקדימות...
+Appearance...	מראה...
+Grids & Guides...	רשתות ומדריכים...
+Labels...	תוויות...
+Type...	טקסט...
+Import...	ייבוא...
+Export...	ייצוא...
+Audio...	שמע...
+Disk...	דיסק...
+Memory & CPU...	זיכרון ומעבד...
+Video...	וידאו...
+3D...	3D...
+Scripting & Expressions...	סקריפטים וביטויים...
+Hide Pulso	הסתר את Pulso
+Hide Others	הסתר אחרים
+Show All	הצג הכול
+Quit Pulso	יציאה מ-Pulso
+File	קובץ
+New	חדש
+New Project	פרויקט חדש
+New Project from Template...	פרויקט חדש מתבנית...
+New Folder	תיקייה חדשה
+Open Project...	פתח פרויקט...
+Open Recent	פתח אחרון
+Clear Recent Projects	נקה פרויקטים אחרונים
+Close	סגור
+Close Project	סגור פרויקט
+Save	שמור
+Save As	שמור בשם
+Save As...	שמור בשם...
+Save a Copy...	שמור עותק...
+Save a Copy As XML...	שמור עותק בפורמט XML...
+Save as Template...	שמור כתבנית...
+Increment and Save	הגדל מספר ושמור
+Revert	החזר לגרסה שמורה
+Import	ייבוא
+File...	קובץ...
+Multiple Files...	קבצים מרובים...
+Adobe Premiere Pro Project...	פרויקט Adobe Premiere Pro...
+Adobe After Effects Project...	פרויקט Adobe After Effects...
+Pulso Project...	פרויקט Pulso...
+Placeholder...	מציין מיקום...
+Solid...	צבע מלא...
+Lottie...	Lottie...
+Vanishing Point (.vpe)...	נקודת מיקוד (.vpe)...
+Essential Graphics Template...	תבנית גרפיקה חיונית...
+Import Recent Footage	ייבוא חומר אחרון
+Clear Recent Footage	נקה חומר אחרון
+Export	ייצוא
+Add to Render Queue	הוסף לתור עיבוד
+Lottie JSON...	JSON של Lottie...
+Find	חיפוש
+Add Footage to Comp	הוסף חומר להרכבה
+New Comp from Selection...	הרכבה חדשה מהבחירה...
+Dependencies	תלויות
+Collect Files...	אסוף קבצים...
+Consolidate All Footage	אחד את כל החומרים
+Remove Unused Footage	הסר חומרים שאינם בשימוש
+Reduce Project	צמצם את הפרויקט
+Find Missing Effects	מצא אפקטים חסרים
+Find Missing Fonts	מצא גופנים חסרים
+Find Missing Footage	מצא חומר חסר
+Relink Missing Footage...	קשר מחדש חומר חסר...
+Watch Folder...	עקוב אחר תיקייה...
+Scripts	סקריפטים
+Install Script File...	התקן קובץ סקריפט...
+Install ScriptUI Panel...	התקן לוח ScriptUI...
+Run Script File...	הפעל קובץ סקריפט...
+Recent Script Files	קבצי סקריפט אחרונים
+Create Proxy	צור פרוקסי
+Still...	תמונה נייחת...
+Movie...	סרט...
+Set Proxy	הגדר פרוקסי
+None	ללא
+Interpret Footage	פרש חומר
+Main...	ראשי...
+Proxy...	פרוקסי...
+Remember Interpretation	זכור פירוש
+Apply Interpretation	החל פירוש
+Replace Footage	החלף חומר
+With Layered Comp	בהרכבה שכבתית
+Reload Footage	טען מחדש חומר
+Reveal in Finder	הצג ב-Finder
+Project Settings...	הגדרות פרויקט...
+Exit	יציאה
+Edit	עריכה
+Undo	בטל
+Redo	בצע שוב
+History	היסטוריה
+Quick Apply...	החלה מהירה...
+Cut	גזור
+Copy	העתק
+Copy with Property Links	העתק עם קישורי מאפיינים
+Copy with Relative Property Links	העתק עם קישורי מאפיינים יחסיים
+Copy Expression Only	העתק ביטוי בלבד
+Paste	הדבק
+Paste Reversed Keyframes	הדבק פריימי מפתח הפוכים
+Paste Text and Match Formatting	הדבק טקסט והתאם עיצוב
+Paste Text Formatting Only	הדבק עיצוב טקסט בלבד
+Clear	נקה
+Duplicate	שכפל
+Split Layer	פצל שכבה
+Lift Work Area	הרם אזור עבודה
+Extract Work Area	חלץ אזור עבודה
+Select All	בחר הכול
+Deselect All	בטל בחירה של הכול
+Label	תווית
+Select Label Group	בחר קבוצת תוויות
+Red	אדום
+Yellow	צהוב
+Aqua	תכלת
+Pink	ורוד
+Lavender	לבנדר
+Peach	אפרסק
+Sea Foam	קצף ים
+Blue	כחול
+Green	ירוק
+Purple	סגול
+Orange	כתום
+Brown	חום
+Fuchsia	פוקסיה
+Cyan	ציאן
+Sandstone	אבן חול
+Dark Green	ירוק כהה
+Edit Label Colors...	ערוך צבעי תוויות...
+Select Keyframe Label Group	בחר קבוצת תוויות של פריימי מפתח
+On Selected Layers	בשכבות הנבחרות
+On All Layers	בכל השכבות
+Visible Keyframes on Selected Layers	פריימי מפתח גלויים בשכבות הנבחרות
+Visible Keyframes on All Layers	פריימי מפתח גלויים בכל השכבות
+Purge	ניקוי
+All Cache...	כל המטמון...
+All Memory & Disk Cache...	כל הזיכרון והמטמון בדיסק...
+All Memory	כל הזיכרון
+All Disk Cache...	כל המטמון בדיסק...
+All 3D Cache...	כל המטמון התלת-ממדי...
+Image Cache Memory	זיכרון מטמון של תמונות
+Snapshot	תמונת מצב
+Edit Original...	ערוך מקור...
+Templates	תבניות
+Render Settings...	הגדרות עיבוד...
+Output Module...	מודול פלט...
+Keyboard Shortcuts	מקשי קיצור
+Preferences	העדפות
+Composition	הרכבה
+New Composition...	הרכבה חדשה...
+Composition Settings...	הגדרות הרכבה...
+Set Poster Time	הגדר זמן פוסטר
+Trim Comp to Work Area	קצץ הרכבה לאזור העבודה
+Crop Comp to Region of Interest	חתוך הרכבה לאזור העניין
+Crop Comp to Selected Layer(s) Bounds	חתוך הרכבה לגבולות השכבות הנבחרות
+Add Output Module	הוסף מודול פלט
+Preview	תצוגה מקדימה
+Play Current Preview	נגן את התצוגה המקדימה הנוכחית
+Cache Frames When Idle	שמור פריימים במטמון בזמן המתנה
+Audio	שמע
+Save Frame As	שמור פריים בשם
+Photoshop Layers...	שכבות Photoshop...
+ProEXR...	ProEXR...
+Copy Frame to Clipboard	העתק פריים ללוח
+Pre-render...	עיבוד מוקדם...
+Save Current Preview...	שמור את התצוגה המקדימה הנוכחית...
+Open in Essential Graphics	פתח בגרפיקה חיונית
+Responsive Design — Time	עיצוב רספונסיבי — זמן
+Create Intro	צור פתיחה
+Create Outro	צור סיום
+Create Protected Region from Work Area	צור אזור מוגן מאזור העבודה
+Composition Flowchart	תרשים זרימה של ההרכבה
+Composition Mini-Flowchart	תרשים זרימה מוקטן של ההרכבה
+VR	VR
+Create VR Environment...	צור סביבת VR...
+Extract Cubemap...	חלץ מפת קובייה...
+Layer	שכבה
+Text	טקסט
+Light...	אור...
+Camera...	מצלמה...
+Null Object	אובייקט ריק
+Shape Layer	שכבת צורה
+Adjustment Layer	שכבת התאמה
+Content-Aware Fill Layer...	שכבת מילוי מודע לתוכן...
+3D Primitive...	פרימיטיב תלת-ממדי...
+Cube	קובייה
+Sphere	כדור
+Plane	מישור
+Torus	טורוס
+Cone	חרוט
+Cylinder	גליל
+Layer Settings...	הגדרות שכבה...
+Open Layer	פתח שכבה
+Open Layer Source	פתח מקור שכבה
+Mask	מסכה
+New Mask	מסכה חדשה
+Mask Shape...	צורת מסכה...
+Mask Feather...	טשטוש קצוות מסכה...
+Mask Opacity...	אטימות מסכה...
+Mask Expansion...	הרחבת מסכה...
+Reset Mask	אפס מסכה
+Remove Mask	הסר מסכה
+Remove All Masks	הסר את כל המסכות
+Track Mask	עקוב אחר מסכה
+Mode	מצב
+Add	הוסף
+Subtract	חסר
+Intersect	חיתוך
+Lighten	הבהר
+Darken	הכהה
+Difference	הפרש
+Inverted	הפוך
+Locked	נעול
+Motion Blur	טשטוש תנועה
+Same As Layer	כמו השכבה
+On	מופעל
+Off	כבוי
+Feather Falloff	דעיכת קצוות מסכה
+Smooth	חלק
+Linear	ליניארי
+Unlock All Masks	בטל נעילה של כל המסכות
+Lock Other Masks	נעל מסכות אחרות
+Hide Locked Masks	הסתר מסכות נעולות
+Mask and Shape Path	נתיב מסכה וצורה
+RotoBezier	RotoBezier
+Closed	סגור
+Convert To Bezier Path	המר לנתיב Bézier
+Set First Vertex	הגדר קודקוד ראשון
+Free Transform Points	טרנספורמציה חופשית של נקודות
+Quality	איכות
+Best	הטובה ביותר
+Draft	טיוטה
+Wireframe	מסגרת חוטית
+Bilinear	ביליניארי
+Bicubic	ביקוביות
+Switches	מתגים
+Hide Other Video	הסתר וידאו אחר
+Show All Video	הצג את כל הווידאו
+Unlock All Layers	בטל נעילה של כל השכבות
+Enable Expressions	הפעל ביטויים
+Disable Expressions	השבת ביטויים
+Shy	הסתרה
+Lock	נעילה
+Video	וידאו
+Solo	סולו
+Effect	אפקט
+Collapse	כווץ
+Transform	טרנספורמציה
+Reset	איפוס
+Anchor Point...	נקודת עוגן...
+Position...	מיקום...
+Scale...	קנה מידה...
+Orientation...	כיוון...
+Rotation...	סיבוב...
+Opacity...	אטימות...
+Flip Horizontal	הפוך אופקית
+Flip Vertical	הפוך אנכית
+Center In View	מרכז בתצוגה
+Center Anchor Point in Layer Content	מרכז את נקודת העוגן בתוכן השכבה
+Fit to Comp	התאם להרכבה
+Fit to Comp Width	התאם לרוחב ההרכבה
+Fit to Comp Height	התאם לגובה ההרכבה
+Auto-Orient...	כיוון אוטומטי...
+Time	זמן
+Enable Time Remapping	הפעל מיפוי מחדש של זמן
+Time-Reverse Layer	הפוך את זמן השכבה
+Time Stretch...	מתיחת זמן...
+Freeze Frame	הקפא פריים
+Freeze On Last Frame	הקפא על הפריים האחרון
+Align Video to Data	יישר וידאו לנתונים
+Frame Blending	מיזוג פריימים
+Frame Mix	ערבוב פריימים
+Pixel Motion	תנועת פיקסלים
+3D Layer	שכבת 3D
+Guide Layer	שכבת מדריך
+Environment Layer	שכבת סביבה
+Markers	סמנים
+Add Marker	הוסף סמן
+Update Markers From Source	עדכן סמנים מהמקור
+Lock Markers	נעל סמנים
+Delete All Markers	מחק את כל הסמנים
+Preserve Transparency	שמור על שקיפות
+Blending Mode	מצב מיזוג
+Normal	רגיל
+Dissolve	התפוגגות
+Dancing Dissolve	התפוגגות מתנדנדת
+Multiply	הכפלה
+Color Burn	צריבת צבע
+Classic Color Burn	צריבת צבע קלאסית
+Linear Burn	צריבה לינארית
+Darker Color	צבע כהה יותר
+Screen	מסך
+Color Dodge	מיזוג צבע
+Classic Color Dodge	מיזוג צבע קלאסי
+Linear Dodge	מיזוג לינארי
+Lighter Color	צבע בהיר יותר
+Overlay	שכבה על
+Soft Light	אור רך
+Hard Light	אור חזק
+Linear Light	אור לינארי
+Vivid Light	אור עז
+Pin Light	אור נקודתי
+Hard Mix	מיזוג קשה
+Classic Difference	הפרש קלאסי
+Exclusion	החרגה
+Divide	חילוק
+Hue	גוון
+Saturation	רוויה
+Luminosity	בהירות
+Stencil Alpha	אלפא סטנסיל
+Stencil Luma	לומה סטנסיל
+Silhouette Alpha	אלפא צללית
+Silhouette Luma	לומה צללית
+Alpha Add	הוספת אלפא
+Luminescent Premul	פרה-כפל זוהר
+Next Blending Mode	מצב המיזוג הבא
+Previous Blending Mode	מצב המיזוג הקודם
+Track Matte	מסכת מעקב
+No Track Matte	ללא מסכת מעקב
+Alpha Matte	מסכת אלפא
+Alpha Inverted Matte	מסכת אלפא הפוכה
+Luma Matte	מסכת לומה
+Luma Inverted Matte	מסכת לומה הפוכה
+Matte with Layer Above	מסכה עם השכבה שמעל
+Matte with Layer Below	מסכה עם השכבה שמתחת
+Layer Styles	סגנונות שכבה
+Layer Style Options...	אפשרויות סגנון שכבה...
+Convert to Editable Styles	המר לסגנונות הניתנים לעריכה
+Remove All	הסר הכול
+Drop Shadow	צל מוטל
+Inner Shadow	צל פנימי
+Outer Glow	זוהר חיצוני
+Inner Glow	זוהר פנימי
+Bevel and Emboss	שיפוע והטבעה
+Satin	סאטן
+Color Overlay	שכבת צבע
+Gradient Overlay	שכבת מעבר צבע
+Stroke	קו מתאר
+Group Shapes	קבץ צורות
+Ungroup Shapes	בטל קיבוץ צורות
+Arrange	סידור
+Bring Layer to Front	הבא שכבה לקדמה
+Bring Layer Forward	העלה שכבה
+Send Layer Backward	הורד שכבה
+Send Layer to Back	שלח שכבה לאחור
+Reveal	חשוף
+Reveal Layer Source in Project	חשוף את מקור השכבה בפרויקט
+Reveal Layer in Project Flowchart	חשוף את השכבה בתרשים הזרימה של הפרויקט
+Reveal Composition in Project	חשוף את ההרכבה בפרויקט
+Reveal Expression Errors	חשוף שגיאות ביטוי
+Create	צור
+Convert to Editable Text	המר לטקסט הניתן לעריכה
+Create Shapes from Text	צור צורות מטקסט
+Create Masks from Text	צור מסכות מטקסט
+Create Shapes from Vector Layer	צור צורות משכבה וקטורית
+Create Keyframes from Data	צור פריימי מפתח מנתונים
+Null Controllers for Positional Points	בקרי Null לנקודות מיקום
+Null Controllers for Path Points	בקרי Null לנקודות נתיב
+Nulls Following Path Points	Null שעוקבים אחר נקודות נתיב
+Null Tracing Along Path	מעקב Null לאורך נתיב
+Create 3D Layer Instance	צור מופע שכבת 3D
+Camera	מצלמה
+Create Camera from 3D View	צור מצלמה מתצוגת 3D
+Create Stereo 3D Rig	צור מערך סטריאו תלת-ממדי
+Create Orbit Null	צור Null מסלולי
+Create Cameras from 3D Model	צור מצלמות ממודל תלת-ממדי
+Link Focus Distance to Point of Interest	קשר מרחק מוקד לנקודת עניין
+Link Focus Distance to Layer	קשר מרחק מוקד לשכבה
+Set Focus Distance to Layer	הגדר מרחק מוקד לשכבה
+Camera Settings...	הגדרות מצלמה...
+Reset 3D View	אפס תצוגת 3D
+Light	אור
+Create Lights from 3D Model	צור אורות ממודל תלת-ממדי
+Control Light with Camera	שלוט באור באמצעות המצלמה
+Create Environment Light Background Layer	צור שכבת רקע של אור סביבה
+Material	חומר
+Reveal Material Source in Project	חשוף את מקור החומר בפרויקט
+Reset Material	אפס חומר
+Duplicate and Assign Material	שכפל והקצה חומר
+Auto-trace...	מעקב אוטומטי...
+Pre-compose...	הרכבה מקדימה...
+Scene Edit Detection...	זיהוי עריכת סצנה...
+Effect Controls	בקרי אפקטים
+Last Effect	אפקט אחרון
+Manage Effects...	נהל אפקטים...
+Load Effect Plug-in...	טען תוסף אפקט...
+Load Plug-ins Through Helper...	טען תוספים דרך עוזר...
+Scan for Effect Helpers	סרוק אחר עוזרי אפקטים
+Animation	אנימציה
+Save Animation Preset...	שמור הגדרה קבועה של אנימציה...
+Apply Animation Preset...	החל הגדרה קבועה של אנימציה...
+Recent Animation Presets	הגדרות קבועות של אנימציה אחרונות
+Clear Recent Presets	נקה הגדרות קבועות אחרונות
+Browse Presets...	עיין בהגדרות קבועות...
+Text Animation Presets	הגדרות קבועות של אנימציית טקסט
+Typewriter	מכונת כתיבה
+Fade Up Characters	אותיות עולות
+Bounce In Words	מילים קופצות פנימה
+Tracking In	כניסה עם מרווח
+Scramble	ערבוב
+Blur In	כניסה מטושטשת
+Jitter	רעידה
+Drop In Lines	שורות נופלות פנימה
+Add Keyframe	הוסף פריים מפתח
+Toggle Hold Keyframe	הפעל או כבה החזקת פריים מפתח
+Mute Keyframes	השתק פריימי מפתח
+Unmute Keyframes	בטל השתקה של פריימי מפתח
+Keyframe Interpolation...	אינטרפולציה של פריימי מפתח...
+Keyframe Velocity...	מהירות פריימי מפתח...
+Keyframe Assistant	עוזר פריימי מפתח
+Convert Audio to Keyframes	המר שמע לפריימי מפתח
+Convert Expression to Keyframes	המר ביטוי לפריימי מפתח
+Easy Ease	הקלה עדינה
+Easy Ease In	הקלה עדינה בכניסה
+Easy Ease Out	הקלה עדינה ביציאה
+Exponential Scale	קנה מידה מעריכי
+RPF Camera Import	ייבוא מצלמת RPF
+Sequence Layers...	סידור שכבות ברצף...
+Time-Reverse Keyframes	הפוך את זמן פריימי המפתח
+Animate Text	הנפש טקסט
+Enable Per-character 3D	הפעל 3D לכל תו
+Anchor Point	נקודת עוגן
+Position	מיקום
+Scale	קנה מידה
+Skew	הטיה
+Rotation	סיבוב
+Opacity	אטימות
+All Transform Properties	כל מאפייני הטרנספורמציה
+Fill Color	צבע מילוי
+RGB	RGB
+Brightness	בהירות
+Stroke Color	צבע קו מתאר
+Stroke Width	רוחב קו מתאר
+Tracking	מעקב אחר רווח
+Line Anchor	עוגן קו
+Line Spacing	מרווח שורות
+Character Offset	היסט תווים
+Character Value	ערך תו
+Blur	טשטוש
+Variable Font Axes	צירי גופן משתנה
+Add Text Selector	הוסף בוחר טקסט
+Range	טווח
+Wiggly	מתפתל
+Expression	ביטוי
+Remove All Text Animators	הסר את כל מניפולטורי הטקסט
+Add Expression	הוסף ביטוי
+Add Property to Essential Graphics	הוסף מאפיין לגרפיקה חיונית
+Separate Dimensions	הפרד ממדים
+Track Camera	עקוב אחר המצלמה
+Warp Stabilizer VFX	מייצב עיוות VFX
+Track Motion	עקוב אחר תנועה
+Stabilize Motion	ייצוב תנועה
+Track this Property	עקוב אחר מאפיין זה
+Reveal Properties with Keyframes	חשוף מאפיינים עם פריימי מפתח
+Reveal Properties with Animation	חשוף מאפיינים עם אנימציה
+Reveal All Modified Properties	חשוף את כל המאפיינים ששונו
+View	תצוגה
+New Viewer	מציג חדש
+Split with New Locked Viewer	פצל עם מציג חדש נעול
+Zoom In	הגדל
+Zoom Out	הקטן
+Resolution	רזולוציה
+Full	מלאה
+Half	חצי
+Third	שליש
+Quarter	רבע
+Custom...	מותאם...
+Use Display Color Management	השתמש בניהול צבע של התצוגה
+Simulate Output	הדמה פלט
+No Output Simulation	ללא הדמיית פלט
+HDTV (Rec. 709)	HDTV (Rec. 709)
+SDTV NTSC	SDTV NTSC
+SDTV PAL	SDTV PAL
+Legacy Macintosh RGB (Gamma 1.8)	RGB מדור קודם של Macintosh (גמא 1.8)
+Internet Standard RGB (sRGB)	RGB תקן אינטרנט (sRGB)
+UHDTV (Rec. 2020)	UHDTV (Rec. 2020)
+Display P3	Display P3
+Linear (1.0 Gamma)	ליניארי (גמא 1.0)
+My Custom RGB...	RGB מותאם אישית...
+Show Rulers	הצג סרגלים
+Panel Background Color	צבע רקע של לוח
+Black	שחור
+Dark Gray	אפור כהה
+Medium Gray (Default)	אפור בינוני (ברירת מחדל)
+Light Gray	אפור בהיר
+White	לבן
+Custom	מותאם אישית
+Select Custom Background Color...	בחר צבע רקע מותאם אישית...
+Show Guides	הצג מדריכים
+Snap to Guides	הצמד למדריכים
+Lock Guides	נעל מדריכים
+Add Guide...	הוסף מדריך...
+Add Percentage Guide...	הוסף מדריך באחוזים...
+Convert Guides to Percentage	המר מדריכים לאחוזים
+Convert Guides to Pixels	המר מדריכים לפיקסלים
+Clear Guides	נקה מדריכים
+Import Guides...	ייבא מדריכים...
+Export Guides...	ייצא מדריכים...
+Show Grid	הצג רשת
+Snap to Grid	הצמד לרשת
+Snapping	הצמדה
+View Options...	אפשרויות תצוגה...
+Show Layer Controls	הצג בקרות שכבה
+Switch View Layout	החלף פריסת תצוגה
+1 View	תצוגה אחת
+2 Views	2 תצוגות
+4 Views	4 תצוגות
+Share View Options	שתף אפשרויות תצוגה
+Switch 3D View	החלף תצוגת 3D
+Active Camera	מצלמה פעילה
+Default	ברירת מחדל
+Left	שמאל
+Top	עליון
+Right	ימין
+Bottom	תחתון
+Custom View 1	תצוגה מותאמת 1
+Custom View 2	תצוגה מותאמת 2
+Custom View 3	תצוגה מותאמת 3
+Assign Shortcut to 3D View	הקצה מקש קיצור לתצוגת 3D
+Switch to Last 3D View	עבור לתצוגת 3D האחרונה
+Look at Selected Layers	הסתכל על השכבות הנבחרות
+Look at All Layers	הסתכל על כל השכבות
+Go to Time...	עבור לזמן...
+Enter Full Screen	היכנס למסך מלא
+Window	חלון
+Workspace	סביבת עבודה
+Review	סקירה
+Learn	למידה
+Small Screen	מסך קטן
+Standard	סטנדרטי
+All Panels	כל הלוחות
+Effects	אפקטים
+Essential Graphics	גרפיקה חיונית
+Minimal	מינימלי
+Motion Tracking	מעקב תנועה
+Paint	ציור
+Undocked Panels	לוחות שלא עוגנו
+Reset to Saved Layout	שחזר לפריסה השמורה
+Save Changes to this Workspace	שמור שינויים בסביבת העבודה הזו
+Save as New Workspace...	שמור כסביבת עבודה חדשה...
+Edit Workspaces...	ערוך סביבות עבודה...
+Assign Shortcut to Workspace	הקצה מקש קיצור לסביבת העבודה
+Align	יישור
+Brushes	מברשות
+Character	תו
+Content-Aware Fill	מילוי מודע לתוכן
+Effects & Presets	אפקטים והגדרות קבועות
+Info	מידע
+Video Scopes	מדדי וידאו
+Mask Interpolation	אינטרפולציית מסכה
+Media Browser	דפדפן מדיה
+Metadata	מטא-נתונים
+Motion Sketch	סקיצת תנועה
+Paragraph	פסקה
+Progress	התקדמות
+Properties	מאפיינים
+Script Console	קונסולת סקריפטים
+Smoother	מחליק
+Tools	כלים
+Tracker	מעקב
+Wiggler	מערבל
+Flowchart	תרשים זרימה
+Footage	חומר
+Project	פרויקט
+Render Queue	תור עיבוד
+Timeline	ציר זמן
+Create Nulls From Paths	צור ערכי Null מנתיבים
+VR Comp Editor	עורך הרכבת VR
+Help	עזרה
+Pulso Help...	עזרה ל-Pulso...
+Scripting Help...	עזרה לסקריפטים...
+Expression Reference...	מדריך לביטויים...
+Effect Reference...	מדריך לאפקטים...
+Animation Presets...	הגדרות קבועות לאנימציה...
+Keyboard Shortcuts...	מקשי קיצור...
+In-App Tutorials...	מדריכים בתוך היישום...
+Online Tutorials...	מדריכים מקוונים...
+System Compatibility Report...	דוח תאימות מערכת...
+Enable Logging	הפעל רישום
+Reveal Logging File	הצג קובץ רישום
+Provide Feedback...	שלח משוב...
+Nodalia Website	אתר Nodalia
+Pulso Home Page	דף הבית של Pulso
+Pulso on GitHub	Pulso ב-GitHub
+Open Demo Project	פתח פרויקט הדגמה
+Quick Set Anchor	הגדרת עוגן מהירה
+Top Left	שמאל עליון
+Top Right	ימין עליון
+Center	מרכז
+Bottom Left	שמאל תחתון
+Bottom Right	ימין תחתון
+Un-precompose	בטל הרכבה מראש
+Install Effect Plug-in...	התקן תוסף אפקט...
+Install Effect Plug-in Bundle (Folder)...	התקן חבילת תוספי אפקטים (תיקייה)...
+Plug-in Library...	ספריית תוספים...
+Click to sample color	לחץ כדי לדגום צבע
+Add to favorites	הוסף למועדפים
+Remove from favorites	הסר מהמועדפים
+   OK   	   אישור\s\s\s
+  Delete  	  מחק\s\s
+ Open Auto-Save 	 פתח שמירה אוטומטית\s
+(missing)	(חסר)
+360 View Orientation	כיוון תצוגת 360°
+3:2 Pulldown: {}	Pulldown 3:2: {}
+A clean-room, open-source compositor for motion graphics and visual effects: native on macOS, Windows and Linux, and in the browser. Part of the Nodalia family of creative apps.	מרכיב קוד פתוח לגרפיקה תנועתית ולאפקטים חזותיים, שפותח בשיטת חדר נקי: מקורי ב-macOS, Windows ו-Linux, וגם בדפדפן. חלק ממשפחת יישומי היצירה של Nodalia.
+About Pulso	אודות Pulso
+About...	אודות...
+Active	פעיל
+Active Camera ({})	מצלמה פעילה ({})
+Alpha	אלפא
+Adapt Feature On Every Frame	התאם את התכונה בכל פריים
+Adaptive Sample Limit:	מגבלת דגימות אדפטיביות:
+Add Animator	הוסף אנימטור
+Add Comment	הוסף הערה
+Add Formatting	הוסף עיצוב
+Add Group	הוסף קבוצה
+Add Mirror	הוסף מראה
+Add Selected As	הוסף את הנבחרים בתור
+Add a comment	הוסף הערה
+Add a shape, fill, stroke or path operation	הוסף צורה, מילוי, קו מתאר או פעולת נתיב
+Add to Composition	הוסף להרכבה
+Add to Favorites	הוסף למועדפים
+Add:	הוסף:
+Adjust Exposure (stops)	התאם חשיפה (עצירות)
+Adjust composition duration to the time span of the selected layers	התאם את משך ההרכבה לטווח הזמן של השכבות הנבחרות
+Advanced	מתקדם
+Advanced 3D	תלת-ממד מתקדם
+Align Layers to:	יישר שכבות ל:
+All six face cameras turn together; the scene is not changed.	ארבע המצלמות של הפאות מסתובבות יחד; הסצנה אינה משתנה.
+Anchor:	עוגן:
+Aperture	צמצם
+Appearance Mode	מצב מראה
+Apply Dimensions:	החל ממדים:
+Apply Motion To:	החל תנועה על:
+Assign	הקצה
+Auto	אוטומטי
+Auto-saves	שמירות אוטומטיות
+Background Color:	צבע רקע:
+Blend Mode:	מצב מיזוג:
+Blur Level	רמת טשטוש
+Boundary	גבול
+Browser Storage	אחסון הדפדפן
+Browse…	עיון…
+Brush Dynamics	דינמיקה של מברשת
+Caching frames	שומר פריימים במטמון
+Cancel	ביטול
+Import Adobe After Effects Project	ייבוא פרויקט Adobe After Effects
+Some parts of this project cannot be imported exactly (left out or changed):	חלקים מהפרויקט הזה אינם ניתנים לייבוא במדויק (יושמטו או ישתנו):
+Import Anyway	ייבא בכל זאת
+Casts Shadows	מטילה צללים
+Change Renderer…	החלף מנוע עיבוד…
+Changing a shortcut creates a custom preset; the default stays as it is.	שינוי מקש קיצור יוצר הגדרה קבועה מותאמת; ברירת המחדל נשארת כפי שהיא.
+Channel	ערוץ
+Channel:	ערוץ:
+Chapter:	פרק:
+Choose...	בחר...
+Classic 3D	תלת-ממד קלאסי
+Clear list	נקה רשימה
+Click a key to see its commands.	לחץ על מקש כדי לראות את הפקודות שלו.
+Click above the bar to add an opacity stop, below it to add a color stop.	לחץ מעל הפס כדי להוסיף נקודת אטימות, ומתחתיו כדי להוסיף נקודת צבע.
+Click adds a point (½ height = no change)	לחיצה מוסיפה נקודה (½ גובה = ללא שינוי)
+Click adds a point; drag one off to remove	לחיצה מוסיפה נקודה; גרור נקודה החוצה כדי להסיר אותה
+Click to make this viewer active	לחץ כדי להפעיל את המציג הזה
+Click to reveal the expression in the timeline	לחץ כדי להציג את הביטוי בציר הזמן
+Click to show the active composition here	לחץ כדי להציג כאן את ההרכבה הפעילה
+Click, then click in the Composition panel	לחץ, ואז לחץ בלוח ההרכבה
+Clone Options	אפשרויות שכפול
+Clone Source Overlay:	שכבת מקור השכפול:
+Close Panel	סגור לוח
+Close tutorial	סגור מדריך
+Color Depth: {}	עומק צבע: {}
+Color:	צבע:
+Colour map	מפת צבעים
+Columns	עמודות
+Comment:	הערה:
+Community	קהילה
+Composition Name:	שם ההרכבה:
+Composition Settings ▸ 3D Renderer	הגדרות הרכבה ▸ מנוע תלת-ממד
+Composition Settings…	הגדרות הרכבה…
+Composition marker bin: drag a marker to the time ruler	מיכל סמני הרכבה: גרור סמן אל סרגל הזמן
+Cone Angle	זווית חרוט
+Cone Feather	טשטוש קצה חרוט
+Constrain Proportions	שמור על יחסי גובה-רוחב
+Continuous (Lock Outgoing to Incoming)	רציף (התאם את המהירות ביציאה לכניסה)
+Cue Point	נקודת סימון
+Current Render	רינדור נוכחי
+Dark	כהה
+Dark Theme	ערכת נושא כהה
+Darker	כהה יותר
+Default Output:	פלט ברירת מחדל:
+Default: {}	ברירת מחדל: {}
+Defaults	ברירות מחדל
+Delete	מחק
+Delete Selected Points	מחק נקודות נבחרות
+Delete selected project items	מחק פריטי פרויקט נבחרים
+Delete this template	מחק תבנית זו
+Depth of Field	עומק שדה
+Distribute Layers:	חלק שכבות:
+Don't Recover	אל תשחזר
+Don't Save	אל תשמור
+Double-click a layer to open it in the Layer panel	לחץ לחיצה כפולה על שכבה כדי לפתוח אותה בלוח השכבה
+Double-click footage in the Project panel to open it here	לחץ לחיצה כפולה על חומר בלוח הפרויקט כדי לפתוח אותו כאן
+Double-click to edit the comment	לחץ לחיצה כפולה כדי לערוך את ההערה
+Download	הורד
+Drag properties here from the timeline,\nor use Animation > Add Property to Essential Graphics.	גרור מאפיינים לכאן מציר הזמן,\nאו השתמש ב-Animation > הוסף מאפיין לגרפיקה חיונית.
+Drag to change	גרור כדי לשנות
+Drag to create a guide	גרור כדי ליצור מדריך
+Drag to slip the source	גרור כדי להזיז את המקור
+Drop Frame	Drop Frame
+Edit Value…	ערוך ערך…
+Remove Expression	הסר ביטוי
+Duration:	משך:
+Edit Gradient…	ערוך מעבר צבע…
+Edit Target: {}	יעד עריכה: {}
+Pulso didn't quit normally last time.	Pulso לא נסגר כראוי בפעם הקודמת.
+Effects & Presets options	אפשרויות אפקטים והגדרות קבועות
+Copy Presets Folder Path	העתק נתיב תיקיית הגדרות קבועות
+Copy Source Path	העתק נתיב מקור
+Effects: {}	אפקטים: {}
+EXR Bit Depth: {}	עומק ביטים של EXR: {}
+EXR Compression: {}	דחיסת EXR: {}
+EXR Compression: {} (lossy)	דחיסת EXR: {} (עם אובדן)
+EXR Compression: {} (uncompressed at float)	דחיסת EXR: {} (ללא דחיסה בנקודה צפה)
+Empty folder	תיקייה ריקה
+Enable Depth of Field	אפשר עומק שדה
+Enable Expression	אפשר ביטוי
+Enhance	שפר
+Essential Properties — {}	מאפיינים חיוניים — {}
+Event	אירוע
+Export Template…	ייצא תבנית…
+Expression Language Menu	תפריט שפת ביטויים
+Expression pick whip: drag onto a property	כלי בחירת ביטוי: גרור למאפיין
+Expression:	ביטוי:
+Eyedropper: click, then click in the Composition panel	טפטפת: לחץ, ואז לחץ בלוח ההרכבה
+Falloff	דעיכה
+Falloff Distance	מרחק דעיכה
+Favorites	מועדפים
+Field Render: {}	רינדור שדה: {}
+Figures	דמויות
+Fill Target	יעד מילוי
+Finished	הסתיים
+Flowchart: {}	תרשים זרימה: {}
+Focus Distance	מרחק מוקד
+Follow Feature Rotation and Scale	עקוב אחר סיבוב וקנה מידה של התכונה
+Footage: {}	חומר: {}
+Format: {}	פורמט: {}
+Frame Aspect Ratio: {}	יחס גובה-רוחב של הפריים: {}
+Frame Blending: {}	מיזוג פריימים: {}
+Frame Rate:	קצב פריימים:
+Resolution:	רזולוציה:
+Frame Render Time  {}ms	זמן רינדור של פריים  {}ms
+Frame Target:	פריים יעד:
+Freeze	הקפא
+Gradient Editor	עורך מעברי צבע
+Grid	רשת
+Guide Layers: {}	שכבות מדריך: {}
+Guides	מדריכים
+Height:	גובה:
+Hide This	הסתר את זה
+Histogram	היסטוגרמה
+Hold In Place	החזק במקום
+Home	בית
+If Confidence is Below	אם הביטחון נמוך מ-
+Import and Add to Composition	ייבא והוסף להרכבה
+Imported media	מדיה שיובאה
+Influence:	השפעה:
+Install from File…	התקן מקובץ…
+Intensity	עוצמה
+Key: {}	מקש: {}
+LEARN	למד
+Label Colors and Names:	צבעי תוויות ושמותיהן:
+Label:	תווית:
+Latest auto-save: {}	השמירה האוטומטית האחרונה: {}
+Layer controls	בקרי שכבה
+Layer:	שכבה:
+Layer: {}	שכבה: {}
+Leave all attributes in "{}"	השאר את כל התכונות ב-"{}"
+Licence: {}	רישיון: {}
+Ligatures	קשירות
+Light Theme	ערכת נושא בהירה
+Light Type	סוג אור
+Lighter	בהיר יותר
+Link Selected Property	קשר את המאפיין הנבחר
+Location:	מיקום:
+Lock Aspect Ratio to {}	נעל יחס גובה-רוחב ל-{}
+Lock to Zoom	נעל לזום
+Locked: {} — {}	נעול: {} — {}
+Log:	רישום:
+Loop (Trace Path)	לולאה (עקוב אחר נתיב)
+MIT OR Apache-2.0 • Fonts: Inter, JetBrains Mono (OFL)	MIT OR Apache-2.0 • גופנים: Inter, JetBrains Mono (OFL)
+Magnification ratio popup	חלון קופץ של יחס הגדלה
+Make Comp Size	הפוך לגודל ההרכבה
+Masks	מסכות
+Maximize Panel	הגדל לוח
+Media Replacement	החלפת מדיה
+Mesh:	רשת משולשים:
+Diameter:	קוטר:
+Method Used: {}    Average Error: {} pixels	שיטה בשימוש: {}    שגיאה ממוצעת: {} פיקסלים
+Models folder: {}	תיקיית מודלים: {}
+Modifiers:	משנים:
+More	עוד
+More Nodalia apps	עוד יישומים של Nodalia
+More tutorials	מדריכים נוספים
+Motion Blur: {}	טשטוש תנועה: {}
+Motion Sketch: drag to record	סקיצת תנועה: גרור כדי להקליט
+Move Down	הזז למטה
+Move Up	הזז למעלה
+Move to Project Root	העבר לשורש הפרויקט
+Name	שם
+Name:	שם:
+Navigation	ניווט
+New Comp from Selection	הרכבה חדשה מהבחירה
+Replace with Precomposition	החלף בהרכבה מוקדמת
+New Duration:	משך חדש:
+New composition name:	שם ההרכבה החדשה:
+New from Render Queue item:	חדש מפריט בתור העיבוד:
+New from Template	חדש מתבנית
+Next	הבא
+Nice work. Pick another tutorial on the Home screen's Learn tab.	עבודה טובה. בחר מדריך אחר בלשונית למידה במסך הבית.
+No VR environments yet. Create one with Composition ▸ VR ▸ Create VR Environment…	עדיין אין סביבות VR. צור סביבה עם Composition ▸ VR ▸ Create VR Environment…
+No audio layer selected	לא נבחרה שכבת שמע
+No background jobs running	אין משימות רקע פועלות
+No composition markers	אין סמני הרכבה
+No device list from this host; the system default output is used.	המארח לא שלח רשימת התקנים; נעשה שימוש בפלט ברירת המחדל של המערכת.
+No layer selected	לא נבחרה שכבה
+No matching effects or presets	אין אפקטים או הגדרות קבועות תואמים
+No matching fonts	אין גופנים תואמים
+Rescan Fonts	סרוק מחדש גופנים
+Variable fonts only	גופנים משתנים בלבד
+No nested compositions	אין הרכבות מקוננות
+No shortcut	ללא מקש קיצור
+No unlocked layer selected	לא נבחרה שכבה לא נעולה
+No video	אין וידאו
+Not applied: tick it in the list to add it.	לא הוחל: סמן אותו ברשימה כדי להוסיף אותו.
+Not assigned	לא הוקצה
+Note: Shadows are only cast from layers with Cast Shadows enabled.	הערה: צללים מוטלים רק משכבות שבהן מופעלת האפשרות Cast Shadows.
+Notify	הודע
+OK	אישור
+Offset:	היסט:
+On ({}) stop:	בעצירה ב-({}):
+One-Node Camera	מצלמה עם צומת אחד
+Opacity:	אטימות:
+Open Composition	פתח הרכבה
+used once	בשימוש פעם אחת
+used {} times	בשימוש {} פעמים
+Compositions that use this item	הרכבות שמשתמשות בפריט זה
+Open Last Saved Project	פתח את הפרויקט השמור האחרון
+Open New Composition	פתח הרכבה חדשה
+Open Output	פתח פלט
+Open a composition to build Essential Graphics	פתח הרכבה כדי לבנות גרפיקה חיונית
+Open a composition to see its scopes	פתח הרכבה כדי לראות את מדדי הוידאו שלה
+Open a composition to track motion.	פתח הרכבה כדי לעקוב אחר תנועה.
+Opus Tuning: {}	כוונון Opus: {}
+Original Duration:	משך מקורי:
+Output Cycle: {}	מחזור פלט: {}
+Output To:	פלט אל:
+Parameter Name:	שם פרמטר:
+Parent pick whip: drag onto a layer	כלי בחירת הורה: גרור לשכבה
+Track Matte pick whip: drag onto a layer	כלי בחירת מסכת מעקב: גרור לשכבה
+Pixel Aspect Ratio:	יחס גובה-רוחב של פיקסל:
+Play/Stop	הפעל/עצור
+Playing on Video Preview	מתנגן בתצוגה המקדימה של הווידאו
+Post-Render Action: {}	פעולה לאחר רינדור: {}
+Preserve frame rate when nested or in render queue	שמור על קצב הפריימים כשהפריטים מקוננים או בתור העיבוד
+Preserve resolution when nested	שמור על הרזולוציה בעת קינון
+Preset	הגדרה קבועה
+Preset:	הגדרה קבועה:
+Presets	הגדרות קבועות
+Previous	הקודם
+Primary:	ראשי:
+Process Before Match	עבד לפני ההתאמה
+Profile: {}	פרופיל: {}
+Project color depth: click to cycle 8/16/32 bpc, Alt-click for Project Settings	עומק הצבע של הפרויקט: לחץ כדי לעבור בין 8/16/32 ביט לערוץ, Alt+לחיצה להגדרות הפרויקט
+Project: {}	פרויקט: {}
+Projects	פרויקטים
+Property pick whip: drag onto a property	כלי בחירת מאפיין: גרור למאפיין
+Protected Region	אזור מוגן
+Proxy Use: {}	שימוש בפרוקסי: {}
+Push All to Comp	דחוף הכול להרכבה
+Radius	רדיוס
+Rate Control: {}	בקרת קצב: {}
+Recent	אחרונים
+Recording	מקליט
+Remove	הסר
+Rename	שנה שם
+Render: {} ms  •  UI {} fps{}	רינדור: {} מ״ש  •  ממשק {} פריימים לשנייה{}
+Renderer:	מנוע רינדור:
+Request Persistent Storage	בקש אחסון מתמשך
+Reset Labels	אפס תוויות
+Reset Preset	אפס הגדרה קבועה
+Reset to Default	החזר לברירות המחדל
+Resolution/Down Sample Factor Popup	חלון קופץ של רזולוציה/מקדם דגימה מופחת
+Restore Panel Size	שחזר את גודל הלוח
+Revert All	החזר הכול
+Roman Hanging Punctuation	סימני פיסוק תלויים לטיניים
+Roving:	נע:
+Ruler zero point (drag to move, double-click to reset)	נקודת האפס של הסרגל (גרור להזזה, לחיצה כפולה לאיפוס)
+Rulers	סרגלים
+Run	הפעל
+Sample Format: {}	פורמט דגימה: {}
+Samples Per Frame:	דגימות לפריים:
+Save from #{}	שמור מ-#{}
+Saved {}	נשמר {}
+Script… (⌘/Ctrl+Enter runs)	סקריפט… (⌘/Ctrl+Enter מפעיל)
+Search commands or shortcuts	חפש פקודות או מקשי קיצור
+Select	בחר
+Select a command to change its shortcut.	בחר פקודה כדי לשנות את מקש הקיצור שלה.
+Select a layer to see its effects	בחר שכבה כדי לראות את האפקטים שלה
+Select a layer to see its properties	בחר שכבה כדי לראות את המאפיינים שלה
+({}) Selected Objects	({}) אובייקטים נבחרים
+Select a layer with a mask or shape path (or the path property), or Puppet pins.	בחר שכבה עם מסכה או נתיב צורה (או מאפיין נתיב), או סיכות בובה.
+Select a text layer	בחר שכבת טקסט
+Select an item in the Project panel	בחר פריט בלוח הפרויקט
+Select animated properties to show them in the Graph Editor	בחר מאפיינים מונפשים כדי להציג אותם בעורך הגרפים
+Select the leader pin, then Shift-click the pins that should trail it (hair, cloth, tails)	בחר את סיכת ההובלה, ואז לחץ Shift על הסיכות שצריכות לעקוב אחריה (שיער, בד, זנבות)
+Set Ground Plane and Origin	הגדר מישור קרקע ונקודת מוצא
+Set Paint Colors to Black and White (D)	הגדר צבעי ציור לשחור ולבן (D)
+Settings	הגדרות
+Settings Name:	שם ההגדרות:
+Shadow Darkness	עוצמת הצל
+Shadow Diffusion	פיזור הצל
+Shadows	צללים
+Shape…	צורה…
+Show	הצג
+Show Layer Name	הצג שם שכבה
+Show Source Name	הצג שם מקור
+Show me	הראה לי
+Show:	הצג:
+Shutter Angle:	זווית תריס:
+Shutter Phase:	שלב תריס:
+Size	גודל
+Skip	דלג
+Snapping options	אפשרויות הצמדה
+Solo Supported Properties	הצג רק מאפיינים נתמכים
+Solo Switches: {}	מתגי סולו: {}
+Spacing:	מרווח:
+Spatial Interpolation:	אינטרפולציה מרחבית:
+Speed:	מהירות:
+Start Timecode:	קוד זמן התחלתי:
+Start: {}   Duration: {}	התחלה: {}   משך: {}
+Step {} of {}: {}	שלב {} מתוך {}: {}
+Stop	עצור
+Stop {} at {}°	עצור {} ב-{}°
+Stored in: {}	מאוחסן ב: {}
+Stretch	מתיחה
+Stretch Factor:	מקדם מתיחה:
+Stylistic Sets	סטים סגנוניים
+Subpixel Positioning	מיקום תת-פיקסלי
+Swap Colors	החלף צבעים
+Swap Paint Colors (X)	החלף צבעי ציור (X)
+Sync with System	סנכרן עם המערכת
+System Default	ברירת המחדל של המערכת
+Template name	שם התבנית
+Template: {}\n{}	תבנית: {}\n{}
+Temporal Interpolation:	אינטרפולציה זמנית:
+The Media Browser is not available here (use File ▸ Import)	דפדפן המדיה אינו זמין כאן (השתמש בקובץ ▸ ייבוא)
+The OpenEXR layer shown in red, green, blue and alpha	שכבת OpenEXR מוצגת באדום, ירוק, כחול ואלפא
+The render queue is empty.	תור העיבוד ריק.
+These adjacent keyframes cannot interpolate because their stop counts differ.	לא ניתן לבצע אינטרפולציה בין פריימי המפתח הסמוכים האלה כי מספר נקודות העצירה שלהם שונה.
+This ScriptUI panel has closed	לוח ScriptUI זה נסגר
+This change will create a new solid for this layer.	השינוי הזה ייצור מלבן מלא חדש לשכבה זו.
+Time Stretch…	מתיחת זמן…
+Time:	זמן:
+Time: {}	זמן: {}
+Title/Action Safe	אזור בטוח לכותרת/לפעולה
+Title/action safe	אזור בטוח לכותרת/לפעולה
+Toggle Switches / Modes	החלף מתגים / מצבים
+Track Name:	שם רצועה:
+Trained models are available in the desktop app; the browser uses the classic engine.	מודלים מאומנים זמינים ביישום השולחני; הדפדפן משתמש במנוע הקלאסי.
+Transparency grid	רשת שקיפות
+Tutorial complete	המדריך הושלם
+Two-Node Camera	מצלמה עם שני צמתים
+Type	סוג
+Type a command or effect…	הקלד פקודה או אפקט…
+URL:	כתובת URL:
+Undock Panel	נתק לוח
+Move Panel to New Window	העבר לוח לחלון חדש
+Move Panel to Main Window	העבר לוח לחלון הראשי
+Unfreeze	בטל הקפאה
+Unlink {}	בטל קישור של {}
+Use this option to place the currently selected layers together into a new intermediate composition.	השתמש באפשרות הזו כדי למקם את השכבות הנבחרות יחד בהרכבה ביניים חדשה.
+VR Environments	סביבות VR
+Value:	ערך:
+Selector: Range	בוחר: טווח
+Selector: Wiggly	בוחר: מתפתל
+Selector: Expression	בוחר: ביטוי
+Property: {}	מאפיין: {}
+Variable Font Axes: {}	צירי גופן משתנה: {}
+Video Codec: {}	קודק וידאו: {}
+View:	תצוגה:
+Welcome to Pulso	ברוך הבא ל-Pulso
+Width:	רוחב:
+You can undo this.	אפשר לבטל את זה.
+You can't undo this.	לא ניתן לבטל את זה.
+Your changes will be lost if you don't save them.	השינויים שלך יאבדו אם לא תשמור אותם.
+Zoom	זום
+built-in	מובנה
+frames per second	פריימים לשנייה
+template name	שם התבנית
+{} x {}, {}MB per 8bpc frame	{} x {}, {}MB לכל פריים של 8 ביט לערוץ
+{} — coming soon	{} — בקרוב
+{} — double-click to open, {}-click to reveal	{} — לחיצה כפולה לפתיחה, לחיצה עם {} להצגה
+⌘/Ctrl-drag a pin to record its motion	גרור פין תוך לחיצה על ⌘/Ctrl כדי להקליט את התנועה שלו
+▣ {}	▣ {}
+⚠ {} is used by:	⚠ {} בשימוש ב:
+3D Reference Axes	צירי ייחוס תלת-ממדיים
+Affect all layers that use this solid	השפע על כל השכבות שמשתמשות במלבן מלא זה
+Choose grid and guide options	בחר אפשרויות רשת ומדריכים
+Colorize	צביעה
+Fit	התאמה
+Fit up to 100%	התאמה עד 100%
+Only this layer uses this solid.	רק השכבה הזו משתמשת במלבן מלא זה.
+Proportional Grid	רשת פרופורציונלית
+Region of Interest	אזור עניין
+Reset Exposure	אפס חשיפה
+Show Channel and Color Management Settings	הצג הגדרות ערוצים וניהול צבע
+Show Snapshot (hold)	הצג תמונת מצב (החזק)
+Take Snapshot	צלם תמונת מצב
+Toggle Mask and Shape Path Visibility	הפעל או כבה את הנראות של מסכה ונתיב צורה
+Toggle Transparency Grid	הפעל או כבה את רשת השקיפות
+16 bits per channel	16 ביט לערוץ
+32 bits per channel (float)	32 ביט לערוץ (נקודה צפה)
+8 bits per channel	8 ביט לערוץ
+Adaptive Resolution	רזולוציה אדפטיבית
+Adobe-style built-in	מובנה בסגנון Adobe
+Current Settings	הגדרות נוכחיות
+Disable Per-character 3D	השבת תלת-ממד לכל תו
+Fast Draft	טיוטה מהירה
+Fast Previews (Draft 3D, Faster Effects)	תצוגות מקדימות מהירות (תלת-ממד בטיוטה, אפקטים מהירים יותר)
+Import Image Sequence	ייבוא רצף תמונות
+Import PDF / Illustrator File	ייבוא קובץ PDF / Illustrator
+Import Photoshop File	ייבוא קובץ Photoshop
+Interpret Unlabeled Alpha As	פרש ערוץ אלפא ללא תווית כ-
+Report an Issue	דווח על בעיה
+GPU Acceleration ({})	האצת GPU ({})
+Software Rendering	רינדור תוכנה
+OCIO (built-in ACES config)	OCIO (תצורת ACES מובנית)
+Off (Final Quality)	כבוי (איכות סופית)
+OpenGL (compatibility)	OpenGL (תאימות)
+Opus Bitrate: {} kbps	קצב סיביות של Opus: {} kbps
+RGB Straight	RGB ישר
+Tone map	מיפוי טונים
+Use In-Window Menu Bar on macOS	השתמש בשורת התפריטים בחלון ב-macOS
+sRGB IEC61966-2.1 (default)	sRGB IEC61966-2.1 (ברירת מחדל)
+Open Project…	פתח פרויקט…
+Pulso home page	דף הבית של Pulso
+Motion graphics and visual effects · version {}	אנימציה תנועתית ואפקטים חזותיים · גרסה {}
+New Composition	הרכבה חדשה
+Import Footage…	ייבוא חומר…
+Filter recent files	סנן קבצים אחרונים
+NAME	שם
+OPENED	נפתח
+SIZE	גודל
+KIND	סוג
+Your recent files will show here	הקבצים האחרונים שלך יופיעו כאן
+Create a new project, or open the demo project to look around.	צור פרויקט חדש, או פתח את פרויקט ההדגמה כדי להסתכל מסביב.
+No recent files match the filter	אין קבצים אחרונים שמתאימים למסנן
+Try another name or folder.	נסה שם או תיקייה אחרת.
+Just now	ממש עכשיו
+Yesterday	אתמול
+{} minute ago	לפני דקה {}
+{} minutes ago	לפני {} דקות
+{} hour ago	לפני שעה {}
+{} hours ago	לפני {} שעות
+{} day ago	לפני יום {}
+{} days ago	לפני {} ימים
+Pulso project	פרויקט Pulso
+After Effects project	פרויקט After Effects
+Lottie animation	אנימציה של Lottie
+General	כללי
+Language	שפה
+Levels of Undo	רמות ביטול
+Path Point and Handle Size	גודל נקודות נתיב ומזיזים
+Recent Projects Shown	מספר פרויקטים אחרונים שמוצגים
+Options	אפשרויות
+Show Tool Tips	הצג טיפים
+Create Layers at Composition Start Time	צור שכבות בזמן ההתחלה של ההרכבה
+Switches Affect Nested Comps	מתגים משפיעים על הרכבות מקוננות
+Default Spatial Interpolation to Linear	ברירת מחדל לאינטרפולציה מרחבית: לינארית
+Preserve Constant Vertex and Feather Point Count when Editing Masks	שמור על מספר קבוע של קודקודים ונקודות טשטוש בעריכת מסכות
+Synchronize Time of All Related Items	סנכרן את הזמן של כל הפריטים הקשורים
+Expression Pick Whip Writes Compact English	מקל הבחירה של ביטויים כותב אנגלית קומפקטית
+Create Split Layers Above Original Layer	צור שכבות מפוצלות מעל השכבה המקורית
+Use System Color Picker	השתמש בבוחר הצבעים של המערכת
+Pulso always uses its own colour picker (the same on every platform and the web).	Pulso תמיד משתמש בבוחר הצבעים שלו (זהה בכל הפלטפורמות ובאינטרנט).
+Startup & Repair	הפעלה ותיקון
+Show Home Screen When Launching	הצג מסך בית בהפעלה
+Show the Loading Banner	הצג את באנר הטעינה
+Keep the banner on screen	השאר את הבאנר על המסך
+Until the app is ready	עד שהאפליקציה מוכנה
+At least 1 s	לפחות שנייה אחת
+At least 2 s	לפחות 2 שניות
+At least 3 s	לפחות 3 שניות
+At least 5 s	לפחות 5 שניות
+Starting…	מתחיל…
+Show Home Screen When Opening a Project	הצג מסך בית בעת פתיחת פרויקט
+Offer to Open the Latest Auto-Save After a Crash	הצע לפתוח את השמירה האוטומטית האחרונה אחרי קריסה
+Window Graphics	גרפיקה של החלון
+Automatic	אוטומטי
+Window Graphics applies from the next launch. When the graphics driver stops Pulso as its window opens, the next launch switches to OpenGL.	גרפיקה של החלון חלה מההפעלה הבאה. אם מנהל ההתקן הגרפי עוצר את Pulso בעת פתיחת החלון שלו, ההפעלה הבאה תעבור ל-OpenGL.
+Repair	תיקון
+Reset Settings	אפס הגדרות
+Reset Keyboard Shortcuts	אפס מקשי קיצור
+Empty Disk Cache	רוקן מטמון דיסק
+New Project Loads Template	פרויקט חדש טוען תבנית
+Template Project	פרויקט תבנית
+Auto-Save	שמירה אוטומטית
+Automatically Save Projects	שמור פרויקטים אוטומטית
+Save Every	שמור כל
+Minutes	דקות
+Maximum Project Versions	מספר מקסימלי של גרסאות לפרויקט
+Auto-Save Location	מיקום השמירה האוטומטית
+Next to Project	ליד הפרויקט
+Custom Location	מיקום מותאם אישית
+Save When Starting Render Queue	שמור בעת התחלת תור העיבוד
+Save Now	שמור עכשיו
+Motion Path	נתיב תנועה
+All Keyframes	כל הפריימי המפתח
+No Motion Path	ללא נתיב תנועה
+No More Than (Seconds)	לא יותר מ־ (שניות)
+No More Than (Keyframes)	לא יותר מ־ (פריימי מפתח)
+Seconds	שניות
+Keyframes	פריימי מפתח
+Display	תצוגה
+Show Rendering Progress in Info Panel and Flowchart	הצג את התקדמות העיבוד בלוח המידע ובתרשים הזרימה
+Hardware Accelerate Composition, Layer and Footage Panels	האצת חומרה ללוחות הרכבה, שכבה וחומר
+Panels are always drawn by the GPU (wgpu).	הלוחות תמיד מצוירים על ידי ה-GPU (wgpu).
+Previews	תצוגות מקדימות
+Adaptive Resolution Limit	מגבלת רזולוציה אדפטיבית
+Show Internal Wireframes	הצג מסגרות חוטיות פנימיות
+Viewer Zoom Quality	איכות זום של המציג
+Faster	מהיר יותר
+More Accurate	מדויק יותר
+Display Color Space	מרחב צבע תצוגה
+GPU Information...	מידע על GPU...
+Appearance	מראה
+UI Scale	קנה מידה של ממשק
+Labels and Colors	תוויות וצבעים
+Use Label Color for Layer Handles and Paths	השתמש בצבע התווית לידיות ולנתיבים של שכבות
+Use Label Color for Related Tabs	השתמש בצבע התווית ללשוניות קשורות
+Cycle Mask Colors	החלף צבעי מסכה במחזור
+Use Gradients	השתמש במעברי צבע
+Menu Bar	שורת תפריטים
+Grids & Guides	רשתות ומדריכים
+Gridline Every	קו רשת כל
+Subdivisions	חלוקות משנה
+Style	סגנון
+Lines	קווים
+Dashed Lines	קווים מקווקווים
+Dots	נקודות
+Horizontal	אופקי
+Vertical	אנכי
+Safe Margins	שוליים בטוחים
+Action-safe	אזור בטוח לפעולה
+Title-safe	אזור בטוח לכותרת
+Labels	תוויות
+Text Engine	מנוע טקסט
+Latin	לטיני
+South Asian and Middle Eastern	דרום אסיה והמזרח התיכון
+Show Font Preview	הצג תצוגה מקדימה של גופנים
+Number of Recent Fonts to Display	מספר גופנים אחרונים להצגה
+Show Font Names in English	הצג שמות גופנים באנגלית
+Still Footage	חומר סטילס
+Length of Composition	אורך ההרכבה
+Duration (Seconds)	משך (שניות)
+Still Duration	משך סטילס
+Sequence Footage	חומר רצף
+Report Missing Frames	דווח על פריימים חסרים
+Automatically Reload Footage	טען מחדש חומר אוטומטית
+Non-Sequence Footage	חומר שאינו רצף
+All Footage	כל החומר
+Ask User	שאל את המשתמש
+Guess	נחש
+Ignore	התעלם
+Straight	ישר
+Premultiplied	מוכפל מראש בערוץ האלפא
+Default Drag Import As	ייבוא ברירת מחדל בגרירה בתור
+Composition - Retain Layer Sizes	הרכבה: שמור על גדלי השכבות
+Default Output Folder	תיקיית פלט ברירת מחדל
+Segment Sequences	פלח רצפים
+Files per Segment	קבצים לכל מקטע
+files	קבצים
+Segment Movie Files	פלח קבצי סרט
+Segment Size	גודל מקטע
+Append Bit Depth to File Name	הוסף עומק ביטים לשם הקובץ
+Audio Hardware	חומרת שמע
+Preview Sample Rate	קצב דגימה של תצוגה מקדימה
+Audio Output Mapping	מיפוי פלט שמע
+channel	ערוץ
+Disk	דיסק
+Disk Cache	מטמון דיסק
+Enable Disk Cache	הפעל מטמון דיסק
+Maximum Disk Cache Size	גודל מקסימלי של מטמון הדיסק
+Disk Cache Folder	תיקיית מטמון דיסק
+Media Cache	מטמון מדיה
+Database and Cache Folder	תיקיית מסד נתונים ומטמון
+Conformed Audio Folder	תיקיית שמע מותאם
+Memory & CPU	זיכרון ומעבד
+RAM Reserved for Other Applications	זיכרון RAM שמור ליישומים אחרים
+Cache Budgets	תקציבי מטמון
+Layer Cache	מטמון שכבות
+Footage Frame Cache	מטמון פריימים של חומר
+Preview (RAM) Cache	מטמון תצוגה מקדימה (RAM)
+Reduce Cache Size When System Is Low on Memory	הקטן את גודל המטמון כשהזיכרון של המערכת דל
+GPU Frames Rendered at Once	פריימים של GPU שמעובדים בבת אחת
+Enable Video Preview Output	הפעל פלט תצוגה מקדימה של וידאו
+Video Device	התקן וידאו
+Floating Window	חלון צף
+Full Screen	מסך מלא
+Video Output During Playback	פלט וידאו בזמן הפעלה
+Mirror on Computer Monitor	שקף על צג המחשב
+Disable Video Output When in Background	השבת פלט וידאו כשהחלון ברקע
+Default 3D Renderer	מעבד תלת-ממד ברירת מחדל
+Show 3D Reference Axes	הצג צירי ייחוס תלת-ממדיים
+Extended Viewer	מציג מורחב
+Realtime Shadows in Draft	צללים בזמן אמת בטיוטה
+Scripting & Expressions	סקריפטים וביטויים
+Application Scripting	סקריפטים של היישום
+Allow Scripts to Write Files and Access Network	אפשר לסקריפטים לכתוב קבצים ולגשת לרשת
+Warn User When Executing Files	הזהר את המשתמש בעת הפעלת קבצים
+Enable JavaScript Debugger	הפעל מנפה שגיאות של JavaScript
+Expressions Editor	עורך ביטויים
+Font Size	גודל גופן
+Syntax Highlighting	הדגשת תחביר
+Line Numbers	מספרי שורות
+Auto-complete	השלמה אוטומטית
+Bracket Matching	התאמת סוגריים
+Word Wrap	גלישת שורות
+Show Expression Error Banner	הצג את באנר שגיאת הביטוי
+Expressions use the JavaScript engine. Script errors report their file and line in the Script Console; there is no step debugger.	ביטויים משתמשים במנוע JavaScript. שגיאות סקריפט מציינות את הקובץ והשורה שלהן בקונסולת הסקריפטים; אין מנפה שגיאות צעד־אחר־צעד.
+Roto Brush	מברשת רוטו
+Segmentation Model	מודל פילוח
+Roto Brush 2.0 and 3.0 use the model chosen here (Version 1.0 always uses the classic engine). Models are open source, downloaded only when you ask, and checked against their published SHA-256.	מברשת רוטו 2.0 ו-3.0 משתמשות במודל שנבחר כאן (גרסה 1.0 תמיד משתמשת במנוע הקלאסי). המודלים הם קוד פתוח, מורדים רק כשמבקשים זאת, ונבדקים מול ה-SHA-256 שפורסם להם.
+Face Tracking	מעקב פנים
+Face Model	מודל פנים
+Face tracking in the Tracker panel (Outline Only and Detailed Features) uses the model chosen here. Models are open source, downloaded only when you ask, and checked against their published SHA-256.	מעקב הפנים בלוח המעקב (מתאר בלבד ותכונות מפורטות) משתמש במודל שנבחר כאן. המודלים הם קוד פתוח, מורדים רק כשמבקשים זאת, ונבדקים מול ה-SHA-256 שפורסם להם.
+Match System	כמו המערכת
+Stored, but not used by Pulso yet	נשמר, אך Pulso עדיין לא משתמש בו
+Total Offset	היסט כולל
+Per Layer	לכל שכבה
+Track	עקוב
+Selection Tool	כלי בחירה
+Hand Tool	כלי יד
+Zoom Tool	כלי זום
+Orbit Around Cursor Tool	כלי סיבוב סביב הסמן
+Pan Under Cursor Tool	כלי הזזה מתחת לסמן
+Dolly Towards Cursor Tool	כלי התקרבות לכיוון הסמן
+Rotation Tool	כלי סיבוב
+Pan Behind (Anchor Point) Tool	כלי הזזה מאחור (נקודת עוגן)
+Rectangle Tool	כלי מלבן
+Rounded Rectangle Tool	כלי מלבן מעוגל
+Ellipse Tool	כלי אליפסה
+Polygon Tool	כלי מצולע
+Star Tool	כלי כוכב
+Pen Tool	כלי עט
+Add Vertex Tool	כלי הוספת קודקוד
+Delete Vertex Tool	כלי מחיקת קודקוד
+Convert Vertex Tool	כלי המרת קודקוד
+Mask Feather Tool	כלי טשטוש מסכה
+Horizontal Type Tool	כלי טקסט אופקי
+Vertical Type Tool	כלי טקסט אנכי
+Brush Tool	כלי מברשת
+Clone Stamp Tool	כלי חותמת שכפול
+Eraser Tool	כלי מחק
+Roto Brush Tool	כלי מברשת רוטו
+Refine Edge Tool	כלי עידון קצה
+Object Matte Tool	כלי מסכת אובייקט
+Puppet Position Pin Tool	כלי סיכת מיקום בובה
+Puppet Starch Pin Tool	כלי סיכת קיבעון בובה
+Puppet Bend Pin Tool	כלי סיכת כיפוף בובה
+Puppet Advanced Pin Tool	כלי סיכה מתקדמת בובה
+Puppet Overlap Pin Tool	כלי סיכת חפיפה בובה
+Shortcut	מקש קיצור
+Play From	הפעל מ־
+Force alphabetical order	אכוף סדר אלפביתי
+Frame rate (fps)	קצב פריימים (fps)
+Import Kind	סוג ייבוא
+Delay (s)	השהיה (שנ׳)
+Amount (%)	כמות (%)
+Cascade (farther pins trail longer)	מדורג (סיכות רחוקות יותר נגררות יותר)
+Speed (%)	מהירות (%)
+Use Draft Deformation	השתמש בעיוות טיוטה
+Show Mesh	הצג רשת
+Scale X (%)	קנה מידה X (%)
+Scale Y (%)	קנה מידה Y (%)
+Rotation (degrees)	סיבוב (מעלות)
+Move X	הזז X
+Move Y	הזז Y
+Position (pixels)	מיקום (פיקסלים)
+Position (percent of the composition)	מיקום (אחוז מההרכבה)
+Use Dimensions From	השתמש במידות מ־
+Still Duration (seconds)	משך סטילס (שניות)
+Sequence Layers	סידור שכבות ברצף
+Duration (seconds)	משך (שניות)
+Matte color (premultiplied)	צבע מט (מוכפל מראש בערוץ האלפא)
+Invert Alpha	הפוך אלפא
+Assume this frame rate	הנח קצב פריימים זה
+Separate Fields	הפרד שדות
+Pixel Aspect Ratio	יחס גובה-רוחב של פיקסל
+Loop (times)	לולאה (פעמים)
+Assign Profile	הקצה פרופיל
+Preserve RGB	שמור RGB
+Interpret As Linear Light	פרש כאור לינארי
+Start Timecode	קוד זמן התחלה
+Override Start	עקוף התחלה
+Time display style	סגנון תצוגת זמן
+Color engine	מנוע צבע
+Working space	מרחב עבודה
+Working gamma	גאמה עבודה
+Linearize working space	ליניאריזציה של מרחב העבודה
+Blend colors using 1.0 gamma	מזג צבעים בגאמה 1.0
+Output color space	מרחב צבע פלט
+Video rendering and effects	עיבוד וידאו ואפקטים
+Time Span	טווח זמן
+Blur (pixels before auto-trace)	טשטוש (פיקסלים לפני מעקב אוטומטי)
+Tolerance (pixels)	סבילות (פיקסלים)
+Threshold (%)	סף (%)
+Minimum Area (pixels)	שטח מינימלי (פיקסלים)
+Corner Roundness (%)	עגלגלות פינות (%)
+Apply To New Layer	החל על שכבה חדשה
+Sensitivity threshold (0–1, lower finds more)	סף רגישות (0–1, ככל שנמוך יותר, נמצא יותר)
+Time field (empty: automatic)	שדה זמן (ריק: אוטומטי)
+Video start (ISO date-time, hh:mm:ss, timecode; empty: file date)	התחלת וידאו (תאריך ושעה ISO, hh:mm:ss, קוד זמן; ריק: תאריך הקובץ)
+First sample at (comp seconds)	דגימה ראשונה ב־ (שניות של ההרכבה)
+Frame rate	קצב פריימים
+Color (#rrggbb)	צבע (#rrggbb)
+Embed footage files	הטמע קבצי חומר
+Embed up to (MB)	הטמע עד (MB)
+Orient Along Path	כוון לאורך הנתיב
+Orient Towards Camera	כוון לעבר המצלמה
+Orient Towards Point of Interest	כוון לעבר נקודת העניין
+Single Composition	הרכבה בודדת
+Multiple Compositions	הרכבות מרובות
+Dissolve Front Layer	דהייה של השכבה הקדמית
+Cross Dissolve Front and Back Layers	דהייה צולבת של השכבות הקדמית והאחורית
+Interpret Straight - Unmatted	פרש ישר: ללא מט
+Interpret Premultiplied - Matted With Color	פרש מוכפל מראש: עם מט צבעוני
+Upper Field First	השדה העליון ראשון
+Lower Field First	השדה התחתון ראשון
+Rec. 2020	Rec. 2020
+Use Source File Timecode	השתמש בקוד הזמן של קובץ המקור
+Feet + Frames (35mm)	רגל + פריימים (35 מ״מ)
+Feet + Frames (16mm)	רגל + פריימים (16 מ״מ)
+Current Frame	הפריים הנוכחי
+Work Area	אזור עבודה
+Create Markers	צור סמנים
+Split Layers	פצל שכבות
+Split and Precompose	פצל וצור הרכבה מוקדמת
+All layers	כל השכבות
+None (leave them out)	אף אחת (השמט אותן)
+Nested sequences	רצפים מקוננים
+Solid…	מלבן מלא…
+Light…	אור…
+Camera…	מצלמה…
+Layer Settings…	הגדרות שכבה…
+Pre-compose…	הרכבה מוקדמת…
+Continuous Bezier	בזייה רציף
+Auto Bezier	בזייה אוטומטי
+Lock To Time	נעל לזמן
+Rove Across Time	נדוד לאורך הזמן
+Animate:	הנפש:
+Add property or selector	הוסף מאפיין או בוחר
+Animate text	הנפש טקסט
+Fill Color: RGB	צבע מילוי: RGB
+Fill Color: Hue	צבע מילוי: גוון
+Fill Color: Saturation	צבע מילוי: רוויה
+Fill Color: Brightness	צבע מילוי: בהירות
+Fill Color: Opacity	צבע מילוי: אטימות
+Stroke Color: RGB	צבע קו מתאר: RGB
+Stroke Color: Hue	צבע קו מתאר: גוון
+Stroke Color: Saturation	צבע קו מתאר: רוויה
+Stroke Color: Brightness	צבע קו מתאר: בהירות
+Stroke Color: Opacity	צבע קו מתאר: אטימות
+Front: Color	קדמי: צבע
+Bevel: Color	שיפוע: צבע
+Side: Color	צד: צבע
+Back: Color	אחורי: צבע
+ScriptUI Panel	לוח ScriptUI
+Media Duration	משך המדיה
+Frame Rate	קצב פריימים
+Overlays	שכבות-על
+Layer Controls	בקרי שכבה
+Loop	לולאה
+Cache Before Playback	טען למטמון לפני ההשמעה
+Pre-roll	טעינה מוקדמת
+Post-roll	טעינה מאוחרת
+If caching, play cached frames	אם שומרים במטמון, הפעל את הפריימים השמורים
+File Path	נתיב קובץ
+Create a new Folder	צור תיקייה חדשה
+Create a new Composition	צור הרכבה חדשה
+First Frame	פריים ראשון
+Previous Frame	פריים קודם
+Next Frame	פריים הבא
+Last Frame	פריים אחרון
+Nodalia website	אתר Nodalia
+Source code on GitHub	קוד מקור ב-GitHub
+3D Renderer	מעבד תלת-ממד
+Composition Settings	הגדרות הרכבה
+Preset Name	שם ההגדרה הקבועה
+Save Preset…	שמור הגדרה קבועה…
+Delete Preset	מחק הגדרה קבועה
+Lock Aspect Ratio	נעל יחס גובה-רוחב
+Frame Rate presets	הגדרות קבועות של קצב פריימים
+Background Color	צבע רקע
+Basic	בסיסי
+Shutter Angle	זווית תריס
+Shutter Phase	שלב תריס
+Samples Per Frame	דגימות לפריים
+Adaptive Sample Limit	מגבלת דגימות אדפטיבית
+X and Y	X ו־Y
+X only	X בלבד
+Y only	Y בלבד
+Warp Stabilizer	מייצב עיוותים
+Motion Source:	מקור תנועה:
+Current Track:	מעקב נוכחי:
+Track Type:	סוג מעקב:
+Motion Target:	יעד תנועה:
+Track Mask:	מסכת מעקב:
+Analyze forward	נתח קדימה
+Analyze backward	נתח אחורה
+Continue Tracking	המשך במעקב
+Stop Tracking	עצור מעקב
+Adapt Feature	התאם תכונה
+Extrapolate Motion	אקסטרפולציה של תנועה
+Attach Point	נקודת חיבור
+Track Name	שם המעקב
+Motion Tracker Options	אפשרויות מעקב תנועה
+Motion Tracker Apply Options	אפשרויות יישום של מעקב תנועה
+Edit Value Graph	ערוך גרף ערכים
+Edit Speed Graph	ערוך גרף מהירות
+Show Reference Graph	הצג גרף ייחוס
+Auto-Select Graph Type (speed graph for spatial properties, else value graph)	בחר סוג גרף אוטומטית (גרף מהירות לתכונות מרחביות, אחרת גרף ערכים)
+Auto-zoom graph height	זום אוטומטי לגובה הגרף
+Fit all graphs to view	התאם את כל הגרפים לתצוגה
+Fit selection to view	התאם את הבחירה לתצוגה
+Snap (key drags snap to the current time and other keys)	הצמדה (פריימי מפתח שנגררים נצמדים לזמן הנוכחי ולפריימי מפתח אחרים)
+Show Transform Box when multiple keys are selected	הצג תיבת טרנספורמציה כשנבחרים כמה פריימי מפתח
+Separate Dimensions (Position)	הפרד ממדים (מיקום)
+Convert selected keyframes to Hold	המר את פריימי המפתח הנבחרים להחזקה
+Convert selected keyframes to Linear	המר את פריימי המפתח הנבחרים ללינארי
+Convert selected keyframes to Auto Bezier	המר את פריימי המפתח הנבחרים לבזייה אוטומטי
+Easy Ease (F9)	האטה חלקה (F9)
+Easy Ease In (Shift+F9)	האטה חלקה בכניסה (Shift+F9)
+Easy Ease Out (Ctrl+Shift+F9)	האטה חלקה ביציאה (Ctrl+Shift+F9)
+Spatial Path	נתיב מרחבי
+Temporal Path	נתיב זמני
+All the Same	כולם זהים
+All Independently	כולם עצמאיים
+Noise Type:	סוג רעש:
+Apply To:	החל על:
+Temporal Graph	גרף זמני
+Keyframe Rate:	קצב פריימי מפתח:
+Capture speed at:	לכידת מהירות ב־:
+Start Capture	התחל לכידה
+Cancel Capture	בטל לכידה
+Small Caps	אותיות קטנות
+All Small Caps	הכול באותיות קטנות
+Superscript / Superior	כתב עילי / עליון
+Subscript / Inferior	כתב תחתי / תחתון
+Standard Ligatures	מחברים סטנדרטיים
+Discretionary Ligatures	מחברים אופציונליים
+Contextual Alternates	חלופות הקשריות
+Stylistic Alternates	חלופות סגנוניות
+Titling Alternates	חלופות לכותרות
+Default Figure Style	סגנון ספרות ברירת מחדל
+Tabular Lining	ספרות טבלאיות בשורת הבסיס
+Proportional Oldstyle	ספרות ישנות יחסיות
+Proportional Lining	ספרות יחסיות בשורת הבסיס
+Tabular Oldstyle	ספרות ישנות טבלאיות
+Fill Over Stroke	מילוי מעל קו מתאר
+Stroke Over Fill	קו מתאר מעל מילוי
+Stroke order	סדר קו מתאר
+Single-line Composer	מעצב שורה בודדת
+Every-line Composer	מעצב כל השורות
+Text direction	כיוון טקסט
+Recently Used	בשימוש לאחרונה
+User Presets	הגדרות קבועות של המשתמש
+Remove from Favorites	הסר מהמועדפים
+Show Animation Presets	הצג הגדרות קבועות להנפשה
+    Refresh List	    רענן רשימה
+    Clear Recently Used	    נקה בשימוש לאחרונה
+Show 32 bpc Effects Only	הצג אפקטים של 32 ביט בלבד
+Show GPU Accelerated Effects Only	הצג אפקטים מואצים ב-GPU בלבד
+Show Effects for All Color Depths	הצג אפקטים לכל עומקי הצבע
+* Animation Presets	* הגדרות קבועות להנפשה
+Select a layer to apply to	בחר שכבה להחלה עליה
+Search effects and presets	חפש אפקטים והגדרות קבועות
+Building waveform…	בונה צורת גל…
+No effects. Drag one from Effects & Presets.	אין אפקטים. גרור אחד מאפקטים והגדרות קבועות.
+Click the ring to add a colour; Alt-click a stop (or drag it off) to remove it	לחץ על הטבעת כדי להוסיף צבע; Alt+לחיצה על נקודת עצירה (או גרירה החוצה) כדי להסיר אותה
+Start from a ready-made project. Opening a template makes an untitled copy.	התחל מפרויקט מוכן. פתיחת תבנית יוצרת עותק ללא כותרת.
+Square Pixels	פיקסלים מרובעים
+Alpha Expansion:	הרחבת ערוץ אלפא:
+Fill Method:	שיטת מילוי:
+Edge Blend	מיזוג קצוות
+Entire Duration	כל משך הזמן
+Reference Frame:	פריים ייחוס:
+Use Current Time	השתמש בזמן הנוכחי
+Generate Fill Layer	צור שכבת מילוי
+Lighting Correction:	תיקון תאורה:
+Create Text and Camera	צור טקסט ומצלמה
+Create Solid and Camera	צור מלבן מלא ומצלמה
+Create Null and Camera	צור Null ומצלמה
+Create Shadow Catcher, Camera and Light	צור לוכד צללים, מצלמה ואור
+Unable to solve camera	לא ניתן לפתור את המצלמה
+Waiting to solve	ממתין לפתרון
+Create Camera	צור מצלמה
+track point	נקודת מעקב
+Ruler zero point	נקודת האפס של הסרגל
+Vertical ruler	סרגל אנכי
+Horizontal ruler	סרגל אופקי
+Viewer controls	בקרות המציג
+Resolution/Down Sample Factor	רזולוציה/מקדם דגימה מופחת
+Adjust Exposure	התאם חשיפה
+Snapshot taken	תמונת מצב צולמה
+Fast Previews	תצוגות מקדימות מהירות
+3D View	תצוגת 3D
+Current time	הזמן הנוכחי
+Layer Transform	טרנספורמציית שכבה
+Reset Transform	אפס טרנספורמציה
+Text Animation	הנפשת טקסט
+Tool Creates Shape	הכלי יוצר צורה
+Tool Creates Mask	הכלי יוצר מסכה
+Blend Mode	מצב מיזוג
+Show mesh	הצג רשת
+Record Options...	אפשרויות הקלטה...
+Apply	החל
+Analyze	נתח
+Add Point	הוסף נקודה
+Remove Point	הסר נקודה
+Render	עבד
+Save Current as Template…	שמור את הנוכחי כתבנית…
+New Composition From Footage	הרכבה חדשה מחומר
+All	הכול
+Available	זמין
+Missing	חסר
+Filter by footage status	סנן לפי מצב החומר
+Search project	חפש בפרויקט
+Search	חיפוש
+(no composition)	(אין הרכבה)
+per second	לשנייה
+Waveform	צורת גל
+steps	שלבים
+GPU Acceleration (no GPU: software)	האצת GPU (ללא GPU: תוכנה)
+Export Scene to Blender...	ייצא סצנה ל-Blender...
+A built-in preset has this name	הגדרה קבועה מובנית נושאת את השם הזה
+Cannot import dropped files: {}	לא ניתן לייבא את הקבצים שנגררו: {}
+Cannot open dropped project {}: {}	לא ניתן לפתוח את הפרויקט שנגרר {}: {}
+Imported footage has an unlabeled alpha channel: choose how to interpret it in File ▸ Interpret Footage ▸ Main…	לחומר המיובא יש ערוץ אלפא ללא תווית: בחר כיצד לפרש אותו בקובץ ▸ פרש חומר ▸ ראשי…
+Skipped {} more file(s) while a dialog is open; import them again after it	דולגו עוד {} קבצים בזמן שתיבת דו-שיח פתוחה; ייבא אותם מחדש לאחריה
+Click in the Composition panel to sample text {}	לחץ בלוח ההרכבה כדי לדגום טקסט {}
+Click to sample text {}	לחץ כדי לדגום טקסט {}
+Comment of {}: {}	הערה של {}: {}
+Drop file to import	שחרר את הקובץ כדי לייבא
+Drop {} files to import	שחרר {} קבצים כדי לייבא
+Label of {}: {}	תווית של {}: {}
+Only one project can be opened per drop; skipped {} more	אפשר לפתוח פרויקט אחד בלבד בכל גרירה; דולגו עוד {}
+Original color: click to go back to it	צבע מקורי: לחץ כדי לחזור אליו
+Project color depth: {}	עומק צבע הפרויקט: {}
+Replaces your preset with this name	מחליף את ההגדרה הקבועה שלך בשם הזה
+Resize floating panel	שנה את גודל הלוח הצף
+Skipped {} dropped file(s) without a local path. Use File ▸ Import ▸ File…	דולגו {} קבצים שנגררו ללא נתיב מקומי. השתמש ב-קובץ ▸ ייבוא ▸ קובץ…
+Sort by {}	מיין לפי {}
+Sort by {}, {}	מיין לפי {}, {}
+Video preview is off (Preview panel): audio only	תצוגת הווידאו כבויה (לוח התצוגה המקדימה): שמע בלבד
+Video preview off: audio only	תצוגת וידאו כבויה: שמע בלבד
+Check for Updates	בדוק עדכונים
+Close font search	סגור חיפוש גופנים
+Update check is not supported in the web browser.	בדיקת עדכונים אינה נתמכת בדפדפן.
+Hands-on tutorials that run inside Pulso. Do each step yourself, or press Show me.	מדריכים מעשיים שרצים בתוך Pulso. בצע כל שלב בעצמך, או לחץ על הראה לי.
+JavaScript with the After Effects scripting object model — try app.project.numItems	JavaScript עם מודל האובייקטים של סקריפטים של After Effects — נסה את app.project.numItems
+Label {} color	צבע תווית {}
+Label {} name	שם תווית {}
+Output file name template	תבנית שם קובץ הפלט
+Output file: {}	קובץ פלט: {}
+Stroke width presets	הגדרות קבועות של עובי קו מתאר
+Select an item to see its details	בחר פריט כדי לראות את הפרטים שלו
+A/V Features	תכונות A/V
+Keys	פריימי מפתח
+Layer Name	שם שכבה
+Source Name	שם מקור
+Modes	מצבים
+Parent & Link	הורה וקישור
+In	כניסה
+Out	יציאה
+Render every n-th pixel	רנדר כל פיקסל n-י
+Rename to	שנה שם ל
+Open	פתח
+Custom Resolution	רזולוציה מותאמת אישית
+New Workspace	סביבת עבודה חדשה
+Edit Workspaces	ערוך סביבות עבודה
+A script wants to open a file	סקריפט רוצה לפתוח קובץ
+Null Settings	הגדרות Null
+Change the frame rate, alpha and start frame later with File ▸ Interpret Footage.	שנה מאוחר יותר את קצב הפריימים, האלפא ופריים ההתחלה דרך קובץ ▸ פרש חומר.
+Page	דף
+Smoothing	החלקה
+Frame	פריים
+Orientation	כיוון
+Overlap	חפיפה
+Transition	מעבר
+Depth	עומק
+HDR on SDR displays and outputs	HDR במסכי SDR ובפלטים
+Invert	הפוך
+Action	פעולה
+Data	נתונים
+Writes Final Cut Pro XML (.xml), which Premiere Pro opens with File ▸ Import. Native .prproj files are not written.	כותב XML של Final Cut Pro (.xml), ש-Premiere Pro פותח דרך קובץ ▸ ייבוא. קבצי .prproj מקוריים אינם נכתבים.
+Format	פורמט
+Pre-render (ProRes 4444)	עיבוד מוקדם (ProRes 4444)
+Precomps	הרכבות מוקדמות
+Description	תיאור
+Category	קטגוריה
+Use the sRGB curve (ignore Gamma)	השתמש בעקומת sRGB (התעלם מגמא)
+ICC profile (replaces the numbers)	פרופיל ICC (מחליף את המספרים)
+Rectangle	מלבן
+Ellipse	אליפסה
+Embedded / sRGB	מוטמע / sRGB
+Timecode	קוד זמן
+Frames	פריימים
+Clip	קטע
+Compand	דחיסה
+Luminance	בהירות
+CMX 3600 EDL (.edl, V1 only)	CMX 3600 EDL (.edl, V1 בלבד)
+OMF (.omf, audio)	OMF (.omf, שמע)
+Layers Premiere can't show (text, shapes, effects…)	שכבות ש-Premiere לא יכול להציג (טקסט, צורות, אפקטים…)
+Pre-render	עיבוד מוקדם
+Puppet Follow-Through	המשכיות בובה
+Puppet Record Options	אפשרויות הקלטה לבובה
+Mask Shape	צורת מסכה
+Auto-Orientation	כיוון אוטומטי
+Go to Time	עבור לזמן
+Add Guide	הוסף מדריך
+Add Percentage Guide	הוסף מדריך באחוזים
+New Composition from Selection	הרכבה חדשה מהבחירה
+Project Settings	הגדרות פרויקט
+Auto-trace	מעקב אוטומטי
+Scene Edit Detection	זיהוי עריכת סצנות
+Export Adobe Premiere Pro Project	ייצא פרויקט Adobe Premiere Pro
+New Placeholder	מציין מיקום חדש
+Solid Settings	הגדרות מלבן מלא
+Save as Template	שמור כתבנית
+My Custom RGB	RGB מותאם אישית
+Start (s)	התחלה (שנ׳)
+Duration (s)	משך (שנ׳)
+Bitrate (kbps)	קצב סיביות (kbps)
+Frames between key frames (0 = every 2 s)	פריימים בין פריימי מפתח (0 = כל 2 שנ׳)
+Remove this object's strokes	הסר את הקווים של האובייקט הזה
+Object {}	אובייקט {}
+Object {} ({})	אובייקט {} ({})
+Source	מקור
+Comment	הערה
+Duration	משך
+Width	רוחב
+Height	גובה
+Shape	צורה
+Frames per second	פריימים לשנייה
+Some parts of this project cannot be exported exactly (left out or changed):	לא ניתן לייצא חלקים מסוימים מהפרויקט הזה במדויק (יושמטו או ישתנו):
+Export Anyway	ייצא בכל זאת
+Partial solve: {} of {} frames solved	פתרון חלקי: {} מתוך {} פריימים נפתרו
+Unpacking this pre-comp layer changes the picture or drops something:	פירוק שכבת ההרכבה המוקדמת הזו משנה את התמונה או מפיל משהו:
+What the pre-comp layer itself carries is dropped. You can undo this.	מה שנושאת שכבת ההרכבה המוקדמת עצמה הולך לאיבוד. אפשר לבטל את זה.
+Unpack Anyway	פרק בכל זאת
+Click IDs in the Composition panel: Shift adds, {} removes, Esc ends	לחץ על המזהים בלוח ההרכבה: Shift מוסיף, {} מסיר, Esc מסיים
+Solid	מלבן מלא
+{}, {}, uses {}	{}, {}, משתמש ב-{}
+{}, {}	{}, {}
+Red: {}	אדום: {}
+Green: {}	ירוק: {}
+Blue: {}	כחול: {}
+Alpha: {}	אלפא: {}
+X: {}	X: {}
+Y: {}	Y: {}
+Color under the pointer: {}	צבע מתחת לסמן: {}
+Selected layers: {}	שכבות נבחרות: {}
+Resize the Name column	שנה את גודל עמודת השם
+Script Console output	פלט של קונסולת הסקריפטים
+Disk cache limit in effect: {} MB	מגבלת מטמון הדיסק הפעילה: {} MB
+Limited by free disk space: Pulso keeps {} GB of this disk free.	מוגבל על ידי שטח פנוי בדיסק: Pulso שומר {} GB פנויים בדיסק הזה.
+Limited by free disk space: Pulso keeps 5% of the disk free (at least {} GB, at most {} GB).	מוגבל על ידי שטח פנוי בדיסק: Pulso שומר 5% מהדיסק פנויים (לפחות {} GB, לכל היותר {} GB).
+No room left: nothing is written to the disk cache until disk space is freed.	אין מקום פנוי: שום דבר לא נכתב למטמון הדיסק עד שישתחרר מקום בדיסק.
+The Plug-in Library is available in the desktop app.	ספריית התוספים זמינה ביישום השולחני.
+Catalog fetched {} (UTC)	הקטלוג נטען {} (UTC)
+Test catalog: {} (Refresh returns to the community catalog)	קטלוג ניסיוני: {} (רענון מחזיר לקטלוג הקהילה)
+Nothing is downloaded until you fetch the catalog.	שום דבר לא יורד עד שתטען את הקטלוג.
+The catalog lists no plug-ins yet.	הקטלוג עדיין אינו מציג תוספים.
+No plug-ins match the search.	אין תוספים שתואמים לחיפוש.
+Plug-ins folder: {}	תיקיית התוספים: {}
+Search plug-ins and effects	חפש תוספים ואפקטים
+Refresh	רענן
+Fetch Catalog	טען קטלוג
+Update All ({})	עדכן הכול ({})
+Restart Pulso to finish	הפעל מחדש את Pulso כדי לסיים
+Installed {}: update available	{} מותקן: עדכון זמין
+Installed {}	{} מותקן
+Needs a newer Pulso	דורש גרסה חדשה יותר של Pulso
+By {}	מאת {}
+Open on GitHub	פתח ב-GitHub
+Watch video	צפה בסרטון
+Hide Preview	הסתר תצוגה מקדימה
+Install	התקן
+Update	עדכן
+Rendering a preview in the sandbox…	מרנדר תצוגה מקדימה בסביבה המבודדת…
+Before	לפני
+After	אחרי
+{} ({}) at default settings, on a sample frame	{} ({}) בהגדרות ברירת המחדל, על פריים לדוגמה
+Parameters: {}	פרמטרים: {}
+At its default settings this effect leaves the sample frame unchanged.	בהגדרות ברירת המחדל שלו, האפקט הזה משאיר את פריים הדוגמה ללא שינוי.
+Main Menu	תפריט ראשי
+Minimize	מזער
+Maximize	הגדל
+Restore	שחזר
+Preferences…	העדפות…
+Keyboard Shortcuts…	מקשי קיצור…
+Quit	יציאה
+Version {}	גרסה {}
+Window Controls on Linux	פקדי החלון ב-Linux
+Desktop's Own	של שולחן העבודה
+Window controls change the next time Pulso starts.	פקדי החלון ישתנו בפעם הבאה שיופעל Pulso.
+Rendering script	מרנדר סקריפט
+The script will continue when rendering finishes. Editing is paused to preserve its undo group.	הסקריפט ימשיך כשהרינדור יסתיים. העריכה מושהית כדי לשמור על קבוצת הביטול שלו.
+Stop Render	עצור רינדור
+{} / {} frames	{} / {} פריימים
+Width: {}% of comp\nHeight: {}% of comp\nFrame Aspect Ratio: {}	רוחב: {}% מההרכבה\nגובה: {}% מההרכבה\nיחס גובה-רוחב של הפריים: {}
+Overridden in this instance	עוקף במופע הזה
+Follows the source composition	עוקב אחר הרכבת המקור
+Push	דחוף
+Push to Comp	דחוף להרכבה
++ Parameter	+ פרמטר
+Add Parameter	הוסף פרמטר
+Move all attributes into the new composition	העבר את כל התכונות להרכבה החדשה
+Move all attributes	העבר את כל התכונות
+Use this option to create a new intermediate composition with only "{}" in it. The new composition will become the source to the current layer.	השתמש באפשרות הזו כדי ליצור הרכבה ביניים חדשה שמכילה רק את "{}". ההרכבה החדשה תהפוך למקור של השכבה הנוכחית.
+{} keyframe selected	פריים מפתח אחד נבחר: {}
+{} keyframes selected	{} פריימי מפתח נבחרו
+Proxy: {} ({})	פרוקסי: {} ({})
+in use	בשימוש
+off	כבוי
+Delete Template	מחק תבנית
+Delete the template “{}”?	למחוק את התבנית “{}”?
+ pixels	 פיקסלים
+Blur pixels	טשטש פיקסלים
+Fill Options	אפשרויות מילוי
+Stroke Options	אפשרויות קו מתאר
+Fill	מילוי
+Hide Shy Layers	הסתר שכבות מוסתרות
+Enable Frame Blending	הפעל מיזוג פריימים
+Enable Motion Blur	הפעל טשטוש תנועה
+Draft 3D	טיוטה תלת-ממדית
+View Options…	אפשרויות תצוגה…
+Create Multiple Text Layers and Camera	צור כמה שכבות טקסט ומצלמה
+Create Multiple Solids and Camera	צור כמה מלבנים מלאים ומצלמה
+Create Multiple Nulls and Camera	צור כמה Null ומצלמה
+Mine	שלי
+{} of {} commands	{} מתוך {} פקודות
+Delete the preset “{}”?	למחוק את ההגדרה הקבועה “{}”?
+Z Rotation	סיבוב Z
+3D Channel Extract	חילוץ ערוץ תלת-ממדי
+3D Layer Instance	מופע שכבת 3D
+Cryptomatte	Cryptomatte
+Depth Matte	מסכת עומק
+EXtractoR	EXtractoR
+Fog 3D	ערפל תלת-ממדי
+ID Matte	מסכת מזהה
+IDentifier	מזהה
+Backwards	לאחור
+Bass & Treble	בס וצליל גבוה
+Compressor	מדחס
+Delay	השהיה
+Distortion	עיוות
+Flange & Chorus	פלנג' וכורוס
+Gate	שער
+High-Low Pass	מסנן מעביר גבוה-נמוך
+Modulator	מודולטור
+Parametric EQ	קורקטור פרמטרי
+Reverb	הד
+Stereo Mixer	מיקסר סטריאו
+Tone	טון
+Bilateral Blur	טשטוש דו-צדדי
+Camera Lens Blur	טשטוש עדשת מצלמה
+Camera-Shake Deblur	הסרת רעידות מצלמה
+Channel Blur	טשטוש ערוצים
+Compound Blur	טשטוש מורכב
+Cross Blur	טשטוש צולב
+Directional Blur	טשטוש כיווני
+Fast Box Blur	טשטוש קופסה מהיר
+Fast Radial Blur	טשטוש רדיאלי מהיר
+Gaussian Blur	טשטוש גאוסיאני
+Radial Blur	טשטוש רדיאלי
+Sharpen	חידוד
+Smart Blur	טשטוש חכם
+Unsharp Mask	מסכת חידוד
+Variable Radial Blur	טשטוש רדיאלי משתנה
+Vector Blur	טשטוש וקטורי
+Arithmetic	חשבון
+Blend	מיזוג
+Calculations	חישובים
+Channel Combiner	משלב ערוצים
+Compound Arithmetic	חשבון מורכב
+Minimax	מינימקס
+Remove Color Matting	הסרת מט צבע
+Set Channels	הגדר ערוצים
+Set Matte	הגדר מסכה
+Shift Channels	הזז ערוצים
+Solid Composite	הרכבה של מלבן מלא
+Source Composite	הרכבת מקור
+Auto Color	צבע אוטומטי
+Auto Contrast	ניגודיות אוטומטית
+Auto Levels	רמות אוטומטיות
+Black & White	שחור לבן
+Brightness & Contrast	בהירות וניגודיות
+Broadcast Colors	צבעי שידור
+Change Color	שנה צבע
+Change to Color	שנה לצבע
+Channel Mixer	מערבל ערוצים
+Channel Offset	היסט ערוצים
+Color Balance	איזון צבעים
+Color Balance (HLS)	איזון צבעים (HLS)
+Color Grading	דירוג צבע
+Color Link	קישור צבע
+Color Neutralizer	מנטרל צבע
+Color Stabilizer	מייצב צבע
+Colorama	Colorama
+Convolution Kernel	ליבת קונבולוציה
+Curves	עקומות
+Equalize	איזון
+Exposure	חשיפה
+Gamma/Pedestal/Gain	Gamma/Pedestal/Gain
+Hue/Saturation	גוון/רוויה
+Leave Color	השאר צבע
+Levels	רמות
+Levels (Individual Controls)	רמות (בקרים נפרדים)
+Multi-Tone Tint	צביעה רב-גוונית
+OCIO CDL Transform	טרנספורמציית OCIO CDL
+OCIO Color Space Transform	טרנספורמציית מרחב צבע OCIO
+OCIO Display Transform	טרנספורמציית תצוגה OCIO
+OCIO File Transform	טרנספורמציית קובץ OCIO
+OCIO Look Transform	טרנספורמציית Look של OCIO
+PS Arbitrary Map	מפת PS שרירותית
+Photo Filter	מסנן צילום
+Selective Color	צבע סלקטיבי
+Shadow/Highlight	צל/הדגשה
+Tint	צביעה
+Tritone	טריטון
+Vibrance	ויברנס
+Video Limiter	מגביל וידאו
+Bezier Warp	עיוות בזייה
+Bulge	תפיחה
+Corner Pin	סיכת פינה
+Detail-preserving Upscale	הגדלה שמשמרת פרטים
+Directional Smear	משיכה כיוונית
+Displacement Map	מפת הסטה
+Dual Lens Warp	עיוות עדשה כפולה
+Dual Split Warp	עיוות פיצול כפול
+Flexible Bend	כיפוף גמיש
+Lens Distortion	עיוות עדשה
+Liquify	ליקווייפיי
+Magnify	הגדלה
+Mesh Warp	עיוות רשת
+Mirror	מראה
+Offset	היסט
+Optics Compensation	פיצוי אופטי
+Organic Displacement	הסטה אורגנית
+Page Curl	קיפול דף
+Perspective Pin	סיכת פרספקטיבה
+Polar Coordinates	קואורדינטות קוטביות
+Pulsed Ripple	גלים פועמים
+Puppet	בובה
+Reshape	עיצוב מחדש
+Ripple	אדווה
+Rolling Shutter Repair	תיקון תריס מתגלגל
+Scaled Tiles	אריחים מדורגים
+Slant	הטיה
+Smear	משיכה
+Spherize	כדוריות
+Split Warp	עיוות מפוצל
+Tile Grid	רשת אריחים
+Turbulent Displace	הסטה סוערת
+Twirl	מערבולת
+Twirl (Legacy)	מערבולת (מדור קודם)
+Two-Point Bend	כיפוף דו-נקודתי
+Warp	עיוות
+Wave Warp	עיוות גלי
+3D Point Control	בקרת נקודה תלת-ממדית
+Angle Control	בקרת זווית
+Checkbox Control	בקרת תיבת סימון
+Color Control	בקרת צבע
+Dropdown Menu Control	בקרת תפריט נפתח
+Layer Control	בקרת שכבה
+Point Control	בקרת נקודה
+Slider Control	בקרת מחוון
+Stereo 3D Controls	בקרי סטריאו תלת-ממדי
+4-Color Gradient	מעבר צבעים של 4 צבעים
+Advanced Lightning	ברק מתקדם
+Audio Spectrum	ספקטרום שמע
+Audio Waveform	צורת גל של שמע
+Beam	קרן
+Cell Pattern	דפוס תאים
+Checkerboard	לוח משבצות
+Circle	עיגול
+Eyedropper Fill	מילוי טפטפת
+Fractal	פרקטל
+Gradient Ramp	מדרון גרדיאנט
+Lens Flare	זוהר עדשה
+Light Rays	קרני אור
+Light Sweep	סריקת אור
+Paint Beads	חרוזי צבע
+Paint Bucket	דלי צבע
+Radial Light Burst	פריצת אור רדיאלית
+Radio Waves	גלי רדיו
+Scribble	שרבוט
+Vegas	Vegas
+Woven Threads	חוטים שזורים
+Write-on	כתיבה הדרגתית
+VR Blur	טשטוש VR
+VR Chromatic Aberrations	הסטות כרומטיות VR
+VR Color Gradients	מעברי צבע VR
+VR Converter	ממיר VR
+VR De-Noise	הסרת רעש VR
+VR Digital Glitch	תקלה דיגיטלית VR
+VR Fractal Noise	רעש פרקטלי VR
+VR Glow	זוהר VR
+VR Plane to Sphere	ממישור לכדור VR
+VR Rotate Sphere	סיבוב כדור VR
+VR Sharpen	חידוד VR
+VR Sphere to Plane	מכדור למישור VR
+Advanced Spill Suppressor	מדכא נשפך מתקדם
+Color Difference Key	מפתח הפרש צבעים
+Color Range	טווח צבעים
+Difference Matte	מסכת הפרש
+Extract	חילוץ
+Inner/Outer Key	מפתח פנימי/חיצוני
+Key Cleaner	מנקה מפתח
+Line Removal	הסרת קווים
+Linear Color Key	מפתח צבע לינארי
+Screen Color Key	מפתח צבע מסך
+Screen Key	מפתח מסך
+Unmult	ביטול הכפלה
+Matte Choker	מצמצם מסכה
+Object Matte	מסכת אובייקט
+Refine Hard Matte	ליטוש מסכה קשיחה
+Refine Soft Matte	ליטוש מסכה רכה
+Roto Brush & Refine Edge	מברשת רוטו וליטוש קצוות
+Simple Choker	מצמצם פשוט
+Tracked Shape Matte	מסכת צורה במעקב
+Add Grain	הוספת גרעין
+Curl Noise	רעש מערבולת
+Dust & Scratches	אבק ושריטות
+Fractal Noise	רעש פרקטלי
+Match Grain	התאמת גרעין
+Median	חציון
+Median (Legacy)	חציון (מדור קודם)
+Noise	רעש
+Noise Alpha	רעש אלפא
+Noise HLS	רעש HLS
+Noise HLS Auto	רעש HLS אוטומטי
+Remove Grain	הסרת גרעין
+Turbulent Noise	רעש סוער
+Basic 3D	תלת-ממד בסיסי
+Basic Text	טקסט בסיסי
+Color Key	מפתח צבע
+Gaussian Blur (Legacy)	טשטוש גאוסיאני (מדור קודם)
+Lightning	ברק
+Luma Key	מפתח לומה
+Path Text	טקסט על נתיב
+Reduce Interlace Flicker	הפחתת הבהוב שורות
+Spill Suppressor	מדכא נשפך
+3D Camera Tracker	מעקב מצלמה תלת-ממדי
+3D Glasses	משקפיים תלת-ממדיים
+Bevel Alpha	שיפוע אלפא
+Bevel Edges	שיפוע קצוות
+Cylinder Wrap	עטיפה גלילית
+Environment Map	מפת סביבה
+Radial Shadow	צל רדיאלי
+Sphere Wrap	עטיפה כדורית
+Surface Spotlight	זרקור על משטח
+Ball Grid	רשת כדורים
+Bubbles	בועות
+Card Dance	ריקוד כרטיסים
+Caustics	קאוסטיקה
+Foam	קצף
+Liquid Particles	חלקיקי נוזל
+Particle Emitter 2D	מפיק חלקיקים דו-ממדי
+Particle Emitter 3D	מפיק חלקיקים תלת-ממדי
+Particle Playground	מגרש חלקיקים
+Pixel Scatter	פיזור פיקסלים
+Pixel Shatter	ניפוץ פיקסלים
+Rainfall	גשם
+Shatter	ניפוץ
+Snowfall	שלג
+Starfield	שדה כוכבים
+Surface Fibers	סיבי משטח
+Water Ripples	גלי מים
+Wave World	עולם גלים
+Block Reveal	חשיפת בלוקים
+Brush Strokes	משיכות מברשת
+Cartoon	קריקטורה
+Channel Threshold	סף ערוץ
+Color Emboss	הטבעה צבעונית
+Edge Tile Repeat	חזרת אריחי קצה
+Emboss	הטבעה
+Film Burn	שריפת סרט
+Find Edges	איתור קצוות
+Glass Relief	תבליט זכוכית
+Glow	זוהר
+Hexagonal Tiles	אריחים משושים
+Kaleidoscope	קלידוסקופ
+Mosaic	פסיפס
+Motion Tile	אריח תנועה
+Palette Map	מפת פלטה
+Plastic Shading	הצללת פלסטיק
+Posterize	פוסטריזציה
+RGB Threshold	סף RGB
+Roughen Edges	החשנת קצוות
+Scatter	פיזור
+Strobe Light	אור סטרובוסקופי
+Texturize	יצירת מרקם
+Threshold	סף
+Vignette	ויניטה
+Numbers	מספרים
+Echo	הד
+Pixel Motion Blur	טשטוש תנועה בפיקסלים
+Posterize Time	פוסטריזציית זמן
+Temporal Blend	מיזוג זמני
+Temporal Motion Blur	טשטוש תנועה זמני
+Time Difference	הפרש זמן
+Time Displacement	הסטת זמן
+Timewarp	עיוות זמן
+Block Dissolve	התפוגגות בלוקים
+Card Wipe	מחיקה בכרטיסים
+Glass Wipe	מחיקת זכוכית
+Gradient Wipe	מחיקה בהדרגה
+Grid Wipe	מחיקה ברשת
+Iris Wipe	מחיקת עדשה
+Light Wipe	מחיקת אור
+Line Sweep	סריקת קו
+Linear Wipe	מחיקה לינארית
+Luminance Image Wipe	מחיקה לפי בהירות התמונה
+Radial Scale Wipe	מחיקת קנה מידה רדיאלית
+Radial Wipe	מחיקה רדיאלית
+Scale Wipe	מחיקת קנה מידה
+Serrated Wipe	מחיקה משוננת
+Twist Wipe	מחיקה מסתובבת
+Venetian Blinds	תריסי ונציאני
+Warp Dissolve	התפוגגות עיוות
+Apply Color LUT	החל LUT צבע
+Cineon Converter	ממיר Cineon
+Color Profile Converter	ממיר פרופיל צבע
+Face Measurements	מדידות פנים
+Face Track Points	נקודות מעקב פנים
+Grow Bounds	הרחבת גבולות
+HDR Compander	מכווץ HDR
+HDR Highlight Compression	דחיסת הבלטות HDR
+Out-of-Range Display	תצוגה מחוץ לטווח
+3D Channel	ערוץ תלת-ממדי
+Blur & Sharpen	טשטוש וחידוד
+Color Correction	תיקון צבע
+Distort	עיוות
+Expression Controls	בקרות ביטוי
+Generate	יצירה
+Immersive Video	וידאו סוחף
+Keying	מפתוח
+Matte	מט
+Noise & Grain	רעש וגרעין
+Obsolete	מיושן
+Perspective	פרספקטיבה
+Simulation	סימולציה
+Stylize	סגנון
+Utility	כלי עזר
+Assign Shortcut to “{}” Workspace	הקצה מקש קיצור לסביבת העבודה “{}”
+Assign Shortcut to “{}”	הקצה מקש קיצור ל-“{}”
+Reveal in Explorer	הצג ב-Explorer
+Reveal in File Manager	הצג במנהל הקבצים
+Can't Undo	לא ניתן לבטל
+Can't Redo	לא ניתן לבצע שוב
