@@ -53,6 +53,9 @@ fn render_state(d: &Dev) -> egui_wgpu::RenderState {
         queue: d.queue.clone(),
         target_format: wgpu::TextureFormat::Rgba8Unorm,
         renderer: Arc::new(egui::mutex::RwLock::new(renderer)),
+        msaa_samples: 1,
+        msaa_supported: vec![1],
+        device_lost: egui_wgpu::DeviceLost::default(),
     }
 }
 

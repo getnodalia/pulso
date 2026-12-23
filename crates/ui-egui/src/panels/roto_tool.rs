@@ -58,7 +58,7 @@ fn object_mask_in_input(seg: &fx::FrameSeg, inp: &pulso_engine::effects::Buf) ->
 }
 
 /// A stroke being drawn.
-#[derive(Clone, Debug)]
+#[derive(Clone, Debug, Default)]
 struct Drag {
     layer: u64,
     kind: &'static str,
@@ -280,13 +280,12 @@ pub fn interact(app: &mut PulsoApp, ui: &mut egui::Ui, painter: &egui::Painter, 
     {
         ctx.data_mut(|d| d.insert_temp(did, Drag { layer: layer.id.0, kind, points: vec![to_layer(pos)] }));
     }
-    if let Some(mut d) = ctx.data(|d| d.get_temp::<Drag>(did)) {
-        if let Some(pos) = resp.interact_pointer_pos() {
-            let lp = to_layer(pos);
+    if let Some(mut d) = ctx.data_mut(|d| d.remove_temp::<Drag>(did)) {
+        for q in super::layer_panel::stroke_points(ui, &resp) {
+            let lp = to_layer(q.pos);
             let last = d.points.last().copied().unwrap_or(lp);
             if (lp[0] - last[0]).hypot(lp[1] - last[1]) * zoom >= 1.5 {
                 d.points.push(lp);
-                ctx.data_mut(|dd| dd.insert_temp(did, d.clone()));
             }
         }
         let width = ((dia * zoom) as f32).max(1.0);
@@ -297,8 +296,9 @@ pub fn interact(app: &mut PulsoApp, ui: &mut egui::Ui, painter: &egui::Painter, 
         } else {
             painter.add(egui::Shape::line(pts, Stroke::new(width, c)));
         }
-        if resp.drag_stopped() {
-            ctx.data_mut(|dd| dd.remove::<Drag>(did));
+        if !resp.drag_stopped() {
+            ctx.data_mut(|dd| dd.insert_temp(did, d));
+        } else {
             run_stroke(app, d.layer, d.kind, &d.points, dia / 2.0);
         }
     } else if resp.clicked()
