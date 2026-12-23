@@ -117,6 +117,7 @@ Come tell us what matters most to you in [GitHub issues](https://github.com/getn
 
 ## Progress log
 
+- 2026-12-23: Nodalia's own icon set draws the tools and the panels, and the app icon is redrawn (0.8.0). Scores unchanged
 - 2026-12-21: footage kept in a folder beside the project's is found when both move together
   (gap 18). No readiness percentage change.
 - 2026-11-05: ProRes 4444 and XQ exports write the required run after the final alpha
