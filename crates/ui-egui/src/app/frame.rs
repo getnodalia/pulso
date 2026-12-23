@@ -495,12 +495,17 @@ impl PulsoApp {
         ui.painter().rect_filled(full, 0.0, t.app_bg);
         let mut top = full.min.y;
         // The in-window menu bar, in the window colour, while no desktop top bar shows the menus.
-        if self.ui.show_menu_bar && !self.hooks.global_menu_shown.as_ref().is_some_and(|shown| shown()) {
-            let mb = egui::Rect::from_min_size(full.min, egui::vec2(full.width(), 26.0));
-            let mut child = ui.new_child(egui::UiBuilder::new().max_rect(mb.shrink2(egui::vec2(crate::theme::ISLAND_GAP, 0.0))));
+        if self.menu_row_shown() {
+            let mb = egui::Rect::from_min_size(full.min, egui::vec2(full.width(), crate::titlebar::MENU_ROW));
+            let mut inner = mb.shrink2(egui::vec2(crate::theme::ISLAND_GAP, 0.0));
+            // macOS: the traffic lights sit over the row's start.
+            if self.integrated_titlebar {
+                inner.min.x = mb.min.x + nodalia_theme::titlebar::MAC_LIGHTS;
+            }
+            let mut child = ui.new_child(egui::UiBuilder::new().max_rect(inner));
             child.style_mut().visuals.widgets.inactive.weak_bg_fill = egui::Color32::TRANSPARENT;
             child.style_mut().visuals.widgets.inactive.bg_stroke = egui::Stroke::NONE;
-            if self.custom_titlebar {
+            if self.custom_titlebar || self.integrated_titlebar {
                 crate::titlebar::drag_area(&child, mb);
             }
             menus::menu_bar(self, &mut child);
@@ -532,6 +537,16 @@ impl PulsoApp {
         }
         let lift = panels::media_panels::import_card(self, ui, full);
         self.draw_toast(ui, full, lift);
+    }
+
+    /// Whether the menu bar is drawn in the window, above the app bar.
+    fn menu_row_shown(&self) -> bool {
+        self.ui.show_menu_bar && !self.hooks.global_menu_shown.as_ref().is_some_and(|shown| shown())
+    }
+
+    /// The window's top row, from its top edge: where macOS centres the traffic lights.
+    pub fn title_row(&self) -> egui::Rangef {
+        egui::Rangef::new(0.0, if self.menu_row_shown() { crate::titlebar::MENU_ROW } else { header::HEIGHT })
     }
 
     /// Workspace-layout auto-save: a background write that also runs while hidden, once the
