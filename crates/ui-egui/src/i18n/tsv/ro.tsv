@@ -1,0 +1,2081 @@
+Front	Față
+Bevel	Teșitură
+Side	Lateral
+Back	Spate
+Color	Culoare
+Pulso	Pulso
+About Pulso...	Despre Pulso...
+Settings...	Setări...
+General...	General...
+Startup & Repair...	Pornire și reparare...
+Project...	Proiect...
+Composition...	Compoziție...
+Previews...	Previzualizări...
+Appearance...	Aspect...
+Grids & Guides...	Grile și ghiduri...
+Labels...	Etichete...
+Type...	Text...
+Import...	Import...
+Export...	Export...
+Audio...	Audio...
+Disk...	Disc...
+Memory & CPU...	Memorie și CPU...
+Video...	Video...
+3D...	3D...
+Scripting & Expressions...	Scripturi și expresii...
+Hide Pulso	Ascunde Pulso
+Hide Others	Ascunde celelalte
+Show All	Arată tot
+Quit Pulso	Închide Pulso
+File	Fișier
+New	Nou
+New Project	Proiect nou
+New Project from Template...	Proiect nou din șablon...
+New Folder	Dosar nou
+Open Project...	Deschide proiect...
+Open Recent	Deschise recent
+Clear Recent Projects	Golește proiectele recente
+Close	Închide
+Close Project	Închide proiectul
+Save	Salvează
+Save As	Salvează ca
+Save As...	Salvează ca...
+Save a Copy...	Salvează o copie...
+Save a Copy As XML...	Salvează o copie ca XML...
+Save as Template...	Salvează ca șablon...
+Increment and Save	Incrementează și salvează
+Revert	Revino la versiunea salvată
+Import	Import
+File...	Fișier...
+Multiple Files...	Mai multe fișiere...
+Adobe Premiere Pro Project...	Proiect Adobe Premiere Pro...
+Adobe After Effects Project...	Proiect Adobe After Effects...
+Pulso Project...	Proiect Pulso...
+Placeholder...	Substituent...
+Solid...	Solid...
+Lottie...	Lottie...
+Vanishing Point (.vpe)...	Punct de fugă (.vpe)...
+Essential Graphics Template...	Șablon Grafică esențială...
+Import Recent Footage	Importă materialul recent
+Clear Recent Footage	Golește materialul recent
+Export	Export
+Add to Render Queue	Adaugă în coada de randare
+Lottie JSON...	JSON Lottie...
+Find	Caută
+Add Footage to Comp	Adaugă material în compoziție
+New Comp from Selection...	Compoziție nouă din selecție...
+Dependencies	Dependențe
+Collect Files...	Colectează fișierele...
+Consolidate All Footage	Consolidează tot materialul
+Remove Unused Footage	Elimină materialul neutilizat
+Reduce Project	Reduce proiectul
+Find Missing Effects	Caută efectele lipsă
+Find Missing Fonts	Caută fonturile lipsă
+Find Missing Footage	Caută materialul lipsă
+Relink Missing Footage...	Relegă materialul lipsă...
+Watch Folder...	Dosar de urmărire...
+Scripts	Scripturi
+Install Script File...	Instalează fișierul de script...
+Install ScriptUI Panel...	Instalează panoul ScriptUI...
+Run Script File...	Rulează fișierul de script...
+Recent Script Files	Fișiere de script recente
+Create Proxy	Creează proxy
+Still...	Imagine fixă...
+Movie...	Film...
+Set Proxy	Setează proxy
+None	Niciunul
+Interpret Footage	Interpretează materialul
+Main...	Principal...
+Proxy...	Proxy...
+Remember Interpretation	Reține interpretarea
+Apply Interpretation	Aplică interpretarea
+Replace Footage	Înlocuiește materialul
+With Layered Comp	Cu compoziție pe straturi
+Reload Footage	Reîncarcă materialul
+Reveal in Finder	Arată în Finder
+Project Settings...	Setările proiectului...
+Exit	Ieșire
+Edit	Editare
+Undo	Anulează
+Redo	Refă
+History	Istoric
+Quick Apply...	Aplicare rapidă...
+Cut	Taie
+Copy	Copiază
+Copy with Property Links	Copiază cu legăturile proprietăților
+Copy with Relative Property Links	Copiază cu legăturile relative ale proprietăților
+Copy Expression Only	Copiază doar expresia
+Paste	Lipește
+Paste Reversed Keyframes	Lipește cadrele cheie inversate
+Paste Text and Match Formatting	Lipește textul și potrivește formatarea
+Paste Text Formatting Only	Lipește doar formatarea textului
+Clear	Șterge
+Duplicate	Dublează
+Split Layer	Împarte stratul
+Lift Work Area	Ridică zona de lucru
+Extract Work Area	Extrage zona de lucru
+Select All	Selectează tot
+Deselect All	Deselectează tot
+Label	Etichetă
+Select Label Group	Selectează grupul de etichete
+Red	Roșu
+Yellow	Galben
+Aqua	Acvamarin
+Pink	Roz
+Lavender	Lavandă
+Peach	Piersică
+Sea Foam	Spumă de mare
+Blue	Albastru
+Green	Verde
+Purple	Mov
+Orange	Portocaliu
+Brown	Maro
+Fuchsia	Fucsia
+Cyan	Cyan
+Sandstone	Gresie
+Dark Green	Verde închis
+Edit Label Colors...	Editează culorile etichetelor...
+Select Keyframe Label Group	Selectează grupul de etichete ale cadrelor cheie
+On Selected Layers	Pe straturile selectate
+On All Layers	Pe toate straturile
+Visible Keyframes on Selected Layers	Cadre cheie vizibile pe straturile selectate
+Visible Keyframes on All Layers	Cadre cheie vizibile pe toate straturile
+Purge	Golește memoria
+All Cache...	Tot cache-ul...
+All Memory & Disk Cache...	Toată memoria și cache-ul de disc...
+All Memory	Toată memoria
+All Disk Cache...	Tot cache-ul de disc...
+All 3D Cache...	Tot cache-ul 3D...
+Image Cache Memory	Memoria cache a imaginilor
+Snapshot	Instantaneu
+Edit Original...	Editează originalul...
+Templates	Șabloane
+Render Settings...	Setări de randare...
+Output Module...	Modul de ieșire...
+Keyboard Shortcuts	Comenzi rapide de la tastatură
+Preferences	Preferințe
+Composition	Compoziție
+New Composition...	Compoziție nouă...
+Composition Settings...	Setările compoziției...
+Set Poster Time	Setează timpul posterului
+Trim Comp to Work Area	Taie compoziția la zona de lucru
+Crop Comp to Region of Interest	Decupează compoziția la regiunea de interes
+Crop Comp to Selected Layer(s) Bounds	Decupează compoziția la limitele straturilor selectate
+Add Output Module	Adaugă modul de ieșire
+Preview	Previzualizare
+Play Current Preview	Redă previzualizarea curentă
+Cache Frames When Idle	Pune cadrele în cache când sistemul este inactiv
+Audio	Audio
+Save Frame As	Salvează cadrul ca
+Photoshop Layers...	Straturi Photoshop...
+ProEXR...	ProEXR...
+Copy Frame to Clipboard	Copiază cadrul în clipboard
+Pre-render...	Pre-randare...
+Save Current Preview...	Salvează previzualizarea curentă...
+Open in Essential Graphics	Deschide în Grafică esențială
+Responsive Design — Time	Design adaptiv — timp
+Create Intro	Creează introducere
+Create Outro	Creează încheiere
+Create Protected Region from Work Area	Creează regiune protejată din zona de lucru
+Composition Flowchart	Diagrama de flux a compoziției
+Composition Mini-Flowchart	Mini-diagrama de flux a compoziției
+VR	RV
+Create VR Environment...	Creează mediu RV...
+Extract Cubemap...	Extrage cubemap...
+Layer	Strat
+Text	Text
+Light...	Lumină...
+Camera...	Cameră...
+Null Object	Obiect nul
+Shape Layer	Strat de formă
+Adjustment Layer	Strat de ajustare
+Content-Aware Fill Layer...	Strat de umplere conștient de conținut...
+3D Primitive...	Primitivă 3D...
+Cube	Cub
+Sphere	Sferă
+Plane	Plan
+Torus	Tor
+Cone	Con
+Cylinder	Cilindru
+Layer Settings...	Setările stratului...
+Open Layer	Deschide stratul
+Open Layer Source	Deschide sursa stratului
+Mask	Mască
+New Mask	Mască nouă
+Mask Shape...	Forma măștii...
+Mask Feather...	Estompare mască...
+Mask Opacity...	Opacitate mască...
+Mask Expansion...	Extindere mască...
+Reset Mask	Resetează masca
+Remove Mask	Elimină masca
+Remove All Masks	Elimină toate măștile
+Track Mask	Urmărește masca
+Mode	Mod
+Add	Adună
+Subtract	Scade
+Intersect	Intersectează
+Lighten	Luminează
+Darken	Întunecă
+Difference	Diferență
+Inverted	Inversată
+Locked	Blocată
+Motion Blur	Estompare de mișcare
+Same As Layer	Ca stratul
+On	Activat
+Off	Dezactivat
+Feather Falloff	Atenuarea estompării
+Smooth	Netedă
+Linear	Liniară
+Unlock All Masks	Deblochează toate măștile
+Lock Other Masks	Blochează celelalte măști
+Hide Locked Masks	Ascunde măștile blocate
+Mask and Shape Path	Traseul măștii și al formei
+RotoBezier	RotoBezier
+Closed	Închis
+Convert To Bezier Path	Convertește în traseu Bézier
+Set First Vertex	Setează primul vârf
+Free Transform Points	Puncte de transformare libere
+Quality	Calitate
+Best	Cea mai bună
+Draft	Schiță
+Wireframe	Cadru de sârmă
+Bilinear	Biliniară
+Bicubic	Bicubică
+Switches	Comutatoare
+Hide Other Video	Ascunde celelalte videoclipuri
+Show All Video	Arată tot videoclipul
+Unlock All Layers	Deblochează toate straturile
+Enable Expressions	Activează expresiile
+Disable Expressions	Dezactivează expresiile
+Shy	Discret
+Lock	Blochează
+Video	Video
+Solo	Solo
+Effect	Efect
+Collapse	Restrânge
+Transform	Transformare
+Reset	Resetează
+Anchor Point...	Punct de ancorare...
+Position...	Poziție...
+Scale...	Scară...
+Orientation...	Orientare...
+Rotation...	Rotație...
+Opacity...	Opacitate...
+Flip Horizontal	Oglindește orizontal
+Flip Vertical	Oglindește vertical
+Center In View	Centrează în vizualizare
+Center Anchor Point in Layer Content	Centrează punctul de ancorare în conținutul stratului
+Fit to Comp	Potrivește în compoziție
+Fit to Comp Width	Potrivește lățimea compoziției
+Fit to Comp Height	Potrivește înălțimea compoziției
+Auto-Orient...	Orientare automată...
+Time	Timp
+Enable Time Remapping	Activează remaparea timpului
+Time-Reverse Layer	Inversează timpul stratului
+Time Stretch...	Întindere în timp...
+Freeze Frame	Îngheață cadrul
+Freeze On Last Frame	Îngheață pe ultimul cadru
+Align Video to Data	Aliniază videoclipul la date
+Frame Blending	Amestecarea cadrelor
+Frame Mix	Mixare de cadre
+Pixel Motion	Mișcare de pixeli
+3D Layer	Strat 3D
+Guide Layer	Strat de ghidare
+Environment Layer	Strat de mediu
+Markers	Marcaje
+Add Marker	Adaugă marcaj
+Update Markers From Source	Actualizează marcajele din sursă
+Lock Markers	Blochează marcajele
+Delete All Markers	Șterge toate marcajele
+Preserve Transparency	Păstrează transparența
+Blending Mode	Mod de amestecare
+Normal	Normal
+Dissolve	Dizolvare
+Dancing Dissolve	Dizolvare dinamică
+Multiply	Multiplicare
+Color Burn	Ardere de culoare
+Classic Color Burn	Ardere de culoare clasică
+Linear Burn	Ardere liniară
+Darker Color	Culoare mai închisă
+Screen	Ecran
+Color Dodge	Estompare de culoare
+Classic Color Dodge	Estompare de culoare clasică
+Linear Dodge	Estompare liniară
+Lighter Color	Culoare mai deschisă
+Overlay	Suprapunere
+Soft Light	Lumină moale
+Hard Light	Lumină tare
+Linear Light	Lumină liniară
+Vivid Light	Lumină vie
+Pin Light	Lumină punctiformă
+Hard Mix	Amestec tare
+Classic Difference	Diferență clasică
+Exclusion	Excludere
+Divide	Împarte
+Hue	Nuanță
+Saturation	Saturație
+Luminosity	Luminozitate
+Stencil Alpha	Alpha șablon
+Stencil Luma	Luma șablon
+Silhouette Alpha	Alpha siluetă
+Silhouette Luma	Luma siluetă
+Alpha Add	Adunare alpha
+Luminescent Premul	Premultiplicare luminescentă
+Next Blending Mode	Următorul mod de amestecare
+Previous Blending Mode	Modul de amestecare anterior
+Track Matte	Mat de urmărire
+No Track Matte	Fără mat de urmărire
+Alpha Matte	Mat alpha
+Alpha Inverted Matte	Mat alpha inversat
+Luma Matte	Mat luma
+Luma Inverted Matte	Mat luma inversat
+Matte with Layer Above	Mat cu stratul de deasupra
+Matte with Layer Below	Mat cu stratul de dedesubt
+Layer Styles	Stiluri de strat
+Layer Style Options...	Opțiuni pentru stilurile de strat...
+Convert to Editable Styles	Convertește în stiluri editabile
+Remove All	Elimină tot
+Drop Shadow	Umbră proiectată
+Inner Shadow	Umbră interioară
+Outer Glow	Strălucire exterioară
+Inner Glow	Strălucire interioară
+Bevel and Emboss	Teșire și relief
+Satin	Satin
+Color Overlay	Suprapunere de culoare
+Gradient Overlay	Suprapunere de gradient
+Stroke	Contur
+Group Shapes	Grupează formele
+Ungroup Shapes	Degrupează formele
+Arrange	Aranjează
+Bring Layer to Front	Adu stratul în față
+Bring Layer Forward	Adu stratul înainte
+Send Layer Backward	Trimite stratul înapoi
+Send Layer to Back	Trimite stratul în spate
+Reveal	Arată
+Reveal Layer Source in Project	Arată sursa stratului în proiect
+Reveal Layer in Project Flowchart	Arată stratul în diagrama de flux a proiectului
+Reveal Composition in Project	Arată compoziția în proiect
+Reveal Expression Errors	Arată erorile de expresie
+Create	Creează
+Convert to Editable Text	Convertește în text editabil
+Create Shapes from Text	Creează forme din text
+Create Masks from Text	Creează măști din text
+Create Shapes from Vector Layer	Creează forme din stratul vectorial
+Create Keyframes from Data	Creează cadre cheie din date
+Null Controllers for Positional Points	Controlere nule pentru puncte de poziție
+Null Controllers for Path Points	Controlere nule pentru puncte de traseu
+Nulls Following Path Points	Obiecte nule care urmăresc punctele traseului
+Null Tracing Along Path	Obiect nul care urmărește traseul
+Create 3D Layer Instance	Creează instanță de strat 3D
+Camera	Cameră
+Create Camera from 3D View	Creează cameră din vizualizarea 3D
+Create Stereo 3D Rig	Creează sistem 3D stereo
+Create Orbit Null	Creează obiect nul orbital
+Create Cameras from 3D Model	Creează camere din modelul 3D
+Link Focus Distance to Point of Interest	Leagă distanța de focalizare de punctul de interes
+Link Focus Distance to Layer	Leagă distanța de focalizare de strat
+Set Focus Distance to Layer	Setează distanța de focalizare la strat
+Camera Settings...	Setările camerei...
+Reset 3D View	Resetează vizualizarea 3D
+Light	Lumină
+Create Lights from 3D Model	Creează lumini din modelul 3D
+Control Light with Camera	Controlează lumina cu camera
+Create Environment Light Background Layer	Creează strat de fundal cu lumină de mediu
+Material	Material
+Reveal Material Source in Project	Arată sursa materialului în proiect
+Reset Material	Resetează materialul
+Duplicate and Assign Material	Dublează și atribuie materialul
+Auto-trace...	Trasare automată...
+Pre-compose...	Precompune...
+Scene Edit Detection...	Detectarea modificărilor de scenă...
+Effect Controls	Controale efecte
+Last Effect	Ultimul efect
+Manage Effects...	Gestionează efectele...
+Load Effect Plug-in...	Încarcă plugin de efect...
+Load Plug-ins Through Helper...	Încarcă plugin-urile prin asistent...
+Scan for Effect Helpers	Scanează asistenții de efecte
+Animation	Animație
+Save Animation Preset...	Salvează presetarea de animație...
+Apply Animation Preset...	Aplică presetarea de animație...
+Recent Animation Presets	Presetări de animație recente
+Clear Recent Presets	Golește presetările recente
+Browse Presets...	Răsfoiește presetările...
+Text Animation Presets	Presetări de animație a textului
+Typewriter	Mașină de scris
+Fade Up Characters	Caractere care apar în sus
+Bounce In Words	Cuvinte care sar la intrare
+Tracking In	Intrare cu spațiere
+Scramble	Amestecare
+Blur In	Intrare cu estompare
+Jitter	Tremurat
+Drop In Lines	Linii care cad la intrare
+Add Keyframe	Adaugă cadru cheie
+Toggle Hold Keyframe	Comută cadrul cheie de menținere
+Mute Keyframes	Amuțește cadrele cheie
+Unmute Keyframes	Reactivează cadrele cheie
+Keyframe Interpolation...	Interpolarea cadrelor cheie...
+Keyframe Velocity...	Viteza cadrelor cheie...
+Keyframe Assistant	Asistent cadre cheie
+Convert Audio to Keyframes	Convertește audio în cadre cheie
+Convert Expression to Keyframes	Convertește expresia în cadre cheie
+Easy Ease	Ease ușor
+Easy Ease In	Ease ușor la intrare
+Easy Ease Out	Ease ușor la ieșire
+Exponential Scale	Scară exponențială
+RPF Camera Import	Import de cameră RPF
+Sequence Layers...	Secvențiază straturile...
+Time-Reverse Keyframes	Inversează timpul cadrelor cheie
+Animate Text	Animează textul
+Enable Per-character 3D	Activează 3D pe caracter
+Anchor Point	Punct de ancorare
+Position	Poziție
+Scale	Scară
+Skew	Înclinare
+Rotation	Rotație
+Opacity	Opacitate
+All Transform Properties	Toate proprietățile de transformare
+Fill Color	Culoare de umplere
+RGB	RGB
+Brightness	Luminozitate
+Stroke Color	Culoare contur
+Stroke Width	Lățime contur
+Tracking	Spațiere
+Line Anchor	Ancorare linie
+Line Spacing	Interliniere
+Character Offset	Decalaj caracter
+Character Value	Valoare caracter
+Blur	Estompare
+Variable Font Axes	Axe ale fontului variabil
+Add Text Selector	Adaugă selector de text
+Range	Interval
+Wiggly	Ondulat
+Expression	Expresie
+Remove All Text Animators	Elimină toți animatorii de text
+Add Expression	Adaugă expresie
+Add Property to Essential Graphics	Adaugă proprietate la Grafica esențială
+Separate Dimensions	Separă dimensiunile
+Track Camera	Urmărește camera
+Warp Stabilizer VFX	Stabilizator de deformare VFX
+Track Motion	Urmărește mișcarea
+Stabilize Motion	Stabilizează mișcarea
+Track this Property	Urmărește această proprietate
+Reveal Properties with Keyframes	Arată proprietățile cu cadre cheie
+Reveal Properties with Animation	Arată proprietățile cu animație
+Reveal All Modified Properties	Arată toate proprietățile modificate
+View	Vizualizare
+New Viewer	Vizualizator nou
+Split with New Locked Viewer	Împarte cu un vizualizator nou blocat
+Zoom In	Mărește
+Zoom Out	Micșorează
+Resolution	Rezoluție
+Full	Completă
+Half	Jumătate
+Third	Treime
+Quarter	Sfert
+Custom...	Personalizată...
+Use Display Color Management	Folosește gestionarea culorii afișajului
+Simulate Output	Simulează ieșirea
+No Output Simulation	Fără simulare a ieșirii
+HDTV (Rec. 709)	HDTV (Rec. 709)
+SDTV NTSC	SDTV NTSC
+SDTV PAL	SDTV PAL
+Legacy Macintosh RGB (Gamma 1.8)	RGB Macintosh vechi (gamma 1,8)
+Internet Standard RGB (sRGB)	RGB standard pentru internet (sRGB)
+UHDTV (Rec. 2020)	UHDTV (Rec. 2020)
+Display P3	Display P3
+Linear (1.0 Gamma)	Liniar (gamma 1,0)
+My Custom RGB...	RGB-ul meu personalizat...
+Show Rulers	Arată riglele
+Panel Background Color	Culoarea fundalului panoului
+Black	Negru
+Dark Gray	Gri închis
+Medium Gray (Default)	Gri mediu (implicit)
+Light Gray	Gri deschis
+White	Alb
+Custom	Personalizată
+Select Custom Background Color...	Selectează culoarea de fundal personalizată...
+Show Guides	Arată ghidurile
+Snap to Guides	Fixează la ghiduri
+Lock Guides	Blochează ghidurile
+Add Guide...	Adaugă ghid...
+Add Percentage Guide...	Adaugă ghid procentual...
+Convert Guides to Percentage	Convertește ghidurile în procente
+Convert Guides to Pixels	Convertește ghidurile în pixeli
+Clear Guides	Golește ghidurile
+Import Guides...	Importă ghidurile...
+Export Guides...	Exportă ghidurile...
+Show Grid	Arată grila
+Snap to Grid	Fixează la grilă
+Snapping	Fixare
+View Options...	Opțiuni de vizualizare...
+Show Layer Controls	Arată controalele stratului
+Switch View Layout	Schimbă aspectul vizualizării
+1 View	1 vizualizare
+2 Views	2 vizualizări
+4 Views	4 vizualizări
+Share View Options	Partajează opțiunile de vizualizare
+Switch 3D View	Schimbă vizualizarea 3D
+Active Camera	Cameră activă
+Default	Implicită
+Left	Stânga
+Top	Sus
+Right	Dreapta
+Bottom	Jos
+Custom View 1	Vizualizare personalizată 1
+Custom View 2	Vizualizare personalizată 2
+Custom View 3	Vizualizare personalizată 3
+Assign Shortcut to 3D View	Atribuie o comandă rapidă vizualizării 3D
+Switch to Last 3D View	Comută la ultima vizualizare 3D
+Look at Selected Layers	Privește straturile selectate
+Look at All Layers	Privește toate straturile
+Go to Time...	Mergi la timp...
+Enter Full Screen	Intră în ecran complet
+Window	Fereastră
+Workspace	Spațiu de lucru
+Review	Revizuire
+Learn	Învață
+Small Screen	Ecran mic
+Standard	Standard
+All Panels	Toate panourile
+Effects	Efecte
+Essential Graphics	Grafică esențială
+Minimal	Minimal
+Motion Tracking	Urmărire a mișcării
+Paint	Pictură
+Undocked Panels	Panouri desprinse
+Reset to Saved Layout	Resetează la aspectul salvat
+Save Changes to this Workspace	Salvează modificările în acest spațiu de lucru
+Save as New Workspace...	Salvează ca spațiu de lucru nou...
+Edit Workspaces...	Editează spațiile de lucru...
+Assign Shortcut to Workspace	Atribuie o comandă rapidă spațiului de lucru
+Align	Aliniază
+Brushes	Pensule
+Character	Caracter
+Content-Aware Fill	Umplere conștientă de conținut
+Effects & Presets	Efecte și presetări
+Info	Informații
+Video Scopes	Monitoare video
+Mask Interpolation	Interpolarea măștii
+Media Browser	Navigator de media
+Metadata	Metadate
+Motion Sketch	Schiță de mișcare
+Paragraph	Paragraf
+Progress	Progres
+Properties	Proprietăți
+Script Console	Consola de scripturi
+Smoother	Netezitor
+Tools	Instrumente
+Tracker	Urmăritor
+Wiggler	Ondulator
+Flowchart	Diagramă de flux
+Footage	Material
+Project	Proiect
+Render Queue	Coadă de randare
+Timeline	Cronologie
+Create Nulls From Paths	Creează obiecte nule din trasee
+VR Comp Editor	Editor de compoziție RV
+Help	Ajutor
+Pulso Help...	Ajutor Pulso...
+Scripting Help...	Ajutor pentru scripturi...
+Expression Reference...	Referință pentru expresii...
+Effect Reference...	Referință pentru efecte...
+Animation Presets...	Presetări de animație...
+Keyboard Shortcuts...	Comenzi rapide de la tastatură...
+In-App Tutorials...	Tutoriale în aplicație...
+Online Tutorials...	Tutoriale online...
+System Compatibility Report...	Raport de compatibilitate a sistemului...
+Enable Logging	Activează jurnalizarea
+Reveal Logging File	Arată fișierul jurnalului
+Provide Feedback...	Trimite feedback...
+Nodalia Website	Site-ul Nodalia
+Pulso Home Page	Pagina principală Pulso
+Pulso on GitHub	Pulso pe GitHub
+Open Demo Project	Deschide proiectul demonstrativ
+Quick Set Anchor	Setare rapidă a ancorei
+Top Left	Sus stânga
+Top Right	Sus dreapta
+Center	Centru
+Bottom Left	Jos stânga
+Bottom Right	Jos dreapta
+Un-precompose	Anulează precompunerea
+Install Effect Plug-in...	Instalează plugin de efect...
+Install Effect Plug-in Bundle (Folder)...	Instalează pachet de plugin-uri de efect (dosar)...
+Plug-in Library...	Biblioteca de plugin-uri...
+Click to sample color	Fă clic pentru a prelua o culoare
+Add to favorites	Adaugă la favorite
+Remove from favorites	Elimină din favorite
+   OK   	   OK\s\s\s
+  Delete  	  Șterge\s\s
+ Open Auto-Save 	 Deschide salvarea automată\s
+(missing)	(lipsă)
+360 View Orientation	Orientarea vizualizării 360°
+3:2 Pulldown: {}	Pulldown 3:2: {}
+A clean-room, open-source compositor for motion graphics and visual effects: native on macOS, Windows and Linux, and in the browser. Part of the Nodalia family of creative apps.	O aplicație de compoziție open-source, dezvoltată în sală curată, pentru grafică în mișcare și efecte vizuale: nativă pe macOS, Windows și Linux, precum și în browser. Face parte din familia de aplicații creative Nodalia.
+About Pulso	Despre Pulso
+About...	Despre...
+Active	Activ
+Active Camera ({})	Cameră activă ({})
+Alpha	Alpha
+Adapt Feature On Every Frame	Adaptează caracteristica la fiecare cadru
+Adaptive Sample Limit:	Limită adaptivă de eșantioane:
+Add Animator	Adaugă animator
+Add Comment	Adaugă comentariu
+Add Formatting	Adaugă formatare
+Add Group	Adaugă grup
+Add Mirror	Adaugă oglindă
+Add Selected As	Adaugă selecția ca
+Add a comment	Adaugă un comentariu
+Add a shape, fill, stroke or path operation	Adaugă o formă, o umplere, un contur sau o operațiune pe traseu
+Add to Composition	Adaugă în compoziție
+Add to Favorites	Adaugă la favorite
+Add:	Adaugă:
+Adjust Exposure (stops)	Ajustează expunerea (trepte)
+Adjust composition duration to the time span of the selected layers	Ajustează durata compoziției la intervalul de timp al straturilor selectate
+Advanced	Avansat
+Advanced 3D	3D avansat
+Align Layers to:	Aliniază straturile la:
+All six face cameras turn together; the scene is not changed.	Cele șase camere ale fețelor se rotesc împreună; scena nu se schimbă.
+Anchor:	Ancoră:
+Aperture	Diafragmă
+Appearance Mode	Mod de aspect
+Apply Dimensions:	Aplică dimensiunile:
+Apply Motion To:	Aplică mișcarea la:
+Assign	Atribuie
+Auto	Automat
+Auto-saves	Salvări automate
+Background Color:	Culoare de fundal:
+Blend Mode:	Mod de amestecare:
+Blur Level	Nivel de estompare
+Boundary	Limită
+Browser Storage	Stocarea din browser
+Browse…	Răsfoiește…
+Brush Dynamics	Dinamica pensulei
+Caching frames	Se pun cadrele în cache
+Cancel	Anulează
+Import Adobe After Effects Project	Importă proiect Adobe After Effects
+Some parts of this project cannot be imported exactly (left out or changed):	Unele părți ale acestui proiect nu pot fi importate exact (sunt omise sau modificate):
+Import Anyway	Importă oricum
+Casts Shadows	Proiectează umbre
+Change Renderer…	Schimbă motorul de randare…
+Changing a shortcut creates a custom preset; the default stays as it is.	Schimbarea unei comenzi rapide creează o presetare personalizată; cea implicită rămâne neschimbată.
+Channel	Canal
+Channel:	Canal:
+Chapter:	Capitol:
+Choose...	Alege...
+Classic 3D	3D clasic
+Clear list	Golește lista
+Click a key to see its commands.	Fă clic pe o tastă pentru a vedea comenzile sale.
+Click above the bar to add an opacity stop, below it to add a color stop.	Fă clic deasupra barei pentru a adăuga un punct de opacitate, sub ea pentru a adăuga un punct de culoare.
+Click adds a point (½ height = no change)	Clic adaugă un punct (½ înălțime = fără modificări)
+Click adds a point; drag one off to remove	Clic adaugă un punct; trage unul în afară pentru a-l elimina
+Click to make this viewer active	Fă clic pentru a activa acest vizualizator
+Click to reveal the expression in the timeline	Fă clic pentru a arăta expresia în cronologie
+Click to show the active composition here	Fă clic pentru a arăta aici compoziția activă
+Click, then click in the Composition panel	Fă clic, apoi fă clic în panoul Compoziție
+Clone Options	Opțiuni de clonare
+Clone Source Overlay:	Suprapunere a sursei de clonare:
+Close Panel	Închide panoul
+Close tutorial	Închide tutorialul
+Color Depth: {}	Adâncime de culoare: {}
+Color:	Culoare:
+Colour map	Hartă de culori
+Columns	Coloane
+Comment:	Comentariu:
+Community	Comunitate
+Composition Name:	Numele compoziției:
+Composition Settings ▸ 3D Renderer	Setările compoziției ▸ Motor de randare 3D
+Composition Settings…	Setările compoziției…
+Composition marker bin: drag a marker to the time ruler	Coș de marcaje ale compoziției: trage un marcaj pe rigla de timp
+Cone Angle	Unghiul conului
+Cone Feather	Estompare con
+Constrain Proportions	Constrânge proporțiile
+Continuous (Lock Outgoing to Incoming)	Continuu (blochează ieșirea la intrare)
+Cue Point	Punct de referință
+Current Render	Randarea curentă
+Dark	Întunecat
+Dark Theme	Temă întunecată
+Darker	Mai întunecat
+Default Output:	Ieșire implicită:
+Default: {}	Implicit: {}
+Defaults	Implicite
+Delete	Șterge
+Delete Selected Points	Șterge punctele selectate
+Delete selected project items	Șterge elementele selectate din proiect
+Delete this template	Șterge acest șablon
+Depth of Field	Adâncime de câmp
+Distribute Layers:	Distribuie straturile:
+Don't Recover	Nu recupera
+Don't Save	Nu salva
+Double-click a layer to open it in the Layer panel	Fă dublu clic pe un strat pentru a-l deschide în panoul Strat
+Double-click footage in the Project panel to open it here	Fă dublu clic pe materialul din panoul Proiect pentru a-l deschide aici
+Double-click to edit the comment	Fă dublu clic pentru a edita comentariul
+Download	Descarcă
+Drag properties here from the timeline,\nor use Animation > Add Property to Essential Graphics.	Trage aici proprietăți din cronologie,\nsau folosește Animație > Adaugă proprietate la Grafica esențială.
+Drag to change	Trage pentru a schimba
+Drag to create a guide	Trage pentru a crea un ghid
+Drag to slip the source	Trage pentru a deplasa sursa
+Drop Frame	Drop frame
+Edit Value…	Editează valoarea…
+Remove Expression	Elimină expresia
+Duration:	Durată:
+Edit Gradient…	Editează gradientul…
+Edit Target: {}	Ținta editării: {}
+Pulso didn't quit normally last time.	Pulso nu s-a închis normal data trecută.
+Effects & Presets options	Opțiuni pentru Efecte și presetări
+Copy Presets Folder Path	Copiază calea dosarului de presetări
+Copy Source Path	Copiază calea sursei
+Effects: {}	Efecte: {}
+EXR Bit Depth: {}	Adâncime de biți EXR: {}
+EXR Compression: {}	Compresie EXR: {}
+EXR Compression: {} (lossy)	Compresie EXR: {} (cu pierderi)
+EXR Compression: {} (uncompressed at float)	Compresie EXR: {} (necomprimat în float)
+Empty folder	Dosar gol
+Enable Depth of Field	Activează adâncimea de câmp
+Enable Expression	Activează expresia
+Enhance	Îmbunătățește
+Essential Properties — {}	Proprietăți esențiale — {}
+Event	Eveniment
+Export Template…	Exportă șablonul…
+Expression Language Menu	Meniul limbajului de expresii
+Expression pick whip: drag onto a property	Instrument de selectare a expresiei: trage peste o proprietate
+Expression:	Expresie:
+Eyedropper: click, then click in the Composition panel	Pipetă: fă clic, apoi fă clic în panoul Compoziție
+Falloff	Atenuare
+Falloff Distance	Distanța de atenuare
+Favorites	Favorite
+Field Render: {}	Randare pe câmpuri: {}
+Figures	Cifre
+Fill Target	Ținta umplerii
+Finished	Terminat
+Flowchart: {}	Diagrama de flux: {}
+Focus Distance	Distanța de focalizare
+Follow Feature Rotation and Scale	Urmărește rotația și scara caracteristicii
+Footage: {}	Material: {}
+Format: {}	Format: {}
+Frame Aspect Ratio: {}	Raport de aspect al cadrului: {}
+Frame Blending: {}	Amestecarea cadrelor: {}
+Frame Rate:	Rată de cadre:
+Resolution:	Rezoluție:
+Frame Render Time  {}ms	Timp de randare a cadrului  {}ms
+Frame Target:	Cadrul-țintă:
+Freeze	Îngheață
+Gradient Editor	Editor de gradient
+Grid	Grilă
+Guide Layers: {}	Straturi de ghidare: {}
+Guides	Ghiduri
+Height:	Înălțime:
+Hide This	Ascunde acesta
+Histogram	Histogramă
+Hold In Place	Menține pe loc
+Home	Acasă
+If Confidence is Below	Dacă încrederea este sub
+Import and Add to Composition	Importă și adaugă în compoziție
+Imported media	Media importată
+Influence:	Influență:
+Install from File…	Instalează din fișier…
+Intensity	Intensitate
+Key: {}	Tastă: {}
+LEARN	ÎNVAȚĂ
+Label Colors and Names:	Culori și nume ale etichetelor:
+Label:	Etichetă:
+Latest auto-save: {}	Ultima salvare automată: {}
+Layer controls	Controale ale stratului
+Layer:	Strat:
+Layer: {}	Strat: {}
+Leave all attributes in "{}"	Lasă toate atributele în „{}”
+Licence: {}	Licență: {}
+Ligatures	Ligaturi
+Light Theme	Temă luminoasă
+Light Type	Tipul luminii
+Lighter	Mai luminos
+Link Selected Property	Leagă proprietatea selectată
+Location:	Locație:
+Lock Aspect Ratio to {}	Blochează raportul de aspect la {}
+Lock to Zoom	Blochează la zoom
+Locked: {} — {}	Blocat: {} — {}
+Log:	Jurnal:
+Loop (Trace Path)	Buclă (urmărește traseul)
+MIT OR Apache-2.0 • Fonts: Inter, JetBrains Mono (OFL)	MIT OR Apache-2.0 • Fonturi: Inter, JetBrains Mono (OFL)
+Magnification ratio popup	Fereastră pop-up pentru raportul de mărire
+Make Comp Size	Setează dimensiunea compoziției
+Masks	Măști
+Maximize Panel	Maximizează panoul
+Media Replacement	Înlocuirea mediei
+Mesh:	Plasă:
+Diameter:	Diametru:
+Method Used: {}    Average Error: {} pixels	Metodă folosită: {}    Eroare medie: {} pixeli
+Models folder: {}	Dosar cu modele: {}
+Modifiers:	Modificatori:
+More	Mai mult
+More Nodalia apps	Mai multe aplicații Nodalia
+More tutorials	Mai multe tutoriale
+Motion Blur: {}	Estompare de mișcare: {}
+Motion Sketch: drag to record	Schiță de mișcare: trage pentru a înregistra
+Move Down	Mută în jos
+Move Up	Mută în sus
+Move to Project Root	Mută în rădăcina proiectului
+Name	Nume
+Name:	Nume:
+Navigation	Navigare
+New Comp from Selection	Compoziție nouă din selecție
+Replace with Precomposition	Înlocuiește cu precompoziție
+New Duration:	Durată nouă:
+New composition name:	Numele noii compoziții:
+New from Render Queue item:	Nou din elementul din coada de randare:
+New from Template	Nou din șablon
+Next	Următorul
+Nice work. Pick another tutorial on the Home screen's Learn tab.	Foarte bine. Alege un alt tutorial din fila Învață a ecranului de pornire.
+No VR environments yet. Create one with Composition ▸ VR ▸ Create VR Environment…	Încă nu există medii RV. Creează unul cu Compoziție ▸ RV ▸ Creează mediu RV…
+No audio layer selected	Niciun strat audio selectat
+No background jobs running	Nicio sarcină de fundal în curs
+No composition markers	Niciun marcaj de compoziție
+No device list from this host; the system default output is used.	Această gazdă nu a furnizat o listă de dispozitive; se folosește ieșirea implicită a sistemului.
+No layer selected	Niciun strat selectat
+No matching effects or presets	Niciun efect sau presetare care să corespundă
+No matching fonts	Niciun font care să corespundă
+Rescan Fonts	Rescanează fonturile
+Variable fonts only	Doar fonturi variabile
+No nested compositions	Nicio compoziție imbricată
+No shortcut	Fără comandă rapidă
+No unlocked layer selected	Niciun strat deblocat selectat
+No video	Fără video
+Not applied: tick it in the list to add it.	Neaplicat: bifează-l în listă pentru a-l adăuga.
+Not assigned	Neatribuit
+Note: Shadows are only cast from layers with Cast Shadows enabled.	Notă: Umbrele sunt proiectate doar de straturile cu Proiectează umbre activat.
+Notify	Notifică
+OK	OK
+Offset:	Decalaj:
+On ({}) stop:	La oprirea ({}):
+One-Node Camera	Cameră cu un nod
+Opacity:	Opacitate:
+Open Composition	Deschide compoziția
+used once	folosită o dată
+used {} times	folosită de {} ori
+Compositions that use this item	Compoziții care folosesc acest element
+Open Last Saved Project	Deschide ultimul proiect salvat
+Open New Composition	Deschide compoziție nouă
+Open Output	Deschide ieșirea
+Open a composition to build Essential Graphics	Deschide o compoziție pentru a construi Grafica esențială
+Open a composition to see its scopes	Deschide o compoziție pentru a-i vedea monitoarele
+Open a composition to track motion.	Deschide o compoziție pentru a urmări mișcarea.
+Opus Tuning: {}	Reglaj Opus: {}
+Original Duration:	Durata originală:
+Output Cycle: {}	Ciclul de ieșire: {}
+Output To:	Ieșire către:
+Parameter Name:	Numele parametrului:
+Parent pick whip: drag onto a layer	Instrument de selectare a părintelui: trage peste un strat
+Track Matte pick whip: drag onto a layer	Instrument de selectare a matului de urmărire: trage peste un strat
+Pixel Aspect Ratio:	Raport de aspect al pixelului:
+Play/Stop	Redă/Oprește
+Playing on Video Preview	Se redă în previzualizarea video
+Post-Render Action: {}	Acțiune după randare: {}
+Preserve frame rate when nested or in render queue	Păstrează rata de cadre când este imbricată sau în coada de randare
+Preserve resolution when nested	Păstrează rezoluția la imbricare
+Preset	Presetare
+Preset:	Presetare:
+Presets	Presetări
+Previous	Anterior
+Primary:	Principal:
+Process Before Match	Procesează înainte de potrivire
+Profile: {}	Profil: {}
+Project color depth: click to cycle 8/16/32 bpc, Alt-click for Project Settings	Adâncimea de culoare a proiectului: fă clic pentru a alterna 8/16/32 bpc; Alt+clic pentru setările proiectului
+Project: {}	Proiect: {}
+Projects	Proiecte
+Property pick whip: drag onto a property	Instrument de selectare a proprietății: trage peste o proprietate
+Protected Region	Regiune protejată
+Proxy Use: {}	Utilizare proxy: {}
+Push All to Comp	Trimite tot în compoziție
+Radius	Rază
+Rate Control: {}	Control al ratei: {}
+Recent	Recente
+Recording	Înregistrare
+Remove	Elimină
+Rename	Redenumește
+Render: {} ms  •  UI {} fps{}	Randare: {} ms  •  Interfață {} fps{}
+Renderer:	Motor de randare:
+Request Persistent Storage	Solicită stocare persistentă
+Reset Labels	Resetează etichetele
+Reset Preset	Resetează presetarea
+Reset to Default	Revino la valorile implicite
+Resolution/Down Sample Factor Popup	Fereastră pop-up pentru rezoluție/factorul de reducere a eșantionării
+Restore Panel Size	Restabilește dimensiunea panoului
+Revert All	Revino la tot
+Roman Hanging Punctuation	Punctuație suspendată latină
+Roving:	Mobil:
+Ruler zero point (drag to move, double-click to reset)	Punctul zero al riglei (trage pentru a muta, dublu clic pentru a reseta)
+Rulers	Rigle
+Run	Rulează
+Sample Format: {}	Format de eșantion: {}
+Samples Per Frame:	Eșantioane pe cadru:
+Save from #{}	Salvează de la #{}
+Saved {}	Salvat {}
+Script… (⌘/Ctrl+Enter runs)	Script… (⌘/Ctrl+Enter rulează)
+Search commands or shortcuts	Caută comenzi sau comenzi rapide
+Select	Selectează
+Select a command to change its shortcut.	Selectează o comandă pentru a-i schimba comanda rapidă.
+Select a layer to see its effects	Selectează un strat pentru a-i vedea efectele
+Select a layer to see its properties	Selectează un strat pentru a-i vedea proprietățile
+({}) Selected Objects	({}) obiecte selectate
+Select a layer with a mask or shape path (or the path property), or Puppet pins.	Selectează un strat cu o mască sau un traseu de formă (sau proprietatea traseului), sau ace de marionetă.
+Select a text layer	Selectează un strat de text
+Select an item in the Project panel	Selectează un element din panoul Proiect
+Select animated properties to show them in the Graph Editor	Selectează proprietăți animate pentru a le afișa în editorul de grafice
+Select the leader pin, then Shift-click the pins that should trail it (hair, cloth, tails)	Selectează acul conducător, apoi Shift+clic pe acele care trebuie să-l urmeze (păr, pânză, cozi)
+Set Ground Plane and Origin	Setează planul de sol și originea
+Set Paint Colors to Black and White (D)	Setează culorile de pictură la negru și alb (D)
+Settings	Setări
+Settings Name:	Numele setărilor:
+Shadow Darkness	Întunecimea umbrei
+Shadow Diffusion	Difuzia umbrei
+Shadows	Umbre
+Shape…	Formă…
+Show	Arată
+Show Layer Name	Arată numele stratului
+Show Source Name	Arată numele sursei
+Show me	Arată-mi cum
+Show:	Arată:
+Shutter Angle:	Unghiul obturatorului:
+Shutter Phase:	Faza obturatorului:
+Size	Dimensiune
+Skip	Omite
+Snapping options	Opțiuni de fixare
+Solo Supported Properties	Arată doar proprietățile compatibile
+Solo Switches: {}	Comutatoare solo: {}
+Spacing:	Spațiere:
+Spatial Interpolation:	Interpolare spațială:
+Speed:	Viteză:
+Start Timecode:	Cod de timp de start:
+Start: {}   Duration: {}	Start: {}   Durată: {}
+Step {} of {}: {}	Pasul {} din {}: {}
+Stop	Oprește
+Stop {} at {}°	Punct de oprire {} la {}°
+Stored in: {}	Salvat în: {}
+Stretch	Întinde
+Stretch Factor:	Factor de întindere:
+Stylistic Sets	Seturi stilistice
+Subpixel Positioning	Poziționare la subpixel
+Swap Colors	Schimbă culorile
+Swap Paint Colors (X)	Schimbă culorile de pictură (X)
+Sync with System	Sincronizează cu sistemul
+System Default	Implicit al sistemului
+Template name	Numele șablonului
+Template: {}\n{}	Șablon: {}\n{}
+Temporal Interpolation:	Interpolare temporală:
+The Media Browser is not available here (use File ▸ Import)	Navigatorul de media nu este disponibil aici (folosește Fișier ▸ Import)
+The OpenEXR layer shown in red, green, blue and alpha	Stratul OpenEXR afișat în roșu, verde, albastru și alpha
+The render queue is empty.	Coada de randare este goală.
+These adjacent keyframes cannot interpolate because their stop counts differ.	Aceste cadre cheie adiacente nu pot fi interpolate, deoarece numărul lor de puncte de culoare diferă.
+This ScriptUI panel has closed	Acest panou ScriptUI s-a închis
+This change will create a new solid for this layer.	Această modificare va crea un solid nou pentru acest strat.
+Time Stretch…	Întindere în timp…
+Time:	Timp:
+Time: {}	Timp: {}
+Title/Action Safe	Zonă sigură pentru titluri/acțiune
+Title/action safe	Zonă sigură pentru titluri/acțiune
+Toggle Switches / Modes	Comută comutatoarele / modurile
+Track Name:	Numele urmăririi:
+Trained models are available in the desktop app; the browser uses the classic engine.	Modelele antrenate sunt disponibile în aplicația desktop; browserul folosește motorul clasic.
+Transparency grid	Grilă de transparență
+Tutorial complete	Tutorial finalizat
+Two-Node Camera	Cameră cu două noduri
+Type	Tip
+Type a command or effect…	Scrie o comandă sau un efect…
+URL:	URL:
+Undock Panel	Desprinde panoul
+Move Panel to New Window	Mută panoul într-o fereastră nouă
+Move Panel to Main Window	Mută panoul în fereastra principală
+Unfreeze	Dezghețează
+Unlink {}	Dezleagă {}
+Use this option to place the currently selected layers together into a new intermediate composition.	Folosește această opțiune pentru a plasa straturile selectate împreună într-o compoziție intermediară nouă.
+VR Environments	Medii RV
+Value:	Valoare:
+Selector: Range	Selector: Interval
+Selector: Wiggly	Selector: Ondulat
+Selector: Expression	Selector: Expresie
+Property: {}	Proprietate: {}
+Variable Font Axes: {}	Axe ale fontului variabil: {}
+Video Codec: {}	Codec video: {}
+View:	Vizualizare:
+Welcome to Pulso	Bun venit în Pulso
+Width:	Lățime:
+You can undo this.	Poți anula asta.
+You can't undo this.	Nu poți anula această acțiune.
+Your changes will be lost if you don't save them.	Modificările tale se vor pierde dacă nu le salvezi.
+Zoom	Zoom
+built-in	integrat
+frames per second	cadre pe secundă
+template name	numele șablonului
+{} x {}, {}MB per 8bpc frame	{} x {}, {} MB pe cadru de 8 bpc
+{} — coming soon	{} — în curând
+{} — double-click to open, {}-click to reveal	{} — dublu clic pentru a deschide, clic cu {} pentru a arăta
+⌘/Ctrl-drag a pin to record its motion	⌘/Ctrl + trage un ac pentru a-i înregistra mișcarea
+▣ {}	▣ {}
+⚠ {} is used by:	⚠ {} este folosit de:
+3D Reference Axes	Axe de referință 3D
+Affect all layers that use this solid	Afectează toate straturile care folosesc acest solid
+Choose grid and guide options	Alege opțiunile pentru grilă și ghiduri
+Colorize	Colorează
+Fit	Potrivește
+Fit up to 100%	Potrivește până la 100%
+Only this layer uses this solid.	Doar acest strat folosește acest solid.
+Proportional Grid	Grilă proporțională
+Region of Interest	Regiune de interes
+Reset Exposure	Resetează expunerea
+Show Channel and Color Management Settings	Arată setările canalelor și ale gestionării culorii
+Show Snapshot (hold)	Arată instantaneul (menține)
+Take Snapshot	Fă un instantaneu
+Toggle Mask and Shape Path Visibility	Comută vizibilitatea măștii și a traseului de formă
+Toggle Transparency Grid	Comută grila de transparență
+16 bits per channel	16 biți pe canal
+32 bits per channel (float)	32 de biți pe canal (float)
+8 bits per channel	8 biți pe canal
+Adaptive Resolution	Rezoluție adaptivă
+Adobe-style built-in	Integrat în stil Adobe
+Current Settings	Setările curente
+Disable Per-character 3D	Dezactivează 3D pe caracter
+Fast Draft	Schiță rapidă
+Fast Previews (Draft 3D, Faster Effects)	Previzualizări rapide (3D schiță, efecte mai rapide)
+Import Image Sequence	Importă secvență de imagini
+Import PDF / Illustrator File	Importă fișier PDF / Illustrator
+Import Photoshop File	Importă fișier Photoshop
+Interpret Unlabeled Alpha As	Interpretează alfa fără etichetă ca
+Report an Issue	Raportează o problemă
+GPU Acceleration ({})	Accelerare GPU ({})
+Software Rendering	Randare prin software
+OCIO (built-in ACES config)	OCIO (configurație ACES integrată)
+Off (Final Quality)	Dezactivat (calitate finală)
+OpenGL (compatibility)	OpenGL (compatibilitate)
+Opus Bitrate: {} kbps	Rată de biți Opus: {} kbps
+RGB Straight	RGB nepremultiplicat
+Tone map	Hartă de tonuri
+Use In-Window Menu Bar on macOS	Folosește bara de meniu din fereastră pe macOS
+sRGB IEC61966-2.1 (default)	sRGB IEC61966-2.1 (implicit)
+Open Project…	Deschide proiectul…
+Pulso home page	Pagina principală Pulso
+Motion graphics and visual effects · version {}	Grafică în mișcare și efecte vizuale · versiunea {}
+New Composition	Compoziție nouă
+Import Footage…	Importă material…
+Filter recent files	Filtrează fișierele recente
+NAME	NUME
+OPENED	DESCHIS
+SIZE	DIMENSIUNE
+KIND	TIP
+Your recent files will show here	Fișierele tale recente vor apărea aici
+Create a new project, or open the demo project to look around.	Creează un proiect nou sau deschide proiectul demonstrativ pentru a explora.
+No recent files match the filter	Niciun fișier recent nu corespunde filtrului
+Try another name or folder.	Încearcă alt nume sau alt dosar.
+Just now	Chiar acum
+Yesterday	Ieri
+{} minute ago	Acum {} minut
+{} minutes ago	Acum {} minute
+{} hour ago	Acum {} oră
+{} hours ago	Acum {} ore
+{} day ago	Acum {} zi
+{} days ago	Acum {} zile
+Pulso project	Proiect Pulso
+After Effects project	Proiect After Effects
+Lottie animation	Animație Lottie
+General	General
+Language	Limbă
+Levels of Undo	Niveluri de anulare
+Path Point and Handle Size	Dimensiunea punctelor și a mânerelor traseului
+Recent Projects Shown	Proiecte recente afișate
+Options	Opțiuni
+Show Tool Tips	Arată sfaturile instrumentelor
+Create Layers at Composition Start Time	Creează straturi la ora de start a compoziției
+Switches Affect Nested Comps	Comutatoarele afectează compozițiile imbricate
+Default Spatial Interpolation to Linear	Interpolare spațială implicită liniară
+Preserve Constant Vertex and Feather Point Count when Editing Masks	Păstrează numărul constant de vârfuri și puncte de estompare la editarea măștilor
+Synchronize Time of All Related Items	Sincronizează timpul tuturor elementelor înrudite
+Expression Pick Whip Writes Compact English	Instrumentul de selectare a expresiilor scrie engleză compactă
+Create Split Layers Above Original Layer	Creează straturi divizate deasupra stratului original
+Use System Color Picker	Folosește selectorul de culoare al sistemului
+Pulso always uses its own colour picker (the same on every platform and the web).	Pulso folosește întotdeauna propriul selector de culoare (același pe toate platformele și în web).
+Startup & Repair	Pornire și reparare
+Show Home Screen When Launching	Arată ecranul de pornire la lansare
+Show the Loading Banner	Arată bannerul de încărcare
+Keep the banner on screen	Păstrează bannerul pe ecran
+Until the app is ready	Până când aplicația este gata
+At least 1 s	Cel puțin 1 s
+At least 2 s	Cel puțin 2 s
+At least 3 s	Cel puțin 3 s
+At least 5 s	Cel puțin 5 s
+Starting…	Se pornește…
+Show Home Screen When Opening a Project	Arată ecranul de pornire la deschiderea unui proiect
+Offer to Open the Latest Auto-Save After a Crash	Oferă deschiderea ultimei salvări automate după o închidere neașteptată
+Window Graphics	Grafica ferestrei
+Automatic	Automat
+Window Graphics applies from the next launch. When the graphics driver stops Pulso as its window opens, the next launch switches to OpenGL.	Grafica ferestrei se aplică de la următoarea pornire. Dacă driverul grafic oprește Pulso la deschiderea ferestrei, următoarea pornire trece la OpenGL.
+Repair	Reparare
+Reset Settings	Resetează setările
+Reset Keyboard Shortcuts	Resetează comenzile rapide de la tastatură
+Empty Disk Cache	Golește cache-ul de disc
+New Project Loads Template	Proiectul nou încarcă un șablon
+Template Project	Proiect șablon
+Auto-Save	Salvare automată
+Automatically Save Projects	Salvează automat proiectele
+Save Every	Salvează la fiecare
+Minutes	Minute
+Maximum Project Versions	Numărul maxim de versiuni ale proiectului
+Auto-Save Location	Locația salvării automate
+Next to Project	Lângă proiect
+Custom Location	Locație personalizată
+Save When Starting Render Queue	Salvează la pornirea cozii de randare
+Save Now	Salvează acum
+Motion Path	Traseu de mișcare
+All Keyframes	Toate cadrele cheie
+No Motion Path	Fără traseu de mișcare
+No More Than (Seconds)	Nu mai mult de (secunde)
+No More Than (Keyframes)	Nu mai mult de (cadre cheie)
+Seconds	Secunde
+Keyframes	Cadre cheie
+Display	Afișare
+Show Rendering Progress in Info Panel and Flowchart	Arată progresul randării în panoul Informații și în diagrama de flux
+Hardware Accelerate Composition, Layer and Footage Panels	Accelerare hardware a panourilor Compoziție, Strat și Material
+Panels are always drawn by the GPU (wgpu).	Panourile sunt desenate întotdeauna de GPU (wgpu).
+Previews	Previzualizări
+Adaptive Resolution Limit	Limita rezoluției adaptive
+Show Internal Wireframes	Arată cadrele de sârmă interne
+Viewer Zoom Quality	Calitatea zoomului vizualizatorului
+Faster	Mai rapid
+More Accurate	Mai precis
+Display Color Space	Spațiul de culoare al afișajului
+GPU Information...	Informații GPU...
+Appearance	Aspect
+UI Scale	Scara interfeței
+Labels and Colors	Etichete și culori
+Use Label Color for Layer Handles and Paths	Folosește culoarea etichetei pentru mânerele și traseele stratului
+Use Label Color for Related Tabs	Folosește culoarea etichetei pentru filele înrudite
+Cycle Mask Colors	Alternează culorile măștilor
+Use Gradients	Folosește gradienți
+Menu Bar	Bara de meniu
+Grids & Guides	Grile și ghiduri
+Gridline Every	Linie de grilă la fiecare
+Subdivisions	Subdiviziuni
+Style	Stil
+Lines	Linii
+Dashed Lines	Linii punctate
+Dots	Puncte
+Horizontal	Orizontal
+Vertical	Vertical
+Safe Margins	Margini sigure
+Action-safe	Zonă sigură pentru acțiune
+Title-safe	Zonă sigură pentru titluri
+Labels	Etichete
+Text Engine	Motorul de text
+Latin	Latin
+South Asian and Middle Eastern	Asia de Sud și Orientul Mijlociu
+Show Font Preview	Arată previzualizarea fonturilor
+Number of Recent Fonts to Display	Numărul de fonturi recente de afișat
+Show Font Names in English	Arată numele fonturilor în engleză
+Still Footage	Material fix
+Length of Composition	Durata compoziției
+Duration (Seconds)	Durată (secunde)
+Still Duration	Durata imaginii fixe
+Sequence Footage	Material de tip secvență
+Report Missing Frames	Raportează cadrele lipsă
+Automatically Reload Footage	Reîncarcă automat materialul
+Non-Sequence Footage	Material care nu este secvență
+All Footage	Tot materialul
+Ask User	Întreabă utilizatorul
+Guess	Ghicește
+Ignore	Ignoră
+Straight	Nepremultiplicat
+Premultiplied	Premultiplicat
+Default Drag Import As	Importul implicit la tragere ca
+Composition - Retain Layer Sizes	Compoziție: păstrează dimensiunile straturilor
+Default Output Folder	Dosarul implicit de ieșire
+Segment Sequences	Segmentează secvențele
+Files per Segment	Fișiere pe segment
+files	fișiere
+Segment Movie Files	Segmentează fișierele video
+Segment Size	Dimensiunea segmentului
+Append Bit Depth to File Name	Adaugă adâncimea de biți la numele fișierului
+Audio Hardware	Hardware audio
+Preview Sample Rate	Rata de eșantionare a previzualizării
+Audio Output Mapping	Maparea ieșirii audio
+channel	canal
+Disk	Disc
+Disk Cache	Cache de disc
+Enable Disk Cache	Activează cache-ul de disc
+Maximum Disk Cache Size	Dimensiunea maximă a cache-ului de disc
+Disk Cache Folder	Dosarul cache-ului de disc
+Media Cache	Cache de media
+Database and Cache Folder	Dosarul bazei de date și al cache-ului
+Conformed Audio Folder	Dosarul audio conformat
+Memory & CPU	Memorie și CPU
+RAM Reserved for Other Applications	RAM rezervată pentru alte aplicații
+Cache Budgets	Bugete de cache
+Layer Cache	Cache de straturi
+Footage Frame Cache	Cache de cadre ale materialului
+Preview (RAM) Cache	Cache de previzualizare (RAM)
+Reduce Cache Size When System Is Low on Memory	Reduce dimensiunea cache-ului când sistemul are puțină memorie
+GPU Frames Rendered at Once	Cadre GPU randate simultan
+Enable Video Preview Output	Activează ieșirea de previzualizare video
+Video Device	Dispozitiv video
+Floating Window	Fereastră flotantă
+Full Screen	Ecran complet
+Video Output During Playback	Ieșire video în timpul redării
+Mirror on Computer Monitor	Oglindește pe monitorul computerului
+Disable Video Output When in Background	Dezactivează ieșirea video în fundal
+Default 3D Renderer	Motorul 3D implicit
+Show 3D Reference Axes	Arată axele de referință 3D
+Extended Viewer	Vizualizator extins
+Realtime Shadows in Draft	Umbre în timp real în schiță
+Scripting & Expressions	Scripturi și expresii
+Application Scripting	Scripturi ale aplicației
+Allow Scripts to Write Files and Access Network	Permite scripturilor să scrie fișiere și să acceseze rețeaua
+Warn User When Executing Files	Avertizează utilizatorul la executarea fișierelor
+Enable JavaScript Debugger	Activează depanatorul JavaScript
+Expressions Editor	Editorul de expresii
+Font Size	Dimensiunea fontului
+Syntax Highlighting	Evidențierea sintaxei
+Line Numbers	Numere de linie
+Auto-complete	Completare automată
+Bracket Matching	Potrivirea parantezelor
+Word Wrap	Încadrarea textului
+Show Expression Error Banner	Arată bannerul de eroare al expresiei
+Expressions use the JavaScript engine. Script errors report their file and line in the Script Console; there is no step debugger.	Expresiile folosesc motorul JavaScript. Erorile de script indică fișierul și linia lor în consola de scripturi; nu există depanator pas cu pas.
+Roto Brush	Pensulă de rotoscopie
+Segmentation Model	Model de segmentare
+Roto Brush 2.0 and 3.0 use the model chosen here (Version 1.0 always uses the classic engine). Models are open source, downloaded only when you ask, and checked against their published SHA-256.	Pensula de rotoscopie 2.0 și 3.0 folosesc modelul ales aici (versiunea 1.0 folosește întotdeauna motorul clasic). Modelele sunt open source, se descarcă doar când le ceri și sunt verificate după SHA-256-ul publicat.
+Face Tracking	Urmărirea fețelor
+Face Model	Model de fețe
+Face tracking in the Tracker panel (Outline Only and Detailed Features) uses the model chosen here. Models are open source, downloaded only when you ask, and checked against their published SHA-256.	Urmărirea fețelor din panoul Urmăritor (Doar contur și Trăsături detaliate) folosește modelul ales aici. Modelele sunt open source, se descarcă doar când le ceri și sunt verificate după SHA-256-ul publicat.
+Match System	Ca sistemul
+Stored, but not used by Pulso yet	Salvat, dar Pulso nu îl folosește încă
+Total Offset	Decalaj total
+Per Layer	Pe strat
+Track	Urmărește
+Selection Tool	Instrument de selecție
+Hand Tool	Instrument Mână
+Zoom Tool	Instrument Zoom
+Orbit Around Cursor Tool	Instrument Orbită în jurul cursorului
+Pan Under Cursor Tool	Instrument Panoramare sub cursor
+Dolly Towards Cursor Tool	Instrument Apropiere spre cursor
+Rotation Tool	Instrument Rotație
+Pan Behind (Anchor Point) Tool	Instrument Panoramare în spate (punct de ancorare)
+Rectangle Tool	Instrument Dreptunghi
+Rounded Rectangle Tool	Instrument Dreptunghi rotunjit
+Ellipse Tool	Instrument Elipsă
+Polygon Tool	Instrument Poligon
+Star Tool	Instrument Stea
+Pen Tool	Instrument Stilou
+Add Vertex Tool	Instrument Adaugă vârf
+Delete Vertex Tool	Instrument Șterge vârf
+Convert Vertex Tool	Instrument Convertește vârful
+Mask Feather Tool	Instrument Estompare mască
+Horizontal Type Tool	Instrument Text orizontal
+Vertical Type Tool	Instrument Text vertical
+Brush Tool	Instrument Pensulă
+Clone Stamp Tool	Instrument Ștampilă de clonare
+Eraser Tool	Instrument Radieră
+Roto Brush Tool	Instrument Pensulă de rotoscopie
+Refine Edge Tool	Instrument Rafinează marginea
+Object Matte Tool	Instrument Mat de obiect
+Puppet Position Pin Tool	Instrument Ac de poziție pentru marionetă
+Puppet Starch Pin Tool	Instrument Ac de rigidizare pentru marionetă
+Puppet Bend Pin Tool	Instrument Ac de încovoiere pentru marionetă
+Puppet Advanced Pin Tool	Instrument Ac avansat pentru marionetă
+Puppet Overlap Pin Tool	Instrument Ac de suprapunere pentru marionetă
+Shortcut	Comandă rapidă
+Play From	Redă de la
+Force alphabetical order	Forțează ordinea alfabetică
+Frame rate (fps)	Rată de cadre (fps)
+Import Kind	Tip de import
+Delay (s)	Întârziere (s)
+Amount (%)	Cantitate (%)
+Cascade (farther pins trail longer)	În cascadă (acele mai îndepărtate rămân mai mult în urmă)
+Speed (%)	Viteză (%)
+Use Draft Deformation	Folosește deformarea din schiță
+Show Mesh	Arată plasa
+Scale X (%)	Scară X (%)
+Scale Y (%)	Scară Y (%)
+Rotation (degrees)	Rotație (grade)
+Move X	Mută X
+Move Y	Mută Y
+Position (pixels)	Poziție (pixeli)
+Position (percent of the composition)	Poziție (procente din compoziție)
+Use Dimensions From	Folosește dimensiunile din
+Still Duration (seconds)	Durata imaginii fixe (secunde)
+Sequence Layers	Secvențiază straturile
+Duration (seconds)	Durată (secunde)
+Matte color (premultiplied)	Culoarea matului (premultiplicat)
+Invert Alpha	Inversează alfa
+Assume this frame rate	Presupune această rată de cadre
+Separate Fields	Separă câmpurile
+Pixel Aspect Ratio	Raport de aspect al pixelului
+Loop (times)	Buclă (de ori)
+Assign Profile	Atribuie profil
+Preserve RGB	Păstrează RGB
+Interpret As Linear Light	Interpretează ca lumină liniară
+Start Timecode	Cod de timp de start
+Override Start	Înlocuiește începutul
+Time display style	Stilul afișării timpului
+Color engine	Motorul de culoare
+Working space	Spațiul de lucru
+Working gamma	Gamma de lucru
+Linearize working space	Liniarizează spațiul de lucru
+Blend colors using 1.0 gamma	Amestecă culorile cu gamma 1,0
+Output color space	Spațiul de culoare al ieșirii
+Video rendering and effects	Randarea și efectele video
+Time Span	Interval de timp
+Blur (pixels before auto-trace)	Estompare (pixeli înainte de trasarea automată)
+Tolerance (pixels)	Toleranță (pixeli)
+Threshold (%)	Prag (%)
+Minimum Area (pixels)	Suprafața minimă (pixeli)
+Corner Roundness (%)	Rotunjimea colțului (%)
+Apply To New Layer	Aplică pe un strat nou
+Sensitivity threshold (0–1, lower finds more)	Prag de sensibilitate (0–1, cu cât e mai mic, cu atât găsește mai multe)
+Time field (empty: automatic)	Câmp de timp (gol: automat)
+Video start (ISO date-time, hh:mm:ss, timecode; empty: file date)	Începutul videoclipului (data și ora ISO, hh:mm:ss, cod de timp; gol: data fișierului)
+First sample at (comp seconds)	Primul eșantion la (secunde ale compoziției)
+Frame rate	Rată de cadre
+Color (#rrggbb)	Culoare (#rrggbb)
+Embed footage files	Încorporează fișierele de material
+Embed up to (MB)	Încorporează până la (MB)
+Orient Along Path	Orientează de-a lungul traseului
+Orient Towards Camera	Orientează spre cameră
+Orient Towards Point of Interest	Orientează spre punctul de interes
+Single Composition	Compoziție unică
+Multiple Compositions	Mai multe compoziții
+Dissolve Front Layer	Dizolvă stratul din față
+Cross Dissolve Front and Back Layers	Dizolvare încrucișată a straturilor din față și din spate
+Interpret Straight - Unmatted	Interpretează nepremultiplicat: fără mat
+Interpret Premultiplied - Matted With Color	Interpretează premultiplicat: cu mat de culoare
+Upper Field First	Câmpul superior primul
+Lower Field First	Câmpul inferior primul
+Rec. 2020	Rec. 2020
+Use Source File Timecode	Folosește codul de timp al fișierului sursă
+Feet + Frames (35mm)	Picioare + cadre (35 mm)
+Feet + Frames (16mm)	Picioare + cadre (16 mm)
+Current Frame	Cadrul curent
+Work Area	Zona de lucru
+Create Markers	Creează marcaje
+Split Layers	Împarte straturile
+Split and Precompose	Împarte și precompune
+All layers	Toate straturile
+None (leave them out)	Niciunul (exclude-le)
+Nested sequences	Secvențe imbricate
+Solid…	Solid…
+Light…	Lumină…
+Camera…	Cameră…
+Layer Settings…	Setările stratului…
+Pre-compose…	Precompune…
+Continuous Bezier	Bézier continuu
+Auto Bezier	Bézier automat
+Lock To Time	Blochează la timp
+Rove Across Time	Mobil în timp
+Animate:	Animează:
+Add property or selector	Adaugă proprietate sau selector
+Animate text	Animează textul
+Fill Color: RGB	Culoare de umplere: RGB
+Fill Color: Hue	Culoare de umplere: nuanță
+Fill Color: Saturation	Culoare de umplere: saturație
+Fill Color: Brightness	Culoare de umplere: luminozitate
+Fill Color: Opacity	Culoare de umplere: opacitate
+Stroke Color: RGB	Culoare contur: RGB
+Stroke Color: Hue	Culoare contur: nuanță
+Stroke Color: Saturation	Culoare contur: saturație
+Stroke Color: Brightness	Culoare contur: luminozitate
+Stroke Color: Opacity	Culoare contur: opacitate
+Front: Color	Față: culoare
+Bevel: Color	Teșitură: culoare
+Side: Color	Lateral: culoare
+Back: Color	Spate: culoare
+ScriptUI Panel	Panou ScriptUI
+Media Duration	Durata mediei
+Frame Rate	Rată de cadre
+Overlays	Suprapuneri
+Layer Controls	Controale de strat
+Loop	Buclă
+Cache Before Playback	Pune în cache înainte de redare
+Pre-roll	Pre-rulare
+Post-roll	Post-rulare
+If caching, play cached frames	Dacă se pune în cache, redă cadrele din cache
+File Path	Calea fișierului
+Create a new Folder	Creează un dosar nou
+Create a new Composition	Creează o compoziție nouă
+First Frame	Primul cadru
+Previous Frame	Cadrul anterior
+Next Frame	Cadrul următor
+Last Frame	Ultimul cadru
+Nodalia website	Site-ul Nodalia
+Source code on GitHub	Codul sursă pe GitHub
+3D Renderer	Motor de randare 3D
+Composition Settings	Setările compoziției
+Preset Name	Numele presetării
+Save Preset…	Salvează presetarea…
+Delete Preset	Șterge presetarea
+Lock Aspect Ratio	Blochează raportul de aspect
+Frame Rate presets	Presetări de rată de cadre
+Background Color	Culoare de fundal
+Basic	De bază
+Shutter Angle	Unghi de obturare
+Shutter Phase	Fază de obturare
+Samples Per Frame	Eșantioane pe cadru
+Adaptive Sample Limit	Limită adaptivă de eșantioane
+X and Y	X și Y
+X only	Doar X
+Y only	Doar Y
+Warp Stabilizer	Stabilizator de deformare
+Motion Source:	Sursa mișcării:
+Current Track:	Urmărirea curentă:
+Track Type:	Tipul urmăririi:
+Motion Target:	Ținta mișcării:
+Track Mask:	Masca de urmărire:
+Analyze forward	Analizează înainte
+Analyze backward	Analizează înapoi
+Continue Tracking	Continuă urmărirea
+Stop Tracking	Oprește urmărirea
+Adapt Feature	Adaptează caracteristica
+Extrapolate Motion	Extrapolează mișcarea
+Attach Point	Punct de atașare
+Track Name	Numele urmăririi
+Motion Tracker Options	Opțiuni pentru urmăritorul de mișcare
+Motion Tracker Apply Options	Opțiuni de aplicare ale urmăritorului de mișcare
+Edit Value Graph	Editează graficul valorilor
+Edit Speed Graph	Editează graficul vitezei
+Show Reference Graph	Arată graficul de referință
+Auto-Select Graph Type (speed graph for spatial properties, else value graph)	Selectează automat tipul graficului (graficul vitezei pentru proprietăți spațiale; altfel graficul valorilor)
+Auto-zoom graph height	Zoom automat al înălțimii graficului
+Fit all graphs to view	Potrivește toate graficele în vizualizare
+Fit selection to view	Potrivește selecția în vizualizare
+Snap (key drags snap to the current time and other keys)	Fixare (cadrele cheie trase se fixează la timpul curent și la alte cadre cheie)
+Show Transform Box when multiple keys are selected	Arată cutia de transformare când sunt selectate mai multe cadre cheie
+Separate Dimensions (Position)	Separă dimensiunile (poziție)
+Convert selected keyframes to Hold	Convertește cadrele cheie selectate în menținere
+Convert selected keyframes to Linear	Convertește cadrele cheie selectate în liniare
+Convert selected keyframes to Auto Bezier	Convertește cadrele cheie selectate în Bézier automat
+Easy Ease (F9)	Ease ușor (F9)
+Easy Ease In (Shift+F9)	Ease ușor la intrare (Shift+F9)
+Easy Ease Out (Ctrl+Shift+F9)	Ease ușor la ieșire (Ctrl+Shift+F9)
+Spatial Path	Traseu spațial
+Temporal Path	Traseu temporal
+All the Same	Toate la fel
+All Independently	Toate independent
+Noise Type:	Tipul zgomotului:
+Apply To:	Aplică la:
+Temporal Graph	Grafic temporal
+Keyframe Rate:	Rata cadrelor cheie:
+Capture speed at:	Capturează viteza la:
+Start Capture	Pornește captura
+Cancel Capture	Anulează captura
+Small Caps	Litere mici capitale
+All Small Caps	Toate în litere mici capitale
+Superscript / Superior	Exponent / superior
+Subscript / Inferior	Indice / inferior
+Standard Ligatures	Ligaturi standard
+Discretionary Ligatures	Ligaturi facultative
+Contextual Alternates	Alternative contextuale
+Stylistic Alternates	Alternative stilistice
+Titling Alternates	Alternative pentru titluri
+Default Figure Style	Stilul implicit al cifrelor
+Tabular Lining	Cifre aliniate tabelare
+Proportional Oldstyle	Cifre vechi proporționale
+Proportional Lining	Cifre aliniate proporționale
+Tabular Oldstyle	Cifre vechi tabelare
+Fill Over Stroke	Umplere peste contur
+Stroke Over Fill	Contur peste umplere
+Stroke order	Ordinea conturului
+Single-line Composer	Compozitor pe o linie
+Every-line Composer	Compozitor pe toate liniile
+Text direction	Direcția textului
+Recently Used	Utilizate recent
+User Presets	Presetări ale utilizatorului
+Remove from Favorites	Elimină din favorite
+Show Animation Presets	Arată presetările de animație
+    Refresh List	    Actualizează lista
+    Clear Recently Used	    Golește lista celor utilizate recent
+Show 32 bpc Effects Only	Arată doar efectele de 32 bpc
+Show GPU Accelerated Effects Only	Arată doar efectele accelerate de GPU
+Show Effects for All Color Depths	Arată efectele pentru toate adâncimile de culoare
+* Animation Presets	* Presetări de animație
+Select a layer to apply to	Selectează un strat la care să se aplice
+Search effects and presets	Caută efecte și presetări
+Building waveform…	Se construiește forma de undă…
+No effects. Drag one from Effects & Presets.	Niciun efect. Trage unul din Efecte și presetări.
+Click the ring to add a colour; Alt-click a stop (or drag it off) to remove it	Fă clic pe inel pentru a adăuga o culoare; Alt+clic pe un punct (sau trage-l în afară) pentru a-l elimina
+Start from a ready-made project. Opening a template makes an untitled copy.	Pornește de la un proiect gata făcut. Deschiderea unui șablon creează o copie fără titlu.
+Square Pixels	Pixeli pătrați
+Alpha Expansion:	Extindere alfa:
+Fill Method:	Metodă de umplere:
+Edge Blend	Amestecare pe margini
+Entire Duration	Durata întreagă
+Reference Frame:	Cadrul de referință:
+Use Current Time	Folosește timpul curent
+Generate Fill Layer	Generează strat de umplere
+Lighting Correction:	Corecția iluminării:
+Create Text and Camera	Creează text și cameră
+Create Solid and Camera	Creează solid și cameră
+Create Null and Camera	Creează obiect nul și cameră
+Create Shadow Catcher, Camera and Light	Creează receptor de umbre, cameră și lumină
+Unable to solve camera	Nu se poate rezolva camera
+Waiting to solve	Se așteaptă rezolvarea
+Create Camera	Creează cameră
+track point	punct de urmărire
+Ruler zero point	Punctul zero al riglei
+Vertical ruler	Riglă verticală
+Horizontal ruler	Riglă orizontală
+Viewer controls	Controalele vizualizatorului
+Resolution/Down Sample Factor	Rezoluție/factor de submostrare
+Adjust Exposure	Ajustează expunerea
+Snapshot taken	Instantaneu realizat
+Fast Previews	Previzualizări rapide
+3D View	Vizualizare 3D
+Current time	Timpul curent
+Layer Transform	Transformarea stratului
+Reset Transform	Resetează transformarea
+Text Animation	Animația textului
+Tool Creates Shape	Instrumentul creează o formă
+Tool Creates Mask	Instrumentul creează o mască
+Blend Mode	Mod de amestecare
+Show mesh	Arată plasa
+Record Options...	Opțiuni de înregistrare...
+Apply	Aplică
+Analyze	Analizează
+Add Point	Adaugă punct
+Remove Point	Elimină punctul
+Render	Randează
+Save Current as Template…	Salvează actualul ca șablon…
+New Composition From Footage	Compoziție nouă din material
+All	Toate
+Available	Disponibil
+Missing	Lipsă
+Filter by footage status	Filtrează după starea materialului
+Search project	Caută în proiect
+Search	Caută
+(no composition)	(fără compoziție)
+per second	pe secundă
+Waveform	Formă de undă
+steps	pași
+GPU Acceleration (no GPU: software)	Accelerare GPU (fără GPU: software)
+Export Scene to Blender...	Exportă scena în Blender...
+A built-in preset has this name	O presetare integrată are deja acest nume
+Cannot import dropped files: {}	Nu se pot importa fișierele trase: {}
+Cannot open dropped project {}: {}	Nu se poate deschide proiectul tras {}: {}
+Imported footage has an unlabeled alpha channel: choose how to interpret it in File ▸ Interpret Footage ▸ Main…	Materialul importat are un canal alfa fără etichetă: alege cum să-l interpretezi în Fișier ▸ Interpretează materialul ▸ Principal…
+Skipped {} more file(s) while a dialog is open; import them again after it	Au fost omise încă {} fișier(e) cât timp era deschisă o fereastră; importă-le din nou după aceea
+Click in the Composition panel to sample text {}	Fă clic în panoul Compoziție pentru a prelua textul {}
+Click to sample text {}	Fă clic pentru a prelua textul {}
+Comment of {}: {}	Comentariul lui {}: {}
+Drop file to import	Trage fișierul pentru a-l importa
+Drop {} files to import	Trage {} fișiere pentru a le importa
+Label of {}: {}	Eticheta lui {}: {}
+Only one project can be opened per drop; skipped {} more	Poate fi deschis un singur proiect la fiecare tragere; au fost omise încă {}
+Original color: click to go back to it	Culoarea originală: fă clic pentru a reveni la ea
+Project color depth: {}	Adâncimea de culoare a proiectului: {}
+Replaces your preset with this name	Înlocuiește presetarea ta cu acest nume
+Resize floating panel	Redimensionează panoul flotant
+Skipped {} dropped file(s) without a local path. Use File ▸ Import ▸ File…	Au fost omise {} fișier(e) trase fără cale locală. Folosește Fișier ▸ Import ▸ Fișier…
+Sort by {}	Sortează după {}
+Sort by {}, {}	Sortează după {}, {}
+Video preview is off (Preview panel): audio only	Previzualizarea video este dezactivată (panoul Previzualizare): doar audio
+Video preview off: audio only	Previzualizare video dezactivată: doar audio
+Check for Updates	Caută actualizări
+Close font search	Închide căutarea de fonturi
+Update check is not supported in the web browser.	Verificarea actualizărilor nu este disponibilă în browserul web.
+Hands-on tutorials that run inside Pulso. Do each step yourself, or press Show me.	Tutoriale practice care rulează în Pulso. Fă fiecare pas singur sau apasă Arată-mi cum.
+JavaScript with the After Effects scripting object model — try app.project.numItems	JavaScript cu modelul de obiecte pentru scripturi After Effects — încearcă app.project.numItems
+Label {} color	Culoarea etichetei {}
+Label {} name	Numele etichetei {}
+Output file name template	Șablonul numelui fișierului de ieșire
+Output file: {}	Fișier de ieșire: {}
+Stroke width presets	Presetări de lățime a conturului
+Select an item to see its details	Selectează un element pentru a-i vedea detaliile
+A/V Features	Funcții A/V
+Keys	Taste
+Layer Name	Numele stratului
+Source Name	Numele sursei
+Modes	Moduri
+Parent & Link	Părinte și legătură
+In	Intrare
+Out	Ieșire
+Render every n-th pixel	Randează fiecare al n-lea pixel
+Rename to	Redenumește în
+Open	Deschide
+Custom Resolution	Rezoluție personalizată
+New Workspace	Spațiu de lucru nou
+Edit Workspaces	Editează spațiile de lucru
+A script wants to open a file	Un script vrea să deschidă un fișier
+Null Settings	Setările obiectului nul
+Change the frame rate, alpha and start frame later with File ▸ Interpret Footage.	Schimbă mai târziu rata de cadre, alfa și cadrul de start din Fișier ▸ Interpretează materialul.
+Page	Pagină
+Smoothing	Netezire
+Frame	Cadru
+Orientation	Orientare
+Overlap	Suprapunere
+Transition	Tranziție
+Depth	Adâncime
+HDR on SDR displays and outputs	HDR pe afișaje și ieșiri SDR
+Invert	Inversează
+Action	Acțiune
+Data	Date
+Writes Final Cut Pro XML (.xml), which Premiere Pro opens with File ▸ Import. Native .prproj files are not written.	Scrie XML Final Cut Pro (.xml), pe care Premiere Pro îl deschide cu Fișier ▸ Import. Fișierele native .prproj nu sunt scrise.
+Format	Format
+Pre-render (ProRes 4444)	Pre-randare (ProRes 4444)
+Precomps	Precompoziții
+Description	Descriere
+Category	Categorie
+Use the sRGB curve (ignore Gamma)	Folosește curba sRGB (ignoră gamma)
+ICC profile (replaces the numbers)	Profil ICC (înlocuiește valorile)
+Rectangle	Dreptunghi
+Ellipse	Elipsă
+Embedded / sRGB	Încorporat / sRGB
+Timecode	Cod de timp
+Frames	Cadre
+Clip	Clip
+Compand	Compresie-expansiune
+Luminance	Luminanță
+CMX 3600 EDL (.edl, V1 only)	EDL CMX 3600 (.edl, doar V1)
+OMF (.omf, audio)	OMF (.omf, audio)
+Layers Premiere can't show (text, shapes, effects…)	Straturi pe care Premiere nu le poate afișa (text, forme, efecte…)
+Pre-render	Pre-randare
+Puppet Follow-Through	Continuitatea marionetei
+Puppet Record Options	Opțiuni de înregistrare a marionetei
+Mask Shape	Forma măștii
+Auto-Orientation	Orientare automată
+Go to Time	Mergi la timp
+Add Guide	Adaugă ghid
+Add Percentage Guide	Adaugă ghid procentual
+New Composition from Selection	Compoziție nouă din selecție
+Project Settings	Setările proiectului
+Auto-trace	Trasare automată
+Scene Edit Detection	Detectarea modificărilor de scenă
+Export Adobe Premiere Pro Project	Exportă proiect Adobe Premiere Pro
+New Placeholder	Substituent nou
+Solid Settings	Setările solidului
+Save as Template	Salvează ca șablon
+My Custom RGB	RGB-ul meu personalizat
+Start (s)	Start (s)
+Duration (s)	Durată (s)
+Bitrate (kbps)	Rată de biți (kbps)
+Frames between key frames (0 = every 2 s)	Cadre între cadrele cheie (0 = la fiecare 2 s)
+Remove this object's strokes	Elimină conturele acestui obiect
+Object {}	Obiectul {}
+Object {} ({})	Obiectul {} ({})
+Source	Sursă
+Comment	Comentariu
+Duration	Durată
+Width	Lățime
+Height	Înălțime
+Shape	Formă
+Frames per second	Cadre pe secundă
+Some parts of this project cannot be exported exactly (left out or changed):	Unele părți ale acestui proiect nu pot fi exportate exact (sunt omise sau modificate):
+Export Anyway	Exportă oricum
+Partial solve: {} of {} frames solved	Rezolvare parțială: {} din {} cadre rezolvate
+Unpacking this pre-comp layer changes the picture or drops something:	Desfacerea acestui strat de precompoziție schimbă imaginea sau pierde ceva:
+What the pre-comp layer itself carries is dropped. You can undo this.	Se pierde ceea ce transportă chiar stratul de precompoziție. Poți anula asta.
+Unpack Anyway	Desfă oricum
+Click IDs in the Composition panel: Shift adds, {} removes, Esc ends	Fă clic pe ID-urile din panoul Compoziție: Shift adaugă, {} elimină, Esc încheie
+Solid	Solid
+{}, {}, uses {}	{}, {}, folosește {}
+{}, {}	{}, {}
+Red: {}	Roșu: {}
+Green: {}	Verde: {}
+Blue: {}	Albastru: {}
+Alpha: {}	Alpha: {}
+X: {}	X: {}
+Y: {}	Y: {}
+Color under the pointer: {}	Culoarea de sub cursor: {}
+Selected layers: {}	Straturi selectate: {}
+Resize the Name column	Redimensionează coloana Nume
+Script Console output	Ieșirea consolei de scripturi
+Disk cache limit in effect: {} MB	Limita cache-ului de disc în vigoare: {} MB
+Limited by free disk space: Pulso keeps {} GB of this disk free.	Limitat de spațiul liber pe disc: Pulso păstrează {} GB liberi pe acest disc.
+Limited by free disk space: Pulso keeps 5% of the disk free (at least {} GB, at most {} GB).	Limitat de spațiul liber pe disc: Pulso păstrează 5 % din disc liber (cel puțin {} GB, cel mult {} GB).
+No room left: nothing is written to the disk cache until disk space is freed.	Nu mai este spațiu: nu se scrie nimic în cache-ul de disc până când nu se eliberează spațiu.
+The Plug-in Library is available in the desktop app.	Biblioteca de plugin-uri este disponibilă în aplicația desktop.
+Catalog fetched {} (UTC)	Catalog preluat {} (UTC)
+Test catalog: {} (Refresh returns to the community catalog)	Catalog de test: {} (Actualizarea revine la catalogul comunității)
+Nothing is downloaded until you fetch the catalog.	Nu se descarcă nimic până nu preiei catalogul.
+The catalog lists no plug-ins yet.	Catalogul nu listează încă niciun plugin.
+No plug-ins match the search.	Niciun plugin nu corespunde căutării.
+Plug-ins folder: {}	Dosarul de plugin-uri: {}
+Search plug-ins and effects	Caută plugin-uri și efecte
+Refresh	Actualizează
+Fetch Catalog	Preia catalogul
+Update All ({})	Actualizează tot ({})
+Restart Pulso to finish	Repornește Pulso pentru a finaliza
+Installed {}: update available	{} instalat: este disponibilă o actualizare
+Installed {}	{} instalat
+Needs a newer Pulso	Necesită o versiune mai nouă a Pulso
+By {}	De {}
+Open on GitHub	Deschide pe GitHub
+Watch video	Vizionează videoclipul
+Hide Preview	Ascunde previzualizarea
+Install	Instalează
+Update	Actualizează
+Rendering a preview in the sandbox…	Se randează o previzualizare în mediul izolat…
+Before	Înainte
+After	După
+{} ({}) at default settings, on a sample frame	{} ({}) cu setările implicite, pe un cadru de probă
+Parameters: {}	Parametri: {}
+At its default settings this effect leaves the sample frame unchanged.	Cu setările implicite, acest efect lasă cadrul de probă neschimbat.
+Main Menu	Meniul principal
+Minimize	Minimizează
+Maximize	Maximizează
+Restore	Restabilește
+Preferences…	Preferințe…
+Keyboard Shortcuts…	Comenzi rapide de la tastatură…
+Quit	Închide
+Version {}	Versiunea {}
+Window Controls on Linux	Controalele ferestrei pe Linux
+Desktop's Own	Ale desktopului
+Window controls change the next time Pulso starts.	Controalele ferestrei se schimbă la următoarea pornire a Pulso.
+Rendering script	Se randează scriptul
+The script will continue when rendering finishes. Editing is paused to preserve its undo group.	Scriptul va continua când se termină randarea. Editarea este în pauză pentru a păstra grupul său de anulare.
+Stop Render	Oprește randarea
+{} / {} frames	{} / {} cadre
+Width: {}% of comp\nHeight: {}% of comp\nFrame Aspect Ratio: {}	Lățime: {} % din compoziție\nÎnălțime: {} % din compoziție\nRaport de aspect al cadrului: {}
+Overridden in this instance	Înlocuit în această instanță
+Follows the source composition	Urmează compoziția sursă
+Push	Împinge
+Push to Comp	Trimite în compoziție
++ Parameter	+ Parametru
+Add Parameter	Adaugă parametru
+Move all attributes into the new composition	Mută toate atributele în compoziția nouă
+Move all attributes	Mută toate atributele
+Use this option to create a new intermediate composition with only "{}" in it. The new composition will become the source to the current layer.	Folosește această opțiune pentru a crea o compoziție intermediară nouă, care conține doar „{}”. Compoziția nouă va deveni sursa stratului curent.
+{} keyframe selected	{} cadru cheie selectat
+{} keyframes selected	{} cadre cheie selectate
+Proxy: {} ({})	Proxy: {} ({})
+in use	în uz
+off	dezactivat
+Delete Template	Șterge șablonul
+Delete the template “{}”?	Ștergi șablonul „{}”?
+ pixels	 pixeli
+Blur pixels	Estompează pixelii
+Fill Options	Opțiuni de umplere
+Stroke Options	Opțiuni de contur
+Fill	Umplere
+Hide Shy Layers	Ascunde straturile discrete
+Enable Frame Blending	Activează amestecarea cadrelor
+Enable Motion Blur	Activează estomparea de mișcare
+Draft 3D	Schiță 3D
+View Options…	Opțiuni de vizualizare…
+Create Multiple Text Layers and Camera	Creează mai multe straturi de text și o cameră
+Create Multiple Solids and Camera	Creează mai multe solide și o cameră
+Create Multiple Nulls and Camera	Creează mai multe obiecte nule și o cameră
+Mine	Ale mele
+{} of {} commands	{} din {} comenzi
+Delete the preset “{}”?	Ștergi presetarea „{}”?
+Z Rotation	Rotație Z
+3D Channel Extract	Extragere canal 3D
+3D Layer Instance	Instanță de strat 3D
+Cryptomatte	Cryptomatte
+Depth Matte	Mat de adâncime
+EXtractoR	EXtractoR
+Fog 3D	Ceață 3D
+ID Matte	Mat ID
+IDentifier	IDentifier
+Backwards	Înapoi
+Bass & Treble	Bas și tonuri înalte
+Compressor	Compresor
+Delay	Ecou
+Distortion	Distorsiune
+Flange & Chorus	Flanger și cor
+Gate	Poartă
+High-Low Pass	Trece-sus/trece-jos
+Modulator	Modulator
+Parametric EQ	Egalizator parametric
+Reverb	Reverb
+Stereo Mixer	Mixer stereo
+Tone	Ton
+Bilateral Blur	Estompare bilaterală
+Camera Lens Blur	Estompare a lentilei camerei
+Camera-Shake Deblur	Eliminarea estomparii din tremurul camerei
+Channel Blur	Estompare pe canale
+Compound Blur	Estompare compusă
+Cross Blur	Estompare încrucișată
+Directional Blur	Estompare direcțională
+Fast Box Blur	Estompare rapidă cu cutie
+Fast Radial Blur	Estompare radială rapidă
+Gaussian Blur	Estompare gaussiană
+Radial Blur	Estompare radială
+Sharpen	Accentuare
+Smart Blur	Estompare inteligentă
+Unsharp Mask	Mască de accentuare
+Variable Radial Blur	Estompare radială variabilă
+Vector Blur	Estompare vectorială
+Arithmetic	Aritmetică
+Blend	Amestec
+Calculations	Calcule
+Channel Combiner	Combinator de canale
+Compound Arithmetic	Aritmetică compusă
+Minimax	Minimax
+Remove Color Matting	Elimină matul de culoare
+Set Channels	Setează canalele
+Set Matte	Setează matul
+Shift Channels	Deplasează canalele
+Solid Composite	Compunere solidă
+Source Composite	Compunere a sursei
+Auto Color	Culoare automată
+Auto Contrast	Contrast automat
+Auto Levels	Niveluri automate
+Black & White	Alb-negru
+Brightness & Contrast	Luminozitate și contrast
+Broadcast Colors	Culori de difuzare
+Change Color	Schimbă culoarea
+Change to Color	Schimbă în culoare
+Channel Mixer	Mixer de canale
+Channel Offset	Decalaj de canal
+Color Balance	Echilibru de culoare
+Color Balance (HLS)	Echilibru de culoare (HLS)
+Color Grading	Gradare de culoare
+Color Link	Legătură de culoare
+Color Neutralizer	Neutralizator de culoare
+Color Stabilizer	Stabilizator de culoare
+Colorama	Colorama
+Convolution Kernel	Nucleu de convoluție
+Curves	Curbe
+Equalize	Egalizare
+Exposure	Expunere
+Gamma/Pedestal/Gain	Gamma/Piedestal/Câștig
+Hue/Saturation	Nuanță/Saturație
+Leave Color	Lasă culoarea
+Levels	Niveluri
+Levels (Individual Controls)	Niveluri (controale individuale)
+Multi-Tone Tint	Nuanțare multitonală
+OCIO CDL Transform	Transformare OCIO CDL
+OCIO Color Space Transform	Transformare OCIO a spațiului de culoare
+OCIO Display Transform	Transformare OCIO a afișajului
+OCIO File Transform	Transformare OCIO a fișierului
+OCIO Look Transform	Transformare OCIO a aspectului
+PS Arbitrary Map	Hartă arbitrară PS
+Photo Filter	Filtru foto
+Selective Color	Culoare selectivă
+Shadow/Highlight	Umbră/Evidențiere
+Tint	Nuanțare
+Tritone	Tritonal
+Vibrance	Vibranță
+Video Limiter	Limitator video
+Bezier Warp	Deformare Bézier
+Bulge	Umflătură
+Corner Pin	Ac de colț
+Detail-preserving Upscale	Mărire care păstrează detaliile
+Directional Smear	Întindere direcțională
+Displacement Map	Hartă de deplasare
+Dual Lens Warp	Deformare cu lentile duble
+Dual Split Warp	Deformare cu despicare dublă
+Flexible Bend	Încovoiere flexibilă
+Lens Distortion	Distorsiunea lentilei
+Liquify	Lichefiere
+Magnify	Mărire lupă
+Mesh Warp	Deformare cu plasă
+Mirror	Oglindă
+Offset	Decalaj
+Optics Compensation	Compensarea optică
+Organic Displacement	Deplasare organică
+Page Curl	Pagină răsfrântă
+Perspective Pin	Ac de perspectivă
+Polar Coordinates	Coordonate polare
+Pulsed Ripple	Ondulație pulsată
+Puppet	Marionetă
+Reshape	Remodelare
+Ripple	Ondulație
+Rolling Shutter Repair	Repararea obturatorului rulant
+Scaled Tiles	Plăci scalate
+Slant	Înclinare
+Smear	Întindere
+Spherize	Sferizare
+Split Warp	Deformare cu despicare
+Tile Grid	Grilă de plăci
+Turbulent Displace	Deplasare turbulentă
+Twirl	Răsucire
+Twirl (Legacy)	Răsucire (veche)
+Two-Point Bend	Încovoiere în două puncte
+Warp	Deformare
+Wave Warp	Deformare prin undă
+3D Point Control	Control punct 3D
+Angle Control	Control unghi
+Checkbox Control	Control casetă de bifare
+Color Control	Control culoare
+Dropdown Menu Control	Control meniu derulant
+Layer Control	Control strat
+Point Control	Control punct
+Slider Control	Control glisor
+Stereo 3D Controls	Controale stereo 3D
+4-Color Gradient	Gradient cu 4 culori
+Advanced Lightning	Fulger avansat
+Audio Spectrum	Spectru audio
+Audio Waveform	Formă de undă audio
+Beam	Rază
+Cell Pattern	Model celular
+Checkerboard	Tablă de șah
+Circle	Cerc
+Eyedropper Fill	Umplere cu pipeta
+Fractal	Fractal
+Gradient Ramp	Rampă de gradient
+Lens Flare	Reflexie a lentilei
+Light Rays	Raze de lumină
+Light Sweep	Baleiaj de lumină
+Paint Beads	Margele de pictură
+Paint Bucket	Găleată de vopsea
+Radial Light Burst	Explozie radială de lumină
+Radio Waves	Unde radio
+Scribble	Zgârietură
+Vegas	Vegas
+Woven Threads	Fire țesute
+Write-on	Scriere progresivă
+VR Blur	Estompare RV
+VR Chromatic Aberrations	Aberații cromatice RV
+VR Color Gradients	Gradiente de culoare RV
+VR Converter	Convertor RV
+VR De-Noise	Reducerea zgomotului RV
+VR Digital Glitch	Glitch digital RV
+VR Fractal Noise	Zgomot fractal RV
+VR Glow	Strălucire RV
+VR Plane to Sphere	Plan în sferă RV
+VR Rotate Sphere	Rotește sfera RV
+VR Sharpen	Accentuare RV
+VR Sphere to Plane	Sferă în plan RV
+Advanced Spill Suppressor	Suprimare avansată a revărsării
+Color Difference Key	Cheie prin diferență de culoare
+Color Range	Interval de culoare
+Difference Matte	Mat prin diferență
+Extract	Extrage
+Inner/Outer Key	Cheie interioară/exterioară
+Key Cleaner	Curățător de cheie
+Line Removal	Eliminarea liniilor
+Linear Color Key	Cheie liniară de culoare
+Screen Color Key	Cheie de culoare pe ecran
+Screen Key	Cheie pe ecran
+Unmult	Demultiplicare
+Matte Choker	Strângere de mat
+Object Matte	Mat de obiect
+Refine Hard Matte	Rafinează matul tare
+Refine Soft Matte	Rafinează matul moale
+Roto Brush & Refine Edge	Pensulă de rotoscopie și rafinare a marginii
+Simple Choker	Strângere simplă
+Tracked Shape Matte	Mat de formă urmărită
+Add Grain	Adaugă granulație
+Curl Noise	Zgomot de buclă
+Dust & Scratches	Praf și zgârieturi
+Fractal Noise	Zgomot fractal
+Match Grain	Potrivește granulația
+Median	Mediană
+Median (Legacy)	Mediană (veche)
+Noise	Zgomot
+Noise Alpha	Zgomot alpha
+Noise HLS	Zgomot HLS
+Noise HLS Auto	Zgomot HLS automat
+Remove Grain	Elimină granulația
+Turbulent Noise	Zgomot turbulent
+Basic 3D	3D de bază
+Basic Text	Text de bază
+Color Key	Cheie de culoare
+Gaussian Blur (Legacy)	Estompare gaussiană (veche)
+Lightning	Fulger
+Luma Key	Cheie luma
+Path Text	Text pe traseu
+Reduce Interlace Flicker	Reduce pâlpâirea întrepătrunderii
+Spill Suppressor	Suprimarea revărsării
+3D Camera Tracker	Urmăritor de cameră 3D
+3D Glasses	Ochelari 3D
+Bevel Alpha	Teșire alpha
+Bevel Edges	Teșire margini
+Cylinder Wrap	Înfășurare pe cilindru
+Environment Map	Hartă de mediu
+Radial Shadow	Umbră radială
+Sphere Wrap	Înfășurare pe sferă
+Surface Spotlight	Reflector de suprafață
+Ball Grid	Grilă de bile
+Bubbles	Bule
+Card Dance	Dans de cărți
+Caustics	Caustice
+Foam	Spumă
+Liquid Particles	Particule lichide
+Particle Emitter 2D	Emițător de particule 2D
+Particle Emitter 3D	Emițător de particule 3D
+Particle Playground	Teren de joacă cu particule
+Pixel Scatter	Împrăștiere de pixeli
+Pixel Shatter	Spargere în pixeli
+Rainfall	Ploaie
+Shatter	Spargere
+Snowfall	Ninsoare
+Starfield	Câmp de stele
+Surface Fibers	Fibre de suprafață
+Water Ripples	Unde pe apă
+Wave World	Lume de valuri
+Block Reveal	Dezvăluire pe blocuri
+Brush Strokes	Lovituri de pensulă
+Cartoon	Desen animat
+Channel Threshold	Prag pe canale
+Color Emboss	Relief color
+Edge Tile Repeat	Repetare a plăcilor de margine
+Emboss	Relief
+Film Burn	Ardere de peliculă
+Find Edges	Caută margini
+Glass Relief	Relief de sticlă
+Glow	Strălucire
+Hexagonal Tiles	Plăci hexagonale
+Kaleidoscope	Caleidoscop
+Mosaic	Mozaic
+Motion Tile	Placă în mișcare
+Palette Map	Hartă de paletă
+Plastic Shading	Umbrire plastic
+Posterize	Posterizare
+RGB Threshold	Prag RGB
+Roughen Edges	Margini aspre
+Scatter	Împrăștiere
+Strobe Light	Lumină stroboscopică
+Texturize	Texturare
+Threshold	Prag
+Vignette	Vignetare
+Numbers	Numere
+Echo	Ecou
+Pixel Motion Blur	Estompare de mișcare a pixelilor
+Posterize Time	Posterizare a timpului
+Temporal Blend	Amestec temporal
+Temporal Motion Blur	Estompare temporală de mișcare
+Time Difference	Diferență de timp
+Time Displacement	Deplasare temporală
+Timewarp	Deformare temporală
+Block Dissolve	Dizolvare pe blocuri
+Card Wipe	Ștergere cu cartonaș
+Glass Wipe	Ștergere cu sticlă
+Gradient Wipe	Ștergere cu gradient
+Grid Wipe	Ștergere cu grilă
+Iris Wipe	Ștergere cu diafragmă
+Light Wipe	Ștergere cu lumină
+Line Sweep	Baleiaj cu linie
+Linear Wipe	Ștergere liniară
+Luminance Image Wipe	Ștergere cu imagine de luminanță
+Radial Scale Wipe	Ștergere radială cu scară
+Radial Wipe	Ștergere radială
+Scale Wipe	Ștergere cu scară
+Serrated Wipe	Ștergere dințată
+Twist Wipe	Ștergere cu răsucire
+Venetian Blinds	Jaluzele venețiene
+Warp Dissolve	Dizolvare cu deformare
+Apply Color LUT	Aplică LUT de culoare
+Cineon Converter	Convertor Cineon
+Color Profile Converter	Convertor de profil de culoare
+Face Measurements	Măsurători ale feței
+Face Track Points	Puncte de urmărire a feței
+Grow Bounds	Extinde limitele
+HDR Compander	Compresor-expandor HDR
+HDR Highlight Compression	Compresia evidențierilor HDR
+Out-of-Range Display	Afișare în afara intervalului
+3D Channel	Canal 3D
+Blur & Sharpen	Estompare și accentuare
+Color Correction	Corecție de culoare
+Distort	Distorsionează
+Expression Controls	Controale de expresie
+Generate	Generează
+Immersive Video	Video imersiv
+Keying	Cheiere
+Matte	Mat
+Noise & Grain	Zgomot și granulație
+Obsolete	Învechite
+Perspective	Perspectivă
+Simulation	Simulare
+Stylize	Stilizare
+Utility	Utilitare
+Assign Shortcut to “{}” Workspace	Atribuie o comandă rapidă spațiului de lucru „{}”
+Assign Shortcut to “{}”	Atribuie o comandă rapidă la „{}”
+Reveal in Explorer	Arată în Explorator
+Reveal in File Manager	Arată în gestionarul de fișiere
+Can't Undo	Nu se poate anula
+Can't Redo	Nu se poate reface

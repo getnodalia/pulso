@@ -1,0 +1,2081 @@
+Front	Voor
+Bevel	Afschuining
+Side	Zijkant
+Back	Achter
+Color	Kleur
+Pulso	Pulso
+About Pulso...	Over Pulso...
+Settings...	Instellingen...
+General...	Algemeen...
+Startup & Repair...	Opstarten en herstellen...
+Project...	Project...
+Composition...	Compositie...
+Previews...	Voorvertoningen...
+Appearance...	Weergave...
+Grids & Guides...	Rasters en hulplijnen...
+Labels...	Labels...
+Type...	Tekst...
+Import...	Importeren...
+Export...	Exporteren...
+Audio...	Audio...
+Disk...	Schijf...
+Memory & CPU...	Geheugen en processor...
+Video...	Video...
+3D...	3D...
+Scripting & Expressions...	Scripts en expressies...
+Hide Pulso	Pulso verbergen
+Hide Others	Andere verbergen
+Show All	Alles tonen
+Quit Pulso	Pulso afsluiten
+File	Bestand
+New	Nieuw
+New Project	Nieuw project
+New Project from Template...	Nieuw project op basis van sjabloon...
+New Folder	Nieuwe map
+Open Project...	Project openen...
+Open Recent	Recent geopend
+Clear Recent Projects	Recente projecten wissen
+Close	Sluiten
+Close Project	Project sluiten
+Save	Opslaan
+Save As	Opslaan als
+Save As...	Opslaan als...
+Save a Copy...	Kopie opslaan...
+Save a Copy As XML...	Kopie opslaan als XML...
+Save as Template...	Opslaan als sjabloon...
+Increment and Save	Verhogen en opslaan
+Revert	Terugzetten
+Import	Importeren
+File...	Bestand...
+Multiple Files...	Meerdere bestanden...
+Adobe Premiere Pro Project...	Adobe Premiere Pro-project...
+Adobe After Effects Project...	Adobe After Effects-project...
+Pulso Project...	Pulso-project...
+Placeholder...	Plaatshouder...
+Solid...	Volume...
+Lottie...	Lottie...
+Vanishing Point (.vpe)...	Vanishing Point (.vpe)...
+Essential Graphics Template...	Essential Graphics-sjabloon...
+Import Recent Footage	Recent beeldmateriaal importeren
+Clear Recent Footage	Recent beeldmateriaal wissen
+Export	Exporteren
+Add to Render Queue	Toevoegen aan renderwachtrij
+Lottie JSON...	Lottie-JSON...
+Find	Zoeken
+Add Footage to Comp	Beeldmateriaal aan compositie toevoegen
+New Comp from Selection...	Nieuwe compositie op basis van selectie...
+Dependencies	Afhankelijkheden
+Collect Files...	Bestanden verzamelen...
+Consolidate All Footage	Al het beeldmateriaal consolideren
+Remove Unused Footage	Ongebruikt beeldmateriaal verwijderen
+Reduce Project	Project verkleinen
+Find Missing Effects	Ontbrekende effecten zoeken
+Find Missing Fonts	Ontbrekende lettertypen zoeken
+Find Missing Footage	Ontbrekend beeldmateriaal zoeken
+Relink Missing Footage...	Ontbrekend beeldmateriaal opnieuw koppelen...
+Watch Folder...	Bewakingsmap...
+Scripts	Scripts
+Install Script File...	Scriptbestand installeren...
+Install ScriptUI Panel...	ScriptUI-paneel installeren...
+Run Script File...	Scriptbestand uitvoeren...
+Recent Script Files	Recente scriptbestanden
+Create Proxy	Proxy maken
+Still...	Stilstaand beeld...
+Movie...	Film...
+Set Proxy	Proxy instellen
+None	Geen
+Interpret Footage	Beeldmateriaal interpreteren
+Main...	Hoofd...
+Proxy...	Proxy...
+Remember Interpretation	Interpretatie onthouden
+Apply Interpretation	Interpretatie toepassen
+Replace Footage	Beeldmateriaal vervangen
+With Layered Comp	Door gelaagde compositie
+Reload Footage	Beeldmateriaal opnieuw laden
+Reveal in Finder	Tonen in Finder
+Project Settings...	Projectinstellingen...
+Exit	Afsluiten
+Edit	Bewerken
+Undo	Ongedaan maken
+Redo	Opnieuw uitvoeren
+History	Geschiedenis
+Quick Apply...	Snel toepassen...
+Cut	Knippen
+Copy	Kopiëren
+Copy with Property Links	Kopiëren met eigenschapskoppelingen
+Copy with Relative Property Links	Kopiëren met relatieve eigenschapskoppelingen
+Copy Expression Only	Alleen expressie kopiëren
+Paste	Plakken
+Paste Reversed Keyframes	Keyframes omgekeerd plakken
+Paste Text and Match Formatting	Tekst plakken en opmaak aanpassen
+Paste Text Formatting Only	Alleen tekstopmaak plakken
+Clear	Wissen
+Duplicate	Dupliceren
+Split Layer	Laag splitsen
+Lift Work Area	Werkgebied uitknippen
+Extract Work Area	Werkgebied extraheren
+Select All	Alles selecteren
+Deselect All	Selectie van alles opheffen
+Label	Label
+Select Label Group	Labelgroep selecteren
+Red	Rood
+Yellow	Geel
+Aqua	Aqua
+Pink	Roze
+Lavender	Lavendel
+Peach	Perzik
+Sea Foam	Zeegroen
+Blue	Blauw
+Green	Groen
+Purple	Paars
+Orange	Oranje
+Brown	Bruin
+Fuchsia	Fuchsia
+Cyan	Cyaan
+Sandstone	Zandsteen
+Dark Green	Donkergroen
+Edit Label Colors...	Labelkleuren bewerken...
+Select Keyframe Label Group	Keyframe-labelgroep selecteren
+On Selected Layers	Op geselecteerde lagen
+On All Layers	Op alle lagen
+Visible Keyframes on Selected Layers	Zichtbare keyframes op geselecteerde lagen
+Visible Keyframes on All Layers	Zichtbare keyframes op alle lagen
+Purge	Leegmaken
+All Cache...	Alle cache...
+All Memory & Disk Cache...	Alle geheugen- en schijfcache...
+All Memory	Al het geheugen
+All Disk Cache...	Alle schijfcache...
+All 3D Cache...	Alle 3D-cache...
+Image Cache Memory	Geheugen van afbeeldingscache
+Snapshot	Momentopname
+Edit Original...	Origineel bewerken...
+Templates	Sjablonen
+Render Settings...	Renderinstellingen...
+Output Module...	Uitvoermodule...
+Keyboard Shortcuts	Sneltoetsen
+Preferences	Voorkeuren
+Composition	Compositie
+New Composition...	Nieuwe compositie...
+Composition Settings...	Compositie-instellingen...
+Set Poster Time	Postertijd instellen
+Trim Comp to Work Area	Compositie bijsnijden tot werkgebied
+Crop Comp to Region of Interest	Compositie bijsnijden tot interessegebied
+Crop Comp to Selected Layer(s) Bounds	Compositie bijsnijden tot grenzen van geselecteerde lagen
+Add Output Module	Uitvoermodule toevoegen
+Preview	Voorvertoning
+Play Current Preview	Huidige voorvertoning afspelen
+Cache Frames When Idle	Frames in cache zetten bij inactiviteit
+Audio	Audio
+Save Frame As	Frame opslaan als
+Photoshop Layers...	Photoshop-lagen...
+ProEXR...	ProEXR...
+Copy Frame to Clipboard	Frame naar klembord kopiëren
+Pre-render...	Vooraf renderen...
+Save Current Preview...	Huidige voorvertoning opslaan...
+Open in Essential Graphics	Openen in Essential Graphics
+Responsive Design — Time	Responsief ontwerp — tijd
+Create Intro	Intro maken
+Create Outro	Outro maken
+Create Protected Region from Work Area	Beschermd gebied maken vanuit werkgebied
+Composition Flowchart	Compositie-stroomdiagram
+Composition Mini-Flowchart	Mini-stroomdiagram van compositie
+VR	VR
+Create VR Environment...	VR-omgeving maken...
+Extract Cubemap...	Cubemap extraheren...
+Layer	Laag
+Text	Tekst
+Light...	Licht...
+Camera...	Camera...
+Null Object	Null-object
+Shape Layer	Vormlaag
+Adjustment Layer	Aanpassingslaag
+Content-Aware Fill Layer...	Laag voor inhoudsbewust vullen...
+3D Primitive...	3D-primitief...
+Cube	Kubus
+Sphere	Bol
+Plane	Vlak
+Torus	Torus
+Cone	Kegel
+Cylinder	Cilinder
+Layer Settings...	Laaginstellingen...
+Open Layer	Laag openen
+Open Layer Source	Laagbron openen
+Mask	Masker
+New Mask	Nieuw masker
+Mask Shape...	Maskervorm...
+Mask Feather...	Maskerverzachting...
+Mask Opacity...	Maskerdekking...
+Mask Expansion...	Maskeruitbreiding...
+Reset Mask	Masker resetten
+Remove Mask	Masker verwijderen
+Remove All Masks	Alle maskers verwijderen
+Track Mask	Maskerspoor
+Mode	Modus
+Add	Optellen
+Subtract	Aftrekken
+Intersect	Snijden
+Lighten	Verlichten
+Darken	Verdonkeren
+Difference	Verschil
+Inverted	Omgekeerd
+Locked	Vergrendeld
+Motion Blur	Bewegingsonscherpte
+Same As Layer	Gelijk aan laag
+On	Aan
+Off	Uit
+Feather Falloff	Verzachtingsverloop
+Smooth	Vloeiend
+Linear	Lineair
+Unlock All Masks	Alle maskers ontgrendelen
+Lock Other Masks	Andere maskers vergrendelen
+Hide Locked Masks	Vergrendelde maskers verbergen
+Mask and Shape Path	Masker- en vormpad
+RotoBezier	RotoBezier
+Closed	Gesloten
+Convert To Bezier Path	Omzetten naar Bézier-pad
+Set First Vertex	Eerste hoekpunt instellen
+Free Transform Points	Punten vrij transformeren
+Quality	Kwaliteit
+Best	Beste
+Draft	Concept
+Wireframe	Draadframe
+Bilinear	Bilineair
+Bicubic	Bicubisch
+Switches	Schakelaars
+Hide Other Video	Andere video verbergen
+Show All Video	Alle video tonen
+Unlock All Layers	Alle lagen ontgrendelen
+Enable Expressions	Expressies inschakelen
+Disable Expressions	Expressies uitschakelen
+Shy	Verborgen
+Lock	Vergrendelen
+Video	Video
+Solo	Solo
+Effect	Effect
+Collapse	Samenvouwen
+Transform	Transformeren
+Reset	Resetten
+Anchor Point...	Ankerpunt...
+Position...	Positie...
+Scale...	Schaal...
+Orientation...	Oriëntatie...
+Rotation...	Rotatie...
+Opacity...	Dekking...
+Flip Horizontal	Horizontaal spiegelen
+Flip Vertical	Verticaal spiegelen
+Center In View	In beeld centreren
+Center Anchor Point in Layer Content	Ankerpunt centreren in laaginhoud
+Fit to Comp	Passend maken bij compositie
+Fit to Comp Width	Passend maken bij breedte van compositie
+Fit to Comp Height	Passend maken bij hoogte van compositie
+Auto-Orient...	Automatisch oriënteren...
+Time	Tijd
+Enable Time Remapping	Tijdherkartering inschakelen
+Time-Reverse Layer	Laag achterstevoren afspelen
+Time Stretch...	Tijd rekken...
+Freeze Frame	Stilstaand beeld
+Freeze On Last Frame	Laatste frame bevriezen
+Align Video to Data	Video uitlijnen op gegevens
+Frame Blending	Frame-mengen
+Frame Mix	Frame-mixen
+Pixel Motion	Pixelbeweging
+3D Layer	3D-laag
+Guide Layer	Hulplaag
+Environment Layer	Omgevingslaag
+Markers	Markeringen
+Add Marker	Markering toevoegen
+Update Markers From Source	Markeringen bijwerken vanuit bron
+Lock Markers	Markeringen vergrendelen
+Delete All Markers	Alle markeringen verwijderen
+Preserve Transparency	Transparantie behouden
+Blending Mode	Mengmodus
+Normal	Normaal
+Dissolve	Oplossen
+Dancing Dissolve	Dansend oplossen
+Multiply	Vermenigvuldigen
+Color Burn	Kleur inbranden
+Classic Color Burn	Klassiek kleur inbranden
+Linear Burn	Lineair inbranden
+Darker Color	Donkerdere kleur
+Screen	Schermen
+Color Dodge	Kleur ontwijken
+Classic Color Dodge	Klassiek kleur ontwijken
+Linear Dodge	Lineair ontwijken
+Lighter Color	Lichtere kleur
+Overlay	Ineenschuiven
+Soft Light	Zacht licht
+Hard Light	Hard licht
+Linear Light	Lineair licht
+Vivid Light	Levendig licht
+Pin Light	Spotlicht
+Hard Mix	Harde mix
+Classic Difference	Klassiek verschil
+Exclusion	Uitsluiting
+Divide	Delen
+Hue	Tint
+Saturation	Verzadiging
+Luminosity	Luminantie
+Stencil Alpha	Stencil-alfa
+Stencil Luma	Stencil-luma
+Silhouette Alpha	Silhouet-alfa
+Silhouette Luma	Silhouet-luma
+Alpha Add	Alfa optellen
+Luminescent Premul	Gloeiend voorvermenigvuldigd
+Next Blending Mode	Volgende mengmodus
+Previous Blending Mode	Vorige mengmodus
+Track Matte	Trackmat
+No Track Matte	Geen trackmat
+Alpha Matte	Alfamat
+Alpha Inverted Matte	Omgekeerde alfamat
+Luma Matte	Luma-mat
+Luma Inverted Matte	Omgekeerde luma-mat
+Matte with Layer Above	Mat met laag erboven
+Matte with Layer Below	Mat met laag eronder
+Layer Styles	Laagstijlen
+Layer Style Options...	Laagstijlopties...
+Convert to Editable Styles	Omzetten naar bewerkbare stijlen
+Remove All	Alles verwijderen
+Drop Shadow	Slagschaduw
+Inner Shadow	Binnenschaduw
+Outer Glow	Buitengloed
+Inner Glow	Binnengloed
+Bevel and Emboss	Afschuining en reliëf
+Satin	Satijn
+Color Overlay	Kleuroverlay
+Gradient Overlay	Verloopoverlay
+Stroke	Lijn
+Group Shapes	Vormen groeperen
+Ungroup Shapes	Vormen degroeperen
+Arrange	Ordenen
+Bring Layer to Front	Laag naar voren brengen
+Bring Layer Forward	Laag omhoog
+Send Layer Backward	Laag omlaag
+Send Layer to Back	Laag naar achteren brengen
+Reveal	Tonen
+Reveal Layer Source in Project	Laagbron in project tonen
+Reveal Layer in Project Flowchart	Laag in project-stroomdiagram tonen
+Reveal Composition in Project	Compositie in project tonen
+Reveal Expression Errors	Expressiefouten tonen
+Create	Maken
+Convert to Editable Text	Omzetten naar bewerkbare tekst
+Create Shapes from Text	Vormen maken van tekst
+Create Masks from Text	Maskers maken van tekst
+Create Shapes from Vector Layer	Vormen maken van vectorlaag
+Create Keyframes from Data	Keyframes maken van gegevens
+Null Controllers for Positional Points	Null-besturingselementen voor positiepunten
+Null Controllers for Path Points	Null-besturingselementen voor padpunten
+Nulls Following Path Points	Nulls die padpunten volgen
+Null Tracing Along Path	Null-spoor langs pad
+Create 3D Layer Instance	3D-laaginstantie maken
+Camera	Camera
+Create Camera from 3D View	Camera maken vanuit 3D-weergave
+Create Stereo 3D Rig	Stereo-3D-opstelling maken
+Create Orbit Null	Baan-null maken
+Create Cameras from 3D Model	Camera's maken uit 3D-model
+Link Focus Distance to Point of Interest	Brandpuntsafstand koppelen aan interessepunt
+Link Focus Distance to Layer	Brandpuntsafstand koppelen aan laag
+Set Focus Distance to Layer	Brandpuntsafstand instellen op laag
+Camera Settings...	Cameraleinstellingen...
+Reset 3D View	3D-weergave resetten
+Light	Licht
+Create Lights from 3D Model	Lichten maken uit 3D-model
+Control Light with Camera	Licht besturen met camera
+Create Environment Light Background Layer	Omgevingslichtachtergrondlaag maken
+Material	Materiaal
+Reveal Material Source in Project	Materiaalbron in project tonen
+Reset Material	Materiaal resetten
+Duplicate and Assign Material	Materiaal dupliceren en toewijzen
+Auto-trace...	Automatisch traceren...
+Pre-compose...	Vooraf samenstellen...
+Scene Edit Detection...	Scènewisseldetectie...
+Effect Controls	Effectbesturing
+Last Effect	Laatste effect
+Manage Effects...	Effecten beheren...
+Load Effect Plug-in...	Effect-plug-in laden...
+Load Plug-ins Through Helper...	Plug-ins laden via helper...
+Scan for Effect Helpers	Effecthelpers zoeken
+Animation	Animatie
+Save Animation Preset...	Animatievoorinstelling opslaan...
+Apply Animation Preset...	Animatievoorinstelling toepassen...
+Recent Animation Presets	Recente animatievoorinstellingen
+Clear Recent Presets	Recente voorinstellingen wissen
+Browse Presets...	Voorinstellingen bladeren...
+Text Animation Presets	Tekstanimatievoorinstellingen
+Typewriter	Typemachine
+Fade Up Characters	Tekens omhoog laten verschijnen
+Bounce In Words	Woorden met stuiter laten verschijnen
+Tracking In	Spatiëring laten verschijnen
+Scramble	Scramble
+Blur In	Verschijnen met vervaging
+Jitter	Trillen
+Drop In Lines	Regels laten vallen
+Add Keyframe	Keyframe toevoegen
+Toggle Hold Keyframe	Vasthoudend keyframe wisselen
+Mute Keyframes	Keyframes dempen
+Unmute Keyframes	Keyframes weer activeren
+Keyframe Interpolation...	Keyframe-interpolatie...
+Keyframe Velocity...	Keyframesnelheid...
+Keyframe Assistant	Keyframe-assistent
+Convert Audio to Keyframes	Audio omzetten in keyframes
+Convert Expression to Keyframes	Expressie omzetten in keyframes
+Easy Ease	Easy ease
+Easy Ease In	Easy ease in
+Easy Ease Out	Easy ease out
+Exponential Scale	Exponentiële schaal
+RPF Camera Import	RPF-cameraimport
+Sequence Layers...	Lagen sequencen...
+Time-Reverse Keyframes	Keyframes omgekeerd afspelen
+Animate Text	Tekst animeren
+Enable Per-character 3D	3D per teken inschakelen
+Anchor Point	Ankerpunt
+Position	Positie
+Scale	Schaal
+Skew	Scheefstand
+Rotation	Rotatie
+Opacity	Dekking
+All Transform Properties	Alle transformatie-eigenschappen
+Fill Color	Vulkleur
+RGB	RGB
+Brightness	Helderheid
+Stroke Color	Lijnkleur
+Stroke Width	Lijndikte
+Tracking	Spatiëring
+Line Anchor	Lijnanker
+Line Spacing	Regelafstand
+Character Offset	Tekenverschuiving
+Character Value	Tekenwaarde
+Blur	Vervaging
+Variable Font Axes	Variabele lettertype-assen
+Add Text Selector	Tekstselector toevoegen
+Range	Bereik
+Wiggly	Golvend
+Expression	Expressie
+Remove All Text Animators	Alle tekstanimators verwijderen
+Add Expression	Expressie toevoegen
+Add Property to Essential Graphics	Eigenschap aan Essential Graphics toevoegen
+Separate Dimensions	Dimensies scheiden
+Track Camera	Camera volgen
+Warp Stabilizer VFX	Warp Stabilizer VFX
+Track Motion	Bewegingsvolging
+Stabilize Motion	Beweging stabiliseren
+Track this Property	Deze eigenschap volgen
+Reveal Properties with Keyframes	Eigenschappen met keyframes tonen
+Reveal Properties with Animation	Eigenschappen met animatie tonen
+Reveal All Modified Properties	Alle gewijzigde eigenschappen tonen
+View	Weergave
+New Viewer	Nieuwe viewer
+Split with New Locked Viewer	Splitsen met nieuwe vergrendelde viewer
+Zoom In	Inzoomen
+Zoom Out	Uitzoomen
+Resolution	Resolutie
+Full	Volledig
+Half	Halve
+Third	Derde
+Quarter	Kwart
+Custom...	Aangepast...
+Use Display Color Management	Schermkleurbeheer gebruiken
+Simulate Output	Uitvoer simuleren
+No Output Simulation	Geen uitvoersimulatie
+HDTV (Rec. 709)	HDTV (Rec. 709)
+SDTV NTSC	SDTV NTSC
+SDTV PAL	SDTV PAL
+Legacy Macintosh RGB (Gamma 1.8)	Verouderde Macintosh-RGB (gamma 1,8)
+Internet Standard RGB (sRGB)	Internetstandaard-RGB (sRGB)
+UHDTV (Rec. 2020)	UHDTV (Rec. 2020)
+Display P3	Display P3
+Linear (1.0 Gamma)	Lineair (gamma 1,0)
+My Custom RGB...	Eigen RGB...
+Show Rulers	Linialen tonen
+Panel Background Color	Achtergrondkleur van paneel
+Black	Zwart
+Dark Gray	Donkergrijs
+Medium Gray (Default)	Middengrijs (standaard)
+Light Gray	Lichtgrijs
+White	Wit
+Custom	Aangepast
+Select Custom Background Color...	Aangepaste achtergrondkleur selecteren...
+Show Guides	Hulplijnen tonen
+Snap to Guides	Uitlijnen op hulplijnen
+Lock Guides	Hulplijnen vergrendelen
+Add Guide...	Hulplijn toevoegen...
+Add Percentage Guide...	Procentuele hulplijn toevoegen...
+Convert Guides to Percentage	Hulplijnen omzetten naar procenten
+Convert Guides to Pixels	Hulplijnen omzetten naar pixels
+Clear Guides	Hulplijnen wissen
+Import Guides...	Hulplijnen importeren...
+Export Guides...	Hulplijnen exporteren...
+Show Grid	Raster tonen
+Snap to Grid	Uitlijnen op raster
+Snapping	Uitlijnen
+View Options...	Weergaveopties...
+Show Layer Controls	Laagbesturing tonen
+Switch View Layout	Weergavelay-out wisselen
+1 View	1 weergave
+2 Views	2 weergaven
+4 Views	4 weergaven
+Share View Options	Weergaveopties delen
+Switch 3D View	3D-weergave wisselen
+Active Camera	Actieve camera
+Default	Standaard
+Left	Links
+Top	Boven
+Right	Rechts
+Bottom	Onder
+Custom View 1	Aangepaste weergave 1
+Custom View 2	Aangepaste weergave 2
+Custom View 3	Aangepaste weergave 3
+Assign Shortcut to 3D View	Sneltoets toewijzen aan 3D-weergave
+Switch to Last 3D View	Naar laatste 3D-weergave gaan
+Look at Selected Layers	Geselecteerde lagen bekijken
+Look at All Layers	Alle lagen bekijken
+Go to Time...	Naar tijd gaan...
+Enter Full Screen	Volledig scherm openen
+Window	Venster
+Workspace	Werkruimte
+Review	Beoordelen
+Learn	Leren
+Small Screen	Klein scherm
+Standard	Standaard
+All Panels	Alle panelen
+Effects	Effecten
+Essential Graphics	Essential Graphics
+Minimal	Minimaal
+Motion Tracking	Bewegingsvolging
+Paint	Schilderen
+Undocked Panels	Losgekoppelde panelen
+Reset to Saved Layout	Opgeslagen indeling herstellen
+Save Changes to this Workspace	Wijzigingen in deze werkruimte opslaan
+Save as New Workspace...	Opslaan als nieuwe werkruimte...
+Edit Workspaces...	Werkruimten bewerken...
+Assign Shortcut to Workspace	Sneltoets toewijzen aan werkruimte
+Align	Uitlijnen
+Brushes	Penselen
+Character	Teken
+Content-Aware Fill	Inhoudsbewust vullen
+Effects & Presets	Effecten en voorinstellingen
+Info	Info
+Video Scopes	Videoscopen
+Mask Interpolation	Maskerinterpolatie
+Media Browser	Mediabrowser
+Metadata	Metadata
+Motion Sketch	Bewegingsschets
+Paragraph	Alinea
+Progress	Voortgang
+Properties	Eigenschappen
+Script Console	Scriptconsole
+Smoother	Vloeiender
+Tools	Gereedschappen
+Tracker	Tracker
+Wiggler	Wiggler
+Flowchart	Stroomdiagram
+Footage	Beeldmateriaal
+Project	Project
+Render Queue	Renderwachtrij
+Timeline	Tijdlijn
+Create Nulls From Paths	Nulls maken van paden
+VR Comp Editor	VR-compositie-editor
+Help	Help
+Pulso Help...	Pulso Help...
+Scripting Help...	Scripthulp...
+Expression Reference...	Expressiereferentie...
+Effect Reference...	Effectreferentie...
+Animation Presets...	Animatievoorinstellingen...
+Keyboard Shortcuts...	Sneltoetsen...
+In-App Tutorials...	Zelfstudies in de app...
+Online Tutorials...	Online zelfstudies...
+System Compatibility Report...	Rapport systeemcompatibiliteit...
+Enable Logging	Logboekregistratie inschakelen
+Reveal Logging File	Logbestand tonen
+Provide Feedback...	Feedback geven...
+Nodalia Website	Nodalia-website
+Pulso Home Page	Pulso-startpagina
+Pulso on GitHub	Pulso op GitHub
+Open Demo Project	Demoproject openen
+Quick Set Anchor	Snel ankerpunt instellen
+Top Left	Linksboven
+Top Right	Rechtsboven
+Center	Midden
+Bottom Left	Linksonder
+Bottom Right	Rechtsonder
+Un-precompose	Precompositie ongedaan maken
+Install Effect Plug-in...	Effect-plug-in installeren...
+Install Effect Plug-in Bundle (Folder)...	Effect-plug-inbundel (map) installeren...
+Plug-in Library...	Plug-inbibliotheek...
+Click to sample color	Klik om kleur te samplen
+Add to favorites	Toevoegen aan favorieten
+Remove from favorites	Verwijderen uit favorieten
+   OK   	   OK\s\s\s
+  Delete  	  Verwijderen\s\s
+ Open Auto-Save 	 Automatisch opslaan openen\s
+(missing)	(ontbreekt)
+360 View Orientation	Oriëntatie 360°-weergave
+3:2 Pulldown: {}	3:2-pulldown: {}
+A clean-room, open-source compositor for motion graphics and visual effects: native on macOS, Windows and Linux, and in the browser. Part of the Nodalia family of creative apps.	Een clean-room, open-source compositor voor bewegingsgrafiek en visuele effecten: native op macOS, Windows en Linux, en in de browser. Onderdeel van de Nodalia-familie van creatieve apps.
+About Pulso	Over Pulso
+About...	Over...
+Active	Actief
+Active Camera ({})	Actieve camera ({})
+Alpha	Alfa
+Adapt Feature On Every Frame	Functie bij elk frame aanpassen
+Adaptive Sample Limit:	Adaptieve monsterlimiet:
+Add Animator	Animator toevoegen
+Add Comment	Opmerking toevoegen
+Add Formatting	Opmaak toevoegen
+Add Group	Groep toevoegen
+Add Mirror	Spiegel toevoegen
+Add Selected As	Geselecteerde toevoegen als
+Add a comment	Een opmerking toevoegen
+Add a shape, fill, stroke or path operation	Een vorm, vulling, lijn of padbewerking toevoegen
+Add to Composition	Aan compositie toevoegen
+Add to Favorites	Aan favorieten toevoegen
+Add:	Toevoegen:
+Adjust Exposure (stops)	Belichting aanpassen (stops)
+Adjust composition duration to the time span of the selected layers	Duur van compositie aanpassen aan tijdsduur van geselecteerde lagen
+Advanced	Geavanceerd
+Advanced 3D	Geavanceerd 3D
+Align Layers to:	Lagen uitlijnen op:
+All six face cameras turn together; the scene is not changed.	Alle zes gezichtscamera's draaien samen; de scène verandert niet.
+Anchor:	Anker:
+Aperture	Diafragma
+Appearance Mode	Weergavemodus
+Apply Dimensions:	Afmetingen toepassen:
+Apply Motion To:	Beweging toepassen op:
+Assign	Toewijzen
+Auto	Automatisch
+Auto-saves	Automatisch opslaan
+Background Color:	Achtergrondkleur:
+Blend Mode:	Mengmodus:
+Blur Level	Vervagingsniveau
+Boundary	Grens
+Browser Storage	Browseropslag
+Browse…	Bladeren…
+Brush Dynamics	Penseeldynamiek
+Caching frames	Frames in cache zetten
+Cancel	Annuleren
+Import Adobe After Effects Project	Adobe After Effects-project importeren
+Some parts of this project cannot be imported exactly (left out or changed):	Sommige delen van dit project kunnen niet exact worden geïmporteerd (weggelaten of gewijzigd):
+Import Anyway	Toch importeren
+Casts Shadows	Werpt schaduwen
+Change Renderer…	Renderer wijzigen…
+Changing a shortcut creates a custom preset; the default stays as it is.	Een sneltoets wijzigen maakt een aangepaste voorinstelling; de standaard blijft ongewijzigd.
+Channel	Kanaal
+Channel:	Kanaal:
+Chapter:	Hoofdstuk:
+Choose...	Kiezen...
+Classic 3D	Klassiek 3D
+Clear list	Lijst wissen
+Click a key to see its commands.	Klik op een toets om de bijbehorende commando's te zien.
+Click above the bar to add an opacity stop, below it to add a color stop.	Klik boven de balk om een dekkingsstop toe te voegen, eronder om een kleurstop toe te voegen.
+Click adds a point (½ height = no change)	Klikken voegt een punt toe (½ hoogte = geen wijziging)
+Click adds a point; drag one off to remove	Klikken voegt een punt toe; sleep er een weg om te verwijderen
+Click to make this viewer active	Klik om deze viewer actief te maken
+Click to reveal the expression in the timeline	Klik om de expressie in de tijdlijn te tonen
+Click to show the active composition here	Klik om hier de actieve compositie te tonen
+Click, then click in the Composition panel	Klik, en klik daarna in het paneel Compositie
+Clone Options	Kloonopties
+Clone Source Overlay:	Overlay van klonenbron:
+Close Panel	Paneel sluiten
+Close tutorial	Zelfstudie sluiten
+Color Depth: {}	Kleurdiepte: {}
+Color:	Kleur:
+Colour map	Kleurenkaart
+Columns	Kolommen
+Comment:	Opmerking:
+Community	Community
+Composition Name:	Naam van compositie:
+Composition Settings ▸ 3D Renderer	Compositie-instellingen ▸ 3D-renderer
+Composition Settings…	Compositie-instellingen…
+Composition marker bin: drag a marker to the time ruler	Markerbak van compositie: sleep een markering naar de tijdlineaal
+Cone Angle	Kegelhoek
+Cone Feather	Kegelverzachting
+Constrain Proportions	Verhoudingen behouden
+Continuous (Lock Outgoing to Incoming)	Continu (uitgaand vergrendelen op inkomend)
+Cue Point	Cuepunt
+Current Render	Huidige render
+Dark	Donker
+Dark Theme	Donker thema
+Darker	Donkerder
+Default Output:	Standaarduitvoer:
+Default: {}	Standaard: {}
+Defaults	Standaardinstellingen
+Delete	Verwijderen
+Delete Selected Points	Geselecteerde punten verwijderen
+Delete selected project items	Geselecteerde projectonderdelen verwijderen
+Delete this template	Deze sjabloon verwijderen
+Depth of Field	Scherptediepte
+Distribute Layers:	Lagen verdelen:
+Don't Recover	Niet herstellen
+Don't Save	Niet opslaan
+Double-click a layer to open it in the Layer panel	Dubbelklik op een laag om die in het paneel Laag te openen
+Double-click footage in the Project panel to open it here	Dubbelklik op beeldmateriaal in het paneel Project om het hier te openen
+Double-click to edit the comment	Dubbelklik om de opmerking te bewerken
+Download	Downloaden
+Drag properties here from the timeline,\nor use Animation > Add Property to Essential Graphics.	Sleep eigenschappen hierheen vanuit de tijdlijn,\nof gebruik Animatie > Eigenschap aan Essential Graphics toevoegen.
+Drag to change	Sleep om te wijzigen
+Drag to create a guide	Sleep om een hulplijn te maken
+Drag to slip the source	Sleep om de bron te verschuiven
+Drop Frame	Drop-frame
+Edit Value…	Waarde bewerken…
+Remove Expression	Expressie verwijderen
+Duration:	Duur:
+Edit Gradient…	Verloop bewerken…
+Edit Target: {}	Bewerkingsdoel: {}
+Pulso didn't quit normally last time.	Pulso is de vorige keer niet normaal afgesloten.
+Effects & Presets options	Opties voor effecten en voorinstellingen
+Copy Presets Folder Path	Pad van voorinstellingenmap kopiëren
+Copy Source Path	Bronpad kopiëren
+Effects: {}	Effecten: {}
+EXR Bit Depth: {}	EXR-bitdiepte: {}
+EXR Compression: {}	EXR-compressie: {}
+EXR Compression: {} (lossy)	EXR-compressie: {} (verliesgevend)
+EXR Compression: {} (uncompressed at float)	EXR-compressie: {} (ongecomprimeerd in float)
+Empty folder	Lege map
+Enable Depth of Field	Scherptediepte inschakelen
+Enable Expression	Expressie inschakelen
+Enhance	Verbeteren
+Essential Properties — {}	Essentiële eigenschappen — {}
+Event	Gebeurtenis
+Export Template…	Sjabloon exporteren…
+Expression Language Menu	Menu expressietaal
+Expression pick whip: drag onto a property	Expressie-pick whip: sleep naar een eigenschap
+Expression:	Expressie:
+Eyedropper: click, then click in the Composition panel	Pipet: klik, en klik daarna in het paneel Compositie
+Falloff	Verloop
+Falloff Distance	Verloopafstand
+Favorites	Favorieten
+Field Render: {}	Veldrender: {}
+Figures	Figuren
+Fill Target	Vuldoel
+Finished	Voltooid
+Flowchart: {}	Stroomdiagram: {}
+Focus Distance	Brandpuntsafstand
+Follow Feature Rotation and Scale	Rotatie en schaal van functie volgen
+Footage: {}	Beeldmateriaal: {}
+Format: {}	Indeling: {}
+Frame Aspect Ratio: {}	Beeldverhouding van frame: {}
+Frame Blending: {}	Frame-mengen: {}
+Frame Rate:	Framesnelheid:
+Resolution:	Resolutie:
+Frame Render Time  {}ms	Renderingstijd per frame  {}ms
+Frame Target:	Doelframe:
+Freeze	Bevriezen
+Gradient Editor	Verloopeditor
+Grid	Raster
+Guide Layers: {}	Hulplagen: {}
+Guides	Hulplijnen
+Height:	Hoogte:
+Hide This	Dit verbergen
+Histogram	Histogram
+Hold In Place	Op plaats houden
+Home	Start
+If Confidence is Below	Als betrouwbaarheid lager is dan
+Import and Add to Composition	Importeren en aan compositie toevoegen
+Imported media	Geïmporteerde media
+Influence:	Invloed:
+Install from File…	Installeren uit bestand…
+Intensity	Intensiteit
+Key: {}	Toets: {}
+LEARN	LEREN
+Label Colors and Names:	Labelkleuren en -namen:
+Label:	Label:
+Latest auto-save: {}	Laatste automatische opslag: {}
+Layer controls	Laagbesturing
+Layer:	Laag:
+Layer: {}	Laag: {}
+Leave all attributes in "{}"	Alle kenmerken in "{}" laten staan
+Licence: {}	Licentie: {}
+Ligatures	Ligaturen
+Light Theme	Licht thema
+Light Type	Lichttype
+Lighter	Lichter
+Link Selected Property	Geselecteerde eigenschap koppelen
+Location:	Locatie:
+Lock Aspect Ratio to {}	Beeldverhouding vergrendelen op {}
+Lock to Zoom	Vergrendelen op zoom
+Locked: {} — {}	Vergrendeld: {} — {}
+Log:	Logboek:
+Loop (Trace Path)	Lus (pad volgen)
+MIT OR Apache-2.0 • Fonts: Inter, JetBrains Mono (OFL)	MIT OR Apache-2.0 • Lettertypen: Inter, JetBrains Mono (OFL)
+Magnification ratio popup	Pop-up met vergrotingsverhouding
+Make Comp Size	Compositieformaat aanmaken
+Masks	Maskers
+Maximize Panel	Paneel maximaliseren
+Media Replacement	Mediavervanging
+Mesh:	Mesh:
+Diameter:	Diameter:
+Method Used: {}    Average Error: {} pixels	Gebruikte methode: {}    Gemiddelde fout: {} pixels
+Models folder: {}	Modelmap: {}
+Modifiers:	Modificaties:
+More	Meer
+More Nodalia apps	Meer Nodalia-apps
+More tutorials	Meer zelfstudies
+Motion Blur: {}	Bewegingsonscherpte: {}
+Motion Sketch: drag to record	Bewegingsschets: sleep om op te nemen
+Move Down	Omlaag verplaatsen
+Move Up	Omhoog verplaatsen
+Move to Project Root	Naar projectroot verplaatsen
+Name	Naam
+Name:	Naam:
+Navigation	Navigatie
+New Comp from Selection	Nieuwe compositie uit selectie
+Replace with Precomposition	Vervangen door precompositie
+New Duration:	Nieuwe duur:
+New composition name:	Nieuwe naam van compositie:
+New from Render Queue item:	Nieuw uit renderwachtrijonderdeel:
+New from Template	Nieuw uit sjabloon
+Next	Volgende
+Nice work. Pick another tutorial on the Home screen's Learn tab.	Goed gedaan. Kies een andere zelfstudie op het tabblad Leren van het startscherm.
+No VR environments yet. Create one with Composition ▸ VR ▸ Create VR Environment…	Nog geen VR-omgevingen. Maak er een met Compositie ▸ VR ▸ VR-omgeving maken…
+No audio layer selected	Geen audiolaag geselecteerd
+No background jobs running	Geen achtergrondtaken actief
+No composition markers	Geen compositiemarkeringen
+No device list from this host; the system default output is used.	Deze host leverde geen apparatenlijst; de standaarduitvoer van het systeem wordt gebruikt.
+No layer selected	Geen laag geselecteerd
+No matching effects or presets	Geen overeenkomende effecten of voorinstellingen
+No matching fonts	Geen overeenkomende lettertypen
+Rescan Fonts	Lettertypen opnieuw scannen
+Variable fonts only	Alleen variabele lettertypen
+No nested compositions	Geen geneste composities
+No shortcut	Geen sneltoets
+No unlocked layer selected	Geen ontgrendelde laag geselecteerd
+No video	Geen video
+Not applied: tick it in the list to add it.	Niet toegepast: vink het aan in de lijst om het toe te voegen.
+Not assigned	Niet toegewezen
+Note: Shadows are only cast from layers with Cast Shadows enabled.	Let op: schaduwen worden alleen geworpen door lagen met Werpt schaduwen ingeschakeld.
+Notify	Melden
+OK	OK
+Offset:	Verschuiving:
+On ({}) stop:	Bij stop ({}):
+One-Node Camera	Eén-knooppunt-camera
+Opacity:	Dekking:
+Open Composition	Compositie openen
+used once	één keer gebruikt
+used {} times	{} keer gebruikt
+Compositions that use this item	Composities die dit onderdeel gebruiken
+Open Last Saved Project	Laatst opgeslagen project openen
+Open New Composition	Nieuwe compositie openen
+Open Output	Uitvoer openen
+Open a composition to build Essential Graphics	Open een compositie om Essential Graphics te maken
+Open a composition to see its scopes	Open een compositie om de scopes te zien
+Open a composition to track motion.	Open een compositie om beweging te volgen.
+Opus Tuning: {}	Opus-afstemming: {}
+Original Duration:	Oorspronkelijke duur:
+Output Cycle: {}	Uitvoercyclus: {}
+Output To:	Uitvoer naar:
+Parameter Name:	Parameternaam:
+Parent pick whip: drag onto a layer	Pick whip van ouder: sleep naar een laag
+Track Matte pick whip: drag onto a layer	Pick whip van trackmat: sleep naar een laag
+Pixel Aspect Ratio:	Pixelbeeldverhouding:
+Play/Stop	Afspelen/stoppen
+Playing on Video Preview	Afspelen in videovoorvertoning
+Post-Render Action: {}	Actie na renderen: {}
+Preserve frame rate when nested or in render queue	Framesnelheid behouden bij nesten of in renderwachtrij
+Preserve resolution when nested	Resolutie behouden bij nesten
+Preset	Voorinstelling
+Preset:	Voorinstelling:
+Presets	Voorinstellingen
+Previous	Vorige
+Primary:	Primair:
+Process Before Match	Verwerken voor matching
+Profile: {}	Profiel: {}
+Project color depth: click to cycle 8/16/32 bpc, Alt-click for Project Settings	Projectkleurdiepte: klik om te wisselen tussen 8/16/32 bpc, Alt-klik voor projectinstellingen
+Project: {}	Project: {}
+Projects	Projecten
+Property pick whip: drag onto a property	Pick whip van eigenschap: sleep naar een eigenschap
+Protected Region	Beschermd gebied
+Proxy Use: {}	Proxygebruik: {}
+Push All to Comp	Alles naar compositie pushen
+Radius	Straal
+Rate Control: {}	Snelheidsregeling: {}
+Recent	Recent
+Recording	Opnemen
+Remove	Verwijderen
+Rename	Hernoemen
+Render: {} ms  •  UI {} fps{}	Render: {} ms  •  UI {} fps{}
+Renderer:	Renderer:
+Request Persistent Storage	Persistente opslag aanvragen
+Reset Labels	Labels resetten
+Reset Preset	Voorinstelling resetten
+Reset to Default	Terugzetten naar standaard
+Resolution/Down Sample Factor Popup	Pop-up resolutie/onderbemonsteringsfactor
+Restore Panel Size	Paneelgrootte herstellen
+Revert All	Alles terugzetten
+Roman Hanging Punctuation	Romeinse hangende leestekens
+Roving:	Verspringend:
+Ruler zero point (drag to move, double-click to reset)	Nulpunt van liniaal (sleep om te verplaatsen, dubbelklik om te resetten)
+Rulers	Linialen
+Run	Uitvoeren
+Sample Format: {}	Samplingindeling: {}
+Samples Per Frame:	Samples per frame:
+Save from #{}	Opslaan vanaf #{}
+Saved {}	Opgeslagen {}
+Script… (⌘/Ctrl+Enter runs)	Script… (⌘/Ctrl+Enter voert uit)
+Search commands or shortcuts	Commando's of sneltoetsen zoeken
+Select	Selecteren
+Select a command to change its shortcut.	Selecteer een commando om de sneltoets te wijzigen.
+Select a layer to see its effects	Selecteer een laag om de effecten te zien
+Select a layer to see its properties	Selecteer een laag om de eigenschappen te zien
+({}) Selected Objects	({}) geselecteerde objecten
+Select a layer with a mask or shape path (or the path property), or Puppet pins.	Selecteer een laag met een masker of vormpad (of de padeigenschap), of marionet-pinnen.
+Select a text layer	Selecteer een tekstlaag
+Select an item in the Project panel	Selecteer een item in het paneel Project
+Select animated properties to show them in the Graph Editor	Selecteer geanimeerde eigenschappen om ze in de grafiekeditor te tonen
+Select the leader pin, then Shift-click the pins that should trail it (hair, cloth, tails)	Selecteer de leidende pin, en Shift-klik daarna op de pinnen die erachteraan moeten (haar, stof, staarten)
+Set Ground Plane and Origin	Grondvlak en oorsprong instellen
+Set Paint Colors to Black and White (D)	Verfkleuren op zwart en wit zetten (D)
+Settings	Instellingen
+Settings Name:	Naam van instellingen:
+Shadow Darkness	Schaduwdonkerte
+Shadow Diffusion	Schaduwdiffusie
+Shadows	Schaduwen
+Shape…	Vorm…
+Show	Tonen
+Show Layer Name	Laagnaam tonen
+Show Source Name	Bronnaam tonen
+Show me	Laat het me zien
+Show:	Tonen:
+Shutter Angle:	Sluiterhoek:
+Shutter Phase:	Sluiterfase:
+Size	Grootte
+Skip	Overslaan
+Snapping options	Uitlijnopties
+Solo Supported Properties	Alleen ondersteunde eigenschappen
+Solo Switches: {}	Solo-schakelaars: {}
+Spacing:	Spatiëring:
+Spatial Interpolation:	Ruimtelijke interpolatie:
+Speed:	Snelheid:
+Start Timecode:	Starttimecode:
+Start: {}   Duration: {}	Start: {}   Duur: {}
+Step {} of {}: {}	Stap {} van {}: {}
+Stop	Stoppen
+Stop {} at {}°	Stop {} op {}°
+Stored in: {}	Opgeslagen in: {}
+Stretch	Uitrekken
+Stretch Factor:	Uitrekfactor:
+Stylistic Sets	Stilistische sets
+Subpixel Positioning	Subpixelpositionering
+Swap Colors	Kleuren omwisselen
+Swap Paint Colors (X)	Verfkleuren omwisselen (X)
+Sync with System	Synchroniseren met systeem
+System Default	Systeemstandaard
+Template name	Sjabloonnaam
+Template: {}\n{}	Sjabloon: {}\n{}
+Temporal Interpolation:	Temporele interpolatie:
+The Media Browser is not available here (use File ▸ Import)	De Mediabrowser is hier niet beschikbaar (gebruik Bestand ▸ Importeren)
+The OpenEXR layer shown in red, green, blue and alpha	De OpenEXR-laag getoond in rood, groen, blauw en alfa
+The render queue is empty.	De renderwachtrij is leeg.
+These adjacent keyframes cannot interpolate because their stop counts differ.	Deze aangrenzende keyframes kunnen niet interpoleren omdat hun aantal stops verschilt.
+This ScriptUI panel has closed	Dit ScriptUI-paneel is gesloten
+This change will create a new solid for this layer.	Deze wijziging maakt een nieuw volume voor deze laag.
+Time Stretch…	Tijd rekken…
+Time:	Tijd:
+Time: {}	Tijd: {}
+Title/Action Safe	Titel-/actieveilig gebied
+Title/action safe	Titel-/actieveilig
+Toggle Switches / Modes	Schakelaars / modi wisselen
+Track Name:	Naam van track:
+Trained models are available in the desktop app; the browser uses the classic engine.	Getrainde modellen zijn beschikbaar in de desktopapp; de browser gebruikt de klassieke engine.
+Transparency grid	Transparantieraster
+Tutorial complete	Zelfstudie voltooid
+Two-Node Camera	Twee-knooppunt-camera
+Type	Type
+Type a command or effect…	Typ een commando of effect…
+URL:	URL:
+Undock Panel	Paneel losmaken
+Move Panel to New Window	Paneel naar nieuw venster verplaatsen
+Move Panel to Main Window	Paneel naar hoofdvenster verplaatsen
+Unfreeze	Ontdooien
+Unlink {}	{} ontkoppelen
+Use this option to place the currently selected layers together into a new intermediate composition.	Gebruik deze optie om de geselecteerde lagen samen te plaatsen in een nieuwe tussencompositie.
+VR Environments	VR-omgevingen
+Value:	Waarde:
+Selector: Range	Selector: Bereik
+Selector: Wiggly	Selector: Golvend
+Selector: Expression	Selector: Expressie
+Property: {}	Eigenschap: {}
+Variable Font Axes: {}	Variabele lettertype-assen: {}
+Video Codec: {}	Videocodec: {}
+View:	Weergave:
+Welcome to Pulso	Welkom bij Pulso
+Width:	Breedte:
+You can undo this.	Dit kun je ongedaan maken.
+You can't undo this.	Dit kun je niet ongedaan maken.
+Your changes will be lost if you don't save them.	Je wijzigingen gaan verloren als je ze niet opslaat.
+Zoom	Zoom
+built-in	ingebouwd
+frames per second	frames per seconde
+template name	sjabloonnaam
+{} x {}, {}MB per 8bpc frame	{} x {}, {} MB per frame van 8 bpc
+{} — coming soon	{} — komt binnenkort
+{} — double-click to open, {}-click to reveal	{} — dubbelklik om te openen, {}-klik om te tonen
+⌘/Ctrl-drag a pin to record its motion	⌘/Ctrl-slepen van een pin om de beweging ervan op te nemen
+▣ {}	▣ {}
+⚠ {} is used by:	⚠ {} wordt gebruikt door:
+3D Reference Axes	3D-referentieassen
+Affect all layers that use this solid	Alle lagen die dit volume gebruiken beïnvloeden
+Choose grid and guide options	Raster- en hulplijnopties kiezen
+Colorize	Kleuren
+Fit	Passend
+Fit up to 100%	Passend tot 100%
+Only this layer uses this solid.	Alleen deze laag gebruikt dit volume.
+Proportional Grid	Proportioneel raster
+Region of Interest	Interessegebied
+Reset Exposure	Belichting resetten
+Show Channel and Color Management Settings	Kanaal- en kleurbeheerinstellingen tonen
+Show Snapshot (hold)	Momentopname tonen (vasthouden)
+Take Snapshot	Momentopname maken
+Toggle Mask and Shape Path Visibility	Zichtbaarheid van masker en vormpad wisselen
+Toggle Transparency Grid	Transparantieraster wisselen
+16 bits per channel	16 bits per kanaal
+32 bits per channel (float)	32 bits per kanaal (float)
+8 bits per channel	8 bits per kanaal
+Adaptive Resolution	Adaptieve resolutie
+Adobe-style built-in	Ingebouwd in Adobe-stijl
+Current Settings	Huidige instellingen
+Disable Per-character 3D	3D per teken uitschakelen
+Fast Draft	Snel concept
+Fast Previews (Draft 3D, Faster Effects)	Snelle voorvertoningen (3D in concept, snellere effecten)
+Import Image Sequence	Beeldreeks importeren
+Import PDF / Illustrator File	PDF- / Illustrator-bestand importeren
+Import Photoshop File	Photoshop-bestand importeren
+Interpret Unlabeled Alpha As	Niet-gelabelde alfa interpreteren als
+Report an Issue	Een probleem melden
+GPU Acceleration ({})	GPU-versnelling ({})
+Software Rendering	Softwarerendering
+OCIO (built-in ACES config)	OCIO (ingebouwde ACES-configuratie)
+Off (Final Quality)	Uit (definitieve kwaliteit)
+OpenGL (compatibility)	OpenGL (compatibiliteit)
+Opus Bitrate: {} kbps	Opus-bitrate: {} kbps
+RGB Straight	RGB niet-voorvermenigvuldigd
+Tone map	Toonmapping
+Use In-Window Menu Bar on macOS	Menubalk in het venster gebruiken op macOS
+sRGB IEC61966-2.1 (default)	sRGB IEC61966-2.1 (standaard)
+Open Project…	Project openen…
+Pulso home page	Pulso-startpagina
+Motion graphics and visual effects · version {}	Bewegingsgrafiek en visuele effecten · versie {}
+New Composition	Nieuwe compositie
+Import Footage…	Beeldmateriaal importeren…
+Filter recent files	Recente bestanden filteren
+NAME	NAAM
+OPENED	GEOPEND
+SIZE	GROOTTE
+KIND	SOORT
+Your recent files will show here	Je recente bestanden verschijnen hier
+Create a new project, or open the demo project to look around.	Maak een nieuw project of open het demoproject om rond te kijken.
+No recent files match the filter	Geen recente bestanden komen overeen met het filter
+Try another name or folder.	Probeer een andere naam of map.
+Just now	Zojuist
+Yesterday	Gisteren
+{} minute ago	{} minuut geleden
+{} minutes ago	{} minuten geleden
+{} hour ago	{} uur geleden
+{} hours ago	{} uur geleden
+{} day ago	{} dag geleden
+{} days ago	{} dagen geleden
+Pulso project	Pulso-project
+After Effects project	After Effects-project
+Lottie animation	Lottie-animatie
+General	Algemeen
+Language	Taal
+Levels of Undo	Aantal niveaus ongedaan maken
+Path Point and Handle Size	Grootte van padpunten en handgrepen
+Recent Projects Shown	Getoonde recente projecten
+Options	Opties
+Show Tool Tips	Infotips tonen
+Create Layers at Composition Start Time	Lagen maken op begintijd van de compositie
+Switches Affect Nested Comps	Schakelaars beïnvloeden geneste composities
+Default Spatial Interpolation to Linear	Ruimtelijke interpolatie standaard lineair
+Preserve Constant Vertex and Feather Point Count when Editing Masks	Vast aantal hoekpunten en sluitpunten behouden bij bewerken van maskers
+Synchronize Time of All Related Items	Tijd van alle gerelateerde items synchroniseren
+Expression Pick Whip Writes Compact English	Pick whip voor expressies schrijft compact Engels
+Create Split Layers Above Original Layer	Gesplitste lagen boven de oorspronkelijke laag maken
+Use System Color Picker	Kleurkiezer van het systeem gebruiken
+Pulso always uses its own colour picker (the same on every platform and the web).	Pulso gebruikt altijd zijn eigen kleurkiezer (op elk platform en op het web hetzelfde).
+Startup & Repair	Opstarten en herstellen
+Show Home Screen When Launching	Startscherm tonen bij het opstarten
+Show the Loading Banner	Laadbanner tonen
+Keep the banner on screen	Banner in beeld houden
+Until the app is ready	Tot de app klaar is
+At least 1 s	Minstens 1 s
+At least 2 s	Minstens 2 s
+At least 3 s	Minstens 3 s
+At least 5 s	Minstens 5 s
+Starting…	Opstarten…
+Show Home Screen When Opening a Project	Startscherm tonen bij het openen van een project
+Offer to Open the Latest Auto-Save After a Crash	Na een crash aanbieden het laatste automatisch opgeslagen bestand te openen
+Window Graphics	Venstergrafiek
+Automatic	Automatisch
+Window Graphics applies from the next launch. When the graphics driver stops Pulso as its window opens, the next launch switches to OpenGL.	Venstergrafiek wordt toegepast vanaf de volgende start. Als het grafische stuurprogramma Pulso stopt bij het openen van het venster, schakelt de volgende start over naar OpenGL.
+Repair	Herstellen
+Reset Settings	Instellingen resetten
+Reset Keyboard Shortcuts	Sneltoetsen resetten
+Empty Disk Cache	Schijfcache leegmaken
+New Project Loads Template	Nieuw project laadt een sjabloon
+Template Project	Sjabloonproject
+Auto-Save	Automatisch opslaan
+Automatically Save Projects	Projecten automatisch opslaan
+Save Every	Opslaan elke
+Minutes	Minuten
+Maximum Project Versions	Maximaal aantal projectversies
+Auto-Save Location	Locatie automatisch opslaan
+Next to Project	Naast het project
+Custom Location	Aangepaste locatie
+Save When Starting Render Queue	Opslaan bij starten van renderwachtrij
+Save Now	Nu opslaan
+Motion Path	Bewegingspad
+All Keyframes	Alle keyframes
+No Motion Path	Geen bewegingspad
+No More Than (Seconds)	Niet meer dan (seconden)
+No More Than (Keyframes)	Niet meer dan (keyframes)
+Seconds	Seconden
+Keyframes	Keyframes
+Display	Weergave
+Show Rendering Progress in Info Panel and Flowchart	Renderingvoortgang tonen in paneel Info en stroomdiagram
+Hardware Accelerate Composition, Layer and Footage Panels	Hardwareversnelling voor de panelen Compositie, Laag en Beeldmateriaal
+Panels are always drawn by the GPU (wgpu).	Panelen worden altijd door de GPU (wgpu) getekend.
+Previews	Voorvertoningen
+Adaptive Resolution Limit	Limiet voor adaptieve resolutie
+Show Internal Wireframes	Interne draadframes tonen
+Viewer Zoom Quality	Zoomkwaliteit van viewer
+Faster	Sneller
+More Accurate	Nauwkeuriger
+Display Color Space	Kleurruimte van weergave
+GPU Information...	GPU-informatie...
+Appearance	Weergave
+UI Scale	Schaal van gebruikersinterface
+Labels and Colors	Labels en kleuren
+Use Label Color for Layer Handles and Paths	Labelkleur gebruiken voor laaghandgrepen en -paden
+Use Label Color for Related Tabs	Labelkleur gebruiken voor gerelateerde tabbladen
+Cycle Mask Colors	Maskerkleuren laten wisselen
+Use Gradients	Verlopen gebruiken
+Menu Bar	Menubalk
+Grids & Guides	Rasters en hulplijnen
+Gridline Every	Rasterlijn elke
+Subdivisions	Onderverdelingen
+Style	Stijl
+Lines	Lijnen
+Dashed Lines	Gestreepte lijnen
+Dots	Stippen
+Horizontal	Horizontaal
+Vertical	Verticaal
+Safe Margins	Veilige marges
+Action-safe	Actieveilig
+Title-safe	Titelveilig
+Labels	Labels
+Text Engine	Tekstengine
+Latin	Latijns
+South Asian and Middle Eastern	Zuid-Aziatisch en Midden-Oosters
+Show Font Preview	Lettertypevoorbeeld tonen
+Number of Recent Fonts to Display	Aantal recente lettertypen om te tonen
+Show Font Names in English	Lettertypenamen in het Engels tonen
+Still Footage	Stilstaand beeldmateriaal
+Length of Composition	Duur van compositie
+Duration (Seconds)	Duur (seconden)
+Still Duration	Duur van stilstaand beeld
+Sequence Footage	Reeksbeeldmateriaal
+Report Missing Frames	Ontbrekende frames melden
+Automatically Reload Footage	Beeldmateriaal automatisch opnieuw laden
+Non-Sequence Footage	Beeldmateriaal dat geen reeks is
+All Footage	Al het beeldmateriaal
+Ask User	Gebruiker vragen
+Guess	Raden
+Ignore	Negeren
+Straight	Niet-voorvermenigvuldigd
+Premultiplied	Voorvermenigvuldigd
+Default Drag Import As	Standaard importeren bij slepen als
+Composition - Retain Layer Sizes	Compositie - laagformaten behouden
+Default Output Folder	Standaard uitvoermap
+Segment Sequences	Reeksen segmenteren
+Files per Segment	Bestanden per segment
+files	bestanden
+Segment Movie Files	Filmbestanden segmenteren
+Segment Size	Segmentgrootte
+Append Bit Depth to File Name	Bitdiepte toevoegen aan bestandsnaam
+Audio Hardware	Audiohardware
+Preview Sample Rate	Bemonsteringsfrequentie voorvertoning
+Audio Output Mapping	Audio-uitvoertoewijzing
+channel	kanaal
+Disk	Schijf
+Disk Cache	Schijfcache
+Enable Disk Cache	Schijfcache inschakelen
+Maximum Disk Cache Size	Maximale grootte van schijfcache
+Disk Cache Folder	Map van schijfcache
+Media Cache	Mediacache
+Database and Cache Folder	Map van database en cache
+Conformed Audio Folder	Map van geconformeerd audio
+Memory & CPU	Geheugen en processor
+RAM Reserved for Other Applications	RAM gereserveerd voor andere toepassingen
+Cache Budgets	Cachebudgetten
+Layer Cache	Laagcache
+Footage Frame Cache	Cache van beeldmateriaalframes
+Preview (RAM) Cache	Voorvertoningscache (RAM)
+Reduce Cache Size When System Is Low on Memory	Cachegrootte verkleinen wanneer het systeem weinig geheugen heeft
+GPU Frames Rendered at Once	GPU-frames tegelijk gerenderd
+Enable Video Preview Output	Uitvoer van videovoorvertoning inschakelen
+Video Device	Videoapparaat
+Floating Window	Zwevend venster
+Full Screen	Volledig scherm
+Video Output During Playback	Videouitvoer tijdens afspelen
+Mirror on Computer Monitor	Spiegelen op computerscherm
+Disable Video Output When in Background	Videouitvoer uitschakelen wanneer op de achtergrond
+Default 3D Renderer	Standaard 3D-renderer
+Show 3D Reference Axes	3D-referentieassen tonen
+Extended Viewer	Uitgebreide viewer
+Realtime Shadows in Draft	Realtime schaduwen in concept
+Scripting & Expressions	Scripts en expressies
+Application Scripting	Scripts van de toepassing
+Allow Scripts to Write Files and Access Network	Scripts toestaan bestanden te schrijven en het netwerk te gebruiken
+Warn User When Executing Files	Gebruiker waarschuwen bij het uitvoeren van bestanden
+Enable JavaScript Debugger	JavaScript-debugger inschakelen
+Expressions Editor	Expressie-editor
+Font Size	Lettergrootte
+Syntax Highlighting	Syntaxiskleuring
+Line Numbers	Regelnummers
+Auto-complete	Automatisch aanvullen
+Bracket Matching	Haakjes bij elkaar zoeken
+Word Wrap	Automatische terugloop
+Show Expression Error Banner	Foutbanner voor expressies tonen
+Expressions use the JavaScript engine. Script errors report their file and line in the Script Console; there is no step debugger.	Expressies gebruiken de JavaScript-engine. Scriptfouten melden bestand en regel in de scriptconsole; er is geen stapsgewijze debugger.
+Roto Brush	Roto-penseel
+Segmentation Model	Segmentatiemodel
+Roto Brush 2.0 and 3.0 use the model chosen here (Version 1.0 always uses the classic engine). Models are open source, downloaded only when you ask, and checked against their published SHA-256.	Roto-penseel 2.0 en 3.0 gebruiken het hier gekozen model (versie 1.0 gebruikt altijd de klassieke engine). Modellen zijn open source, worden alleen gedownload als je erom vraagt en worden gecontroleerd met hun gepubliceerde SHA-256.
+Face Tracking	Gezichtsvolging
+Face Model	Gezichtsmodel
+Face tracking in the Tracker panel (Outline Only and Detailed Features) uses the model chosen here. Models are open source, downloaded only when you ask, and checked against their published SHA-256.	Gezichtsvolging in het paneel Tracker (Alleen contour en Gedetailleerde kenmerken) gebruikt het hier gekozen model. Modellen zijn open source, worden alleen gedownload als je erom vraagt en worden gecontroleerd met hun gepubliceerde SHA-256.
+Match System	Systeem volgen
+Stored, but not used by Pulso yet	Opgeslagen, maar nog niet gebruikt door Pulso
+Total Offset	Totale verschuiving
+Per Layer	Per laag
+Track	Spoor
+Selection Tool	Selectiegereedschap
+Hand Tool	Handgereedschap
+Zoom Tool	Zoomgereedschap
+Orbit Around Cursor Tool	Gereedschap Rond cursor draaien
+Pan Under Cursor Tool	Gereedschap Verschuiven onder cursor
+Dolly Towards Cursor Tool	Gereedschap Dolly naar cursor
+Rotation Tool	Draaigereedschap
+Pan Behind (Anchor Point) Tool	Gereedschap Achter verschuiven (ankerpunt)
+Rectangle Tool	Rechthoekgereedschap
+Rounded Rectangle Tool	Gereedschap Afgeronde rechthoek
+Ellipse Tool	Ellipsegereedschap
+Polygon Tool	Veelhoekgereedschap
+Star Tool	Stergereedschap
+Pen Tool	Pengereedschap
+Add Vertex Tool	Gereedschap Hoekpunt toevoegen
+Delete Vertex Tool	Gereedschap Hoekpunt verwijderen
+Convert Vertex Tool	Gereedschap Hoekpunt converteren
+Mask Feather Tool	Gereedschap Maskerverzachting
+Horizontal Type Tool	Gereedschap Horizontale tekst
+Vertical Type Tool	Gereedschap Verticale tekst
+Brush Tool	Penseelgereedschap
+Clone Stamp Tool	Kloonstempelgereedschap
+Eraser Tool	Gum
+Roto Brush Tool	Roto-penseelgereedschap
+Refine Edge Tool	Gereedschap Rand verfijnen
+Object Matte Tool	Gereedschap Objectmat
+Puppet Position Pin Tool	Marionet-positiepingereedschap
+Puppet Starch Pin Tool	Marionet-stijfpingereedschap
+Puppet Bend Pin Tool	Marionet-buigpingereedschap
+Puppet Advanced Pin Tool	Marionet-geavanceerd pingereedschap
+Puppet Overlap Pin Tool	Marionet-overlapgereedschap
+Shortcut	Sneltoets
+Play From	Afspelen vanaf
+Force alphabetical order	Alfabetische volgorde afdwingen
+Frame rate (fps)	Framesnelheid (fps)
+Import Kind	Importsoort
+Delay (s)	Vertraging (s)
+Amount (%)	Hoeveelheid (%)
+Cascade (farther pins trail longer)	Cascade (verder weg liggende pins volgen langer)
+Speed (%)	Snelheid (%)
+Use Draft Deformation	Concept-vervorming gebruiken
+Show Mesh	Mesh tonen
+Scale X (%)	Schaal X (%)
+Scale Y (%)	Schaal Y (%)
+Rotation (degrees)	Rotatie (graden)
+Move X	Verplaats X
+Move Y	Verplaats Y
+Position (pixels)	Positie (pixels)
+Position (percent of the composition)	Positie (procent van de compositie)
+Use Dimensions From	Afmetingen gebruiken van
+Still Duration (seconds)	Duur van stilstaand beeld (seconden)
+Sequence Layers	Lagen sequencen
+Duration (seconds)	Duur (seconden)
+Matte color (premultiplied)	Matkleur (voorvermenigvuldigd)
+Invert Alpha	Alfa omkeren
+Assume this frame rate	Deze framesnelheid aannemen
+Separate Fields	Velden scheiden
+Pixel Aspect Ratio	Pixelbeeldverhouding
+Loop (times)	Lus (keer)
+Assign Profile	Profiel toewijzen
+Preserve RGB	RGB behouden
+Interpret As Linear Light	Interpreteren als lineair licht
+Start Timecode	Starttimecode
+Override Start	Start overschrijven
+Time display style	Stijl van tijdweergave
+Color engine	Kleurengine
+Working space	Werkruimte
+Working gamma	Werkgamma
+Linearize working space	Werkruimte lineariseren
+Blend colors using 1.0 gamma	Kleuren mengen met gamma 1,0
+Output color space	Kleurruimte van uitvoer
+Video rendering and effects	Videorendering en effecten
+Time Span	Tijdsduur
+Blur (pixels before auto-trace)	Vervaging (pixels vóór automatisch traceren)
+Tolerance (pixels)	Tolerantie (pixels)
+Threshold (%)	Drempel (%)
+Minimum Area (pixels)	Minimaal oppervlak (pixels)
+Corner Roundness (%)	Hoekronding (%)
+Apply To New Layer	Toepassen op nieuwe laag
+Sensitivity threshold (0–1, lower finds more)	Gevoeligheidsdrempel (0–1, lager vindt meer)
+Time field (empty: automatic)	Tijdveld (leeg: automatisch)
+Video start (ISO date-time, hh:mm:ss, timecode; empty: file date)	Start van video (ISO-datum en -tijd, uu:mm:ss, timecode; leeg: datum van bestand)
+First sample at (comp seconds)	Eerste steekproef op (seconden van compositie)
+Frame rate	Framesnelheid
+Color (#rrggbb)	Kleur (#rrggbb)
+Embed footage files	Beeldmateriaalbestanden insluiten
+Embed up to (MB)	Insluiten tot (MB)
+Orient Along Path	Uitlijnen langs pad
+Orient Towards Camera	Uitlijnen naar camera
+Orient Towards Point of Interest	Uitlijnen naar interessepunt
+Single Composition	Enkele compositie
+Multiple Compositions	Meerdere composities
+Dissolve Front Layer	Voorste laag laten oplossen
+Cross Dissolve Front and Back Layers	Kruisoplossing van voorste en achterste lagen
+Interpret Straight - Unmatted	Interpreteren recht - niet-gemat
+Interpret Premultiplied - Matted With Color	Interpreteren voorvermenigvuldigd - gemat met kleur
+Upper Field First	Bovenste veld eerst
+Lower Field First	Onderste veld eerst
+Rec. 2020	Rec. 2020
+Use Source File Timecode	Timecode van bronbestand gebruiken
+Feet + Frames (35mm)	Feet + frames (35 mm)
+Feet + Frames (16mm)	Feet + frames (16 mm)
+Current Frame	Huidig frame
+Work Area	Werkgebied
+Create Markers	Markeringen maken
+Split Layers	Lagen splitsen
+Split and Precompose	Splitsen en precomponeren
+All layers	Alle lagen
+None (leave them out)	Geen (laat ze weg)
+Nested sequences	Geneste reeksen
+Solid…	Volume…
+Light…	Licht…
+Camera…	Camera…
+Layer Settings…	Laaginstellingen…
+Pre-compose…	Vooraf samenstellen…
+Continuous Bezier	Continue Bézier
+Auto Bezier	Automatische Bézier
+Lock To Time	Vergrendelen op tijd
+Rove Across Time	Over tijd heen verspringen
+Animate:	Animeren:
+Add property or selector	Eigenschap of selector toevoegen
+Animate text	Tekst animeren
+Fill Color: RGB	Vulkleur: RGB
+Fill Color: Hue	Vulkleur: tint
+Fill Color: Saturation	Vulkleur: verzadiging
+Fill Color: Brightness	Vulkleur: helderheid
+Fill Color: Opacity	Vulkleur: dekking
+Stroke Color: RGB	Lijnkleur: RGB
+Stroke Color: Hue	Lijnkleur: tint
+Stroke Color: Saturation	Lijnkleur: verzadiging
+Stroke Color: Brightness	Lijnkleur: helderheid
+Stroke Color: Opacity	Lijnkleur: dekking
+Front: Color	Voor: kleur
+Bevel: Color	Afschuining: kleur
+Side: Color	Zijkant: kleur
+Back: Color	Achter: kleur
+ScriptUI Panel	ScriptUI-paneel
+Media Duration	Duur van media
+Frame Rate	Framesnelheid
+Overlays	Overlays
+Layer Controls	Laagbesturing
+Loop	Lus
+Cache Before Playback	Voor afspelen in cache zetten
+Pre-roll	Pre-roll
+Post-roll	Post-roll
+If caching, play cached frames	Bij cache: gecachede frames afspelen
+File Path	Bestandspad
+Create a new Folder	Een nieuwe map maken
+Create a new Composition	Een nieuwe compositie maken
+First Frame	Eerste frame
+Previous Frame	Vorig frame
+Next Frame	Volgend frame
+Last Frame	Laatste frame
+Nodalia website	Nodalia-website
+Source code on GitHub	Broncode op GitHub
+3D Renderer	3D-renderer
+Composition Settings	Compositie-instellingen
+Preset Name	Naam van voorinstelling
+Save Preset…	Voorinstelling opslaan…
+Delete Preset	Voorinstelling verwijderen
+Lock Aspect Ratio	Beeldverhouding vergrendelen
+Frame Rate presets	Voorinstellingen framesnelheid
+Background Color	Achtergrondkleur
+Basic	Basis
+Shutter Angle	Sluiterhoek
+Shutter Phase	Sluiterfase
+Samples Per Frame	Samples per frame
+Adaptive Sample Limit	Limiet voor adaptieve samples
+X and Y	X en Y
+X only	Alleen X
+Y only	Alleen Y
+Warp Stabilizer	Warp Stabilizer
+Motion Source:	Bron van beweging:
+Current Track:	Huidig spoor:
+Track Type:	Type spoor:
+Motion Target:	Doel van beweging:
+Track Mask:	Spoormasker:
+Analyze forward	Vooruit analyseren
+Analyze backward	Achteruit analyseren
+Continue Tracking	Volgen voortzetten
+Stop Tracking	Volgen stoppen
+Adapt Feature	Kenmerk aanpassen
+Extrapolate Motion	Beweging extrapoleren
+Attach Point	Aanhechtpunt
+Track Name	Naam van spoor
+Motion Tracker Options	Opties voor bewegingstracker
+Motion Tracker Apply Options	Toepassingsopties voor bewegingstracker
+Edit Value Graph	Waardengrafiek bewerken
+Edit Speed Graph	Snelheidsgrafiek bewerken
+Show Reference Graph	Referentiegrafiek tonen
+Auto-Select Graph Type (speed graph for spatial properties, else value graph)	Grafiektype automatisch kiezen (snelheidsgrafiek voor ruimtelijke eigenschappen, anders waardengrafiek)
+Auto-zoom graph height	Hoogte van grafiek automatisch zoomen
+Fit all graphs to view	Alle grafieken in beeld passen
+Fit selection to view	Selectie in beeld passen
+Snap (key drags snap to the current time and other keys)	Uitlijnen (keyframes die je slepen lijnen uit op de huidige tijd en op andere keyframes)
+Show Transform Box when multiple keys are selected	Transformatievak tonen bij selectie van meerdere keyframes
+Separate Dimensions (Position)	Dimensies scheiden (positie)
+Convert selected keyframes to Hold	Geselecteerde keyframes omzetten naar vast
+Convert selected keyframes to Linear	Geselecteerde keyframes omzetten naar lineair
+Convert selected keyframes to Auto Bezier	Geselecteerde keyframes omzetten naar automatische Bézier
+Easy Ease (F9)	Easy ease (F9)
+Easy Ease In (Shift+F9)	Easy ease in (Shift+F9)
+Easy Ease Out (Ctrl+Shift+F9)	Easy ease out (Ctrl+Shift+F9)
+Spatial Path	Ruimtelijk pad
+Temporal Path	Tijdpad
+All the Same	Allemaal hetzelfde
+All Independently	Allemaal onafhankelijk
+Noise Type:	Ruistype:
+Apply To:	Toepassen op:
+Temporal Graph	Tijdgrafiek
+Keyframe Rate:	Keyframefrequentie:
+Capture speed at:	Snelheid vastleggen bij:
+Start Capture	Vastleggen starten
+Cancel Capture	Vastleggen annuleren
+Small Caps	Kapitalen
+All Small Caps	Alle kapitalen
+Superscript / Superior	Superscript / boven
+Subscript / Inferior	Subscript / onder
+Standard Ligatures	Standaardligaturen
+Discretionary Ligatures	Optionele ligaturen
+Contextual Alternates	Contextuele alternatieven
+Stylistic Alternates	Stilistische alternatieven
+Titling Alternates	Titelalternatieven
+Default Figure Style	Standaard cijferstijl
+Tabular Lining	Tabelcijfers in lijn
+Proportional Oldstyle	Proportionele oudstijlcijfers
+Proportional Lining	Proportionele cijfers in lijn
+Tabular Oldstyle	Tabelcijfers oudstijl
+Fill Over Stroke	Vulling boven lijn
+Stroke Over Fill	Lijn boven vulling
+Stroke order	Volgorde van lijn
+Single-line Composer	Enkelregelcompositie
+Every-line Composer	Compositie per regel
+Text direction	Tekstrichting
+Recently Used	Recent gebruikt
+User Presets	Gebruikersvoorinstellingen
+Remove from Favorites	Verwijderen uit favorieten
+Show Animation Presets	Animatievoorinstellingen tonen
+    Refresh List	    Lijst vernieuwen
+    Clear Recently Used	    Recent gebruikte wissen
+Show 32 bpc Effects Only	Alleen effecten van 32 bpc tonen
+Show GPU Accelerated Effects Only	Alleen GPU-versnelde effecten tonen
+Show Effects for All Color Depths	Effecten voor alle kleurdiepten tonen
+* Animation Presets	* Animatievoorinstellingen
+Select a layer to apply to	Selecteer een laag om op toe te passen
+Search effects and presets	Effecten en voorinstellingen zoeken
+Building waveform…	Golfvorm wordt opgebouwd…
+No effects. Drag one from Effects & Presets.	Geen effecten. Sleep er een uit Effecten en voorinstellingen.
+Click the ring to add a colour; Alt-click a stop (or drag it off) to remove it	Klik op de ring om een kleur toe te voegen; Alt-klik op een stop (of sleep hem weg) om die te verwijderen
+Start from a ready-made project. Opening a template makes an untitled copy.	Begin met een kant-en-klaar project. Een sjabloon openen maakt een naamloze kopie.
+Square Pixels	Vierkante pixels
+Alpha Expansion:	Alfa-uitbreiding:
+Fill Method:	Vulmethode:
+Edge Blend	Randen samenvoegen
+Entire Duration	Volledige duur
+Reference Frame:	Referentieframe:
+Use Current Time	Huidige tijd gebruiken
+Generate Fill Layer	Vullaag genereren
+Lighting Correction:	Belichtingscorrectie:
+Create Text and Camera	Tekst en camera maken
+Create Solid and Camera	Volume en camera maken
+Create Null and Camera	Null en camera maken
+Create Shadow Catcher, Camera and Light	Schaduwvanger, camera en licht maken
+Unable to solve camera	Camera kan niet worden opgelost
+Waiting to solve	Wachten om op te lossen
+Create Camera	Camera maken
+track point	trackingpunt
+Ruler zero point	Nulpunt van liniaal
+Vertical ruler	Verticale liniaal
+Horizontal ruler	Horizontale liniaal
+Viewer controls	Viewerbesturing
+Resolution/Down Sample Factor	Resolutie/onderbemonsteringsfactor
+Adjust Exposure	Belichting aanpassen
+Snapshot taken	Momentopname gemaakt
+Fast Previews	Snelle voorvertoningen
+3D View	3D-weergave
+Current time	Huidige tijd
+Layer Transform	Lagtransformatie
+Reset Transform	Transformatie resetten
+Text Animation	Tekstanimatie
+Tool Creates Shape	Gereedschap maakt een vorm
+Tool Creates Mask	Gereedschap maakt een masker
+Blend Mode	Mengmodus
+Show mesh	Mesh tonen
+Record Options...	Opnameopties...
+Apply	Toepassen
+Analyze	Analyseren
+Add Point	Punt toevoegen
+Remove Point	Punt verwijderen
+Render	Renderen
+Save Current as Template…	Huidige opslaan als sjabloon…
+New Composition From Footage	Nieuwe compositie van beeldmateriaal
+All	Alle
+Available	Beschikbaar
+Missing	Ontbrekend
+Filter by footage status	Filteren op beeldmateriaalstatus
+Search project	Project doorzoeken
+Search	Zoeken
+(no composition)	(geen compositie)
+per second	per seconde
+Waveform	Golfvorm
+steps	stappen
+GPU Acceleration (no GPU: software)	GPU-versnelling (geen GPU: software)
+Export Scene to Blender...	Scène exporteren naar Blender...
+A built-in preset has this name	Er bestaat al een ingebouwde voorinstelling met deze naam
+Cannot import dropped files: {}	Gesleepte bestanden kunnen niet worden geïmporteerd: {}
+Cannot open dropped project {}: {}	Gesleept project {} kan niet worden geopend: {}
+Imported footage has an unlabeled alpha channel: choose how to interpret it in File ▸ Interpret Footage ▸ Main…	Het geïmporteerde beeldmateriaal heeft een niet-gelabeld alfakanaal: kies hoe je het interpreteert in Bestand ▸ Beeldmateriaal interpreteren ▸ Hoofd…
+Skipped {} more file(s) while a dialog is open; import them again after it	{} extra bestand(en) overgeslagen terwijl een dialoogvenster open is; importeer ze daarna opnieuw
+Click in the Composition panel to sample text {}	Klik in het paneel Compositie om tekst {} te samplen
+Click to sample text {}	Klik om tekst {} te samplen
+Comment of {}: {}	Opmerking van {}: {}
+Drop file to import	Zet het bestand neer om te importeren
+Drop {} files to import	Zet {} bestanden neer om te importeren
+Label of {}: {}	Label van {}: {}
+Only one project can be opened per drop; skipped {} more	Per keer slepen kan maar één project worden geopend; {} extra overgeslagen
+Original color: click to go back to it	Oorspronkelijke kleur: klik om er terug naar te gaan
+Project color depth: {}	Kleurdiepte van project: {}
+Replaces your preset with this name	Vervangt je voorinstelling met deze naam
+Resize floating panel	Zwevend paneel van formaat wijzigen
+Skipped {} dropped file(s) without a local path. Use File ▸ Import ▸ File…	{} gesleept(e) bestand(en) zonder lokaal pad overgeslagen. Gebruik Bestand ▸ Importeren ▸ Bestand…
+Sort by {}	Sorteren op {}
+Sort by {}, {}	Sorteren op {}, {}
+Video preview is off (Preview panel): audio only	Videovoorvertoning staat uit (paneel Voorvertoning): alleen audio
+Video preview off: audio only	Videovoorvertoning uit: alleen audio
+Check for Updates	Controleren op updates
+Close font search	Lettertypezoeken sluiten
+Update check is not supported in the web browser.	Updatecontrole wordt niet ondersteund in de webbrowser.
+Hands-on tutorials that run inside Pulso. Do each step yourself, or press Show me.	Praktische zelfstudies die binnen Pulso draaien. Doe elke stap zelf of druk op Laat het me zien.
+JavaScript with the After Effects scripting object model — try app.project.numItems	JavaScript met het objectmodel voor scripts van After Effects: probeer app.project.numItems
+Label {} color	Labelkleur {}
+Label {} name	Labelnaam {}
+Output file name template	Sjabloon voor uitvoerbestandsnaam
+Output file: {}	Uitvoerbestand: {}
+Stroke width presets	Voorinstellingen lijndikte
+Select an item to see its details	Selecteer een item om de details te zien
+A/V Features	A/V-functies
+Keys	Keyframes
+Layer Name	Laagnaam
+Source Name	Bronnaam
+Modes	Modi
+Parent & Link	Ouder en koppeling
+In	In
+Out	Uit
+Render every n-th pixel	Elke n-de pixel renderen
+Rename to	Hernoemen naar
+Open	Openen
+Custom Resolution	Aangepaste resolutie
+New Workspace	Nieuwe werkruimte
+Edit Workspaces	Werkruimten bewerken
+A script wants to open a file	Een script wil een bestand openen
+Null Settings	Null-instellingen
+Change the frame rate, alpha and start frame later with File ▸ Interpret Footage.	Wijzig de framesnelheid, alfa en startframe later via Bestand ▸ Beeldmateriaal interpreteren.
+Page	Pagina
+Smoothing	Verzachten
+Frame	Frame
+Orientation	Oriëntatie
+Overlap	Overlap
+Transition	Overgang
+Depth	Diepte
+HDR on SDR displays and outputs	HDR op SDR-schermen en -uitvoer
+Invert	Omkeren
+Action	Actie
+Data	Gegevens
+Writes Final Cut Pro XML (.xml), which Premiere Pro opens with File ▸ Import. Native .prproj files are not written.	Schrijft Final Cut Pro-XML (.xml), die Premiere Pro opent via Bestand ▸ Importeren. Er worden geen native .prproj-bestanden geschreven.
+Format	Indeling
+Pre-render (ProRes 4444)	Vooraf renderen (ProRes 4444)
+Precomps	Precomposities
+Description	Beschrijving
+Category	Categorie
+Use the sRGB curve (ignore Gamma)	SRGB-curve gebruiken (gamma negeren)
+ICC profile (replaces the numbers)	ICC-profiel (vervangt de getallen)
+Rectangle	Rechthoek
+Ellipse	Ellips
+Embedded / sRGB	Ingesloten / sRGB
+Timecode	Timecode
+Frames	Frames
+Clip	Clip
+Compand	Compander
+Luminance	Luminantie
+CMX 3600 EDL (.edl, V1 only)	CMX 3600 EDL (.edl, alleen V1)
+OMF (.omf, audio)	OMF (.omf, audio)
+Layers Premiere can't show (text, shapes, effects…)	Lagen die Premiere niet kan tonen (tekst, vormen, effecten…)
+Pre-render	Vooraf renderen
+Puppet Follow-Through	Marionet nalopen
+Puppet Record Options	Marionet-opnameopties
+Mask Shape	Maskervorm
+Auto-Orientation	Automatische oriëntatie
+Go to Time	Naar tijd gaan
+Add Guide	Hulplijn toevoegen
+Add Percentage Guide	Procentuele hulplijn toevoegen
+New Composition from Selection	Nieuwe compositie van selectie
+Project Settings	Projectinstellingen
+Auto-trace	Automatisch traceren
+Scene Edit Detection	Scènewisseldetectie
+Export Adobe Premiere Pro Project	Adobe Premiere Pro-project exporteren
+New Placeholder	Nieuwe plaatshouder
+Solid Settings	Volume-instellingen
+Save as Template	Opslaan als sjabloon
+My Custom RGB	Eigen RGB
+Start (s)	Start (s)
+Duration (s)	Duur (s)
+Bitrate (kbps)	Bitrate (kbps)
+Frames between key frames (0 = every 2 s)	Frames tussen keyframes (0 = elke 2 s)
+Remove this object's strokes	Streken van dit object verwijderen
+Object {}	Object {}
+Object {} ({})	Object {} ({})
+Source	Bron
+Comment	Opmerking
+Duration	Duur
+Width	Breedte
+Height	Hoogte
+Shape	Vorm
+Frames per second	Frames per seconde
+Some parts of this project cannot be exported exactly (left out or changed):	Sommige delen van dit project kunnen niet exact worden geëxporteerd (weggelaten of gewijzigd):
+Export Anyway	Toch exporteren
+Partial solve: {} of {} frames solved	Gedeeltelijke oplossing: {} van {} frames opgelost
+Unpacking this pre-comp layer changes the picture or drops something:	Deze precompositielaag uitpakken verandert het beeld of laat iets vallen:
+What the pre-comp layer itself carries is dropped. You can undo this.	Wat de precompositielaag zelf draagt, gaat verloren. Je kunt dit ongedaan maken.
+Unpack Anyway	Toch uitpakken
+Click IDs in the Composition panel: Shift adds, {} removes, Esc ends	Klik op ID's in het paneel Compositie: Shift voegt toe, {} verwijdert, Esc stopt
+Solid	Volume
+{}, {}, uses {}	{}, {}, gebruikt {}
+{}, {}	{}, {}
+Red: {}	Rood: {}
+Green: {}	Groen: {}
+Blue: {}	Blauw: {}
+Alpha: {}	Alfa: {}
+X: {}	X: {}
+Y: {}	Y: {}
+Color under the pointer: {}	Kleur onder de aanwijzer: {}
+Selected layers: {}	Geselecteerde lagen: {}
+Resize the Name column	Kolom Naam van formaat wijzigen
+Script Console output	Uitvoer van scriptconsole
+Disk cache limit in effect: {} MB	Limiet van schijfcache in gebruik: {} MB
+Limited by free disk space: Pulso keeps {} GB of this disk free.	Beperkt door vrije schijfruimte: Pulso houdt {} GB van deze schijf vrij.
+Limited by free disk space: Pulso keeps 5% of the disk free (at least {} GB, at most {} GB).	Beperkt door vrije schijfruimte: Pulso houdt 5% van de schijf vrij (minstens {} GB, hoogstens {} GB).
+No room left: nothing is written to the disk cache until disk space is freed.	Geen ruimte meer: er wordt niets naar de schijfcache geschreven totdat er schijfruimte vrijkomt.
+The Plug-in Library is available in the desktop app.	De plug-inbibliotheek is beschikbaar in de desktopapp.
+Catalog fetched {} (UTC)	Catalogus opgehaald {} (UTC)
+Test catalog: {} (Refresh returns to the community catalog)	Testcatalogus: {} (Vernieuwen keert terug naar de communitycatalogus)
+Nothing is downloaded until you fetch the catalog.	Er wordt niets gedownload totdat je de catalogus ophaalt.
+The catalog lists no plug-ins yet.	De catalogus bevat nog geen plug-ins.
+No plug-ins match the search.	Geen plug-ins komen overeen met de zoekopdracht.
+Plug-ins folder: {}	Map met plug-ins: {}
+Search plug-ins and effects	Plug-ins en effecten zoeken
+Refresh	Vernieuwen
+Fetch Catalog	Catalogus ophalen
+Update All ({})	Alles bijwerken ({})
+Restart Pulso to finish	Start Pulso opnieuw om af te ronden
+Installed {}: update available	{} geïnstalleerd: update beschikbaar
+Installed {}	{} geïnstalleerd
+Needs a newer Pulso	Vereist een nieuwere versie van Pulso
+By {}	Door {}
+Open on GitHub	Openen op GitHub
+Watch video	Video bekijken
+Hide Preview	Voorvertoning verbergen
+Install	Installeren
+Update	Bijwerken
+Rendering a preview in the sandbox…	Voorvertoning wordt gerenderd in de sandbox…
+Before	Voor
+After	Na
+{} ({}) at default settings, on a sample frame	{} ({}) met standaardinstellingen, op een voorbeeldframe
+Parameters: {}	Parameters: {}
+At its default settings this effect leaves the sample frame unchanged.	Met de standaardinstellingen laat dit effect het voorbeeldframe ongewijzigd.
+Main Menu	Hoofdmenu
+Minimize	Minimaliseren
+Maximize	Maximaliseren
+Restore	Herstellen
+Preferences…	Voorkeuren…
+Keyboard Shortcuts…	Sneltoetsen…
+Quit	Afsluiten
+Version {}	Versie {}
+Window Controls on Linux	Vensterbediening op Linux
+Desktop's Own	Die van het bureaublad
+Window controls change the next time Pulso starts.	Vensterbediening verandert de volgende keer dat Pulso start.
+Rendering script	Script wordt gerenderd
+The script will continue when rendering finishes. Editing is paused to preserve its undo group.	Het script gaat verder wanneer het renderen klaar is. Bewerken is gepauzeerd om de ongedaan-maakgroep te behouden.
+Stop Render	Renderen stoppen
+{} / {} frames	{} / {} frames
+Width: {}% of comp\nHeight: {}% of comp\nFrame Aspect Ratio: {}	Breedte: {}% van compositie\nHoogte: {}% van compositie\nBeeldverhouding van frame: {}
+Overridden in this instance	Overschreven in dit exemplaar
+Follows the source composition	Volgt de brongcompositie
+Push	Pushen
+Push to Comp	Naar compositie pushen
++ Parameter	+ Parameter
+Add Parameter	Parameter toevoegen
+Move all attributes into the new composition	Alle kenmerken naar de nieuwe compositie verplaatsen
+Move all attributes	Alle kenmerken verplaatsen
+Use this option to create a new intermediate composition with only "{}" in it. The new composition will become the source to the current layer.	Gebruik deze optie om een nieuwe tussencompositie te maken met alleen "{}" erin. De nieuwe compositie wordt de bron van de huidige laag.
+{} keyframe selected	{} keyframe geselecteerd
+{} keyframes selected	{} keyframes geselecteerd
+Proxy: {} ({})	Proxy: {} ({})
+in use	in gebruik
+off	uit
+Delete Template	Sjabloon verwijderen
+Delete the template “{}”?	Het sjabloon “{}” verwijderen?
+ pixels	 pixels
+Blur pixels	Pixels vervagen
+Fill Options	Vulopties
+Stroke Options	Lijnopties
+Fill	Vulling
+Hide Shy Layers	Verborgen lagen verbergen
+Enable Frame Blending	Frame-mengen inschakelen
+Enable Motion Blur	Bewegingsonscherpte inschakelen
+Draft 3D	Concept 3D
+View Options…	Weergaveopties…
+Create Multiple Text Layers and Camera	Meerdere tekstlagen en camera maken
+Create Multiple Solids and Camera	Meerdere volumes en camera maken
+Create Multiple Nulls and Camera	Meerdere nulls en camera maken
+Mine	Mijn
+{} of {} commands	{} van {} commando's
+Delete the preset “{}”?	De voorinstelling “{}” verwijderen?
+Z Rotation	Z-rotatie
+3D Channel Extract	3D-kanaal extraheren
+3D Layer Instance	3D-laaginstantie
+Cryptomatte	Cryptomatte
+Depth Matte	Dieptemat
+EXtractoR	EXtractoR
+Fog 3D	Mist 3D
+ID Matte	ID-mat
+IDentifier	IDentifier
+Backwards	Achteruit
+Bass & Treble	Bas en hoog
+Compressor	Compressor
+Delay	Vertraging
+Distortion	Vervorming
+Flange & Chorus	Flanger en koor
+Gate	Gate
+High-Low Pass	Hoog-laagdoorlaat
+Modulator	Modulator
+Parametric EQ	Parametrische eq
+Reverb	Galm
+Stereo Mixer	Stereomixer
+Tone	Toon
+Bilateral Blur	Bilaterale vervaging
+Camera Lens Blur	Cameralensvervaging
+Camera-Shake Deblur	Camerabewegingsscherpte
+Channel Blur	Kanaalvervaging
+Compound Blur	Samengestelde vervaging
+Cross Blur	Kruisvervaging
+Directional Blur	Richtingsvervaging
+Fast Box Blur	Snelle boxvervaging
+Fast Radial Blur	Snelle radiale vervaging
+Gaussian Blur	Gaussiaanse vervaging
+Radial Blur	Radiale vervaging
+Sharpen	Verscherpen
+Smart Blur	Slimme vervaging
+Unsharp Mask	Onscherp masker
+Variable Radial Blur	Variabele radiale vervaging
+Vector Blur	Vectorvervaging
+Arithmetic	Rekenkundig
+Blend	Mengen
+Calculations	Berekeningen
+Channel Combiner	Kanaalcombinator
+Compound Arithmetic	Samengestelde rekenkunde
+Minimax	Minimax
+Remove Color Matting	Kleurmatting verwijderen
+Set Channels	Kanalen instellen
+Set Matte	Mat instellen
+Shift Channels	Kanalen verschuiven
+Solid Composite	Volume-composiet
+Source Composite	Bronnencomposiet
+Auto Color	Automatische kleur
+Auto Contrast	Automatisch contrast
+Auto Levels	Automatische niveaus
+Black & White	Zwart-wit
+Brightness & Contrast	Helderheid en contrast
+Broadcast Colors	Uitzendkleuren
+Change Color	Kleur wijzigen
+Change to Color	Veranderen in kleur
+Channel Mixer	Kanaalmixer
+Channel Offset	Kanaalverschuiving
+Color Balance	Kleurbalans
+Color Balance (HLS)	Kleurbalans (HLS)
+Color Grading	Kleurgradatie
+Color Link	Kleurkoppeling
+Color Neutralizer	Kleurneutralisator
+Color Stabilizer	Kleurstabilisator
+Colorama	Colorama
+Convolution Kernel	Convolutiekernel
+Curves	Curven
+Equalize	Egaliseren
+Exposure	Belichting
+Gamma/Pedestal/Gain	Gamma/voet/versterking
+Hue/Saturation	Tint/verzadiging
+Leave Color	Kleur behouden
+Levels	Niveaus
+Levels (Individual Controls)	Niveaus (afzonderlijke bediening)
+Multi-Tone Tint	Multitonen-tint
+OCIO CDL Transform	OCIO CDL-transformatie
+OCIO Color Space Transform	OCIO-kleurruimtetransformatie
+OCIO Display Transform	OCIO-weergavetransformatie
+OCIO File Transform	OCIO-buttransformatie
+OCIO Look Transform	OCIO-look-transformatie
+PS Arbitrary Map	PS willekeurige kaart
+Photo Filter	Fotofilter
+Selective Color	Selectieve kleur
+Shadow/Highlight	Schaduw/hoge lichten
+Tint	Tint
+Tritone	Tritoon
+Vibrance	Levendigheid
+Video Limiter	Videolimiter
+Bezier Warp	Bézier-vervorming
+Bulge	Bolling
+Corner Pin	Hoekpin
+Detail-preserving Upscale	Opschalen met behoud van details
+Directional Smear	Richtingsuitsmering
+Displacement Map	Verplaatsingskaart
+Dual Lens Warp	Dubbele lensvervorming
+Dual Split Warp	Dubbele splitsingsvervorming
+Flexible Bend	Flexibele buiging
+Lens Distortion	Lensvervorming
+Liquify	Vloeibaar maken
+Magnify	Vergroten
+Mesh Warp	Mesh-vervorming
+Mirror	Spiegel
+Offset	Verschuiving
+Optics Compensation	Optische compensatie
+Organic Displacement	Organische verplaatsing
+Page Curl	Paginakrul
+Perspective Pin	Perspectiefpin
+Polar Coordinates	Poolcoördinaten
+Pulsed Ripple	Gepulseerde rimpeling
+Puppet	Marionet
+Reshape	Hervormen
+Ripple	Rimpeling
+Rolling Shutter Repair	Reparatie van rolluik
+Scaled Tiles	Geschaalde tegels
+Slant	Schuinstand
+Smear	Uitsmering
+Spherize	Bolvormig maken
+Split Warp	Gesplitste vervorming
+Tile Grid	Tegelraster
+Turbulent Displace	Turbulente verplaatsing
+Twirl	Draaikolk
+Twirl (Legacy)	Draaikolk (verouderd)
+Two-Point Bend	Buiging tussen twee punten
+Warp	Vervorming
+Wave Warp	Golfvervorming
+3D Point Control	3D-puntbesturing
+Angle Control	Hoekbesturing
+Checkbox Control	Selectievakjebesturing
+Color Control	Kleurbesturing
+Dropdown Menu Control	Keuzelijstbesturing
+Layer Control	Laagbesturing
+Point Control	Puntbesturing
+Slider Control	Schuifbesturing
+Stereo 3D Controls	Stereo 3D-besturing
+4-Color Gradient	4-kleurenverloop
+Advanced Lightning	Geavanceerde bliksem
+Audio Spectrum	Audiospectrum
+Audio Waveform	Audiogolfvorm
+Beam	Straal
+Cell Pattern	Celpatroon
+Checkerboard	Dambordpatroon
+Circle	Cirkel
+Eyedropper Fill	Pipet-vulling
+Fractal	Fractal
+Gradient Ramp	Verloopramp
+Lens Flare	Lensflare
+Light Rays	Lichtstralen
+Light Sweep	Lichtveeg
+Paint Beads	Verfparels
+Paint Bucket	Verfemmer
+Radial Light Burst	Radiale lichtuitbarsting
+Radio Waves	Radiogolven
+Scribble	Krabbel
+Vegas	Vegas
+Woven Threads	Geweven draden
+Write-on	Inschrijven
+VR Blur	VR-vervaging
+VR Chromatic Aberrations	VR-chromatische aberraties
+VR Color Gradients	VR-kleurverlopen
+VR Converter	VR-converter
+VR De-Noise	VR-ruisonderdrukking
+VR Digital Glitch	VR-digitale glitch
+VR Fractal Noise	VR-fractalruis
+VR Glow	VR-gloed
+VR Plane to Sphere	VR vlak naar bol
+VR Rotate Sphere	VR bol draaien
+VR Sharpen	VR-verscherping
+VR Sphere to Plane	VR bol naar vlak
+Advanced Spill Suppressor	Geavanceerde spill-onderdrukker
+Color Difference Key	Kleurverschilsleutel
+Color Range	Kleurbereik
+Difference Matte	Verschilmat
+Extract	Extraheren
+Inner/Outer Key	Binnen-/buitensleutel
+Key Cleaner	Sleutelreiniger
+Line Removal	Lijnverwijdering
+Linear Color Key	Lineaire kleursleutel
+Screen Color Key	Schermkleursleutel
+Screen Key	Schermsleutel
+Unmult	Unmult
+Matte Choker	Mat versmallen
+Object Matte	Objectmat
+Refine Hard Matte	Harde mat verfijnen
+Refine Soft Matte	Zachte mat verfijnen
+Roto Brush & Refine Edge	Roto-penseel en randverfijning
+Simple Choker	Eenvoudig versmallen
+Tracked Shape Matte	Gevolgde vormmat
+Add Grain	Korrel toevoegen
+Curl Noise	Curl-ruis
+Dust & Scratches	Stof en krassen
+Fractal Noise	Fractalruis
+Match Grain	Korrel afstemmen
+Median	Mediaan
+Median (Legacy)	Mediaan (verouderd)
+Noise	Ruis
+Noise Alpha	Alfaruis
+Noise HLS	HLS-ruis
+Noise HLS Auto	Automatische HLS-ruis
+Remove Grain	Korrel verwijderen
+Turbulent Noise	Turbulente ruis
+Basic 3D	Basis 3D
+Basic Text	Basistekst
+Color Key	Kleursleutel
+Gaussian Blur (Legacy)	Gaussiaanse vervaging (verouderd)
+Lightning	Bliksem
+Luma Key	Luma-sleutel
+Path Text	Tekst op pad
+Reduce Interlace Flicker	Interlacing-flikkering verminderen
+Spill Suppressor	Spill-onderdrukker
+3D Camera Tracker	3D-cameratracker
+3D Glasses	3D-bril
+Bevel Alpha	Alfa-afschuining
+Bevel Edges	Randen afschuinen
+Cylinder Wrap	Cilinderomwikkeling
+Environment Map	Omgevingskaart
+Radial Shadow	Radiale schaduw
+Sphere Wrap	Bolomwikkeling
+Surface Spotlight	Oppervlakspot
+Ball Grid	Bollenraster
+Bubbles	Bellen
+Card Dance	Kaartendans
+Caustics	Caustics
+Foam	Schuim
+Liquid Particles	Vloeibare deeltjes
+Particle Emitter 2D	2D-deeltjesemitter
+Particle Emitter 3D	3D-deeltjesemitter
+Particle Playground	Deeltjesspeeltuin
+Pixel Scatter	Pixelverstrooiing
+Pixel Shatter	Pixelversplintering
+Rainfall	Regen
+Shatter	Versplintering
+Snowfall	Sneeuw
+Starfield	Sterrenveld
+Surface Fibers	Oppervlaktevezels
+Water Ripples	Waterrimpelingen
+Wave World	Golvenwereld
+Block Reveal	Blokonthulling
+Brush Strokes	Penseelstreken
+Cartoon	Cartoon
+Channel Threshold	Kanaaldrempel
+Color Emboss	Kleurenreliëf
+Edge Tile Repeat	Randtegel herhalen
+Emboss	Reliëf
+Film Burn	Filmbrand
+Find Edges	Randen zoeken
+Glass Relief	Glasreliëf
+Glow	Gloed
+Hexagonal Tiles	Zeshoekige tegels
+Kaleidoscope	Caleidoscoop
+Mosaic	Mozaïek
+Motion Tile	Bewegende tegel
+Palette Map	Palettoewijzing
+Plastic Shading	Plastic schaduw
+Posterize	Posteriseren
+RGB Threshold	RGB-drempel
+Roughen Edges	Ruwe randen
+Scatter	Verstrooien
+Strobe Light	Stroboscooplicht
+Texturize	Textureren
+Threshold	Drempel
+Vignette	Vignet
+Numbers	Getallen
+Echo	Echo
+Pixel Motion Blur	Pixelbewegingsvervaging
+Posterize Time	Tijd posteriseren
+Temporal Blend	Temporele fusie
+Temporal Motion Blur	Temporele bewegingsvervaging
+Time Difference	Tijdsverschil
+Time Displacement	Tijdsverplaatsing
+Timewarp	Timewarp
+Block Dissolve	Blokoplossing
+Card Wipe	Kaartveeg
+Glass Wipe	Glasveeg
+Gradient Wipe	Verloopveeg
+Grid Wipe	Rasterveeg
+Iris Wipe	Irisveeg
+Light Wipe	Lichtveeg
+Line Sweep	Lijnveeg
+Linear Wipe	Lineaire veeg
+Luminance Image Wipe	Luminantiebeeldveeg
+Radial Scale Wipe	Radiale schaalveeg
+Radial Wipe	Radiale veeg
+Scale Wipe	Schaalveeg
+Serrated Wipe	Getande veeg
+Twist Wipe	Draaiveeg
+Venetian Blinds	Lamellen
+Warp Dissolve	Vervormingsoplossing
+Apply Color LUT	Kleur-LUT toepassen
+Cineon Converter	Cineon-converter
+Color Profile Converter	Kleurprofielconverter
+Face Measurements	Gezichtsmetingen
+Face Track Points	Gezichtstrackingpunten
+Grow Bounds	Grenzen vergroten
+HDR Compander	HDR-compander
+HDR Highlight Compression	HDR-hooglichtcompressie
+Out-of-Range Display	Weergave buiten bereik
+3D Channel	3D-kanaal
+Blur & Sharpen	Vervagen en verscherpen
+Color Correction	Kleurcorrectie
+Distort	Vervormen
+Expression Controls	Expressiebesturing
+Generate	Genereren
+Immersive Video	Meeslepende video
+Keying	Sleutelen
+Matte	Mat
+Noise & Grain	Ruis en korrel
+Obsolete	Verouderd
+Perspective	Perspectief
+Simulation	Simulatie
+Stylize	Stileren
+Utility	Hulpprogramma's
+Assign Shortcut to “{}” Workspace	Sneltoets toewijzen aan werkruimte “{}”
+Assign Shortcut to “{}”	Sneltoets toewijzen aan “{}”
+Reveal in Explorer	Tonen in Verkenner
+Reveal in File Manager	Tonen in bestandsbeheer
+Can't Undo	Kan niet ongedaan worden gemaakt
+Can't Redo	Kan niet opnieuw worden uitgevoerd

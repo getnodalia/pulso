@@ -114,8 +114,20 @@ fn catalog(language: &str) -> Option<&'static Catalog> {
         "uk" => Some(&UKRAINIAN_CATALOG),
         "cs" => Some(&CZECH_CATALOG),
         "pl" => Some(&POLISH_CATALOG),
-        _ => None,
+        _ => table_catalog(language),
     }
+}
+
+/// The catalog of a language whose names come from its table ([`super::tsv`]).
+fn table_catalog(language: &str) -> Option<&'static Catalog> {
+    static CATALOGS: [OnceLock<Catalog>; super::tsv::COUNT] = [const { OnceLock::new() }; super::tsv::COUNT];
+    let table = super::tsv::map(language)?;
+    Some(CATALOGS.get(super::tsv::slot(language)?)?.get_or_init(|| {
+        let rows: Vec<Row> = pulso_engine::effects::registry().iter().filter_map(|spec| Some((spec.id, spec.name, *table.get(spec.name)?))).collect();
+        let categories: Vec<_> = pulso_engine::effects::categories().into_iter().filter_map(|name| Some((name, *table.get(name)?))).collect();
+        // Built once per language, so the leak is bounded by the size of the effect registry.
+        Catalog { rows: rows.leak(), categories: categories.leak(), index: OnceLock::new() }
+    }))
 }
 
 /// The effect's name to draw: the catalog row for `id`, else the registry's `english`.

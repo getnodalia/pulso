@@ -1,0 +1,2081 @@
+Front	Elülső
+Bevel	Letörés
+Side	Oldal
+Back	Hátul
+Color	Szín
+Pulso	Pulso
+About Pulso...	A Pulso névjegye...
+Settings...	Beállítások...
+General...	Általános...
+Startup & Repair...	Indítás és javítás...
+Project...	Projekt...
+Composition...	Kompozíció...
+Previews...	Előnézetek...
+Appearance...	Megjelenés...
+Grids & Guides...	Rácsok és segédvonalak...
+Labels...	Címkék...
+Type...	Szöveg...
+Import...	Importálás...
+Export...	Exportálás...
+Audio...	Hang...
+Disk...	Lemez...
+Memory & CPU...	Memória és processzor...
+Video...	Videó...
+3D...	3D...
+Scripting & Expressions...	Szkriptek és kifejezések...
+Hide Pulso	A Pulso elrejtése
+Hide Others	Egyebek elrejtése
+Show All	Mindent megjelenít
+Quit Pulso	Kilépés a Pulsóból
+File	Fájl
+New	Új
+New Project	Új projekt
+New Project from Template...	Új projekt sablonból...
+New Folder	Új mappa
+Open Project...	Projekt megnyitása...
+Open Recent	Legutóbbi megnyitása
+Clear Recent Projects	Legutóbbi projektek törlése
+Close	Bezárás
+Close Project	Projekt bezárása
+Save	Mentés
+Save As	Mentés másként
+Save As...	Mentés másként...
+Save a Copy...	Másolat mentése...
+Save a Copy As XML...	Másolat mentése XML-ként...
+Save as Template...	Mentés sablonként...
+Increment and Save	Léptetés és mentés
+Revert	Visszaállítás
+Import	Importálás
+File...	Fájl...
+Multiple Files...	Több fájl...
+Adobe Premiere Pro Project...	Adobe Premiere Pro projekt...
+Adobe After Effects Project...	Adobe After Effects projekt...
+Pulso Project...	Pulso projekt...
+Placeholder...	Helyőrző...
+Solid...	Szilárd réteg...
+Lottie...	Lottie...
+Vanishing Point (.vpe)...	Eltűnési pont (.vpe)...
+Essential Graphics Template...	Alapvető grafikai sablon...
+Import Recent Footage	Legutóbbi felvétel importálása
+Clear Recent Footage	Legutóbbi felvételek törlése
+Export	Exportálás
+Add to Render Queue	Hozzáadás a renderelési sorhoz
+Lottie JSON...	Lottie JSON...
+Find	Keresés
+Add Footage to Comp	Felvétel hozzáadása a kompozícióhoz
+New Comp from Selection...	Új kompozíció a kijelölésből...
+Dependencies	Függőségek
+Collect Files...	Fájlok gyűjtése...
+Consolidate All Footage	Összes felvétel egyesítése
+Remove Unused Footage	Nem használt felvételek eltávolítása
+Reduce Project	Projekt csökkentése
+Find Missing Effects	Hiányzó effektek keresése
+Find Missing Fonts	Hiányzó betűtípusok keresése
+Find Missing Footage	Hiányzó felvételek keresése
+Relink Missing Footage...	Hiányzó felvételek újrakapcsolása...
+Watch Folder...	Figyelt mappa...
+Scripts	Szkriptek
+Install Script File...	Szkriptfájl telepítése...
+Install ScriptUI Panel...	ScriptUI-panel telepítése...
+Run Script File...	Szkriptfájl futtatása...
+Recent Script Files	Legutóbbi szkriptfájlok
+Create Proxy	Proxy létrehozása
+Still...	Állókép...
+Movie...	Film...
+Set Proxy	Proxy beállítása
+None	Nincs
+Interpret Footage	Felvétel értelmezése
+Main...	Fő...
+Proxy...	Proxy...
+Remember Interpretation	Értelmezés megjegyzése
+Apply Interpretation	Értelmezés alkalmazása
+Replace Footage	Felvétel cseréje
+With Layered Comp	Rétegezett kompozícióval
+Reload Footage	Felvétel újratöltése
+Reveal in Finder	Megjelenítés a Finderben
+Project Settings...	Projektbeállítások...
+Exit	Kilépés
+Edit	Szerkesztés
+Undo	Visszavonás
+Redo	Ismétlés
+History	Előzmények
+Quick Apply...	Gyors alkalmazás...
+Cut	Kivágás
+Copy	Másolás
+Copy with Property Links	Másolás tulajdonsághivatkozásokkal
+Copy with Relative Property Links	Másolás relatív tulajdonsághivatkozásokkal
+Copy Expression Only	Csak a kifejezés másolása
+Paste	Beillesztés
+Paste Reversed Keyframes	Fordított kulcskockák beillesztése
+Paste Text and Match Formatting	Szöveg beillesztése formázás illesztéssel
+Paste Text Formatting Only	Csak a szövegformázás beillesztése
+Clear	Törlés
+Duplicate	Kettőzés
+Split Layer	Réteg felosztása
+Lift Work Area	Munkaterület kiemelése
+Extract Work Area	Munkaterület kivonása
+Select All	Összes kijelölése
+Deselect All	Kijelölés megszüntetése
+Label	Címke
+Select Label Group	Címkecsoport kijelölése
+Red	Piros
+Yellow	Sárga
+Aqua	Akvamarin
+Pink	Rózsaszín
+Lavender	Levendula
+Peach	Barack
+Sea Foam	Tengeri hab
+Blue	Kék
+Green	Zöld
+Purple	Lila
+Orange	Narancs
+Brown	Barna
+Fuchsia	Fukszia
+Cyan	Ciánkék
+Sandstone	Homokkő
+Dark Green	Sötétzöld
+Edit Label Colors...	Címkeszínek szerkesztése...
+Select Keyframe Label Group	Kulcskocka-címkecsoport kijelölése
+On Selected Layers	A kijelölt rétegeken
+On All Layers	Minden rétegen
+Visible Keyframes on Selected Layers	Látható kulcskockák a kijelölt rétegeken
+Visible Keyframes on All Layers	Látható kulcskockák minden rétegen
+Purge	Ürítés
+All Cache...	Összes gyorsítótár...
+All Memory & Disk Cache...	Összes memória- és lemezgyorsítótár...
+All Memory	Teljes memória
+All Disk Cache...	Összes lemezgyorsítótár...
+All 3D Cache...	Összes 3D-gyorsítótár...
+Image Cache Memory	Képgyorsítótár memória
+Snapshot	Pillanatkép
+Edit Original...	Eredeti szerkesztése...
+Templates	Sablonok
+Render Settings...	Renderelési beállítások...
+Output Module...	Kimeneti modul...
+Keyboard Shortcuts	Billentyűparancsok
+Preferences	Beállítások
+Composition	Kompozíció
+New Composition...	Új kompozíció...
+Composition Settings...	Kompozíció beállításai...
+Set Poster Time	Poszteridő beállítása
+Trim Comp to Work Area	Kompozíció vágása a munkaterületre
+Crop Comp to Region of Interest	Kompozíció vágása a kiemelt területre
+Crop Comp to Selected Layer(s) Bounds	Kompozíció vágása a kijelölt réteg(ek) határaira
+Add Output Module	Kimeneti modul hozzáadása
+Preview	Előnézet
+Play Current Preview	Aktuális előnézet lejátszása
+Cache Frames When Idle	Képkockák gyorsítótárazása tétlen állapotban
+Audio	Hang
+Save Frame As	Képkocka mentése másként
+Photoshop Layers...	Photoshop-rétegek...
+ProEXR...	ProEXR...
+Copy Frame to Clipboard	Képkocka másolása a vágólapra
+Pre-render...	Előrenderelés...
+Save Current Preview...	Aktuális előnézet mentése...
+Open in Essential Graphics	Megnyitás az Alapvető grafikában
+Responsive Design — Time	Reszponzív tervezés — idő
+Create Intro	Bevezető létrehozása
+Create Outro	Zárás létrehozása
+Create Protected Region from Work Area	Védett tartomány létrehozása a munkaterületből
+Composition Flowchart	Kompozíció folyamatábrája
+Composition Mini-Flowchart	Kompozíció mini-folyamatábrája
+VR	VR
+Create VR Environment...	VR-környezet létrehozása...
+Extract Cubemap...	Kockatérkép kinyerése...
+Layer	Réteg
+Text	Szöveg
+Light...	Fény...
+Camera...	Kamera...
+Null Object	Nullobjektum
+Shape Layer	Alakzatréteg
+Adjustment Layer	Beállítási réteg
+Content-Aware Fill Layer...	Tartalomtudatos kitöltési réteg...
+3D Primitive...	3D-alakzat...
+Cube	Kocka
+Sphere	Gömb
+Plane	Sík
+Torus	Tórusz
+Cone	Kúp
+Cylinder	Henger
+Layer Settings...	Réteg beállításai...
+Open Layer	Réteg megnyitása
+Open Layer Source	Réteg forrásának megnyitása
+Mask	Maszk
+New Mask	Új maszk
+Mask Shape...	Maszk alakja...
+Mask Feather...	Maszk szegélyezése...
+Mask Opacity...	Maszk átlátszatlansága...
+Mask Expansion...	Maszk bővítése...
+Reset Mask	Maszk visszaállítása
+Remove Mask	Maszk eltávolítása
+Remove All Masks	Összes maszk eltávolítása
+Track Mask	Maszk követése
+Mode	Mód
+Add	Hozzáadás
+Subtract	Kivonás
+Intersect	Metszet
+Lighten	Világosítás
+Darken	Sötétítés
+Difference	Különbség
+Inverted	Megfordított
+Locked	Zárolt
+Motion Blur	Mozgáselmosódás
+Same As Layer	Azonos a réteggel
+On	Be
+Off	Ki
+Feather Falloff	Szegély-lecsengés
+Smooth	Sima
+Linear	Lineáris
+Unlock All Masks	Összes maszk zárolásának feloldása
+Lock Other Masks	Többi maszk zárolása
+Hide Locked Masks	Zárolt maszkok elrejtése
+Mask and Shape Path	Maszk és alakzat útvonala
+RotoBezier	RotoBezier
+Closed	Zárt
+Convert To Bezier Path	Átalakítás Bézier-útvonallá
+Set First Vertex	Első csúcspont beállítása
+Free Transform Points	Szabad átalakítási pontok
+Quality	Minőség
+Best	Legjobb
+Draft	Vázlat
+Wireframe	Drótváz
+Bilinear	Bilineáris
+Bicubic	Bikubikus
+Switches	Kapcsolók
+Hide Other Video	Többi videó elrejtése
+Show All Video	Összes videó megjelenítése
+Unlock All Layers	Összes réteg zárolásának feloldása
+Enable Expressions	Kifejezések engedélyezése
+Disable Expressions	Kifejezések letiltása
+Shy	Rejtett
+Lock	Zárolás
+Video	Videó
+Solo	Egyedül
+Effect	Effekt
+Collapse	Összecsukás
+Transform	Átalakítás
+Reset	Visszaállítás
+Anchor Point...	Horgonypont...
+Position...	Pozíció...
+Scale...	Méretarány...
+Orientation...	Tájolás...
+Rotation...	Forgatás...
+Opacity...	Átlátszatlanság...
+Flip Horizontal	Vízszintes tükrözés
+Flip Vertical	Függőleges tükrözés
+Center In View	Középre a nézetben
+Center Anchor Point in Layer Content	Horgonypont középre a réteg tartalmában
+Fit to Comp	Illesztés a kompozícióhoz
+Fit to Comp Width	Illesztés a kompozíció szélességéhez
+Fit to Comp Height	Illesztés a kompozíció magasságához
+Auto-Orient...	Automatikus tájolás...
+Time	Idő
+Enable Time Remapping	Időátképezés engedélyezése
+Time-Reverse Layer	Réteg idejének megfordítása
+Time Stretch...	Időnyújtás...
+Freeze Frame	Képkocka befagyasztása
+Freeze On Last Frame	Befagyasztás az utolsó képkockán
+Align Video to Data	Videó igazítása az adatokhoz
+Frame Blending	Képkockák keverése
+Frame Mix	Képkockakeverés
+Pixel Motion	Pixelmozgás
+3D Layer	3D-réteg
+Guide Layer	Segédréteg
+Environment Layer	Környezeti réteg
+Markers	Jelölők
+Add Marker	Jelölő hozzáadása
+Update Markers From Source	Jelölők frissítése a forrásból
+Lock Markers	Jelölők zárolása
+Delete All Markers	Összes jelölő törlése
+Preserve Transparency	Átlátszóság megőrzése
+Blending Mode	Keverési mód
+Normal	Normál
+Dissolve	Áttűnés
+Dancing Dissolve	Táncoló áttűnés
+Multiply	Szorzás
+Color Burn	Színégetés
+Classic Color Burn	Klasszikus színégetés
+Linear Burn	Lineáris égetés
+Darker Color	Sötétebb szín
+Screen	Képernyő
+Color Dodge	Színfényesítés
+Classic Color Dodge	Klasszikus színfényesítés
+Linear Dodge	Lineáris fényesítés
+Lighter Color	Világosabb szín
+Overlay	Átfedés
+Soft Light	Lágy fény
+Hard Light	Kemény fény
+Linear Light	Lineáris fény
+Vivid Light	Élénk fény
+Pin Light	Pontfény
+Hard Mix	Kemény keverés
+Classic Difference	Klasszikus különbség
+Exclusion	Kizárás
+Divide	Osztás
+Hue	Árnyalat
+Saturation	Telítettség
+Luminosity	Fényesség
+Stencil Alpha	Sablon alfa
+Stencil Luma	Sablon luma
+Silhouette Alpha	Sziluett alfa
+Silhouette Luma	Sziluett luma
+Alpha Add	Alfa hozzáadása
+Luminescent Premul	Fénylő előszorzott
+Next Blending Mode	Következő keverési mód
+Previous Blending Mode	Előző keverési mód
+Track Matte	Követőmaszk
+No Track Matte	Nincs követőmaszk
+Alpha Matte	Alfa-maszk
+Alpha Inverted Matte	Megfordított alfa-maszk
+Luma Matte	Luma-maszk
+Luma Inverted Matte	Megfordított luma-maszk
+Matte with Layer Above	Maszk a fenti réteggel
+Matte with Layer Below	Maszk a lenti réteggel
+Layer Styles	Rétegstílusok
+Layer Style Options...	Rétegstílus-beállítások...
+Convert to Editable Styles	Átalakítás szerkeszthető stílusokká
+Remove All	Összes eltávolítása
+Drop Shadow	Vetett árnyék
+Inner Shadow	Belső árnyék
+Outer Glow	Külső fénylés
+Inner Glow	Belső fénylés
+Bevel and Emboss	Letörés és domborítás
+Satin	Szatén
+Color Overlay	Színfedés
+Gradient Overlay	Színátmenet-fedés
+Stroke	Körvonal
+Group Shapes	Alakzatok csoportosítása
+Ungroup Shapes	Alakzatok csoportosításának feloldása
+Arrange	Rendezés
+Bring Layer to Front	Réteg előre hozása
+Bring Layer Forward	Réteg előrébb hozása
+Send Layer Backward	Réteg hátrébb küldése
+Send Layer to Back	Réteg hátra küldése
+Reveal	Megjelenítés
+Reveal Layer Source in Project	Réteg forrásának megjelenítése a projektben
+Reveal Layer in Project Flowchart	Réteg megjelenítése a projekt folyamatábrájában
+Reveal Composition in Project	Kompozíció megjelenítése a projektben
+Reveal Expression Errors	Kifejezéshibák megjelenítése
+Create	Létrehozás
+Convert to Editable Text	Átalakítás szerkeszthető szöveggé
+Create Shapes from Text	Alakzatok létrehozása szövegből
+Create Masks from Text	Maszkok létrehozása szövegből
+Create Shapes from Vector Layer	Alakzatok létrehozása vektoros rétegből
+Create Keyframes from Data	Kulcskockák létrehozása adatokból
+Null Controllers for Positional Points	Nullobjektum-vezérlők a pozíciópontokhoz
+Null Controllers for Path Points	Nullobjektum-vezérlők az útvonalpontokhoz
+Nulls Following Path Points	Nullobjektumok, amelyek követik az útvonalpontokat
+Null Tracing Along Path	Nullobjektum követése az útvonal mentén
+Create 3D Layer Instance	3D-rétegpéldány létrehozása
+Camera	Kamera
+Create Camera from 3D View	Kamera létrehozása a 3D-nézetből
+Create Stereo 3D Rig	Sztereó 3D-rig létrehozása
+Create Orbit Null	Keringő nullobjektum létrehozása
+Create Cameras from 3D Model	Kamerák létrehozása 3D-modellből
+Link Focus Distance to Point of Interest	Fókusztávolság összekapcsolása az érdeklődési ponttal
+Link Focus Distance to Layer	Fókusztávolság összekapcsolása rétegrel
+Set Focus Distance to Layer	Fókusztávolság beállítása a rétegre
+Camera Settings...	Kamera beállításai...
+Reset 3D View	3D-nézet visszaállítása
+Light	Fény
+Create Lights from 3D Model	Fények létrehozása 3D-modellből
+Control Light with Camera	Fény vezérlése kamerával
+Create Environment Light Background Layer	Környezeti fény háttérrétegének létrehozása
+Material	Anyag
+Reveal Material Source in Project	Anyag forrásának megjelenítése a projektben
+Reset Material	Anyag visszaállítása
+Duplicate and Assign Material	Anyag kettőzése és hozzárendelése
+Auto-trace...	Automatikus követés...
+Pre-compose...	Előkompozíció...
+Scene Edit Detection...	Jelenetváltás-észlelés...
+Effect Controls	Effektvezérlők
+Last Effect	Utolsó effekt
+Manage Effects...	Effektek kezelése...
+Load Effect Plug-in...	Effektbővítmény betöltése...
+Load Plug-ins Through Helper...	Bővítmények betöltése segédprogrammal...
+Scan for Effect Helpers	Effektsegédek keresése
+Animation	Animáció
+Save Animation Preset...	Animációs előbeállítás mentése...
+Apply Animation Preset...	Animációs előbeállítás alkalmazása...
+Recent Animation Presets	Legutóbbi animációs előbeállítások
+Clear Recent Presets	Legutóbbi előbeállítások törlése
+Browse Presets...	Előbeállítások böngészése...
+Text Animation Presets	Szöveganimáció-előbeállítások
+Typewriter	Írógép
+Fade Up Characters	Karakterek felfelé elhalványítása
+Bounce In Words	Szavak visszapattanó beúszása
+Tracking In	Követés beúszással
+Scramble	Összekeverés
+Blur In	Beúszás elmosódással
+Jitter	Remegés
+Drop In Lines	Sorok beesése
+Add Keyframe	Kulcskocka hozzáadása
+Toggle Hold Keyframe	Tartókulcskocka váltása
+Mute Keyframes	Kulcskockák némítása
+Unmute Keyframes	Kulcskockák némításának feloldása
+Keyframe Interpolation...	Kulcskocka-interpoláció...
+Keyframe Velocity...	Kulcskocka-sebesség...
+Keyframe Assistant	Kulcskocka-asszisztens
+Convert Audio to Keyframes	Hang átalakítása kulcskockákká
+Convert Expression to Keyframes	Kifejezés átalakítása kulcskockákká
+Easy Ease	Egyszerű lassítás
+Easy Ease In	Egyszerű lassítás be
+Easy Ease Out	Egyszerű lassítás ki
+Exponential Scale	Exponenciális méretarány
+RPF Camera Import	RPF-kamera importálása
+Sequence Layers...	Rétegek sorba rendezése...
+Time-Reverse Keyframes	Kulcskockák idejének megfordítása
+Animate Text	Szöveg animálása
+Enable Per-character 3D	Karakterenkénti 3D engedélyezése
+Anchor Point	Horgonypont
+Position	Pozíció
+Scale	Méretarány
+Skew	Ferdítés
+Rotation	Forgatás
+Opacity	Átlátszatlanság
+All Transform Properties	Összes átalakítási tulajdonság
+Fill Color	Kitöltőszín
+RGB	RGB
+Brightness	Fényerő
+Stroke Color	Körvonal színe
+Stroke Width	Körvonal vastagsága
+Tracking	Karakterköz
+Line Anchor	Sorhorgony
+Line Spacing	Sortávolság
+Character Offset	Karakterek eltolása
+Character Value	Karakterérték
+Blur	Elmosás
+Variable Font Axes	Változó betűtípus tengelyei
+Add Text Selector	Szövegkijelölő hozzáadása
+Range	Tartomány
+Wiggly	Hullámzó
+Expression	Kifejezés
+Remove All Text Animators	Összes szöveganimátor eltávolítása
+Add Expression	Kifejezés hozzáadása
+Add Property to Essential Graphics	Tulajdonság hozzáadása az Alapvető grafikához
+Separate Dimensions	Dimenziók szétválasztása
+Track Camera	Kamera követése
+Warp Stabilizer VFX	Torzításstabilizátor VFX
+Track Motion	Mozgás követése
+Stabilize Motion	Mozgás stabilizálása
+Track this Property	Tulajdonság követése
+Reveal Properties with Keyframes	Kulcskockás tulajdonságok megjelenítése
+Reveal Properties with Animation	Animált tulajdonságok megjelenítése
+Reveal All Modified Properties	Összes módosított tulajdonság megjelenítése
+View	Nézet
+New Viewer	Új nézet
+Split with New Locked Viewer	Felosztás új zárolt nézettel
+Zoom In	Nagyítás
+Zoom Out	Kicsinyítés
+Resolution	Felbontás
+Full	Teljes
+Half	Fél
+Third	Harmad
+Quarter	Negyed
+Custom...	Egyéni...
+Use Display Color Management	Monitor színkezelésének használata
+Simulate Output	Kimenet szimulálása
+No Output Simulation	Nincs kimenetszimuláció
+HDTV (Rec. 709)	HDTV (Rec. 709)
+SDTV NTSC	SDTV NTSC
+SDTV PAL	SDTV PAL
+Legacy Macintosh RGB (Gamma 1.8)	Régi Macintosh RGB (gamma 1,8)
+Internet Standard RGB (sRGB)	Internetes szabványos RGB (sRGB)
+UHDTV (Rec. 2020)	UHDTV (Rec. 2020)
+Display P3	Display P3
+Linear (1.0 Gamma)	Lineáris (1,0 gamma)
+My Custom RGB...	Egyéni RGB...
+Show Rulers	Vonalzók megjelenítése
+Panel Background Color	Panel háttérszíne
+Black	Fekete
+Dark Gray	Sötétszürke
+Medium Gray (Default)	Közepes szürke (alapértelmezett)
+Light Gray	Világosszürke
+White	Fehér
+Custom	Egyéni
+Select Custom Background Color...	Egyéni háttérszín kiválasztása...
+Show Guides	Segédvonalak megjelenítése
+Snap to Guides	Illesztés segédvonalakhoz
+Lock Guides	Segédvonalak zárolása
+Add Guide...	Segédvonal hozzáadása...
+Add Percentage Guide...	Százalékos segédvonal hozzáadása...
+Convert Guides to Percentage	Segédvonalak átalakítása százalékra
+Convert Guides to Pixels	Segédvonalak átalakítása pixelekre
+Clear Guides	Segédvonalak törlése
+Import Guides...	Segédvonalak importálása...
+Export Guides...	Segédvonalak exportálása...
+Show Grid	Rács megjelenítése
+Snap to Grid	Illesztés a rácshoz
+Snapping	Illesztés
+View Options...	Nézetbeállítások...
+Show Layer Controls	Rétegvezérlők megjelenítése
+Switch View Layout	Nézetelrendezés váltása
+1 View	1 nézet
+2 Views	2 nézet
+4 Views	4 nézet
+Share View Options	Nézetbeállítások megosztása
+Switch 3D View	3D-nézet váltása
+Active Camera	Aktív kamera
+Default	Alapértelmezett
+Left	Bal
+Top	Felső
+Right	Jobb
+Bottom	Alsó
+Custom View 1	Egyéni nézet 1
+Custom View 2	Egyéni nézet 2
+Custom View 3	Egyéni nézet 3
+Assign Shortcut to 3D View	Billentyűparancs hozzárendelése a 3D-nézethez
+Switch to Last 3D View	Váltás az utolsó 3D-nézetre
+Look at Selected Layers	Nézés a kijelölt rétegekre
+Look at All Layers	Nézés minden rétegre
+Go to Time...	Ugrás az időpontra...
+Enter Full Screen	Teljes képernyő
+Window	Ablak
+Workspace	Munkakörnyezet
+Review	Áttekintés
+Learn	Tanulás
+Small Screen	Kis képernyő
+Standard	Szabványos
+All Panels	Összes panel
+Effects	Effektek
+Essential Graphics	Alapvető grafika
+Minimal	Minimális
+Motion Tracking	Mozgáskövetés
+Paint	Festés
+Undocked Panels	Lecsatolt panelek
+Reset to Saved Layout	Visszaállítás a mentett elrendezésre
+Save Changes to this Workspace	Változtatások mentése ehhez a munkakörnyezethez
+Save as New Workspace...	Mentés új munkakörnyezetként...
+Edit Workspaces...	Munkakörnyezetek szerkesztése...
+Assign Shortcut to Workspace	Billentyűparancs hozzárendelése a munkakörnyezethez
+Align	Igazítás
+Brushes	Ecsetek
+Character	Karakter
+Content-Aware Fill	Tartalomtudatos kitöltés
+Effects & Presets	Effektek és előbeállítások
+Info	Információ
+Video Scopes	Videómonitorok
+Mask Interpolation	Maszk-interpoláció
+Media Browser	Médiaböngésző
+Metadata	Metaadatok
+Motion Sketch	Mozgásvázlat
+Paragraph	Bekezdés
+Progress	Folyamat
+Properties	Tulajdonságok
+Script Console	Szkriptkonzol
+Smoother	Simító
+Tools	Eszközök
+Tracker	Követő
+Wiggler	Hullámosító
+Flowchart	Folyamatábra
+Footage	Felvétel
+Project	Projekt
+Render Queue	Renderelési sor
+Timeline	Idővonal
+Create Nulls From Paths	Nullobjektumok létrehozása útvonalakból
+VR Comp Editor	VR-kompozíciószerkesztő
+Help	Súgó
+Pulso Help...	Pulso súgó...
+Scripting Help...	Szkriptsúgó...
+Expression Reference...	Kifejezéshivatkozás...
+Effect Reference...	Effekthivatkozás...
+Animation Presets...	Animációs előbeállítások...
+Keyboard Shortcuts...	Billentyűparancsok...
+In-App Tutorials...	Alkalmazáson belüli oktatóanyagok...
+Online Tutorials...	Online oktatóanyagok...
+System Compatibility Report...	Rendszer-kompatibilitási jelentés...
+Enable Logging	Naplózás engedélyezése
+Reveal Logging File	Naplófájl megjelenítése
+Provide Feedback...	Visszajelzés küldése...
+Nodalia Website	Nodalia weboldal
+Pulso Home Page	Pulso kezdőlap
+Pulso on GitHub	Pulso a GitHubon
+Open Demo Project	Bemutatóprojekt megnyitása
+Quick Set Anchor	Horgonypont gyors beállítása
+Top Left	Bal felső
+Top Right	Jobb felső
+Center	Közép
+Bottom Left	Bal alsó
+Bottom Right	Jobb alsó
+Un-precompose	Előkompozíció feloldása
+Install Effect Plug-in...	Effektbővítmény telepítése...
+Install Effect Plug-in Bundle (Folder)...	Effektbővítmény-csomag telepítése (mappa)...
+Plug-in Library...	Bővítménykönyvtár...
+Click to sample color	Kattints a szín mintavételezéséhez
+Add to favorites	Hozzáadás a kedvencekhez
+Remove from favorites	Eltávolítás a kedvencek közül
+   OK   	   OK\s\s\s
+  Delete  	  Törlés\s\s
+ Open Auto-Save 	 Automatikus mentés megnyitása\s
+(missing)	(hiányzik)
+360 View Orientation	360°-os nézet tájolása
+3:2 Pulldown: {}	3:2 lehúzás: {}
+A clean-room, open-source compositor for motion graphics and visual effects: native on macOS, Windows and Linux, and in the browser. Part of the Nodalia family of creative apps.	Tiszta forráskódú, nyílt forráskódú kompozitor mozgógrafikához és vizuális effektekhez: natív macOS-, Windows- és Linux-rendszereken, valamint böngészőben. A Nodalia kreatív alkalmazáscsalád tagja.
+About Pulso	A Pulso névjegye
+About...	Névjegy...
+Active	Aktív
+Active Camera ({})	Aktív kamera ({})
+Alpha	Alfa
+Adapt Feature On Every Frame	Jellemző adaptálása minden képkockán
+Adaptive Sample Limit:	Adaptív mintahatár:
+Add Animator	Animátor hozzáadása
+Add Comment	Megjegyzés hozzáadása
+Add Formatting	Formázás hozzáadása
+Add Group	Csoport hozzáadása
+Add Mirror	Tükör hozzáadása
+Add Selected As	Kijelöltek hozzáadása mint
+Add a comment	Megjegyzés hozzáadása
+Add a shape, fill, stroke or path operation	Alakzat, kitöltés, körvonal vagy útvonalművelet hozzáadása
+Add to Composition	Hozzáadás a kompozícióhoz
+Add to Favorites	Hozzáadás a kedvencekhez
+Add:	Hozzáadás:
+Adjust Exposure (stops)	Expozíció igazítása (fényérték)
+Adjust composition duration to the time span of the selected layers	Kompozíció hosszának igazítása a kijelölt rétegek időtartamához
+Advanced	Speciális
+Advanced 3D	Speciális 3D
+Align Layers to:	Rétegek igazítása ehhez:
+All six face cameras turn together; the scene is not changed.	Mind a hat oldalkamera együtt fordul; a jelenet nem változik.
+Anchor:	Horgony:
+Aperture	Rekesz
+Appearance Mode	Megjelenési mód
+Apply Dimensions:	Méretek alkalmazása:
+Apply Motion To:	Mozgás alkalmazása ide:
+Assign	Hozzárendelés
+Auto	Automatikus
+Auto-saves	Automatikus mentések
+Background Color:	Háttérszín:
+Blend Mode:	Keverési mód:
+Blur Level	Elmosás szintje
+Boundary	Határ
+Browser Storage	Böngésző tárhelye
+Browse…	Tallózás…
+Brush Dynamics	Ecset dinamikája
+Caching frames	Képkockák gyorsítótárazása
+Cancel	Mégse
+Import Adobe After Effects Project	Adobe After Effects projekt importálása
+Some parts of this project cannot be imported exactly (left out or changed):	A projekt egyes részei nem importálhatók pontosan (kimaradnak vagy megváltoznak):
+Import Anyway	Importálás mindenképp
+Casts Shadows	Árnyékot vet
+Change Renderer…	Renderelő módosítása…
+Changing a shortcut creates a custom preset; the default stays as it is.	A billentyűparancs módosítása egyéni előbeállítást hoz létre; az alapértelmezett változatlan marad.
+Channel	Csatorna
+Channel:	Csatorna:
+Chapter:	Fejezet:
+Choose...	Választás...
+Classic 3D	Klasszikus 3D
+Clear list	Lista törlése
+Click a key to see its commands.	Kattints egy billentyűre a hozzá tartozó parancsok megtekintéséhez.
+Click above the bar to add an opacity stop, below it to add a color stop.	Kattints a sáv fölé átlátszatlansági megállító, alá színmegállító hozzáadásához.
+Click adds a point (½ height = no change)	Kattintásra pont kerül be (½ magasság = nincs változás)
+Click adds a point; drag one off to remove	Kattintás pontot ad hozzá; húzd le róla az eltávolításhoz
+Click to make this viewer active	Kattints a nézet aktiválásához
+Click to reveal the expression in the timeline	Kattints a kifejezés megjelenítéséhez az idővonalon
+Click to show the active composition here	Kattints az aktív kompozíció itt történő megjelenítéséhez
+Click, then click in the Composition panel	Kattints, majd kattints a Kompozíció panelen
+Clone Options	Klónozási beállítások
+Clone Source Overlay:	Klónforrás-fedvény:
+Close Panel	Panel bezárása
+Close tutorial	Oktatóanyag bezárása
+Color Depth: {}	Színmélység: {}
+Color:	Szín:
+Colour map	Színtérkép
+Columns	Oszlopok
+Comment:	Megjegyzés:
+Community	Közösség
+Composition Name:	Kompozíció neve:
+Composition Settings ▸ 3D Renderer	Kompozíció beállításai ▸ 3D-renderelő
+Composition Settings…	Kompozíció beállításai…
+Composition marker bin: drag a marker to the time ruler	Kompozíciójelölő-tároló: húzz egy jelölőt az idővonalzóra
+Cone Angle	Kúp szöge
+Cone Feather	Kúp szegélye
+Constrain Proportions	Méretarány zárolása
+Continuous (Lock Outgoing to Incoming)	Folytonos (kimenő igazítása a bemenetihez)
+Cue Point	Jelzőpont
+Current Render	Aktuális renderelés
+Dark	Sötét
+Dark Theme	Sötét téma
+Darker	Sötétebb
+Default Output:	Alapértelmezett kimenet:
+Default: {}	Alapértelmezett: {}
+Defaults	Alapértelmezések
+Delete	Törlés
+Delete Selected Points	Kijelölt pontok törlése
+Delete selected project items	Kijelölt projektelemek törlése
+Delete this template	Ez a sablon törlése
+Depth of Field	Mélységélesség
+Distribute Layers:	Rétegek elosztása:
+Don't Recover	Ne állítsa helyre
+Don't Save	Ne mentse
+Double-click a layer to open it in the Layer panel	Kattints duplán egy rétegre, hogy megnyisd a Réteg panelen
+Double-click footage in the Project panel to open it here	Kattints duplán a Projekt panel felvételére, hogy itt nyisd meg
+Double-click to edit the comment	Kattints duplán a megjegyzés szerkesztéséhez
+Download	Letöltés
+Drag properties here from the timeline,\nor use Animation > Add Property to Essential Graphics.	Húzd ide a tulajdonságokat az idővonalról,\nvagy használd az Animáció > Tulajdonság hozzáadása az Alapvető grafikához parancsot.
+Drag to change	Húzd a módosításhoz
+Drag to create a guide	Húzd a segédvonal létrehozásához
+Drag to slip the source	Húzd a forrás csúsztatásához
+Drop Frame	Kihagyott képkockás (drop frame)
+Edit Value…	Érték szerkesztése…
+Remove Expression	Kifejezés eltávolítása
+Duration:	Időtartam:
+Edit Gradient…	Színátmenet szerkesztése…
+Edit Target: {}	Szerkesztési cél: {}
+Pulso didn't quit normally last time.	A Pulso legutóbb nem zárult le rendesen.
+Effects & Presets options	Effektek és előbeállítások beállításai
+Copy Presets Folder Path	Előbeállítások mappájának útvonala másolása
+Copy Source Path	Forrás útvonalának másolása
+Effects: {}	Effektek: {}
+EXR Bit Depth: {}	EXR bitmélység: {}
+EXR Compression: {}	EXR-tömörítés: {}
+EXR Compression: {} (lossy)	EXR-tömörítés: {} (veszteséges)
+EXR Compression: {} (uncompressed at float)	EXR-tömörítés: {} (tömörítetlen, lebegőpontos)
+Empty folder	Üres mappa
+Enable Depth of Field	Mélységélesség engedélyezése
+Enable Expression	Kifejezés engedélyezése
+Enhance	Javítás
+Essential Properties — {}	Alapvető tulajdonságok — {}
+Event	Esemény
+Export Template…	Sablon exportálása…
+Expression Language Menu	Kifejezésnyelvi menü
+Expression pick whip: drag onto a property	Kifejezés-választóostor: húzd egy tulajdonságra
+Expression:	Kifejezés:
+Eyedropper: click, then click in the Composition panel	Színmintavevő: kattints, majd kattints a Kompozíció panelen
+Falloff	Lecsengés
+Falloff Distance	Lecsengés távolsága
+Favorites	Kedvencek
+Field Render: {}	Mezős renderelés: {}
+Figures	Számok
+Fill Target	Kitöltés célja
+Finished	Kész
+Flowchart: {}	Folyamatábra: {}
+Focus Distance	Fókusztávolság
+Follow Feature Rotation and Scale	Kövesse a jellemző forgatását és méretét
+Footage: {}	Felvétel: {}
+Format: {}	Formátum: {}
+Frame Aspect Ratio: {}	Képarány: {}
+Frame Blending: {}	Képkockák keverése: {}
+Frame Rate:	Képkockasebesség:
+Resolution:	Felbontás:
+Frame Render Time  {}ms	Képkocka renderelési ideje  {} ms
+Frame Target:	Céltképkocka:
+Freeze	Befagyasztás
+Gradient Editor	Színátmenet-szerkesztő
+Grid	Rács
+Guide Layers: {}	Segédrétegek: {}
+Guides	Segédvonalak
+Height:	Magasság:
+Hide This	Ezt elrejtés
+Histogram	Hisztogram
+Hold In Place	Tartás helyben
+Home	Kezdőlap
+If Confidence is Below	Ha a megbízhatóság alacsonyabb mint
+Import and Add to Composition	Importálás és hozzáadás a kompozícióhoz
+Imported media	Importált média
+Influence:	Hatás:
+Install from File…	Telepítés fájlból…
+Intensity	Intenzitás
+Key: {}	Billentyű: {}
+LEARN	TANULJ
+Label Colors and Names:	Címkeszínek és -nevek:
+Label:	Címke:
+Latest auto-save: {}	Legutóbbi automatikus mentés: {}
+Layer controls	Rétegvezérlők
+Layer:	Réteg:
+Layer: {}	Réteg: {}
+Leave all attributes in "{}"	Minden attribútum megtartása a(z) „{}” alatt
+Licence: {}	Licenc: {}
+Ligatures	Ligatúrák
+Light Theme	Világos téma
+Light Type	Fény típusa
+Lighter	Világosabb
+Link Selected Property	Kijelölt tulajdonság összekapcsolása
+Location:	Hely:
+Lock Aspect Ratio to {}	Méretarány zárolása erre: {}
+Lock to Zoom	Zoomhoz zárolás
+Locked: {} — {}	Zárolt: {} — {}
+Log:	Napló:
+Loop (Trace Path)	Ismétlés (útvonal bejárása)
+MIT OR Apache-2.0 • Fonts: Inter, JetBrains Mono (OFL)	MIT OR Apache-2.0 • Betűtípusok: Inter, JetBrains Mono (OFL)
+Magnification ratio popup	Nagyítási arány előugró ablak
+Make Comp Size	Kompozíció méretének beállítása
+Masks	Maszkok
+Maximize Panel	Panel maximalizálása
+Media Replacement	Média cseréje
+Mesh:	Háló:
+Diameter:	Átmérő:
+Method Used: {}    Average Error: {} pixels	Használt módszer: {}    Átlagos hiba: {} pixel
+Models folder: {}	Modellek mappája: {}
+Modifiers:	Módosítók:
+More	Több
+More Nodalia apps	További Nodalia-alkalmazások
+More tutorials	További oktatóanyagok
+Motion Blur: {}	Mozgáselmosódás: {}
+Motion Sketch: drag to record	Mozgásvázlat: húzd a rögzítéshez
+Move Down	Lefelé mozgatás
+Move Up	Felfelé mozgatás
+Move to Project Root	Áthelyezés a projekt gyökerébe
+Name	Név
+Name:	Név:
+Navigation	Navigáció
+New Comp from Selection	Új kompozíció a kijelölésből
+Replace with Precomposition	Csere előkompozícióra
+New Duration:	Új időtartam:
+New composition name:	Új kompozíció neve:
+New from Render Queue item:	Új a renderelési sor elemből:
+New from Template	Új sablonból
+Next	Következő
+Nice work. Pick another tutorial on the Home screen's Learn tab.	Szép munka. Válassz másik oktatóanyagot a kezdőképernyő Tanulás fülén.
+No VR environments yet. Create one with Composition ▸ VR ▸ Create VR Environment…	Még nincsenek VR-környezetek. Hozz létre egyet itt: Kompozíció ▸ VR ▸ VR-környezet létrehozása…
+No audio layer selected	Nincs kijelölt hangréteg
+No background jobs running	Nincs háttérfeladat
+No composition markers	Nincsenek kompozíciójelölők
+No device list from this host; the system default output is used.	Ez a gép nem adott meg eszközlistát; a rendszer alapértelmezett kimenete lesz használva.
+No layer selected	Nincs kijelölt réteg
+No matching effects or presets	Nincs egyező effekt vagy előbeállítás
+No matching fonts	Nincs egyező betűtípus
+Rescan Fonts	Betűtípusok újraolvasása
+Variable fonts only	Csak változó betűtípusok
+No nested compositions	Nincsenek beágyazott kompozíciók
+No shortcut	Nincs billentyűparancs
+No unlocked layer selected	Nincs kijelölt zárolatlan réteg
+No video	Nincs videó
+Not applied: tick it in the list to add it.	Nincs alkalmazva: pipáld ki a listában a hozzáadáshoz.
+Not assigned	Nincs hozzárendelve
+Note: Shadows are only cast from layers with Cast Shadows enabled.	Megjegyzés: Árnyékot csak az Árnyékot vet opcióval rendelkező rétegek vetnek.
+Notify	Értesítés
+OK	OK
+Offset:	Eltolás:
+On ({}) stop:	Megállás ennél ({}):
+One-Node Camera	Egypontos kamera
+Opacity:	Átlátszatlanság:
+Open Composition	Kompozíció megnyitása
+used once	egyszer használva
+used {} times	{} alkalommal használva
+Compositions that use this item	Ezt az elemet használó kompozíciók
+Open Last Saved Project	Legutóbb mentett projekt megnyitása
+Open New Composition	Új kompozíció megnyitása
+Open Output	Kimenet megnyitása
+Open a composition to build Essential Graphics	Nyiss meg egy kompozíciót az Alapvető grafika készítéséhez
+Open a composition to see its scopes	Nyiss meg egy kompozíciót a monitorainak megtekintéséhez
+Open a composition to track motion.	Nyiss meg egy kompozíciót a mozgás követéséhez.
+Opus Tuning: {}	Opus-hangolás: {}
+Original Duration:	Eredeti időtartam:
+Output Cycle: {}	Kimeneti ciklus: {}
+Output To:	Kimenet ide:
+Parameter Name:	Paraméter neve:
+Parent pick whip: drag onto a layer	Szülő-választóostor: húzd egy rétegre
+Track Matte pick whip: drag onto a layer	Követőmaszk-választóostor: húzd egy rétegre
+Pixel Aspect Ratio:	Pixel képarány:
+Play/Stop	Lejátszás/Leállítás
+Playing on Video Preview	Lejátszás a videóelőnézeten
+Post-Render Action: {}	Renderelés utáni művelet: {}
+Preserve frame rate when nested or in render queue	Képkockasebesség megtartása beágyazáskor vagy a renderelési sorban
+Preserve resolution when nested	Felbontás megtartása beágyazáskor
+Preset	Előbeállítás
+Preset:	Előbeállítás:
+Presets	Előbeállítások
+Previous	Előző
+Primary:	Elsődleges:
+Process Before Match	Feldolgozás az illesztés előtt
+Profile: {}	Profil: {}
+Project color depth: click to cycle 8/16/32 bpc, Alt-click for Project Settings	Projekt színmélysége: kattintásra vált 8/16/32 bpc között, Alt-kattintás a projektbeállításokhoz
+Project: {}	Projekt: {}
+Projects	Projektek
+Property pick whip: drag onto a property	Tulajdonság-választóostor: húzd egy tulajdonságra
+Protected Region	Védett tartomány
+Proxy Use: {}	Proxy-használat: {}
+Push All to Comp	Összes küldése a kompozícióba
+Radius	Sugár
+Rate Control: {}	Sebességvezérlés: {}
+Recent	Legutóbbi
+Recording	Rögzítés
+Remove	Eltávolítás
+Rename	Átnevezés
+Render: {} ms  •  UI {} fps{}	Renderelés: {} ms  •  UI {} fps{}
+Renderer:	Renderelő:
+Request Persistent Storage	Tartós tárhely kérése
+Reset Labels	Címkék visszaállítása
+Reset Preset	Előbeállítás visszaállítása
+Reset to Default	Alapértékek visszaállítása
+Resolution/Down Sample Factor Popup	Felbontás/alulmintavételi tényező előugró ablak
+Restore Panel Size	Panel méretének visszaállítása
+Revert All	Összes visszaállítása
+Roman Hanging Punctuation	Latin függő írásjel-elhelyezés
+Roving:	Vándorló:
+Ruler zero point (drag to move, double-click to reset)	Vonalzó nullpontja (húzd az áthelyezéshez, dupla kattintással visszaállítható)
+Rulers	Vonalzók
+Run	Futtatás
+Sample Format: {}	Minta formátuma: {}
+Samples Per Frame:	Mintavétel képkockánként:
+Save from #{}	Mentés innen: #{}
+Saved {}	Mentve: {}
+Script… (⌘/Ctrl+Enter runs)	Szkript… (⌘/Ctrl+Enter futtat)
+Search commands or shortcuts	Parancsok vagy billentyűparancsok keresése
+Select	Kijelölés
+Select a command to change its shortcut.	Válassz egy parancsot a billentyűparancsának módosításához.
+Select a layer to see its effects	Válassz egy réteget az effektjeinek megtekintéséhez
+Select a layer to see its properties	Válassz egy réteget a tulajdonságainak megtekintéséhez
+({}) Selected Objects	({}) kijelölt objektum
+Select a layer with a mask or shape path (or the path property), or Puppet pins.	Válassz egy réteget maszkkal vagy alakzatútvonallal (vagy az útvonal tulajdonságával), vagy bábtűket.
+Select a text layer	Válassz egy szövegréteget
+Select an item in the Project panel	Válassz egy elemet a Projekt panelen
+Select animated properties to show them in the Graph Editor	Válassz animált tulajdonságokat, hogy megjelenjenek a Grafikonszerkesztőben
+Select the leader pin, then Shift-click the pins that should trail it (hair, cloth, tails)	Válaszd ki a vezérlő tűt, majd Shift-kattintással a követő tűket (haj, ruha, farok)
+Set Ground Plane and Origin	Talajsík és origó beállítása
+Set Paint Colors to Black and White (D)	Festőszínek beállítása feketére és fehérre (D)
+Settings	Beállítások
+Settings Name:	Beállítások neve:
+Shadow Darkness	Árnyék sötétsége
+Shadow Diffusion	Árnyék diffúziója
+Shadows	Árnyékok
+Shape…	Alakzat…
+Show	Megjelenítés
+Show Layer Name	Réteg nevének megjelenítése
+Show Source Name	Forrás nevének megjelenítése
+Show me	Mutasd meg
+Show:	Megjelenítés:
+Shutter Angle:	Zárszög:
+Shutter Phase:	Záridő fázisa:
+Size	Méret
+Skip	Kihagyás
+Snapping options	Illesztési beállítások
+Solo Supported Properties	Csak a támogatott tulajdonságok
+Solo Switches: {}	Egyedül kapcsolók: {}
+Spacing:	Térköz:
+Spatial Interpolation:	Térbeli interpoláció:
+Speed:	Sebesség:
+Start Timecode:	Kezdő időkód:
+Start: {}   Duration: {}	Kezdés: {}   Időtartam: {}
+Step {} of {}: {}	{}. lépés / {}: {}
+Stop	Leállítás
+Stop {} at {}°	Leállítás {} ponton: {}°
+Stored in: {}	Tárolva: {}
+Stretch	Nyújtás
+Stretch Factor:	Nyújtási tényező:
+Stylistic Sets	Stilisztikai készletek
+Subpixel Positioning	Al-pixeles pozicionálás
+Swap Colors	Színek felcserélése
+Swap Paint Colors (X)	Festőszínek felcserélése (X)
+Sync with System	Szinkronizálás a rendszerrel
+System Default	Rendszer alapértelmezés
+Template name	Sablon neve
+Template: {}\n{}	Sablon: {}\n{}
+Temporal Interpolation:	Időbeli interpoláció:
+The Media Browser is not available here (use File ▸ Import)	A Médiaböngésző itt nem érhető el (használd a Fájl ▸ Importálás menüt)
+The OpenEXR layer shown in red, green, blue and alpha	Az OpenEXR-réteg piros, zöld, kék és alfa csatornában
+The render queue is empty.	A renderelési sor üres.
+These adjacent keyframes cannot interpolate because their stop counts differ.	Ezek a szomszédos kulcskockák nem interpolálhatók, mert eltér a megállóik száma.
+This ScriptUI panel has closed	Ez a ScriptUI-panel bezárult
+This change will create a new solid for this layer.	Ez a módosítás új szilárd réteget hoz létre ehhez a réteghez.
+Time Stretch…	Időnyújtás…
+Time:	Idő:
+Time: {}	Idő: {}
+Title/Action Safe	Cím/művelet biztonsági terület
+Title/action safe	Cím/művelet biztonsági terület
+Toggle Switches / Modes	Kapcsolók / módok váltása
+Track Name:	Követés neve:
+Trained models are available in the desktop app; the browser uses the classic engine.	A betanított modellek az asztali alkalmazásban érhetők el; a böngésző a klasszikus motort használja.
+Transparency grid	Átlátszósági rács
+Tutorial complete	Oktatóanyag kész
+Two-Node Camera	Kétpontos kamera
+Type	Típus
+Type a command or effect…	Írj be egy parancsot vagy effektet…
+URL:	URL:
+Undock Panel	Panel lecsatolása
+Move Panel to New Window	Panel áthelyezése új ablakba
+Move Panel to Main Window	Panel áthelyezése a főablakba
+Unfreeze	Befagyasztás feloldása
+Unlink {}	{} szétkapcsolása
+Use this option to place the currently selected layers together into a new intermediate composition.	Ezzel a lehetőséggel a kijelölt rétegeket egy új köztes kompozícióba helyezheted.
+VR Environments	VR-környezetek
+Value:	Érték:
+Selector: Range	Kijelölő: Tartomány
+Selector: Wiggly	Kijelölő: Hullámzó
+Selector: Expression	Kijelölő: Kifejezés
+Property: {}	Tulajdonság: {}
+Variable Font Axes: {}	Változó betűtípus tengelyei: {}
+Video Codec: {}	Videókodek: {}
+View:	Nézet:
+Welcome to Pulso	Üdvözlünk a Pulsóban
+Width:	Szélesség:
+You can undo this.	Ezt vissza lehet vonni.
+You can't undo this.	Ezt nem lehet visszavonni.
+Your changes will be lost if you don't save them.	A változtatásaid elvesznek, ha nem mentesd őket.
+Zoom	Nagyítás
+built-in	beépített
+frames per second	képkocka másodpercenként
+template name	sablon neve
+{} x {}, {}MB per 8bpc frame	{} x {}, {} MB 8 bpc képkockánként
+{} — coming soon	{} — hamarosan
+{} — double-click to open, {}-click to reveal	{} — dupla kattintás a megnyitáshoz, {}-kattintás a megjelenítéshez
+⌘/Ctrl-drag a pin to record its motion	⌘/Ctrl-húzással rögzítsd a tű mozgását
+▣ {}	▣ {}
+⚠ {} is used by:	⚠ {} használja:
+3D Reference Axes	3D-referenciatengelyek
+Affect all layers that use this solid	Minden réteg módosítása, amely ezt a szilárd réteget használja
+Choose grid and guide options	Rács- és segédvonal-beállítások választása
+Colorize	Színezés
+Fit	Illesztés
+Fit up to 100%	Illesztés legfeljebb 100%-ra
+Only this layer uses this solid.	Csak ez a réteg használja ezt a szilárd réteget.
+Proportional Grid	Arányos rács
+Region of Interest	Érdeklődési terület
+Reset Exposure	Expozíció visszaállítása
+Show Channel and Color Management Settings	Csatorna- és színkezelési beállítások megjelenítése
+Show Snapshot (hold)	Pillanatkép megjelenítése (tartsd lenyomva)
+Take Snapshot	Pillanatkép készítése
+Toggle Mask and Shape Path Visibility	Maszk és alakzatútvonal láthatóságának váltása
+Toggle Transparency Grid	Átlátszósági rács váltása
+16 bits per channel	16 bit csatornánként
+32 bits per channel (float)	32 bit csatornánként (lebegőpontos)
+8 bits per channel	8 bit csatornánként
+Adaptive Resolution	Adaptív felbontás
+Adobe-style built-in	Adobe-stílusú beépített
+Current Settings	Jelenlegi beállítások
+Disable Per-character 3D	Karakterenkénti 3D letiltása
+Fast Draft	Gyors vázlat
+Fast Previews (Draft 3D, Faster Effects)	Gyors előnézetek (vázlat 3D, gyorsabb effektek)
+Import Image Sequence	Képsorozat importálása
+Import PDF / Illustrator File	PDF / Illustrator-fájl importálása
+Import Photoshop File	Photoshop-fájl importálása
+Interpret Unlabeled Alpha As	Címkézetlen alfa értelmezése mint
+Report an Issue	Hiba bejelentése
+GPU Acceleration ({})	GPU-gyorsítás ({})
+Software Rendering	Szoftveres renderelés
+OCIO (built-in ACES config)	OCIO (beépített ACES-konfiguráció)
+Off (Final Quality)	Ki (végső minőség)
+OpenGL (compatibility)	OpenGL (kompatibilitás)
+Opus Bitrate: {} kbps	Opus bitráta: {} kbps
+RGB Straight	RGB nem előszorzott
+Tone map	Tónusleképezés
+Use In-Window Menu Bar on macOS	Ablakon belüli menüsor használata macOS-en
+sRGB IEC61966-2.1 (default)	sRGB IEC61966-2.1 (alapértelmezett)
+Open Project…	Projekt megnyitása…
+Pulso home page	Pulso kezdőlap
+Motion graphics and visual effects · version {}	Mozgógrafika és vizuális effektek · {}. verzió
+New Composition	Új kompozíció
+Import Footage…	Felvétel importálása…
+Filter recent files	Legutóbbi fájlok szűrése
+NAME	NÉV
+OPENED	MEGNYITVA
+SIZE	MÉRET
+KIND	TÍPUS
+Your recent files will show here	A legutóbbi fájlok itt jelennek meg
+Create a new project, or open the demo project to look around.	Hozz létre új projektet, vagy nyisd meg a bemutatóprojektet a körülnézéshez.
+No recent files match the filter	Nincs a szűrőnek megfelelő legutóbbi fájl
+Try another name or folder.	Próbálj másik nevet vagy mappát.
+Just now	Az imént
+Yesterday	Tegnap
+{} minute ago	{} perccel ezelőtt
+{} minutes ago	{} perccel ezelőtt
+{} hour ago	{} órával ezelőtt
+{} hours ago	{} órával ezelőtt
+{} day ago	{} nappal ezelőtt
+{} days ago	{} nappal ezelőtt
+Pulso project	Pulso projekt
+After Effects project	After Effects projekt
+Lottie animation	Lottie-animáció
+General	Általános
+Language	Nyelv
+Levels of Undo	Visszavonási lépések száma
+Path Point and Handle Size	Útvonalpont és fogantyú mérete
+Recent Projects Shown	Megjelenített legutóbbi projektek
+Options	Beállítások
+Show Tool Tips	Eszköztippek megjelenítése
+Create Layers at Composition Start Time	Rétegek létrehozása a kompozíció kezdési idejénél
+Switches Affect Nested Comps	A kapcsolók hatással vannak a beágyazott kompozíciókra
+Default Spatial Interpolation to Linear	Alapértelmezett térbeli interpoláció: lineáris
+Preserve Constant Vertex and Feather Point Count when Editing Masks	Állandó csúcs- és szegélypont-szám megőrzése maszkok szerkesztésekor
+Synchronize Time of All Related Items	Minden kapcsolódó elem idejének szinkronizálása
+Expression Pick Whip Writes Compact English	A kifejezés-választóostor tömör angol szöveget ír
+Create Split Layers Above Original Layer	Felosztott rétegek létrehozása az eredeti réteg fölött
+Use System Color Picker	Rendszer színválasztójának használata
+Pulso always uses its own colour picker (the same on every platform and the web).	A Pulso mindig a saját színválasztóját használja (ugyanazt minden platformon és a weben).
+Startup & Repair	Indítás és javítás
+Show Home Screen When Launching	Kezdőképernyő megjelenítése indításkor
+Show the Loading Banner	Betöltési banner megjelenítése
+Keep the banner on screen	Banner megtartása a képernyőn
+Until the app is ready	Amíg az alkalmazás kész nem lesz
+At least 1 s	Legalább 1 s
+At least 2 s	Legalább 2 s
+At least 3 s	Legalább 3 s
+At least 5 s	Legalább 5 s
+Starting…	Indítás…
+Show Home Screen When Opening a Project	Kezdőképernyő megjelenítése projekt megnyitásakor
+Offer to Open the Latest Auto-Save After a Crash	Legutóbbi automatikus mentés megnyitásának felajánlása összeomlás után
+Window Graphics	Ablakgrafika
+Automatic	Automatikus
+Window Graphics applies from the next launch. When the graphics driver stops Pulso as its window opens, the next launch switches to OpenGL.	Az ablakgrafika a következő indítástól érvényes. Ha a grafikus illesztőprogram az ablak megnyitásakor leállítja a Pulsót, a következő indítás OpenGL-re vált.
+Repair	Javítás
+Reset Settings	Beállítások visszaállítása
+Reset Keyboard Shortcuts	Billentyűparancsok visszaállítása
+Empty Disk Cache	Lemezgyorsítótár ürítése
+New Project Loads Template	Az új projekt sablont tölt be
+Template Project	Sablonprojekt
+Auto-Save	Automatikus mentés
+Automatically Save Projects	Projektek automatikus mentése
+Save Every	Mentés minden
+Minutes	perc
+Maximum Project Versions	Projektverziók maximális száma
+Auto-Save Location	Automatikus mentés helye
+Next to Project	A projekt mellett
+Custom Location	Egyéni hely
+Save When Starting Render Queue	Mentés a renderelési sor indításakor
+Save Now	Mentés most
+Motion Path	Mozgási útvonal
+All Keyframes	Összes kulcskocka
+No Motion Path	Nincs mozgási útvonal
+No More Than (Seconds)	Legfeljebb (másodperc)
+No More Than (Keyframes)	Legfeljebb (kulcskockák)
+Seconds	Másodperc
+Keyframes	Kulcskockák
+Display	Megjelenítés
+Show Rendering Progress in Info Panel and Flowchart	A renderelés folyamatának megjelenítése az Információ panelen és a folyamatábrán
+Hardware Accelerate Composition, Layer and Footage Panels	Hardveres gyorsítás a Kompozíció-, Réteg- és Felvétel-panelekhez
+Panels are always drawn by the GPU (wgpu).	A panelek mindig a GPU-val (wgpu) rajzolódnak.
+Previews	Előnézetek
+Adaptive Resolution Limit	Adaptív felbontás határa
+Show Internal Wireframes	Belső drótvázak megjelenítése
+Viewer Zoom Quality	Nézetablak nagyítási minősége
+Faster	Gyorsabb
+More Accurate	Pontosabb
+Display Color Space	Megjelenítési színtér
+GPU Information...	GPU-információ...
+Appearance	Megjelenés
+UI Scale	Felhasználói felület méretaránya
+Labels and Colors	Címkék és színek
+Use Label Color for Layer Handles and Paths	Címkeszín használata a rétegfogantyúkhoz és útvonalakhoz
+Use Label Color for Related Tabs	Címkeszín használata a kapcsolódó lapokhoz
+Cycle Mask Colors	Maszkszínek váltogatása
+Use Gradients	Színátmenetek használata
+Menu Bar	Menüsor
+Grids & Guides	Rácsok és segédvonalak
+Gridline Every	Rácsvonal minden
+Subdivisions	Felosztások
+Style	Stílus
+Lines	Vonalak
+Dashed Lines	Szaggatott vonalak
+Dots	Pontok
+Horizontal	Vízszintes
+Vertical	Függőleges
+Safe Margins	Biztonsági margók
+Action-safe	Cím/művelet biztonsági terület
+Title-safe	Cím biztonsági terület
+Labels	Címkék
+Text Engine	Szövegmotor
+Latin	Latin
+South Asian and Middle Eastern	Dél-ázsiai és közel-keleti
+Show Font Preview	Betűtípus-előnézet megjelenítése
+Number of Recent Fonts to Display	Megjelenített legutóbbi betűtípusok száma
+Show Font Names in English	Betűtípusnevek megjelenítése angolul
+Still Footage	Állóképes felvétel
+Length of Composition	Kompozíció hossza
+Duration (Seconds)	Időtartam (másodperc)
+Still Duration	Állókép időtartama
+Sequence Footage	Képsorozat-felvétel
+Report Missing Frames	Hiányzó képkockák jelentése
+Automatically Reload Footage	Felvétel automatikus újratöltése
+Non-Sequence Footage	Nem képsorozat-felvétel
+All Footage	Összes felvétel
+Ask User	Kérdezze meg a felhasználót
+Guess	Találgatás
+Ignore	Figyelmen kívül hagyás
+Straight	Egyenes
+Premultiplied	Előszorzott
+Default Drag Import As	Alapértelmezett húzásos importálás mint
+Composition - Retain Layer Sizes	Kompozíció – rétegméretek megtartása
+Default Output Folder	Alapértelmezett kimeneti mappa
+Segment Sequences	Képsorozatok szegmentálása
+Files per Segment	Fájlok szegmensenként
+files	fájl
+Segment Movie Files	Filmfájlok szegmentálása
+Segment Size	Szegmens mérete
+Append Bit Depth to File Name	Bitmélység hozzáfűzése a fájlnévhez
+Audio Hardware	Hangeszköz
+Preview Sample Rate	Előnézet mintavételezési gyakorisága
+Audio Output Mapping	Hangkimenet-leképezés
+channel	csatorna
+Disk	Lemez
+Disk Cache	Lemezgyorsítótár
+Enable Disk Cache	Lemezgyorsítótár engedélyezése
+Maximum Disk Cache Size	Lemezgyorsítótár maximális mérete
+Disk Cache Folder	Lemezgyorsítótár mappája
+Media Cache	Médiagyorsítótár
+Database and Cache Folder	Adatbázis- és gyorsítótár-mappa
+Conformed Audio Folder	Konvertált hangok mappája
+Memory & CPU	Memória és processzor
+RAM Reserved for Other Applications	Más alkalmazásoknak fenntartott RAM
+Cache Budgets	Gyorsítótár-keretek
+Layer Cache	Rétegek gyorsítótára
+Footage Frame Cache	Felvételképkocka-gyorsítótár
+Preview (RAM) Cache	Előnézeti (RAM) gyorsítótár
+Reduce Cache Size When System Is Low on Memory	Gyorsítótár méretének csökkentése, ha kevés a memória
+GPU Frames Rendered at Once	Egyszerre renderelt GPU-képkockák
+Enable Video Preview Output	Videó-előnézet kimenetének engedélyezése
+Video Device	Videóeszköz
+Floating Window	Lebegő ablak
+Full Screen	Teljes képernyő
+Video Output During Playback	Videókimenet lejátszás közben
+Mirror on Computer Monitor	Tükrözés a számítógép monitorára
+Disable Video Output When in Background	Videókimenet letiltása háttérben
+Default 3D Renderer	Alapértelmezett 3D-renderelő
+Show 3D Reference Axes	3D-referenciatengelyek megjelenítése
+Extended Viewer	Bővített nézet
+Realtime Shadows in Draft	Valós idejű árnyékok vázlatban
+Scripting & Expressions	Szkriptek és kifejezések
+Application Scripting	Alkalmazás-szkriptelés
+Allow Scripts to Write Files and Access Network	Szkriptek fájlírásának és hálózat-elérésének engedélyezése
+Warn User When Executing Files	Figyelmeztetés fájlok futtatásakor
+Enable JavaScript Debugger	JavaScript-hibakereső engedélyezése
+Expressions Editor	Kifejezésszerkesztő
+Font Size	Betűméret
+Syntax Highlighting	Szintaxiskiemelés
+Line Numbers	Sorszámok
+Auto-complete	Automatikus kiegészítés
+Bracket Matching	Zárójelek párosítása
+Word Wrap	Sortörés
+Show Expression Error Banner	Kifejezéshiba-jelzés megjelenítése
+Expressions use the JavaScript engine. Script errors report their file and line in the Script Console; there is no step debugger.	A kifejezések a JavaScript-motort használják. A szkripthibák a fájlt és a sort a Szkriptkonzolban jelzik; lépésenkénti hibakereső nincs.
+Roto Brush	Roto-ecset
+Segmentation Model	Szegmentációs modell
+Roto Brush 2.0 and 3.0 use the model chosen here (Version 1.0 always uses the classic engine). Models are open source, downloaded only when you ask, and checked against their published SHA-256.	A Roto-ecset 2.0 és 3.0 az itt kiválasztott modellt használja (az 1.0 mindig a klasszikus motort). A modellek nyílt forráskódúak, csak kérésre töltődnek le, és a közzétett SHA-256 értékükkel ellenőrizzük őket.
+Face Tracking	Arckövetés
+Face Model	Arcmodell
+Face tracking in the Tracker panel (Outline Only and Detailed Features) uses the model chosen here. Models are open source, downloaded only when you ask, and checked against their published SHA-256.	Az arckövetés a Követő panelen (Csak körvonal és Részletes jellemzők) az itt kiválasztott modellt használja. A modellek nyílt forráskódúak, csak kérésre töltődnek le, és a közzétett SHA-256 értékükkel ellenőrizzük őket.
+Match System	Rendszerhez igazítás
+Stored, but not used by Pulso yet	Tárolva, de a Pulso még nem használja
+Total Offset	Teljes eltolás
+Per Layer	Rétegenként
+Track	Követés
+Selection Tool	Kijelölő eszköz
+Hand Tool	Kéz eszköz
+Zoom Tool	Nagyító eszköz
+Orbit Around Cursor Tool	Kurzor köré forgató eszköz
+Pan Under Cursor Tool	Kurzor alatti pásztázó eszköz
+Dolly Towards Cursor Tool	Kurzor felé tolató eszköz
+Rotation Tool	Forgató eszköz
+Pan Behind (Anchor Point) Tool	Mögötte pásztázó eszköz (horgonypont)
+Rectangle Tool	Téglalap eszköz
+Rounded Rectangle Tool	Kerekített téglalap eszköz
+Ellipse Tool	Ellipszis eszköz
+Polygon Tool	Sokszög eszköz
+Star Tool	Csillag eszköz
+Pen Tool	Toll eszköz
+Add Vertex Tool	Csúcspont hozzáadása eszköz
+Delete Vertex Tool	Csúcspont törlése eszköz
+Convert Vertex Tool	Csúcspont átalakítása eszköz
+Mask Feather Tool	Maszk szegélyező eszköz
+Horizontal Type Tool	Vízszintes szövegeszköz
+Vertical Type Tool	Függőleges szövegeszköz
+Brush Tool	Ecset eszköz
+Clone Stamp Tool	Klónbélyegző eszköz
+Eraser Tool	Radír eszköz
+Roto Brush Tool	Roto-ecset eszköz
+Refine Edge Tool	Él finomító eszköz
+Object Matte Tool	Objektummaszk eszköz
+Puppet Position Pin Tool	Bábpozíció-tű eszköz
+Puppet Starch Pin Tool	Bábmerevítő-tű eszköz
+Puppet Bend Pin Tool	Bábhajlító-tű eszköz
+Puppet Advanced Pin Tool	Bábspeciális tű eszköz
+Puppet Overlap Pin Tool	Bábátfedés-tű eszköz
+Shortcut	Billentyűparancs
+Play From	Lejátszás innen
+Force alphabetical order	Ábécé szerinti sorrend kényszerítése
+Frame rate (fps)	Képkockasebesség (fps)
+Import Kind	Importálás típusa
+Delay (s)	Késleltetés (mp)
+Amount (%)	Mennyiség (%)
+Cascade (farther pins trail longer)	Lépcsőzetesen (a távolabbi tűk később követnek)
+Speed (%)	Sebesség (%)
+Use Draft Deformation	Vázlatos deformáció használata
+Show Mesh	Háló megjelenítése
+Scale X (%)	Méretarány X (%)
+Scale Y (%)	Méretarány Y (%)
+Rotation (degrees)	Forgatás (fok)
+Move X	Mozgatás X
+Move Y	Mozgatás Y
+Position (pixels)	Pozíció (pixel)
+Position (percent of the composition)	Pozíció (a kompozíció százaléka)
+Use Dimensions From	Méretek innen
+Still Duration (seconds)	Állókép időtartama (másodperc)
+Sequence Layers	Rétegek sorba rendezése
+Duration (seconds)	Időtartam (másodperc)
+Matte color (premultiplied)	Mattszín (előszorzott)
+Invert Alpha	Alfa invertálása
+Assume this frame rate	Ezt a képkockasebességet feltételezi
+Separate Fields	Mezők szétválasztása
+Pixel Aspect Ratio	Pixel képarány
+Loop (times)	Ismétlés (alkalom)
+Assign Profile	Profil hozzárendelése
+Preserve RGB	RGB megőrzése
+Interpret As Linear Light	Lineáris fényként értelmezés
+Start Timecode	Kezdő időkód
+Override Start	Kezdet felülírása
+Time display style	Idő megjelenítési stílusa
+Color engine	Színmotor
+Working space	Munkaterület
+Working gamma	Munkagamma
+Linearize working space	Munkaterület linearizálása
+Blend colors using 1.0 gamma	Színek keverése 1,0 gammával
+Output color space	Kimeneti színtér
+Video rendering and effects	Videó renderelése és effektek
+Time Span	Időtartam
+Blur (pixels before auto-trace)	Elmosás (pixel az automatikus követés előtt)
+Tolerance (pixels)	Tűrés (pixel)
+Threshold (%)	Küszöbérték (%)
+Minimum Area (pixels)	Minimális terület (pixel)
+Corner Roundness (%)	Sarokkerekítés (%)
+Apply To New Layer	Alkalmazás új rétegre
+Sensitivity threshold (0–1, lower finds more)	Érzékenységi küszöb (0–1, minél kisebb, annál több találat)
+Time field (empty: automatic)	Időmező (üres: automatikus)
+Video start (ISO date-time, hh:mm:ss, timecode; empty: file date)	Videó kezdete (ISO dátum-idő, óó:pp:mm, időkód; üres: fájl dátuma)
+First sample at (comp seconds)	Első minta ekkor (kompozíció másodperc)
+Frame rate	Képkockasebesség
+Color (#rrggbb)	Szín (#rrggbb)
+Embed footage files	Felvételfájlok beágyazása
+Embed up to (MB)	Beágyazás legfeljebb (MB)
+Orient Along Path	Igazítás az útvonal mentén
+Orient Towards Camera	Igazítás a kamera felé
+Orient Towards Point of Interest	Igazítás az érdeklődési pont felé
+Single Composition	Egyetlen kompozíció
+Multiple Compositions	Több kompozíció
+Dissolve Front Layer	Előtér réteg átúsztatása
+Cross Dissolve Front and Back Layers	Előtér- és háttérréteg keresztes átúsztatása
+Interpret Straight - Unmatted	Értelmezés egyenesként – maszk nélkül
+Interpret Premultiplied - Matted With Color	Értelmezés előszorzottként – színnel maszkolva
+Upper Field First	Felső mező elsőként
+Lower Field First	Alsó mező elsőként
+Rec. 2020	Rec. 2020
+Use Source File Timecode	Forrásfájl időkódjának használata
+Feet + Frames (35mm)	Láb + képkocka (35 mm)
+Feet + Frames (16mm)	Láb + képkocka (16 mm)
+Current Frame	Aktuális képkocka
+Work Area	Munkaterület
+Create Markers	Jelölők létrehozása
+Split Layers	Rétegek felosztása
+Split and Precompose	Felosztás és előkompozíció
+All layers	Összes réteg
+None (leave them out)	Egyik sem (kihagyás)
+Nested sequences	Beágyazott sorozatok
+Solid…	Szilárd réteg…
+Light…	Fény…
+Camera…	Kamera…
+Layer Settings…	Réteg beállításai…
+Pre-compose…	Előkompozíció…
+Continuous Bezier	Folytonos Bézier
+Auto Bezier	Automatikus Bézier
+Lock To Time	Zárolás időhöz
+Rove Across Time	Mozgatás az időben
+Animate:	Animálás:
+Add property or selector	Tulajdonság vagy választó hozzáadása
+Animate text	Szöveg animálása
+Fill Color: RGB	Kitöltőszín: RGB
+Fill Color: Hue	Kitöltőszín: árnyalat
+Fill Color: Saturation	Kitöltőszín: telítettség
+Fill Color: Brightness	Kitöltőszín: fényerő
+Fill Color: Opacity	Kitöltőszín: átlátszatlanság
+Stroke Color: RGB	Körvonal színe: RGB
+Stroke Color: Hue	Körvonal színe: árnyalat
+Stroke Color: Saturation	Körvonal színe: telítettség
+Stroke Color: Brightness	Körvonal színe: fényerő
+Stroke Color: Opacity	Körvonal színe: átlátszatlanság
+Front: Color	Elülső: szín
+Bevel: Color	Letörés: szín
+Side: Color	Oldal: szín
+Back: Color	Hátul: szín
+ScriptUI Panel	ScriptUI-panel
+Media Duration	Média időtartama
+Frame Rate	Képkockasebesség
+Overlays	Átfedések
+Layer Controls	Rétegvezérlők
+Loop	Ismétlés
+Cache Before Playback	Gyorsítótárazás lejátszás előtt
+Pre-roll	Előpergetés
+Post-roll	Utópergetés
+If caching, play cached frames	Gyorsítótárazás esetén a gyorsítótárazott képkockák lejátszása
+File Path	Fájl útvonala
+Create a new Folder	Új mappa létrehozása
+Create a new Composition	Új kompozíció létrehozása
+First Frame	Első képkocka
+Previous Frame	Előző képkocka
+Next Frame	Következő képkocka
+Last Frame	Utolsó képkocka
+Nodalia website	Nodalia weboldal
+Source code on GitHub	Forráskód a GitHubon
+3D Renderer	3D-renderelő
+Composition Settings	Kompozíció beállításai
+Preset Name	Előbeállítás neve
+Save Preset…	Előbeállítás mentése…
+Delete Preset	Előbeállítás törlése
+Lock Aspect Ratio	Méretarány zárolása
+Frame Rate presets	Képkockasebesség-előbeállítások
+Background Color	Háttérszín
+Basic	Alap
+Shutter Angle	Zárszög
+Shutter Phase	Záridő fázisa
+Samples Per Frame	Mintavétel képkockánként
+Adaptive Sample Limit	Adaptív mintahatár
+X and Y	X és Y
+X only	Csak X
+Y only	Csak Y
+Warp Stabilizer	Torzításstabilizátor
+Motion Source:	Mozgásforrás:
+Current Track:	Jelenlegi követés:
+Track Type:	Követés típusa:
+Motion Target:	Mozgáscél:
+Track Mask:	Követőmaszk:
+Analyze forward	Elemzés előre
+Analyze backward	Elemzés visszafelé
+Continue Tracking	Követés folytatása
+Stop Tracking	Követés leállítása
+Adapt Feature	Jellemző adaptálása
+Extrapolate Motion	Mozgás extrapolálása
+Attach Point	Csatlakozási pont
+Track Name	Követés neve
+Motion Tracker Options	Mozgáskövető beállításai
+Motion Tracker Apply Options	Mozgáskövető alkalmazási beállításai
+Edit Value Graph	Értékgörbe szerkesztése
+Edit Speed Graph	Sebességgörbe szerkesztése
+Show Reference Graph	Referenciagörbe megjelenítése
+Auto-Select Graph Type (speed graph for spatial properties, else value graph)	Görbetípus automatikus választása (térbeli tulajdonságoknál sebességgörbe, egyébként értékgörbe)
+Auto-zoom graph height	Görbe magasságának automatikus nagyítása
+Fit all graphs to view	Összes görbe illesztése a nézetbe
+Fit selection to view	Kijelölés illesztése a nézetbe
+Snap (key drags snap to the current time and other keys)	Illesztés (a húzott kulcskockák az aktuális időhöz és más kulcskockákhoz illeszkednek)
+Show Transform Box when multiple keys are selected	Átalakítási doboz megjelenítése, ha több kulcskocka van kijelölve
+Separate Dimensions (Position)	Dimenziók szétválasztása (pozíció)
+Convert selected keyframes to Hold	Kijelölt kulcskockák átalakítása tartóvá
+Convert selected keyframes to Linear	Kijelölt kulcskockák átalakítása lineárissá
+Convert selected keyframes to Auto Bezier	Kijelölt kulcskockák átalakítása automatikus Bézierré
+Easy Ease (F9)	Egyszerű lassítás (F9)
+Easy Ease In (Shift+F9)	Egyszerű lassítás be (Shift+F9)
+Easy Ease Out (Ctrl+Shift+F9)	Egyszerű lassítás ki (Ctrl+Shift+F9)
+Spatial Path	Térbeli útvonal
+Temporal Path	Időbeli útvonal
+All the Same	Mind azonos
+All Independently	Mind külön
+Noise Type:	Zajtípus:
+Apply To:	Alkalmazás erre:
+Temporal Graph	Időbeli görbe
+Keyframe Rate:	Kulcskockák sebessége:
+Capture speed at:	Rögzítési sebesség:
+Start Capture	Rögzítés indítása
+Cancel Capture	Rögzítés megszakítása
+Small Caps	Kiskapitális
+All Small Caps	Minden kiskapitális
+Superscript / Superior	Felső index / felső
+Subscript / Inferior	Alsó index / alsó
+Standard Ligatures	Szokásos ligatúrák
+Discretionary Ligatures	Opcionális ligatúrák
+Contextual Alternates	Kontextuális alternatívák
+Stylistic Alternates	Stilisztikai alternatívák
+Titling Alternates	Címalternatívák
+Default Figure Style	Alapértelmezett számstílus
+Tabular Lining	Táblázatos lining számok
+Proportional Oldstyle	Arányos régi stílusú számok
+Proportional Lining	Arányos lining számok
+Tabular Oldstyle	Táblázatos régi stílusú számok
+Fill Over Stroke	Kitöltés a körvonal felett
+Stroke Over Fill	Körvonal a kitöltés felett
+Stroke order	Körvonal sorrendje
+Single-line Composer	Egysoros szedő
+Every-line Composer	Többsoros szedő
+Text direction	Szövegirány
+Recently Used	Legutóbb használt
+User Presets	Felhasználói előbeállítások
+Remove from Favorites	Eltávolítás a kedvencek közül
+Show Animation Presets	Animációs előbeállítások megjelenítése
+    Refresh List	    Lista frissítése
+    Clear Recently Used	    Legutóbb használtak törlése
+Show 32 bpc Effects Only	Csak 32 bpc effektek megjelenítése
+Show GPU Accelerated Effects Only	Csak GPU-gyorsított effektek megjelenítése
+Show Effects for All Color Depths	Effektek megjelenítése minden színmélységhez
+* Animation Presets	* Animációs előbeállítások
+Select a layer to apply to	Válassz egy réteget az alkalmazáshoz
+Search effects and presets	Effektek és előbeállítások keresése
+Building waveform…	Hullámforma készítése…
+No effects. Drag one from Effects & Presets.	Nincs effekt. Húzz egyet az Effektek és előbeállítások paneléről.
+Click the ring to add a colour; Alt-click a stop (or drag it off) to remove it	Kattints a gyűrűre színhez; Alt-kattintással (vagy kihúzással) távolíthatod el a megállót
+Start from a ready-made project. Opening a template makes an untitled copy.	Kezdj egy kész projekttel. Sablon megnyitása névtelen másolatot hoz létre.
+Square Pixels	Négyzet alakú pixelek
+Alpha Expansion:	Alfa kiterjesztése:
+Fill Method:	Kitöltési módszer:
+Edge Blend	Élkeverés
+Entire Duration	Teljes időtartam
+Reference Frame:	Referencia-képkocka:
+Use Current Time	Aktuális idő használata
+Generate Fill Layer	Kitöltőréteg létrehozása
+Lighting Correction:	Világításkorrekció:
+Create Text and Camera	Szöveg és kamera létrehozása
+Create Solid and Camera	Szilárd réteg és kamera létrehozása
+Create Null and Camera	Nullobjektum és kamera létrehozása
+Create Shadow Catcher, Camera and Light	Árnyékfogó, kamera és fény létrehozása
+Unable to solve camera	A kamera nem oldható meg
+Waiting to solve	Várakozás a megoldásra
+Create Camera	Kamera létrehozása
+track point	követőpont
+Ruler zero point	Vonalzó nullpontja
+Vertical ruler	Függőleges vonalzó
+Horizontal ruler	Vízszintes vonalzó
+Viewer controls	Nézetablak vezérlői
+Resolution/Down Sample Factor	Felbontás/alulmintavételi tényező
+Adjust Exposure	Expozíció beállítása
+Snapshot taken	Pillanatkép elkészült
+Fast Previews	Gyors előnézetek
+3D View	3D-nézet
+Current time	Aktuális idő
+Layer Transform	Réteg átalakítása
+Reset Transform	Átalakítás visszaállítása
+Text Animation	Szöveganimáció
+Tool Creates Shape	Eszköz alakzatot hoz létre
+Tool Creates Mask	Eszköz maszkot hoz létre
+Blend Mode	Keverési mód
+Show mesh	Háló megjelenítése
+Record Options...	Rögzítési beállítások...
+Apply	Alkalmaz
+Analyze	Elemzés
+Add Point	Pont hozzáadása
+Remove Point	Pont eltávolítása
+Render	Renderelés
+Save Current as Template…	Jelenlegi mentése sablonként…
+New Composition From Footage	Új kompozíció felvételből
+All	Összes
+Available	Elérhető
+Missing	Hiányzik
+Filter by footage status	Szűrés felvétel állapota szerint
+Search project	Keresés a projektben
+Search	Keresés
+(no composition)	(nincs kompozíció)
+per second	másodpercenként
+Waveform	Hullámforma
+steps	lépés
+GPU Acceleration (no GPU: software)	GPU-gyorsítás (nincs GPU: szoftver)
+Export Scene to Blender...	Jelenet exportálása Blenderbe...
+A built-in preset has this name	Beépített előbeállítás van ilyen névvel
+Cannot import dropped files: {}	A húzott fájlokat nem lehet importálni: {}
+Cannot open dropped project {}: {}	A húzott projektet ({}) nem lehet megnyitni: {}
+Imported footage has an unlabeled alpha channel: choose how to interpret it in File ▸ Interpret Footage ▸ Main…	Az importált felvétel címkézetlen alfacsatornával rendelkezik: válaszd ki az értelmezést a Fájl ▸ Felvétel értelmezése ▸ Fő… menüben
+Skipped {} more file(s) while a dialog is open; import them again after it	{} további fájl kihagyva, amíg párbeszédablak volt nyitva; importáld őket újra utána
+Click in the Composition panel to sample text {}	Kattints a Kompozíció panelen a(z) {} szöveg mintavételezéséhez
+Click to sample text {}	Kattints a(z) {} szöveg mintavételezéséhez
+Comment of {}: {}	{} megjegyzése: {}
+Drop file to import	Húzd ide a fájlt az importáláshoz
+Drop {} files to import	Húzz ide {} fájlt az importáláshoz
+Label of {}: {}	{} címkéje: {}
+Only one project can be opened per drop; skipped {} more	Húzásonként csak egy projekt nyitható meg; {} további kihagyva
+Original color: click to go back to it	Eredeti szín: kattints a visszatéréshez
+Project color depth: {}	Projekt színmélysége: {}
+Replaces your preset with this name	Ezzel a névvel felülírja az előbeállításodat
+Resize floating panel	Lebegő panel átméretezése
+Skipped {} dropped file(s) without a local path. Use File ▸ Import ▸ File…	{} húzott fájl helyi elérési út nélkül kihagyva. Használd a Fájl ▸ Importálás ▸ Fájl… menüt
+Sort by {}	Rendezés: {}
+Sort by {}, {}	Rendezés: {}, {}
+Video preview is off (Preview panel): audio only	A videó-előnézet ki van kapcsolva (Előnézet panel): csak hang
+Video preview off: audio only	Videó-előnézet ki: csak hang
+Check for Updates	Frissítések keresése
+Close font search	Betűtípus-keresés bezárása
+Update check is not supported in the web browser.	A frissítéskeresés nem támogatott a webböngészőben.
+Hands-on tutorials that run inside Pulso. Do each step yourself, or press Show me.	Gyakorlati oktatóanyagok, amelyek a Pulsóban futnak. Végezd el minden lépést magad, vagy nyomd meg a Mutasd meg gombot.
+JavaScript with the After Effects scripting object model — try app.project.numItems	JavaScript az After Effects szkriptobjektum-modelljével — próbáld ki: app.project.numItems
+Label {} color	{} címke színe
+Label {} name	{} címke neve
+Output file name template	Kimeneti fájlnév-sablon
+Output file: {}	Kimeneti fájl: {}
+Stroke width presets	Körvonal-vastagság előbeállításai
+Select an item to see its details	Válassz elemet a részletek megtekintéséhez
+A/V Features	A/V-funkciók
+Keys	Kulcskockák
+Layer Name	Rétegnév
+Source Name	Forrásnév
+Modes	Módok
+Parent & Link	Szülő és hivatkozás
+In	Be
+Out	Ki
+Render every n-th pixel	Minden n-edik pixel renderelése
+Rename to	Átnevezés erre:
+Open	Megnyitás
+Custom Resolution	Egyéni felbontás
+New Workspace	Új munkakörnyezet
+Edit Workspaces	Munkakörnyezetek szerkesztése
+A script wants to open a file	Egy szkript fájlt szeretne megnyitni
+Null Settings	Nullobjektum-beállítások
+Change the frame rate, alpha and start frame later with File ▸ Interpret Footage.	A képkockasebességet, az alfát és a kezdőképkockát később a Fájl ▸ Felvétel értelmezése menüben módosíthatod.
+Page	Oldal
+Smoothing	Simítás
+Frame	Képkocka
+Orientation	Tájolás
+Overlap	Átfedés
+Transition	Átmenet
+Depth	Mélység
+HDR on SDR displays and outputs	HDR SDR-kijelzőkön és -kimeneteken
+Invert	Megfordítás
+Action	Művelet
+Data	Adat
+Writes Final Cut Pro XML (.xml), which Premiere Pro opens with File ▸ Import. Native .prproj files are not written.	Final Cut Pro XML-t (.xml) ír, amelyet a Premiere Pro a Fájl ▸ Importálás menüben nyit meg. Natív .prproj fájlokat nem ír.
+Format	Formátum
+Pre-render (ProRes 4444)	Előrenderelés (ProRes 4444)
+Precomps	Előkompozíciók
+Description	Leírás
+Category	Kategória
+Use the sRGB curve (ignore Gamma)	sRGB-görbe használata (gamma figyelmen kívül hagyása)
+ICC profile (replaces the numbers)	ICC-profil (a számokat helyettesíti)
+Rectangle	Téglalap
+Ellipse	Ellipszis
+Embedded / sRGB	Beágyazott / sRGB
+Timecode	Időkód
+Frames	Képkockák
+Clip	Vágás
+Compand	Tömörítés
+Luminance	Fényesség
+CMX 3600 EDL (.edl, V1 only)	CMX 3600 EDL (.edl, csak V1)
+OMF (.omf, audio)	OMF (.omf, hang)
+Layers Premiere can't show (text, shapes, effects…)	Rétegek, amelyeket a Premiere nem tud megjeleníteni (szöveg, alakzatok, effektek…)
+Pre-render	Előrenderelés
+Puppet Follow-Through	Bábkövetés utánlendülete
+Puppet Record Options	Bábrögzítési beállítások
+Mask Shape	Maszk alakja
+Auto-Orientation	Automatikus tájolás
+Go to Time	Ugrás időhöz
+Add Guide	Segédvonal hozzáadása
+Add Percentage Guide	Százalékos segédvonal hozzáadása
+New Composition from Selection	Új kompozíció a kijelölésből
+Project Settings	Projektbeállítások
+Auto-trace	Automatikus követés
+Scene Edit Detection	Jelenetváltás-észlelés
+Export Adobe Premiere Pro Project	Adobe Premiere Pro projekt exportálása
+New Placeholder	Új helyőrző
+Solid Settings	Szilárd réteg beállításai
+Save as Template	Mentés sablonként
+My Custom RGB	Egyéni RGB
+Start (s)	Kezdés (mp)
+Duration (s)	Időtartam (mp)
+Bitrate (kbps)	Bitráta (kbps)
+Frames between key frames (0 = every 2 s)	Kulcsképkockák közti képkockák (0 = 2 másodpercenként)
+Remove this object's strokes	Ennek az objektumnak a körvonalainak eltávolítása
+Object {}	{} objektum
+Object {} ({})	{} objektum ({})
+Source	Forrás
+Comment	Megjegyzés
+Duration	Időtartam
+Width	Szélesség
+Height	Magasság
+Shape	Alakzat
+Frames per second	Képkocka másodpercenként
+Some parts of this project cannot be exported exactly (left out or changed):	A projekt egyes részei nem exportálhatók pontosan (kimaradnak vagy megváltoznak):
+Export Anyway	Exportálás mindenképp
+Partial solve: {} of {} frames solved	Részleges megoldás: {} / {} képkocka megoldva
+Unpacking this pre-comp layer changes the picture or drops something:	Ennek az előkompozíciós rétegnek a kibontása megváltoztatja a képet, vagy kiejt valamit:
+What the pre-comp layer itself carries is dropped. You can undo this.	Az előkompozíciós réteg saját tartalma elvész. Ez visszavonható.
+Unpack Anyway	Kibontás mindenképp
+Click IDs in the Composition panel: Shift adds, {} removes, Esc ends	Kattints az azonosítókra a Kompozíció panelen: Shift hozzáad, {} eltávolít, Esc befejez
+Solid	Szilárd réteg
+{}, {}, uses {}	{}, {}, ezt használja: {}
+{}, {}	{}, {}
+Red: {}	Piros: {}
+Green: {}	Zöld: {}
+Blue: {}	Kék: {}
+Alpha: {}	Alfa: {}
+X: {}	X: {}
+Y: {}	Y: {}
+Color under the pointer: {}	Mutató alatti szín: {}
+Selected layers: {}	Kijelölt rétegek: {}
+Resize the Name column	Név oszlop átméretezése
+Script Console output	Szkriptkonzol kimenete
+Disk cache limit in effect: {} MB	Lemezgyorsítótár-korlát érvényben: {} MB
+Limited by free disk space: Pulso keeps {} GB of this disk free.	Szabad lemezterület korlátozza: a Pulso {} GB szabadon hagyja ezen a lemezen.
+Limited by free disk space: Pulso keeps 5% of the disk free (at least {} GB, at most {} GB).	Szabad lemezterület korlátozza: a Pulso a lemez 5%-át szabadon hagyja (legalább {} GB, legfeljebb {} GB).
+No room left: nothing is written to the disk cache until disk space is freed.	Nincs több hely: a lemezgyorsítótárba nem íródik semmi, amíg nem szabadul fel lemezterület.
+The Plug-in Library is available in the desktop app.	A Bővítménykönyvtár az asztali alkalmazásban érhető el.
+Catalog fetched {} (UTC)	Katalógus lekérve: {} (UTC)
+Test catalog: {} (Refresh returns to the community catalog)	Teszt-katalógus: {} (a Frissítés visszatér a közösségi katalógushoz)
+Nothing is downloaded until you fetch the catalog.	Semmi nem töltődik le, amíg le nem kéred a katalógust.
+The catalog lists no plug-ins yet.	A katalógus még nem tartalmaz bővítményeket.
+No plug-ins match the search.	Egyetlen bővítmény sem egyezik a kereséssel.
+Plug-ins folder: {}	Bővítménymappa: {}
+Search plug-ins and effects	Bővítmények és effektek keresése
+Refresh	Frissítés
+Fetch Catalog	Katalógus lekérése
+Update All ({})	Összes frissítése ({})
+Restart Pulso to finish	A befejezéshez indítsd újra a Pulsót
+Installed {}: update available	{} telepítve: frissítés érhető el
+Installed {}	{} telepítve
+Needs a newer Pulso	Újabb Pulso-verzió szükséges
+By {}	Szerző: {}
+Open on GitHub	Megnyitás a GitHubon
+Watch video	Videó megtekintése
+Hide Preview	Előnézet elrejtése
+Install	Telepítés
+Update	Frissítés
+Rendering a preview in the sandbox…	Előnézet renderelése a homokozóban…
+Before	Előtte
+After	Utána
+{} ({}) at default settings, on a sample frame	{} ({}) alapbeállításokkal, egy mintaképkockán
+Parameters: {}	Paraméterek: {}
+At its default settings this effect leaves the sample frame unchanged.	Alapbeállításaival ez az effekt nem változtatja meg a mintaképkockát.
+Main Menu	Főmenü
+Minimize	Kis méret
+Maximize	Nagyítás
+Restore	Visszaállítás
+Preferences…	Beállítások…
+Keyboard Shortcuts…	Billentyűparancsok…
+Quit	Kilépés
+Version {}	{}. verzió
+Window Controls on Linux	Ablakvezérlők Linuxon
+Desktop's Own	Az asztal sajátjai
+Window controls change the next time Pulso starts.	Az ablakvezérlők a Pulso következő indításakor változnak.
+Rendering script	Szkript renderelése
+The script will continue when rendering finishes. Editing is paused to preserve its undo group.	A szkript a renderelés befejeztével folytatódik. A szerkesztés szünetel, hogy megőrizze a visszavonási csoportját.
+Stop Render	Renderelés leállítása
+{} / {} frames	{} / {} képkocka
+Width: {}% of comp\nHeight: {}% of comp\nFrame Aspect Ratio: {}	Szélesség: {}% a kompozícióból\nMagasság: {}% a kompozícióból\nKéparány: {}
+Overridden in this instance	Ebben a példányban felülírva
+Follows the source composition	A forráskompozícióhoz igazodik
+Push	Küldés
+Push to Comp	Küldés a kompozícióba
++ Parameter	+ Paraméter
+Add Parameter	Paraméter hozzáadása
+Move all attributes into the new composition	Összes attribútum áthelyezése az új kompozícióba
+Move all attributes	Összes attribútum áthelyezése
+Use this option to create a new intermediate composition with only "{}" in it. The new composition will become the source to the current layer.	Ezzel a lehetőséggel új köztes kompozíciót hozhatsz létre, amely csak a következőt tartalmazza: „{}”. Az új kompozíció lesz az aktuális réteg forrása.
+{} keyframe selected	{} kulcskocka kijelölve
+{} keyframes selected	{} kulcskocka kijelölve
+Proxy: {} ({})	Proxy: {} ({})
+in use	használatban
+off	ki
+Delete Template	Sablon törlése
+Delete the template “{}”?	Törölhető a(z) „{}” sablon?
+ pixels	 pixel
+Blur pixels	Pixelek elmosása
+Fill Options	Kitöltési beállítások
+Stroke Options	Körvonal-beállítások
+Fill	Kitöltés
+Hide Shy Layers	Rejtett rétegek elrejtése
+Enable Frame Blending	Képkockakeverés engedélyezése
+Enable Motion Blur	Mozgáselmosódás engedélyezése
+Draft 3D	3D vázlat
+View Options…	Nézetbeállítások…
+Create Multiple Text Layers and Camera	Több szövegréteg és kamera létrehozása
+Create Multiple Solids and Camera	Több szilárd réteg és kamera létrehozása
+Create Multiple Nulls and Camera	Több nullobjektum és kamera létrehozása
+Mine	Saját
+{} of {} commands	{} / {} parancs
+Delete the preset “{}”?	Törölhető a(z) „{}” előbeállítás?
+Z Rotation	Z-forgatás
+3D Channel Extract	3D-csatorna kinyerés
+3D Layer Instance	3D-rétegpéldány
+Cryptomatte	Cryptomatte
+Depth Matte	Mélységmaszk
+EXtractoR	EXtractoR
+Fog 3D	Köd 3D
+ID Matte	ID-maszk
+IDentifier	IDentifier
+Backwards	Visszafelé
+Bass & Treble	Mély és magas
+Compressor	Kompresszor
+Delay	Késleltetés
+Distortion	Torzítás
+Flange & Chorus	Flanger és kórus
+Gate	Kapu
+High-Low Pass	Magas-alul áteresztő
+Modulator	Moduláló
+Parametric EQ	Paraméteres EQ
+Reverb	Visszhang
+Stereo Mixer	Sztereó keverő
+Tone	Hangszín
+Bilateral Blur	Kétoldalú elmosás
+Camera Lens Blur	Kameralencse-elmosás
+Camera-Shake Deblur	Kamerarázkódás-élesítés
+Channel Blur	Csatornaelmosás
+Compound Blur	Összetett elmosás
+Cross Blur	Keresztelmosás
+Directional Blur	Irányított elmosás
+Fast Box Blur	Gyors dobozelmosás
+Fast Radial Blur	Gyors sugárirányú elmosás
+Gaussian Blur	Gauss-elmosás
+Radial Blur	Sugárirányú elmosás
+Sharpen	Élesítés
+Smart Blur	Intelligens elmosás
+Unsharp Mask	Unsharp Mask
+Variable Radial Blur	Változó sugárirányú elmosás
+Vector Blur	Vektoros elmosás
+Arithmetic	Aritmetika
+Blend	Keverés
+Calculations	Számítások
+Channel Combiner	Csatornaegyesítő
+Compound Arithmetic	Összetett aritmetika
+Minimax	Minimax
+Remove Color Matting	Színmaszk eltávolítása
+Set Channels	Csatornák beállítása
+Set Matte	Maszk beállítása
+Shift Channels	Csatornák eltolása
+Solid Composite	Szilárd kompozit
+Source Composite	Forrás-kompozit
+Auto Color	Automatikus szín
+Auto Contrast	Automatikus kontraszt
+Auto Levels	Automatikus szintek
+Black & White	Fekete-fehér
+Brightness & Contrast	Fényerő és kontraszt
+Broadcast Colors	Sugárzási színek
+Change Color	Szín cseréje
+Change to Color	Váltás színre
+Channel Mixer	Csatornakeverő
+Channel Offset	Csatornaeltolás
+Color Balance	Színegyensúly
+Color Balance (HLS)	Színegyensúly (HLS)
+Color Grading	Színkorrekció
+Color Link	Színhivatkozás
+Color Neutralizer	Színsemlegesítő
+Color Stabilizer	Színstabilizátor
+Colorama	Colorama
+Convolution Kernel	Konvolúciós mag
+Curves	Görbék
+Equalize	Kiegyenlítés
+Exposure	Expozíció
+Gamma/Pedestal/Gain	Gamma/alap/erősítés
+Hue/Saturation	Árnyalat/telítettség
+Leave Color	Szín megtartása
+Levels	Szintek
+Levels (Individual Controls)	Szintek (egyedi vezérlők)
+Multi-Tone Tint	Többtónusú színezés
+OCIO CDL Transform	OCIO CDL-átalakítás
+OCIO Color Space Transform	OCIO színtér-átalakítás
+OCIO Display Transform	OCIO megjelenítési átalakítás
+OCIO File Transform	OCIO fájl-átalakítás
+OCIO Look Transform	OCIO look-átalakítás
+PS Arbitrary Map	PS tetszőleges térkép
+Photo Filter	Fotószűrő
+Selective Color	Szelektív szín
+Shadow/Highlight	Árnyék/fény
+Tint	Színezés
+Tritone	Hármastónus
+Vibrance	Élénkség
+Video Limiter	Videó-határoló
+Bezier Warp	Bézier-torzítás
+Bulge	Kidomborítás
+Corner Pin	Sarokszeg
+Detail-preserving Upscale	Részletmegőrző felskálázás
+Directional Smear	Irányított elkenés
+Displacement Map	Elmozdulási térkép
+Dual Lens Warp	Kettős lencse-torzítás
+Dual Split Warp	Kettős osztott torzítás
+Flexible Bend	Rugalmas hajlítás
+Lens Distortion	Lencsetorzítás
+Liquify	Folyósítás
+Magnify	Nagyítás
+Mesh Warp	Hálótorzítás
+Mirror	Tükör
+Offset	Eltolás
+Optics Compensation	Optikai kompenzáció
+Organic Displacement	Szerves elmozdulás
+Page Curl	Lapgörbítés
+Perspective Pin	Perspektív szeg
+Polar Coordinates	Poláris koordináták
+Pulsed Ripple	Impulzus hullámzás
+Puppet	Báb
+Reshape	Átformálás
+Ripple	Hullámzás
+Rolling Shutter Repair	Gördülő zár javítása
+Scaled Tiles	Méretezett csempék
+Slant	Ferdítés
+Smear	Elkenés
+Spherize	Gömbösítés
+Split Warp	Osztott torzítás
+Tile Grid	Csempe rács
+Turbulent Displace	Turbulens elmozdítás
+Twirl	Örvény
+Twirl (Legacy)	Örvény (régi)
+Two-Point Bend	Kétpontos hajlítás
+Warp	Torzítás
+Wave Warp	Hullámtorzítás
+3D Point Control	3D-pont vezérlő
+Angle Control	Szögvezérlő
+Checkbox Control	Jelölőnégyzet-vezérlő
+Color Control	Színvezérlő
+Dropdown Menu Control	Legördülő menü vezérlő
+Layer Control	Réteg vezérlő
+Point Control	Pontvezérlő
+Slider Control	Csúszka vezérlő
+Stereo 3D Controls	Sztereó 3D vezérlők
+4-Color Gradient	4 színű színátmenet
+Advanced Lightning	Fejlett villám
+Audio Spectrum	Hangspektrum
+Audio Waveform	Hanghullámforma
+Beam	Sugár
+Cell Pattern	Cellamintázat
+Checkerboard	Sakktábla
+Circle	Kör
+Eyedropper Fill	Csepp-kitöltés
+Fractal	Fraktál
+Gradient Ramp	Színátmenet-rámpa
+Lens Flare	Lencsefény
+Light Rays	Fénysugarak
+Light Sweep	Fényseprés
+Paint Beads	Festékgyöngyök
+Paint Bucket	Festővödör
+Radial Light Burst	Sugárirányú fényrobbanás
+Radio Waves	Rádióhullámok
+Scribble	Firkálás
+Vegas	Vegas
+Woven Threads	Szőtt szálak
+Write-on	Ráírás
+VR Blur	VR-elmosás
+VR Chromatic Aberrations	VR-kromatikus aberrációk
+VR Color Gradients	VR-színátmenetek
+VR Converter	VR-átalakító
+VR De-Noise	VR-zajcsökkentés
+VR Digital Glitch	VR-digitális hiba
+VR Fractal Noise	VR-fraktálzaj
+VR Glow	VR-izzás
+VR Plane to Sphere	VR-sík gömbbé
+VR Rotate Sphere	VR-gömb forgatása
+VR Sharpen	VR-élesítés
+VR Sphere to Plane	VR-gömb síkká
+Advanced Spill Suppressor	Fejlett fröccsenéscsökkentő
+Color Difference Key	Színkülönbség-kulcs
+Color Range	Színtartomány
+Difference Matte	Különbségmaszk
+Extract	Kivonás
+Inner/Outer Key	Belső/külső kulcs
+Key Cleaner	Kulcs-tisztító
+Line Removal	Vonaleltávolítás
+Linear Color Key	Lineáris színkulcs
+Screen Color Key	Képernyő-színkulcs
+Screen Key	Képernyőkulcs
+Unmult	Előszorzás megszüntetése
+Matte Choker	Maszk-szűkítő
+Object Matte	Objektummaszk
+Refine Hard Matte	Kemény maszk finomítása
+Refine Soft Matte	Lágy maszk finomítása
+Roto Brush & Refine Edge	Roto-ecset és élfinomítás
+Simple Choker	Egyszerű szűkítő
+Tracked Shape Matte	Követett alakzatmaszk
+Add Grain	Szemcse hozzáadása
+Curl Noise	Örvénylő zaj
+Dust & Scratches	Por és karcolások
+Fractal Noise	Fraktálzaj
+Match Grain	Szemcse illesztése
+Median	Medián
+Median (Legacy)	Medián (régi)
+Noise	Zaj
+Noise Alpha	Zaj alfa
+Noise HLS	Zaj HLS
+Noise HLS Auto	Zaj HLS auto
+Remove Grain	Szemcse eltávolítása
+Turbulent Noise	Turbulens zaj
+Basic 3D	Alap 3D
+Basic Text	Alapszöveg
+Color Key	Színkulcs
+Gaussian Blur (Legacy)	Gauss-elmosás (régi)
+Lightning	Villám
+Luma Key	Luma-kulcs
+Path Text	Útvonalszöveg
+Reduce Interlace Flicker	Sorváltakozás-villódzás csökkentése
+Spill Suppressor	Fröccsenéscsökkentő
+3D Camera Tracker	3D-kamerakövető
+3D Glasses	3D-szemüveg
+Bevel Alpha	Letörés alfa
+Bevel Edges	Élek letörése
+Cylinder Wrap	Henger-burkolás
+Environment Map	Környezeti térkép
+Radial Shadow	Sugárirányú árnyék
+Sphere Wrap	Gömb-burkolás
+Surface Spotlight	Felületi reflektor
+Ball Grid	Gömbrács
+Bubbles	Buborékok
+Card Dance	Kártyatánc
+Caustics	Kausztika
+Foam	Hab
+Liquid Particles	Folyadékrészecskék
+Particle Emitter 2D	Részecskeforrás 2D
+Particle Emitter 3D	Részecskeforrás 3D
+Particle Playground	Részecske-játszótér
+Pixel Scatter	Pixel-szórás
+Pixel Shatter	Pixel-szétesés
+Rainfall	Esőzés
+Shatter	Szétrepedés
+Snowfall	Havazás
+Starfield	Csillagmező
+Surface Fibers	Felületi szálak
+Water Ripples	Vízgyűrűk
+Wave World	Hullámvilág
+Block Reveal	Blokk-feltárás
+Brush Strokes	Ecsetvonások
+Cartoon	Rajzfilm
+Channel Threshold	Csatornaküszöb
+Color Emboss	Színes dombornyomás
+Edge Tile Repeat	Szélcsempe-ismétlés
+Emboss	Dombornyomás
+Film Burn	Filmégés
+Find Edges	Élek keresése
+Glass Relief	Üvegdombornyomás
+Glow	Izzás
+Hexagonal Tiles	Hatszögletű csempék
+Kaleidoscope	Kaleidoszkóp
+Mosaic	Mozaik
+Motion Tile	Mozgócsempe
+Palette Map	Paletta-térkép
+Plastic Shading	Műanyag árnyékolás
+Posterize	Posterizálás
+RGB Threshold	RGB-küszöb
+Roughen Edges	Élek érdesítése
+Scatter	Szórás
+Strobe Light	Villogó fény
+Texturize	Textúrázás
+Threshold	Küszöb
+Vignette	Vignetta
+Numbers	Számok
+Echo	Visszhang
+Pixel Motion Blur	Pixel-mozgáselmosás
+Posterize Time	Időposterizálás
+Temporal Blend	Időbeli keverés
+Temporal Motion Blur	Időbeli mozgáselmosás
+Time Difference	Időkülönbség
+Time Displacement	Időelmozdítás
+Timewarp	Időtorzítás
+Block Dissolve	Blokk-áttűnés
+Card Wipe	Kártyatörlés
+Glass Wipe	Üvegtörlés
+Gradient Wipe	Színátmenetes törlés
+Grid Wipe	Rácstörlés
+Iris Wipe	Írisztörlés
+Light Wipe	Fénytörlés
+Line Sweep	Vonalseprés
+Linear Wipe	Lineáris törlés
+Luminance Image Wipe	Luminanciaképes törlés
+Radial Scale Wipe	Sugárirányú méretezési törlés
+Radial Wipe	Sugárirányú törlés
+Scale Wipe	Méretezési törlés
+Serrated Wipe	Fűrészfogas törlés
+Twist Wipe	Csavart törlés
+Venetian Blinds	Velencei redőny
+Warp Dissolve	Torzítás-áttűnés
+Apply Color LUT	Színes LUT alkalmazása
+Cineon Converter	Cineon-konverter
+Color Profile Converter	Színprofil-konverter
+Face Measurements	Arcmérések
+Face Track Points	Arc követőpontjai
+Grow Bounds	Határok növelése
+HDR Compander	HDR-kompander
+HDR Highlight Compression	HDR-kiemelés-tömörítés
+Out-of-Range Display	Tartományon kívüli megjelenítés
+3D Channel	3D-csatorna
+Blur & Sharpen	Elmosás és élesítés
+Color Correction	Színkorrekció
+Distort	Torzítás
+Expression Controls	Kifejezésvezérlők
+Generate	Generálás
+Immersive Video	Immerzív videó
+Keying	Kulcsolás
+Matte	Maszk
+Noise & Grain	Zaj és szemcse
+Obsolete	Elavult
+Perspective	Perspektíva
+Simulation	Szimuláció
+Stylize	Stilizálás
+Utility	Segédprogram
+Assign Shortcut to “{}” Workspace	Billentyűparancs hozzárendelése a(z) „{}” munkakörnyezethez
+Assign Shortcut to “{}”	Billentyűparancs hozzárendelése a(z) „{}” parancshoz
+Reveal in Explorer	Megjelenítés az Intézőben
+Reveal in File Manager	Megjelenítés a fájlkezelőben
+Can't Undo	Nem vonható vissza
+Can't Redo	Nem ismételhető meg

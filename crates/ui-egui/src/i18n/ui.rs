@@ -90,7 +90,7 @@ fn catalog(language: &str) -> Option<&'static Index> {
         // Georgian also reads its own rows for text the other catalogs don't have yet.
         "ka" => return Some(KA.get_or_init(|| GEORGIAN.iter().chain(GEORGIAN_PANELS).copied().collect())),
         "sv" => (&SV, SWEDISH),
-        _ => return None,
+        _ => return super::tsv::map(language),
     };
     Some(index.get_or_init(|| {
         let mut index: Index = rows.iter().copied().collect();

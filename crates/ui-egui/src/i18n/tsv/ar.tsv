@@ -1,0 +1,2081 @@
+Front	أمامي
+Bevel	الحافة المائلة
+Side	جانبي
+Back	خلفي
+Color	اللون
+Pulso	Pulso
+About Pulso...	حول Pulso...
+Settings...	الإعدادات...
+General...	عام...
+Startup & Repair...	بدء التشغيل والإصلاح...
+Project...	المشروع...
+Composition...	التركيب...
+Previews...	المعاينات...
+Appearance...	المظهر...
+Grids & Guides...	الشبكات والأدلة...
+Labels...	التسميات...
+Type...	النص...
+Import...	استيراد...
+Export...	تصدير...
+Audio...	الصوت...
+Disk...	القرص...
+Memory & CPU...	الذاكرة والمعالج...
+Video...	الفيديو...
+3D...	ثلاثي الأبعاد...
+Scripting & Expressions...	البرمجة النصية والتعابير...
+Hide Pulso	إخفاء Pulso
+Hide Others	إخفاء الآخرين
+Show All	إظهار الكل
+Quit Pulso	إنهاء Pulso
+File	ملف
+New	جديد
+New Project	مشروع جديد
+New Project from Template...	مشروع جديد من قالب...
+New Folder	مجلد جديد
+Open Project...	فتح مشروع...
+Open Recent	فتح الأخير
+Clear Recent Projects	مسح المشاريع الأخيرة
+Close	إغلاق
+Close Project	إغلاق المشروع
+Save	حفظ
+Save As	حفظ باسم
+Save As...	حفظ باسم...
+Save a Copy...	حفظ نسخة...
+Save a Copy As XML...	حفظ نسخة بصيغة XML...
+Save as Template...	حفظ كقالب...
+Increment and Save	زيادة الرقم والحفظ
+Revert	استرجاع
+Import	استيراد
+File...	ملف...
+Multiple Files...	ملفات متعددة...
+Adobe Premiere Pro Project...	مشروع Adobe Premiere Pro...
+Adobe After Effects Project...	مشروع Adobe After Effects...
+Pulso Project...	مشروع Pulso...
+Placeholder...	عنصر نائب...
+Solid...	لون صلب...
+Lottie...	Lottie...
+Vanishing Point (.vpe)...	نقطة التلاشي (.vpe)...
+Essential Graphics Template...	قالب الرسوم الأساسية...
+Import Recent Footage	استيراد المادة الأخيرة
+Clear Recent Footage	مسح المادة الأخيرة
+Export	تصدير
+Add to Render Queue	إضافة إلى قائمة التصيير
+Lottie JSON...	JSON الخاص بـ Lottie...
+Find	بحث
+Add Footage to Comp	إضافة مادة إلى التركيب
+New Comp from Selection...	تركيب جديد من التحديد...
+Dependencies	التبعيات
+Collect Files...	تجميع الملفات...
+Consolidate All Footage	دمج كل المواد
+Remove Unused Footage	إزالة المواد غير المستخدمة
+Reduce Project	تقليص المشروع
+Find Missing Effects	البحث عن التأثيرات المفقودة
+Find Missing Fonts	البحث عن الخطوط المفقودة
+Find Missing Footage	البحث عن المواد المفقودة
+Relink Missing Footage...	إعادة ربط المواد المفقودة...
+Watch Folder...	مراقبة المجلد...
+Scripts	البرامج النصية
+Install Script File...	تثبيت ملف برنامج نصي...
+Install ScriptUI Panel...	تثبيت لوحة ScriptUI...
+Run Script File...	تشغيل ملف برنامج نصي...
+Recent Script Files	ملفات البرامج النصية الأخيرة
+Create Proxy	إنشاء بديل
+Still...	صورة ثابتة...
+Movie...	فيلم...
+Set Proxy	تعيين البديل
+None	لا شيء
+Interpret Footage	تفسير المادة
+Main...	رئيسي...
+Proxy...	بديل...
+Remember Interpretation	تذكر التفسير
+Apply Interpretation	تطبيق التفسير
+Replace Footage	استبدال المادة
+With Layered Comp	بتركيب طبقات
+Reload Footage	إعادة تحميل المادة
+Reveal in Finder	إظهار في Finder
+Project Settings...	إعدادات المشروع...
+Exit	خروج
+Edit	تحرير
+Undo	تراجع
+Redo	إعادة
+History	السجل
+Quick Apply...	تطبيق سريع...
+Cut	قص
+Copy	نسخ
+Copy with Property Links	نسخ مع روابط الخصائص
+Copy with Relative Property Links	نسخ مع روابط الخصائص النسبية
+Copy Expression Only	نسخ التعبير فقط
+Paste	لصق
+Paste Reversed Keyframes	لصق الإطارات الرئيسية معكوسة
+Paste Text and Match Formatting	لصق النص ومطابقة التنسيق
+Paste Text Formatting Only	لصق تنسيق النص فقط
+Clear	مسح
+Duplicate	تكرار
+Split Layer	تقسيم الطبقة
+Lift Work Area	رفع منطقة العمل
+Extract Work Area	استخراج منطقة العمل
+Select All	تحديد الكل
+Deselect All	إلغاء تحديد الكل
+Label	التسمية
+Select Label Group	تحديد مجموعة التسميات
+Red	أحمر
+Yellow	أصفر
+Aqua	أزرق مائي
+Pink	وردي
+Lavender	لافندر
+Peach	خوخي
+Sea Foam	أخضر بحري فاتح
+Blue	أزرق
+Green	أخضر
+Purple	بنفسجي
+Orange	برتقالي
+Brown	بني
+Fuchsia	فوشيا
+Cyan	سماوي
+Sandstone	حجر رملي
+Dark Green	أخضر داكن
+Edit Label Colors...	تحرير ألوان التسميات...
+Select Keyframe Label Group	تحديد مجموعة تسميات الإطارات الرئيسية
+On Selected Layers	على الطبقات المحددة
+On All Layers	على كل الطبقات
+Visible Keyframes on Selected Layers	الإطارات الرئيسية المرئية على الطبقات المحددة
+Visible Keyframes on All Layers	الإطارات الرئيسية المرئية على كل الطبقات
+Purge	تطهير
+All Cache...	كل الذاكرة المؤقتة...
+All Memory & Disk Cache...	كل الذاكرة وذاكرة القرص المؤقتة...
+All Memory	كل الذاكرة
+All Disk Cache...	كل ذاكرة القرص المؤقتة...
+All 3D Cache...	كل الذاكرة المؤقتة ثلاثية الأبعاد...
+Image Cache Memory	ذاكرة التخزين المؤقت للصور
+Snapshot	لقطة
+Edit Original...	تحرير الأصل...
+Templates	القوالب
+Render Settings...	إعدادات التصيير...
+Output Module...	وحدة الإخراج...
+Keyboard Shortcuts	اختصارات لوحة المفاتيح
+Preferences	التفضيلات
+Composition	التركيب
+New Composition...	تركيب جديد...
+Composition Settings...	إعدادات التركيب...
+Set Poster Time	تعيين وقت الملصق
+Trim Comp to Work Area	قص التركيب إلى منطقة العمل
+Crop Comp to Region of Interest	اقتصاص التركيب إلى منطقة الاهتمام
+Crop Comp to Selected Layer(s) Bounds	اقتصاص التركيب إلى حدود الطبقات المحددة
+Add Output Module	إضافة وحدة إخراج
+Preview	المعاينة
+Play Current Preview	تشغيل المعاينة الحالية
+Cache Frames When Idle	تخزين الإطارات مؤقتاً عند الخمول
+Audio	الصوت
+Save Frame As	حفظ الإطار باسم
+Photoshop Layers...	طبقات Photoshop...
+ProEXR...	ProEXR...
+Copy Frame to Clipboard	نسخ الإطار إلى الحافظة
+Pre-render...	التصيير المسبق...
+Save Current Preview...	حفظ المعاينة الحالية...
+Open in Essential Graphics	فتح في الرسوم الأساسية
+Responsive Design — Time	تصميم متجاوب — الوقت
+Create Intro	إنشاء مقدمة
+Create Outro	إنشاء خاتمة
+Create Protected Region from Work Area	إنشاء منطقة محمية من منطقة العمل
+Composition Flowchart	مخطط تدفق التركيب
+Composition Mini-Flowchart	مخطط تدفق مصغّر للتركيب
+VR	الواقع الافتراضي (VR)
+Create VR Environment...	إنشاء بيئة واقع افتراضي...
+Extract Cubemap...	استخراج خريطة مكعبية...
+Layer	طبقة
+Text	نص
+Light...	ضوء...
+Camera...	كاميرا...
+Null Object	كائن فارغ
+Shape Layer	طبقة شكل
+Adjustment Layer	طبقة تعديل
+Content-Aware Fill Layer...	طبقة تعبئة مدركة للمحتوى...
+3D Primitive...	عنصر أولي ثلاثي الأبعاد...
+Cube	مكعب
+Sphere	كرة
+Plane	مستوى
+Torus	حلقة
+Cone	مخروط
+Cylinder	أسطوانة
+Layer Settings...	إعدادات الطبقة...
+Open Layer	فتح الطبقة
+Open Layer Source	فتح مصدر الطبقة
+Mask	قناع
+New Mask	قناع جديد
+Mask Shape...	شكل القناع...
+Mask Feather...	تنعيم حواف القناع...
+Mask Opacity...	عتامة القناع...
+Mask Expansion...	توسيع القناع...
+Reset Mask	إعادة تعيين القناع
+Remove Mask	إزالة القناع
+Remove All Masks	إزالة كل الأقنعة
+Track Mask	تتبع القناع
+Mode	الوضع
+Add	إضافة
+Subtract	طرح
+Intersect	تقاطع
+Lighten	تفتيح
+Darken	تغميق
+Difference	فرق
+Inverted	مقلوب
+Locked	مقفل
+Motion Blur	طمس الحركة
+Same As Layer	مثل الطبقة
+On	تشغيل
+Off	إيقاف
+Feather Falloff	تلاشي حواف القناع
+Smooth	ناعم
+Linear	خطي
+Unlock All Masks	إلغاء قفل كل الأقنعة
+Lock Other Masks	قفل الأقنعة الأخرى
+Hide Locked Masks	إخفاء الأقنعة المقفلة
+Mask and Shape Path	مسار القناع والشكل
+RotoBezier	RotoBezier
+Closed	مغلق
+Convert To Bezier Path	تحويل إلى مسار Bézier
+Set First Vertex	تعيين الرأس الأول
+Free Transform Points	تحويل النقاط بحرية
+Quality	الجودة
+Best	أفضل
+Draft	مسودة
+Wireframe	إطار سلكي
+Bilinear	ثنائي الخطية
+Bicubic	ثنائي التكعيب
+Switches	المفاتيح
+Hide Other Video	إخفاء الفيديو الآخر
+Show All Video	إظهار كل الفيديو
+Unlock All Layers	إلغاء قفل كل الطبقات
+Enable Expressions	تمكين التعابير
+Disable Expressions	تعطيل التعابير
+Shy	إخفاء ذكي
+Lock	قفل
+Video	فيديو
+Solo	منفرد
+Effect	تأثير
+Collapse	طيّ
+Transform	تحويل
+Reset	إعادة تعيين
+Anchor Point...	نقطة الارتكاز...
+Position...	الموضع...
+Scale...	المقياس...
+Orientation...	الاتجاه...
+Rotation...	الدوران...
+Opacity...	العتامة...
+Flip Horizontal	قلب أفقي
+Flip Vertical	قلب عمودي
+Center In View	توسيط في العرض
+Center Anchor Point in Layer Content	توسيط نقطة الارتكاز في محتوى الطبقة
+Fit to Comp	ملاءمة للتركيب
+Fit to Comp Width	ملاءمة لعرض التركيب
+Fit to Comp Height	ملاءمة لارتفاع التركيب
+Auto-Orient...	توجيه تلقائي...
+Time	الوقت
+Enable Time Remapping	تمكين إعادة تعيين الوقت
+Time-Reverse Layer	عكس وقت الطبقة
+Time Stretch...	تمديد الوقت...
+Freeze Frame	تجميد الإطار
+Freeze On Last Frame	تجميد على الإطار الأخير
+Align Video to Data	محاذاة الفيديو مع البيانات
+Frame Blending	مزج الإطارات
+Frame Mix	مزج الإطارات (Frame Mix)
+Pixel Motion	حركة البكسل
+3D Layer	طبقة ثلاثية الأبعاد
+Guide Layer	طبقة دليل
+Environment Layer	طبقة البيئة
+Markers	العلامات
+Add Marker	إضافة علامة
+Update Markers From Source	تحديث العلامات من المصدر
+Lock Markers	قفل العلامات
+Delete All Markers	حذف كل العلامات
+Preserve Transparency	الحفاظ على الشفافية
+Blending Mode	وضع المزج
+Normal	عادي
+Dissolve	تلاشي
+Dancing Dissolve	تلاشي متحرك
+Multiply	ضرب
+Color Burn	حرق اللون
+Classic Color Burn	حرق اللون الكلاسيكي
+Linear Burn	حرق خطي
+Darker Color	لون أغمق
+Screen	شاشة
+Color Dodge	تفتيح اللون
+Classic Color Dodge	تفتيح اللون الكلاسيكي
+Linear Dodge	تفتيح خطي
+Lighter Color	لون أفتح
+Overlay	تراكب
+Soft Light	ضوء ناعم
+Hard Light	ضوء قوي
+Linear Light	ضوء خطي
+Vivid Light	ضوء زاهٍ
+Pin Light	ضوء موضعي
+Hard Mix	مزج قوي
+Classic Difference	فرق كلاسيكي
+Exclusion	استبعاد
+Divide	قسمة
+Hue	تدرّج
+Saturation	التشبع
+Luminosity	السطوع
+Stencil Alpha	ألفا الاستنسل
+Stencil Luma	لوما الاستنسل
+Silhouette Alpha	ألفا الظل
+Silhouette Luma	لوما الظل
+Alpha Add	إضافة ألفا
+Luminescent Premul	ضوء متوهج مضاعف
+Next Blending Mode	وضع المزج التالي
+Previous Blending Mode	وضع المزج السابق
+Track Matte	قناع التتبع
+No Track Matte	بلا قناع تتبع
+Alpha Matte	قناع ألفا
+Alpha Inverted Matte	قناع ألفا معكوس
+Luma Matte	قناع اللوما
+Luma Inverted Matte	قناع اللوما معكوس
+Matte with Layer Above	قناع مع الطبقة التي فوقها
+Matte with Layer Below	قناع مع الطبقة التي تحتها
+Layer Styles	أنماط الطبقة
+Layer Style Options...	خيارات نمط الطبقة...
+Convert to Editable Styles	التحويل إلى أنماط قابلة للتحرير
+Remove All	إزالة الكل
+Drop Shadow	ظل مُسقط
+Inner Shadow	ظل داخلي
+Outer Glow	توهج خارجي
+Inner Glow	توهج داخلي
+Bevel and Emboss	حافة مائلة وتبريز
+Satin	ساتان
+Color Overlay	تراكب اللون
+Gradient Overlay	تراكب التدرج
+Stroke	حد
+Group Shapes	تجميع الأشكال
+Ungroup Shapes	فك تجميع الأشكال
+Arrange	ترتيب
+Bring Layer to Front	جلب الطبقة إلى الأمام
+Bring Layer Forward	تقديم الطبقة
+Send Layer Backward	تأخير الطبقة
+Send Layer to Back	إرسال الطبقة إلى الخلف
+Reveal	إظهار
+Reveal Layer Source in Project	إظهار مصدر الطبقة في المشروع
+Reveal Layer in Project Flowchart	إظهار الطبقة في مخطط تدفق المشروع
+Reveal Composition in Project	إظهار التركيب في المشروع
+Reveal Expression Errors	إظهار أخطاء التعبيرات
+Create	إنشاء
+Convert to Editable Text	تحويل إلى نص قابل للتحرير
+Create Shapes from Text	إنشاء أشكال من النص
+Create Masks from Text	إنشاء أقنعة من النص
+Create Shapes from Vector Layer	إنشاء أشكال من طبقة متجهة
+Create Keyframes from Data	إنشاء إطارات رئيسية من البيانات
+Null Controllers for Positional Points	عناصر تحكم فارغة لنقاط الموضع
+Null Controllers for Path Points	عناصر تحكم فارغة لنقاط المسار
+Nulls Following Path Points	عناصر فارغة تتبع نقاط المسار
+Null Tracing Along Path	تتبع فارغ على طول المسار
+Create 3D Layer Instance	إنشاء نسخة طبقة ثلاثية الأبعاد
+Camera	كاميرا
+Create Camera from 3D View	إنشاء كاميرا من العرض ثلاثي الأبعاد
+Create Stereo 3D Rig	إنشاء تجهيزة ستيريو ثلاثية الأبعاد
+Create Orbit Null	إنشاء عنصر فارغ مداري
+Create Cameras from 3D Model	إنشاء كاميرات من نموذج ثلاثي الأبعاد
+Link Focus Distance to Point of Interest	ربط مسافة التركيز بنقطة الاهتمام
+Link Focus Distance to Layer	ربط مسافة التركيز بالطبقة
+Set Focus Distance to Layer	تعيين مسافة التركيز على الطبقة
+Camera Settings...	إعدادات الكاميرا...
+Reset 3D View	إعادة تعيين العرض ثلاثي الأبعاد
+Light	ضوء
+Create Lights from 3D Model	إنشاء أضواء من نموذج ثلاثي الأبعاد
+Control Light with Camera	التحكم في الضوء بالكاميرا
+Create Environment Light Background Layer	إنشاء طبقة خلفية لضوء البيئة
+Material	مادة
+Reveal Material Source in Project	إظهار مصدر المادة في المشروع
+Reset Material	إعادة تعيين المادة
+Duplicate and Assign Material	تكرار المادة وتعيينها
+Auto-trace...	تتبع تلقائي...
+Pre-compose...	تركيب مسبق...
+Scene Edit Detection...	اكتشاف تحرير المشهد...
+Effect Controls	عناصر تحكم التأثيرات
+Last Effect	آخر تأثير
+Manage Effects...	إدارة التأثيرات...
+Load Effect Plug-in...	تحميل مكوّن تأثير إضافي...
+Load Plug-ins Through Helper...	تحميل المكونات الإضافية عبر المساعد...
+Scan for Effect Helpers	البحث عن مساعدات التأثيرات
+Animation	الرسوم المتحركة
+Save Animation Preset...	حفظ إعداد مسبق للرسوم المتحركة...
+Apply Animation Preset...	تطبيق إعداد مسبق للرسوم المتحركة...
+Recent Animation Presets	الإعدادات المسبقة للرسوم المتحركة الأخيرة
+Clear Recent Presets	مسح الإعدادات المسبقة الأخيرة
+Browse Presets...	استعراض الإعدادات المسبقة...
+Text Animation Presets	الإعدادات المسبقة لرسوم النص المتحركة
+Typewriter	الآلة الكاتبة
+Fade Up Characters	ظهور الأحرف من الأسفل
+Bounce In Words	ارتداد الكلمات عند الدخول
+Tracking In	دخول بالتباعد
+Scramble	تشويش
+Blur In	دخول بالتمويه
+Jitter	اهتزاز
+Drop In Lines	دخول الأسطر المتساقطة
+Add Keyframe	إضافة إطار رئيسي
+Toggle Hold Keyframe	تبديل تثبيت الإطار الرئيسي
+Mute Keyframes	كتم الإطارات الرئيسية
+Unmute Keyframes	إلغاء كتم الإطارات الرئيسية
+Keyframe Interpolation...	استيفاء الإطارات الرئيسية...
+Keyframe Velocity...	سرعة الإطارات الرئيسية...
+Keyframe Assistant	مساعد الإطارات الرئيسية
+Convert Audio to Keyframes	تحويل الصوت إلى إطارات رئيسية
+Convert Expression to Keyframes	تحويل التعبير إلى إطارات رئيسية
+Easy Ease	تسهيل سهل
+Easy Ease In	تسهيل الدخول
+Easy Ease Out	تسهيل الخروج
+Exponential Scale	مقياس أُسّي
+RPF Camera Import	استيراد كاميرا RPF
+Sequence Layers...	تسلسل الطبقات...
+Time-Reverse Keyframes	عكس وقت الإطارات الرئيسية
+Animate Text	تحريك النص
+Enable Per-character 3D	تمكين ثلاثي الأبعاد لكل حرف
+Anchor Point	نقطة الارتكاز
+Position	الموضع
+Scale	المقياس
+Skew	الميل
+Rotation	الدوران
+Opacity	العتامة
+All Transform Properties	كل خصائص التحويل
+Fill Color	لون التعبئة
+RGB	RGB
+Brightness	السطوع
+Stroke Color	لون الحد
+Stroke Width	عرض الحد
+Tracking	التباعد
+Line Anchor	مرساة الخط
+Line Spacing	تباعد الأسطر
+Character Offset	إزاحة الأحرف
+Character Value	قيمة الحرف
+Blur	تمويه
+Variable Font Axes	محاور الخط المتغير
+Add Text Selector	إضافة محدد نص
+Range	النطاق
+Wiggly	متموّج
+Expression	تعبير
+Remove All Text Animators	إزالة كل مُحرّكات النص
+Add Expression	إضافة تعبير
+Add Property to Essential Graphics	إضافة خاصية إلى الرسوم الأساسية
+Separate Dimensions	فصل الأبعاد
+Track Camera	تتبع الكاميرا
+Warp Stabilizer VFX	مثبّت الاعوجاج VFX
+Track Motion	تتبع الحركة
+Stabilize Motion	تثبيت الحركة
+Track this Property	تتبع هذه الخاصية
+Reveal Properties with Keyframes	إظهار الخصائص ذات الإطارات الرئيسية
+Reveal Properties with Animation	إظهار الخصائص المتحركة
+Reveal All Modified Properties	إظهار كل الخصائص المعدّلة
+View	عرض
+New Viewer	عارض جديد
+Split with New Locked Viewer	تقسيم بعارض جديد مقفل
+Zoom In	تكبير
+Zoom Out	تصغير
+Resolution	الدقة
+Full	كاملة
+Half	النصف
+Third	الثلث
+Quarter	الربع
+Custom...	مخصصة...
+Use Display Color Management	استخدام إدارة ألوان الشاشة
+Simulate Output	محاكاة الإخراج
+No Output Simulation	بلا محاكاة إخراج
+HDTV (Rec. 709)	HDTV (Rec. 709)
+SDTV NTSC	SDTV NTSC
+SDTV PAL	SDTV PAL
+Legacy Macintosh RGB (Gamma 1.8)	RGB القديم لأجهزة Macintosh (جاما 1.8)
+Internet Standard RGB (sRGB)	RGB القياسي للإنترنت (sRGB)
+UHDTV (Rec. 2020)	UHDTV (Rec. 2020)
+Display P3	Display P3
+Linear (1.0 Gamma)	خطي (جاما 1.0)
+My Custom RGB...	RGB مخصص...
+Show Rulers	إظهار المساطر
+Panel Background Color	لون خلفية اللوحة
+Black	أسود
+Dark Gray	رمادي داكن
+Medium Gray (Default)	رمادي متوسط (افتراضي)
+Light Gray	رمادي فاتح
+White	أبيض
+Custom	مخصص
+Select Custom Background Color...	تحديد لون خلفية مخصص...
+Show Guides	إظهار الأدلة
+Snap to Guides	الالتصاق بالأدلة
+Lock Guides	قفل الأدلة
+Add Guide...	إضافة دليل...
+Add Percentage Guide...	إضافة دليل نسبة مئوية...
+Convert Guides to Percentage	تحويل الأدلة إلى نسبة مئوية
+Convert Guides to Pixels	تحويل الأدلة إلى بكسلات
+Clear Guides	مسح الأدلة
+Import Guides...	استيراد الأدلة...
+Export Guides...	تصدير الأدلة...
+Show Grid	إظهار الشبكة
+Snap to Grid	الالتصاق بالشبكة
+Snapping	الالتصاق
+View Options...	خيارات العرض...
+Show Layer Controls	إظهار عناصر تحكم الطبقة
+Switch View Layout	تبديل تخطيط العرض
+1 View	عرض واحد
+2 Views	عرضان
+4 Views	4 عروض
+Share View Options	مشاركة خيارات العرض
+Switch 3D View	تبديل عرض ثلاثي الأبعاد
+Active Camera	الكاميرا النشطة
+Default	افتراضي
+Left	يسار
+Top	علوي
+Right	يمين
+Bottom	سفلي
+Custom View 1	عرض مخصص 1
+Custom View 2	عرض مخصص 2
+Custom View 3	عرض مخصص 3
+Assign Shortcut to 3D View	تعيين اختصار لعرض ثلاثي الأبعاد
+Switch to Last 3D View	التبديل إلى آخر عرض ثلاثي الأبعاد
+Look at Selected Layers	النظر إلى الطبقات المحددة
+Look at All Layers	النظر إلى كل الطبقات
+Go to Time...	الانتقال إلى الوقت...
+Enter Full Screen	الدخول إلى ملء الشاشة
+Window	النافذة
+Workspace	مساحة العمل
+Review	المراجعة
+Learn	التعلّم
+Small Screen	شاشة صغيرة
+Standard	قياسي
+All Panels	كل اللوحات
+Effects	التأثيرات
+Essential Graphics	الرسوم الأساسية
+Minimal	الحد الأدنى
+Motion Tracking	تتبع الحركة
+Paint	الرسم
+Undocked Panels	لوحات غير مثبتة
+Reset to Saved Layout	استعادة التخطيط المحفوظ
+Save Changes to this Workspace	حفظ التغييرات في مساحة العمل هذه
+Save as New Workspace...	حفظ كمساحة عمل جديدة...
+Edit Workspaces...	تحرير مساحات العمل...
+Assign Shortcut to Workspace	تعيين اختصار لمساحة العمل
+Align	المحاذاة
+Brushes	الفُرش
+Character	الحرف
+Content-Aware Fill	التعبئة المدركة للمحتوى
+Effects & Presets	التأثيرات والإعدادات المسبقة
+Info	المعلومات
+Video Scopes	مراقبات الفيديو
+Mask Interpolation	استيفاء القناع
+Media Browser	متصفح الوسائط
+Metadata	البيانات الوصفية
+Motion Sketch	رسم الحركة
+Paragraph	الفقرة
+Progress	التقدم
+Properties	الخصائص
+Script Console	وحدة تحكم البرامج النصية
+Smoother	المُنعِّم
+Tools	الأدوات
+Tracker	المتعقب
+Wiggler	المُرجِّج
+Flowchart	المخطط الانسيابي
+Footage	المادة
+Project	المشروع
+Render Queue	قائمة التصيير
+Timeline	الجدول الزمني
+Create Nulls From Paths	إنشاء عناصر تحكم فارغة من المسارات
+VR Comp Editor	محرر تركيب الواقع الافتراضي
+Help	مساعدة
+Pulso Help...	مساعدة Pulso...
+Scripting Help...	مساعدة البرمجة النصية...
+Expression Reference...	مرجع التعابير...
+Effect Reference...	مرجع التأثيرات...
+Animation Presets...	الإعدادات المسبقة للرسوم المتحركة...
+Keyboard Shortcuts...	اختصارات لوحة المفاتيح...
+In-App Tutorials...	دروس داخل التطبيق...
+Online Tutorials...	دروس عبر الإنترنت...
+System Compatibility Report...	تقرير توافق النظام...
+Enable Logging	تفعيل السجل
+Reveal Logging File	إظهار ملف السجل
+Provide Feedback...	إرسال الملاحظات...
+Nodalia Website	موقع Nodalia
+Pulso Home Page	الصفحة الرئيسية لـ Pulso
+Pulso on GitHub	Pulso على GitHub
+Open Demo Project	فتح مشروع تجريبي
+Quick Set Anchor	تعيين المرساة السريع
+Top Left	أعلى اليسار
+Top Right	أعلى اليمين
+Center	الوسط
+Bottom Left	أسفل اليسار
+Bottom Right	أسفل اليمين
+Un-precompose	إلغاء التركيب المسبق
+Install Effect Plug-in...	تثبيت مكوّن تأثير إضافي...
+Install Effect Plug-in Bundle (Folder)...	تثبيت حزمة مكونات التأثيرات الإضافية (مجلد)...
+Plug-in Library...	مكتبة المكونات الإضافية...
+Click to sample color	انقر لأخذ عينة من اللون
+Add to favorites	إضافة إلى المفضلة
+Remove from favorites	إزالة من المفضلة
+   OK   	   موافق\s\s\s
+  Delete  	  حذف\s\s
+ Open Auto-Save 	 فتح الحفظ التلقائي\s
+(missing)	(مفقود)
+360 View Orientation	اتجاه العرض 360°
+3:2 Pulldown: {}	سحب 3:2: {}
+A clean-room, open-source compositor for motion graphics and visual effects: native on macOS, Windows and Linux, and in the browser. Part of the Nodalia family of creative apps.	مُركّب مفتوح المصدر للرسوم المتحركة والمؤثرات البصرية، مطوّر بأسلوب الغرفة النظيفة: أصلي على macOS وWindows وLinux، وفي المتصفح. جزء من عائلة التطبيقات الإبداعية Nodalia.
+About Pulso	حول Pulso
+About...	حول...
+Active	نشط
+Active Camera ({})	الكاميرا النشطة ({})
+Alpha	ألفا
+Adapt Feature On Every Frame	تكييف الميزة في كل إطار
+Adaptive Sample Limit:	حد العينات التكيفية:
+Add Animator	إضافة محرك حركة
+Add Comment	إضافة تعليق
+Add Formatting	إضافة تنسيق
+Add Group	إضافة مجموعة
+Add Mirror	إضافة مرآة
+Add Selected As	إضافة المحدد باسم
+Add a comment	أضف تعليقاً
+Add a shape, fill, stroke or path operation	أضف شكلاً أو تعبئة أو حدّاً أو عملية مسار
+Add to Composition	إضافة إلى التركيب
+Add to Favorites	إضافة إلى المفضلة
+Add:	إضافة:
+Adjust Exposure (stops)	ضبط التعريض (درجات)
+Adjust composition duration to the time span of the selected layers	ضبط مدة التركيب على الفترة الزمنية للطبقات المحددة
+Advanced	متقدم
+Advanced 3D	ثلاثي الأبعاد المتقدم
+Align Layers to:	محاذاة الطبقات إلى:
+All six face cameras turn together; the scene is not changed.	تدور كاميرات الأوجه الست معاً؛ لا يتغير المشهد.
+Anchor:	نقطة الارتكاز:
+Aperture	فتحة العدسة
+Appearance Mode	وضع المظهر
+Apply Dimensions:	تطبيق الأبعاد:
+Apply Motion To:	تطبيق الحركة على:
+Assign	تعيين
+Auto	تلقائي
+Auto-saves	الحفظ التلقائي
+Background Color:	لون الخلفية:
+Blend Mode:	وضع المزج:
+Blur Level	مستوى التمويه
+Boundary	الحد
+Browser Storage	تخزين المتصفح
+Browse…	استعراض…
+Brush Dynamics	ديناميكيات الفرشاة
+Caching frames	تخزين الإطارات مؤقتاً
+Cancel	إلغاء
+Import Adobe After Effects Project	استيراد مشروع Adobe After Effects
+Some parts of this project cannot be imported exactly (left out or changed):	بعض أجزاء هذا المشروع لا يمكن استيرادها بدقة (تُحذف أو تتغير):
+Import Anyway	الاستيراد على أي حال
+Casts Shadows	يُلقي ظلالاً
+Change Renderer…	تغيير محرك التصيير…
+Changing a shortcut creates a custom preset; the default stays as it is.	تغيير الاختصار ينشئ إعداداً مسبقاً مخصصاً؛ ويبقى الإعداد الافتراضي كما هو.
+Channel	القناة
+Channel:	القناة:
+Chapter:	الفصل:
+Choose...	اختيار...
+Classic 3D	ثلاثي الأبعاد الكلاسيكي
+Clear list	مسح القائمة
+Click a key to see its commands.	انقر على مفتاح لعرض أوامره.
+Click above the bar to add an opacity stop, below it to add a color stop.	انقر فوق الشريط لإضافة نقطة شفافية، وأسفله لإضافة نقطة لون.
+Click adds a point (½ height = no change)	النقر يضيف نقطة (½ الارتفاع = بلا تغيير)
+Click adds a point; drag one off to remove	النقر يضيف نقطة؛ اسحب واحدة للخارج لإزالتها
+Click to make this viewer active	انقر لتفعيل هذا العارض
+Click to reveal the expression in the timeline	انقر لإظهار التعبير في الجدول الزمني
+Click to show the active composition here	انقر لإظهار التركيب النشط هنا
+Click, then click in the Composition panel	انقر، ثم انقر في لوحة التركيب
+Clone Options	خيارات الاستنساخ
+Clone Source Overlay:	تراكب مصدر الاستنساخ:
+Close Panel	إغلاق اللوحة
+Close tutorial	إغلاق الدرس
+Color Depth: {}	عمق اللون: {}
+Color:	اللون:
+Colour map	خريطة الألوان
+Columns	الأعمدة
+Comment:	التعليق:
+Community	المجتمع
+Composition Name:	اسم التركيب:
+Composition Settings ▸ 3D Renderer	إعدادات التركيب ▸ محرك ثلاثي الأبعاد
+Composition Settings…	إعدادات التركيب…
+Composition marker bin: drag a marker to the time ruler	حاوية علامات التركيب: اسحب علامة إلى مسطرة الوقت
+Cone Angle	زاوية المخروط
+Cone Feather	تنعيم المخروط
+Constrain Proportions	تقييد النسب
+Continuous (Lock Outgoing to Incoming)	مستمر (مطابقة سرعة الخروج مع الدخول)
+Cue Point	نقطة مرجعية
+Current Render	التصيير الحالي
+Dark	داكن
+Dark Theme	السمة الداكنة
+Darker	أغمق
+Default Output:	الإخراج الافتراضي:
+Default: {}	الافتراضي: {}
+Defaults	الإعدادات الافتراضية
+Delete	حذف
+Delete Selected Points	حذف النقاط المحددة
+Delete selected project items	حذف عناصر المشروع المحددة
+Delete this template	حذف هذا القالب
+Depth of Field	عمق الميدان
+Distribute Layers:	توزيع الطبقات:
+Don't Recover	لا تستعد
+Don't Save	لا تحفظ
+Double-click a layer to open it in the Layer panel	انقر نقراً مزدوجاً على طبقة لفتحها في لوحة الطبقة
+Double-click footage in the Project panel to open it here	انقر نقراً مزدوجاً على المادة في لوحة المشروع لفتحها هنا
+Double-click to edit the comment	انقر نقراً مزدوجاً لتحرير التعليق
+Download	تنزيل
+Drag properties here from the timeline,\nor use Animation > Add Property to Essential Graphics.	اسحب الخصائص إلى هنا من الجدول الزمني،\nأو استخدم الرسوم المتحركة > إضافة خاصية إلى الرسوم الأساسية.
+Drag to change	اسحب للتغيير
+Drag to create a guide	اسحب لإنشاء دليل
+Drag to slip the source	اسحب لإزاحة المصدر
+Drop Frame	إسقاط الإطارات
+Edit Value…	تحرير القيمة…
+Remove Expression	إزالة التعبير
+Duration:	المدة:
+Edit Gradient…	تحرير التدرج…
+Edit Target: {}	هدف التحرير: {}
+Pulso didn't quit normally last time.	لم يُغلق Pulso بشكل طبيعي في المرة السابقة.
+Effects & Presets options	خيارات التأثيرات والإعدادات المسبقة
+Copy Presets Folder Path	نسخ مسار مجلد الإعدادات المسبقة
+Copy Source Path	نسخ مسار المصدر
+Effects: {}	التأثيرات: {}
+EXR Bit Depth: {}	عمق بت EXR: {}
+EXR Compression: {}	ضغط EXR: {}
+EXR Compression: {} (lossy)	ضغط EXR: {} (مع فقدان)
+EXR Compression: {} (uncompressed at float)	ضغط EXR: {} (بدون ضغط بالفاصلة العائمة)
+Empty folder	مجلد فارغ
+Enable Depth of Field	تفعيل عمق الميدان
+Enable Expression	تفعيل التعبير
+Enhance	تحسين
+Essential Properties — {}	الخصائص الأساسية — {}
+Event	الحدث
+Export Template…	تصدير القالب…
+Expression Language Menu	قائمة لغة التعابير
+Expression pick whip: drag onto a property	أداة سحب التعبير: اسحب إلى خاصية
+Expression:	التعبير:
+Eyedropper: click, then click in the Composition panel	قطارة الألوان: انقر، ثم انقر في لوحة التركيب
+Falloff	التلاشي
+Falloff Distance	مسافة التلاشي
+Favorites	المفضلة
+Field Render: {}	تصيير الحقول: {}
+Figures	الأشكال
+Fill Target	هدف التعبئة
+Finished	منتهٍ
+Flowchart: {}	مخطط التدفق: {}
+Focus Distance	مسافة التركيز
+Follow Feature Rotation and Scale	تتبع دوران الميزة وقياسها
+Footage: {}	المادة: {}
+Format: {}	التنسيق: {}
+Frame Aspect Ratio: {}	نسبة أبعاد الإطار: {}
+Frame Blending: {}	مزج الإطارات: {}
+Frame Rate:	معدل الإطارات:
+Resolution:	الدقة:
+Frame Render Time  {}ms	زمن تصيير الإطار  {}ms
+Frame Target:	إطار الهدف:
+Freeze	تجميد
+Gradient Editor	محرر التدرجات
+Grid	الشبكة
+Guide Layers: {}	طبقات الدليل: {}
+Guides	الأدلة
+Height:	الارتفاع:
+Hide This	إخفاء هذا
+Histogram	المدرج التكراري
+Hold In Place	تثبيت في مكانه
+Home	الرئيسية
+If Confidence is Below	إذا كانت الثقة أقل من
+Import and Add to Composition	استيراد وإضافة إلى التركيب
+Imported media	الوسائط المستوردة
+Influence:	التأثير:
+Install from File…	التثبيت من ملف…
+Intensity	الشدة
+Key: {}	المفتاح: {}
+LEARN	تعلَّم
+Label Colors and Names:	ألوان التسميات وأسماؤها:
+Label:	التسمية:
+Latest auto-save: {}	أحدث حفظ تلقائي: {}
+Layer controls	عناصر تحكم الطبقة
+Layer:	الطبقة:
+Layer: {}	الطبقة: {}
+Leave all attributes in "{}"	ترك جميع السمات في "{}"
+Licence: {}	الترخيص: {}
+Ligatures	الربط الحرفي
+Light Theme	السمة الفاتحة
+Light Type	نوع الضوء
+Lighter	أفتح
+Link Selected Property	ربط الخاصية المحددة
+Location:	الموقع:
+Lock Aspect Ratio to {}	قفل نسبة العرض إلى الارتفاع على {}
+Lock to Zoom	قفل على التكبير
+Locked: {} — {}	مقفل: {} — {}
+Log:	السجل:
+Loop (Trace Path)	حلقة (تتبع المسار)
+MIT OR Apache-2.0 • Fonts: Inter, JetBrains Mono (OFL)	MIT OR Apache-2.0 • الخطوط: Inter، JetBrains Mono (OFL)
+Magnification ratio popup	قائمة نسبة التكبير المنبثقة
+Make Comp Size	جعل حجم التركيب
+Masks	الأقنعة
+Maximize Panel	تكبير اللوحة
+Media Replacement	استبدال الوسائط
+Mesh:	الشبكة:
+Diameter:	القطر:
+Method Used: {}    Average Error: {} pixels	الطريقة المستخدمة: {}    متوسط الخطأ: {} بكسل
+Models folder: {}	مجلد النماذج: {}
+Modifiers:	المعدِّلات:
+More	المزيد
+More Nodalia apps	المزيد من تطبيقات Nodalia
+More tutorials	المزيد من الدروس
+Motion Blur: {}	طمس الحركة: {}
+Motion Sketch: drag to record	رسم الحركة: اسحب للتسجيل
+Move Down	النزول لأسفل
+Move Up	الصعود لأعلى
+Move to Project Root	النقل إلى جذر المشروع
+Name	الاسم
+Name:	الاسم:
+Navigation	التنقل
+New Comp from Selection	تركيب جديد من التحديد
+Replace with Precomposition	الاستبدال بتركيب مسبق
+New Duration:	المدة الجديدة:
+New composition name:	اسم التركيب الجديد:
+New from Render Queue item:	جديد من عنصر قائمة التصيير:
+New from Template	جديد من قالب
+Next	التالي
+Nice work. Pick another tutorial on the Home screen's Learn tab.	عمل جيد. اختر درساً آخر من تبويب تعلّم في الشاشة الرئيسية.
+No VR environments yet. Create one with Composition ▸ VR ▸ Create VR Environment…	لا توجد بيئات واقع افتراضي بعد. أنشئ واحدة من التركيب ▸ الواقع الافتراضي ▸ إنشاء بيئة واقع افتراضي…
+No audio layer selected	لم يتم تحديد أي طبقة صوت
+No background jobs running	لا توجد مهام خلفية قيد التشغيل
+No composition markers	لا توجد علامات تركيب
+No device list from this host; the system default output is used.	لم يُرسل هذا الجهاز قائمة أجهزة؛ يُستخدم خرج النظام الافتراضي.
+No layer selected	لم يتم تحديد أي طبقة
+No matching effects or presets	لا توجد تأثيرات أو إعدادات مسبقة مطابقة
+No matching fonts	لا توجد خطوط مطابقة
+Rescan Fonts	إعادة فحص الخطوط
+Variable fonts only	الخطوط المتغيرة فقط
+No nested compositions	لا توجد تركيبات متداخلة
+No shortcut	بلا اختصار
+No unlocked layer selected	لم يتم تحديد أي طبقة غير مقفلة
+No video	بلا فيديو
+Not applied: tick it in the list to add it.	لم يُطبَّق: ضع علامة عليه في القائمة لإضافته.
+Not assigned	غير مُعيّن
+Note: Shadows are only cast from layers with Cast Shadows enabled.	ملاحظة: لا تُلقى الظلال إلا من الطبقات التي فُعّل فيها «إلقاء الظلال».
+Notify	إشعار
+OK	موافق
+Offset:	الإزاحة:
+On ({}) stop:	عند التوقف ({}):
+One-Node Camera	كاميرا بعقدة واحدة
+Opacity:	العتامة:
+Open Composition	فتح التركيب
+used once	مستخدم مرة واحدة
+used {} times	مستخدم {} مرات
+Compositions that use this item	التركيبات التي تستخدم هذا العنصر
+Open Last Saved Project	فتح آخر مشروع محفوظ
+Open New Composition	فتح تركيب جديد
+Open Output	فتح المخرج
+Open a composition to build Essential Graphics	افتح تركيباً لإنشاء الرسوم الأساسية
+Open a composition to see its scopes	افتح تركيباً لرؤية مراقباته
+Open a composition to track motion.	افتح تركيباً لتتبع الحركة.
+Opus Tuning: {}	ضبط Opus: {}
+Original Duration:	المدة الأصلية:
+Output Cycle: {}	دورة الإخراج: {}
+Output To:	الإخراج إلى:
+Parameter Name:	اسم المعامل:
+Parent pick whip: drag onto a layer	أداة سحب الأب: اسحب إلى طبقة
+Track Matte pick whip: drag onto a layer	أداة سحب مطابقة التتبع: اسحب إلى طبقة
+Pixel Aspect Ratio:	نسبة أبعاد البكسل:
+Play/Stop	تشغيل/إيقاف
+Playing on Video Preview	قيد التشغيل في معاينة الفيديو
+Post-Render Action: {}	إجراء ما بعد التصيير: {}
+Preserve frame rate when nested or in render queue	الحفاظ على معدل الإطارات عند التداخل أو في قائمة التصيير
+Preserve resolution when nested	الحفاظ على الدقة عند التداخل
+Preset	إعداد مسبق
+Preset:	إعداد مسبق:
+Presets	الإعدادات المسبقة
+Previous	السابق
+Primary:	الأساسي:
+Process Before Match	المعالجة قبل المطابقة
+Profile: {}	الملف الشخصي: {}
+Project color depth: click to cycle 8/16/32 bpc, Alt-click for Project Settings	عمق لون المشروع: انقر للتبديل بين 8/16/32 بت لكل قناة، وAlt+نقرة لإعدادات المشروع
+Project: {}	المشروع: {}
+Projects	المشاريع
+Property pick whip: drag onto a property	أداة سحب الخاصية: اسحب إلى خاصية
+Protected Region	منطقة محمية
+Proxy Use: {}	استخدام البديل: {}
+Push All to Comp	دفع الكل إلى التركيب
+Radius	نصف القطر
+Rate Control: {}	التحكم في المعدل: {}
+Recent	الأخيرة
+Recording	جارٍ التسجيل
+Remove	إزالة
+Rename	إعادة تسمية
+Render: {} ms  •  UI {} fps{}	التصيير: {} مللي ثانية  •  واجهة {} إطار/ث{}
+Renderer:	محرك التصيير:
+Request Persistent Storage	طلب تخزين دائم
+Reset Labels	إعادة تعيين التسميات
+Reset Preset	إعادة تعيين الإعداد المسبق
+Reset to Default	استعادة القيم الافتراضية
+Resolution/Down Sample Factor Popup	قائمة نسبة الدقة/معامل التخفيض المنبثقة
+Restore Panel Size	استعادة حجم اللوحة
+Revert All	استعادة الكل
+Roman Hanging Punctuation	علامات الترقيم المعلّقة اللاتينية
+Roving:	متنقل:
+Ruler zero point (drag to move, double-click to reset)	نقطة الصفر للمسطرة (اسحب للتحريك، انقر نقراً مزدوجاً للإعادة)
+Rulers	المساطر
+Run	تشغيل
+Sample Format: {}	تنسيق العينة: {}
+Samples Per Frame:	عدد العينات لكل إطار:
+Save from #{}	حفظ من #{}
+Saved {}	تم الحفظ {}
+Script… (⌘/Ctrl+Enter runs)	البرنامج النصي… (⌘/Ctrl+Enter للتشغيل)
+Search commands or shortcuts	البحث عن الأوامر أو الاختصارات
+Select	تحديد
+Select a command to change its shortcut.	حدد أمراً لتغيير اختصاره.
+Select a layer to see its effects	حدد طبقة لعرض تأثيراتها
+Select a layer to see its properties	حدد طبقة لعرض خصائصها
+({}) Selected Objects	({}) كائنات محددة
+Select a layer with a mask or shape path (or the path property), or Puppet pins.	حدد طبقة تحتوي على قناع أو مسار شكل (أو خاصية المسار)، أو دبابيس الدمية.
+Select a text layer	حدد طبقة نصية
+Select an item in the Project panel	حدد عنصراً في لوحة المشروع
+Select animated properties to show them in the Graph Editor	حدد خصائص متحركة لعرضها في محرر المنحنيات
+Select the leader pin, then Shift-click the pins that should trail it (hair, cloth, tails)	حدد دبوس القيادة، ثم اضغط Shift وانقر على الدبابيس التي يجب أن تتبعه (الشعر، القماش، الذيول)
+Set Ground Plane and Origin	تعيين مستوى الأرض والأصل
+Set Paint Colors to Black and White (D)	تعيين ألوان الرسم إلى الأبيض والأسود (D)
+Settings	الإعدادات
+Settings Name:	اسم الإعدادات:
+Shadow Darkness	عتمة الظل
+Shadow Diffusion	انتشار الظل
+Shadows	الظلال
+Shape…	الشكل…
+Show	إظهار
+Show Layer Name	إظهار اسم الطبقة
+Show Source Name	إظهار اسم المصدر
+Show me	أرني كيف
+Show:	إظهار:
+Shutter Angle:	زاوية الغالق:
+Shutter Phase:	طور الغالق:
+Size	الحجم
+Skip	تخطي
+Snapping options	خيارات الالتصاق
+Solo Supported Properties	إظهار الخصائص المدعومة فقط
+Solo Switches: {}	مفاتيح الحل المنفرد: {}
+Spacing:	التباعد:
+Spatial Interpolation:	الاستيفاء المكاني:
+Speed:	السرعة:
+Start Timecode:	رمز الوقت الابتدائي:
+Start: {}   Duration: {}	البداية: {}   المدة: {}
+Step {} of {}: {}	الخطوة {} من {}: {}
+Stop	إيقاف
+Stop {} at {}°	إيقاف {} عند {}°
+Stored in: {}	مخزن في: {}
+Stretch	تمديد
+Stretch Factor:	عامل التمديد:
+Stylistic Sets	مجموعات الأسلوب
+Subpixel Positioning	تحديد الموضع بالبكسل الفرعي
+Swap Colors	تبديل الألوان
+Swap Paint Colors (X)	تبديل ألوان الرسم (X)
+Sync with System	المزامنة مع النظام
+System Default	افتراضي النظام
+Template name	اسم القالب
+Template: {}\n{}	القالب: {}\n{}
+Temporal Interpolation:	الاستيفاء الزمني:
+The Media Browser is not available here (use File ▸ Import)	مُتصفح الوسائط غير متاح هنا (استخدم ملف ▸ استيراد)
+The OpenEXR layer shown in red, green, blue and alpha	طبقة OpenEXR معروضة بالأحمر والأخضر والأزرق والألفا
+The render queue is empty.	قائمة التصيير فارغة.
+These adjacent keyframes cannot interpolate because their stop counts differ.	لا يمكن استيفاء هذين الإطارين المفتاحيين المتجاورين لأن عدد نقاط التوقف فيهما مختلف.
+This ScriptUI panel has closed	أُغلقت لوحة ScriptUI هذه
+This change will create a new solid for this layer.	سينشئ هذا التغيير مصدراً صلباً جديداً لهذه الطبقة.
+Time Stretch…	تمديد الوقت…
+Time:	الوقت:
+Time: {}	الوقت: {}
+Title/Action Safe	المنطقة الآمنة للعنوان/الإجراء
+Title/action safe	المنطقة الآمنة للعنوان/الإجراء
+Toggle Switches / Modes	تبديل المفاتيح / الأوضاع
+Track Name:	اسم المسار:
+Trained models are available in the desktop app; the browser uses the classic engine.	النماذج المدرَّبة متاحة في تطبيق سطح المكتب؛ ويستخدم المتصفح المحرك الكلاسيكي.
+Transparency grid	شبكة الشفافية
+Tutorial complete	اكتمل الدرس
+Two-Node Camera	كاميرا بعقدتين
+Type	النوع
+Type a command or effect…	اكتب أمراً أو تأثيراً…
+URL:	الرابط:
+Undock Panel	فصل اللوحة
+Move Panel to New Window	نقل اللوحة إلى نافذة جديدة
+Move Panel to Main Window	نقل اللوحة إلى النافذة الرئيسية
+Unfreeze	إلغاء التجميد
+Unlink {}	فك ربط {}
+Use this option to place the currently selected layers together into a new intermediate composition.	استخدم هذا الخيار لوضع الطبقات المحددة معاً في تركيب وسيط جديد.
+VR Environments	بيئات الواقع الافتراضي
+Value:	القيمة:
+Selector: Range	المحدد: النطاق
+Selector: Wiggly	المحدد: متموّج
+Selector: Expression	المحدد: تعبير
+Property: {}	الخاصية: {}
+Variable Font Axes: {}	محاور الخط المتغير: {}
+Video Codec: {}	ترميز الفيديو: {}
+View:	العرض:
+Welcome to Pulso	مرحباً بك في Pulso
+Width:	العرض:
+You can undo this.	يمكنك التراجع عن هذا.
+You can't undo this.	لا يمكنك التراجع عن هذا.
+Your changes will be lost if you don't save them.	ستفقد تغييراتك إن لم تحفظها.
+Zoom	تكبير
+built-in	مدمج
+frames per second	إطار في الثانية
+template name	اسم القالب
+{} x {}, {}MB per 8bpc frame	{} × {}، {} ميغابايت لكل إطار بعمق 8 بت لكل قناة
+{} — coming soon	{} — قريباً
+{} — double-click to open, {}-click to reveal	{} — انقر نقراً مزدوجاً للفتح، و{}-نقرة للإظهار
+⌘/Ctrl-drag a pin to record its motion	اسحب مع ⌘/Ctrl على دبوس لتسجيل حركته
+▣ {}	▣ {}
+⚠ {} is used by:	⚠ {} مستخدم في:
+3D Reference Axes	محاور مرجعية ثلاثية الأبعاد
+Affect all layers that use this solid	التأثير في كل الطبقات التي تستخدم هذا اللون الصلب
+Choose grid and guide options	اختيار خيارات الشبكة والأدلة
+Colorize	تلوين
+Fit	ملاءمة
+Fit up to 100%	ملاءمة حتى 100%
+Only this layer uses this solid.	هذه الطبقة وحدها تستخدم هذا اللون الصلب.
+Proportional Grid	شبكة متناسبة
+Region of Interest	منطقة الاهتمام
+Reset Exposure	إعادة تعيين التعريض
+Show Channel and Color Management Settings	إظهار إعدادات القنوات وإدارة الألوان
+Show Snapshot (hold)	إظهار اللقطة (اضغط مطولاً)
+Take Snapshot	التقاط لقطة
+Toggle Mask and Shape Path Visibility	تبديل ظهور القناع ومسار الشكل
+Toggle Transparency Grid	تبديل شبكة الشفافية
+16 bits per channel	16 بت لكل قناة
+32 bits per channel (float)	32 بت لكل قناة (عائمة)
+8 bits per channel	8 بت لكل قناة
+Adaptive Resolution	الدقة التكيفية
+Adobe-style built-in	مدمج بأسلوب Adobe
+Current Settings	الإعدادات الحالية
+Disable Per-character 3D	تعطيل ثلاثي الأبعاد لكل حرف
+Fast Draft	مسودة سريعة
+Fast Previews (Draft 3D, Faster Effects)	معاينات سريعة (ثلاثي الأبعاد للمسودة، ومؤثرات أسرع)
+Import Image Sequence	استيراد تسلسل صور
+Import PDF / Illustrator File	استيراد ملف PDF / Illustrator
+Import Photoshop File	استيراد ملف Photoshop
+Interpret Unlabeled Alpha As	تفسير ألفا غير المسمى كـ
+Report an Issue	الإبلاغ عن مشكلة
+GPU Acceleration ({})	تسريع GPU ({})
+Software Rendering	التصيير بالبرمجيات
+OCIO (built-in ACES config)	OCIO (إعداد ACES مدمج)
+Off (Final Quality)	إيقاف (جودة نهائية)
+OpenGL (compatibility)	OpenGL (توافق)
+Opus Bitrate: {} kbps	معدل بت Opus: {} كيلوبت/ث
+RGB Straight	RGB غير مضروب بالألفا
+Tone map	ربط النغمات
+Use In-Window Menu Bar on macOS	استخدام شريط القوائم داخل النافذة في macOS
+sRGB IEC61966-2.1 (default)	sRGB IEC61966-2.1 (افتراضي)
+Open Project…	فتح مشروع…
+Pulso home page	الصفحة الرئيسية لـ Pulso
+Motion graphics and visual effects · version {}	الرسوم المتحركة والمؤثرات البصرية · الإصدار {}
+New Composition	تركيب جديد
+Import Footage…	استيراد مادة…
+Filter recent files	تصفية الملفات الأخيرة
+NAME	الاسم
+OPENED	فُتح
+SIZE	الحجم
+KIND	النوع
+Your recent files will show here	ستظهر ملفاتك الأخيرة هنا
+Create a new project, or open the demo project to look around.	أنشئ مشروعاً جديداً، أو افتح مشروع العرض التوضيحي لاستكشاف البرنامج.
+No recent files match the filter	لا يطابق أي ملف أخير المرشّح
+Try another name or folder.	جرّب اسماً أو مجلداً آخر.
+Just now	الآن
+Yesterday	أمس
+{} minute ago	قبل {} دقيقة
+{} minutes ago	قبل {} دقيقة
+{} hour ago	قبل {} ساعة
+{} hours ago	قبل {} ساعات
+{} day ago	قبل {} يوم
+{} days ago	قبل {} أيام
+Pulso project	مشروع Pulso
+After Effects project	مشروع After Effects
+Lottie animation	رسوم Lottie المتحركة
+General	عام
+Language	اللغة
+Levels of Undo	مستويات التراجع
+Path Point and Handle Size	حجم نقاط المسار والمقابض
+Recent Projects Shown	عدد المشاريع الأخيرة المعروضة
+Options	الخيارات
+Show Tool Tips	إظهار التلميحات
+Create Layers at Composition Start Time	إنشاء الطبقات عند بداية زمن التركيب
+Switches Affect Nested Comps	تؤثر المفاتيح في التركيبات المتداخلة
+Default Spatial Interpolation to Linear	الاستيفاء المكاني الخطي كافتراضي
+Preserve Constant Vertex and Feather Point Count when Editing Masks	الحفاظ على عدد الرؤوس ونقاط التنعيم عند تعديل الأقنعة
+Synchronize Time of All Related Items	مزامنة زمن كل العناصر المرتبطة
+Expression Pick Whip Writes Compact English	يكتب سوط اختيار التعبير إنجليزية مختصرة
+Create Split Layers Above Original Layer	إنشاء طبقات مقسّمة فوق الطبقة الأصلية
+Use System Color Picker	استخدام منتقي الألوان الخاص بالنظام
+Pulso always uses its own colour picker (the same on every platform and the web).	يستخدم Pulso دائماً منتقي الألوان الخاص به (نفسه على كل المنصات والويب).
+Startup & Repair	بدء التشغيل والإصلاح
+Show Home Screen When Launching	إظهار الشاشة الرئيسية عند التشغيل
+Show the Loading Banner	إظهار شاشة التحميل
+Keep the banner on screen	إبقاء اللافتة على الشاشة
+Until the app is ready	حتى يصبح التطبيق جاهزاً
+At least 1 s	ثانية واحدة على الأقل
+At least 2 s	ثانيتان على الأقل
+At least 3 s	ثلاث ثوانٍ على الأقل
+At least 5 s	خمس ثوانٍ على الأقل
+Starting…	جارٍ البدء…
+Show Home Screen When Opening a Project	إظهار الشاشة الرئيسية عند فتح مشروع
+Offer to Open the Latest Auto-Save After a Crash	عرض فتح آخر حفظ تلقائي بعد الإغلاق المفاجئ
+Window Graphics	رسومات النافذة
+Automatic	تلقائي
+Window Graphics applies from the next launch. When the graphics driver stops Pulso as its window opens, the next launch switches to OpenGL.	تُطبَّق رسومات النافذة من التشغيل التالي. إذا أوقف برنامج التشغيل الرسومي Pulso عند فتح نافذته، فسيتحول التشغيل التالي إلى OpenGL.
+Repair	إصلاح
+Reset Settings	إعادة تعيين الإعدادات
+Reset Keyboard Shortcuts	إعادة تعيين اختصارات لوحة المفاتيح
+Empty Disk Cache	تفريغ ذاكرة التخزين المؤقت للقرص
+New Project Loads Template	يحمّل المشروع الجديد قالباً
+Template Project	مشروع القالب
+Auto-Save	الحفظ التلقائي
+Automatically Save Projects	حفظ المشاريع تلقائياً
+Save Every	الحفظ كل
+Minutes	دقائق
+Maximum Project Versions	الحد الأقصى لإصدارات المشروع
+Auto-Save Location	موقع الحفظ التلقائي
+Next to Project	بجانب المشروع
+Custom Location	موقع مخصص
+Save When Starting Render Queue	الحفظ عند بدء قائمة التصيير
+Save Now	حفظ الآن
+Motion Path	مسار الحركة
+All Keyframes	كل الإطارات المفتاحية
+No Motion Path	بلا مسار حركة
+No More Than (Seconds)	بحد أقصى (ثوانٍ)
+No More Than (Keyframes)	بحد أقصى (إطارات مفتاحية)
+Seconds	ثوانٍ
+Keyframes	إطارات مفتاحية
+Display	العرض
+Show Rendering Progress in Info Panel and Flowchart	إظهار تقدم التصيير في لوحة المعلومات ومخطط التدفق
+Hardware Accelerate Composition, Layer and Footage Panels	تسريع العتاد للوحات التركيب والطبقة والمادة
+Panels are always drawn by the GPU (wgpu).	ترسم وحدة GPU اللوحات دائماً (wgpu).
+Previews	المعاينات
+Adaptive Resolution Limit	حد الدقة التكيفية
+Show Internal Wireframes	إظهار الهياكل السلكية الداخلية
+Viewer Zoom Quality	جودة تكبير المعاين
+Faster	أسرع
+More Accurate	أدق
+Display Color Space	مساحة ألوان العرض
+GPU Information...	معلومات GPU...
+Appearance	المظهر
+UI Scale	مقياس الواجهة
+Labels and Colors	التسميات والألوان
+Use Label Color for Layer Handles and Paths	استخدام لون التسمية لمقابض الطبقات ومساراتها
+Use Label Color for Related Tabs	استخدام لون التسمية للألسنة المرتبطة
+Cycle Mask Colors	تدوير ألوان الأقنعة
+Use Gradients	استخدام المُدرّجات
+Menu Bar	شريط القوائم
+Grids & Guides	الشبكات والأدلة
+Gridline Every	خط الشبكة كل
+Subdivisions	التقسيمات الفرعية
+Style	النمط
+Lines	خطوط
+Dashed Lines	خطوط متقطعة
+Dots	نقاط
+Horizontal	أفقي
+Vertical	عمودي
+Safe Margins	الهوامش الآمنة
+Action-safe	منطقة الأمان للإجراءات
+Title-safe	منطقة الأمان للعناوين
+Labels	التسميات
+Text Engine	محرك النص
+Latin	لاتيني
+South Asian and Middle Eastern	جنوب آسيا والشرق الأوسط
+Show Font Preview	إظهار معاينة الخطوط
+Number of Recent Fonts to Display	عدد الخطوط الأخيرة المعروضة
+Show Font Names in English	إظهار أسماء الخطوط بالإنجليزية
+Still Footage	مادة ثابتة
+Length of Composition	مدة التركيب
+Duration (Seconds)	المدة (ثوانٍ)
+Still Duration	مدة الصورة الثابتة
+Sequence Footage	مادة التسلسل
+Report Missing Frames	الإبلاغ عن الإطارات المفقودة
+Automatically Reload Footage	إعادة تحميل المادة تلقائياً
+Non-Sequence Footage	المواد غير التسلسلية
+All Footage	كل المواد
+Ask User	اسأل المستخدم
+Guess	تخمين
+Ignore	تجاهل
+Straight	مستقيم
+Premultiplied	مضروب بالألفا مسبقاً
+Default Drag Import As	الاستيراد الافتراضي عند السحب كـ
+Composition - Retain Layer Sizes	التركيب: الاحتفاظ بأحجام الطبقات
+Default Output Folder	مجلد الإخراج الافتراضي
+Segment Sequences	تجزئة التسلسلات
+Files per Segment	الملفات لكل جزء
+files	ملفات
+Segment Movie Files	تجزئة ملفات الفيديو
+Segment Size	حجم الجزء
+Append Bit Depth to File Name	إلحاق عمق البت باسم الملف
+Audio Hardware	عتاد الصوت
+Preview Sample Rate	معدل أخذ عينات المعاينة
+Audio Output Mapping	تعيين خرج الصوت
+channel	قناة
+Disk	القرص
+Disk Cache	ذاكرة التخزين المؤقت للقرص
+Enable Disk Cache	تفعيل ذاكرة التخزين المؤقت للقرص
+Maximum Disk Cache Size	الحد الأقصى لحجم ذاكرة التخزين المؤقت للقرص
+Disk Cache Folder	مجلد ذاكرة التخزين المؤقت للقرص
+Media Cache	ذاكرة الوسائط المؤقتة
+Database and Cache Folder	مجلد قاعدة البيانات والذاكرة المؤقتة
+Conformed Audio Folder	مجلد الصوت المعاير
+Memory & CPU	الذاكرة والمعالج
+RAM Reserved for Other Applications	ذاكرة الوصول العشوائي المحجوزة للتطبيقات الأخرى
+Cache Budgets	ميزانيات الذاكرة المؤقتة
+Layer Cache	ذاكرة الطبقات المؤقتة
+Footage Frame Cache	ذاكرة إطارات المادة المؤقتة
+Preview (RAM) Cache	ذاكرة المعاينة المؤقتة (RAM)
+Reduce Cache Size When System Is Low on Memory	تقليص حجم الذاكرة المؤقتة عند نقص ذاكرة النظام
+GPU Frames Rendered at Once	عدد إطارات GPU المصيّرة في آنٍ واحد
+Enable Video Preview Output	تفعيل إخراج معاينة الفيديو
+Video Device	جهاز الفيديو
+Floating Window	نافذة عائمة
+Full Screen	ملء الشاشة
+Video Output During Playback	إخراج الفيديو أثناء التشغيل
+Mirror on Computer Monitor	عكس على شاشة الكمبيوتر
+Disable Video Output When in Background	تعطيل إخراج الفيديو عند العمل في الخلفية
+Default 3D Renderer	محرك ثلاثي الأبعاد الافتراضي
+Show 3D Reference Axes	إظهار المحاور المرجعية ثلاثية الأبعاد
+Extended Viewer	عارض موسّع
+Realtime Shadows in Draft	الظلال الفورية في المسودة
+Scripting & Expressions	البرمجة النصية والتعابير
+Application Scripting	برمجة التطبيق النصية
+Allow Scripts to Write Files and Access Network	السماح للنصوص البرمجية بكتابة الملفات والوصول إلى الشبكة
+Warn User When Executing Files	تحذير المستخدم عند تنفيذ الملفات
+Enable JavaScript Debugger	تفعيل مصحح JavaScript
+Expressions Editor	محرر التعابير
+Font Size	حجم الخط
+Syntax Highlighting	إبراز بناء الجملة
+Line Numbers	أرقام الأسطر
+Auto-complete	الإكمال التلقائي
+Bracket Matching	مطابقة الأقواس
+Word Wrap	التفاف النص
+Show Expression Error Banner	إظهار شريط خطأ التعبير
+Expressions use the JavaScript engine. Script errors report their file and line in the Script Console; there is no step debugger.	تستخدم التعابير محرك JavaScript. تشير أخطاء النصوص البرمجية إلى ملفها وسطرها في وحدة تحكم النصوص؛ لا يوجد مصحح خطوة بخطوة.
+Roto Brush	فرشاة الروتوسكوبي
+Segmentation Model	نموذج التجزئة
+Roto Brush 2.0 and 3.0 use the model chosen here (Version 1.0 always uses the classic engine). Models are open source, downloaded only when you ask, and checked against their published SHA-256.	تستخدم فرشاة الروتوسكوبي 2.0 و3.0 النموذج المختار هنا (الإصدار 1.0 يستخدم المحرك الكلاسيكي دائماً). النماذج مفتوحة المصدر، ولا تُنزَّل إلا عند طلبك، وتُتحقق من مطابقتها لقيمة SHA-256 المنشورة لها.
+Face Tracking	تتبع الوجوه
+Face Model	نموذج الوجوه
+Face tracking in the Tracker panel (Outline Only and Detailed Features) uses the model chosen here. Models are open source, downloaded only when you ask, and checked against their published SHA-256.	يستخدم تتبع الوجوه في لوحة المتعقب (المخطط الخارجي فقط والميزات التفصيلية) النموذج المختار هنا. النماذج مفتوحة المصدر، ولا تُنزَّل إلا عند طلبك، وتُتحقق من مطابقتها لقيمة SHA-256 المنشورة لها.
+Match System	مطابقة النظام
+Stored, but not used by Pulso yet	محفوظ، لكن Pulso لا يستخدمه بعد
+Total Offset	الإزاحة الكلية
+Per Layer	لكل طبقة
+Track	تتبع
+Selection Tool	أداة التحديد
+Hand Tool	أداة اليد
+Zoom Tool	أداة التكبير
+Orbit Around Cursor Tool	أداة المدار حول المؤشر
+Pan Under Cursor Tool	أداة التحريك تحت المؤشر
+Dolly Towards Cursor Tool	أداة الاقتراب نحو المؤشر
+Rotation Tool	أداة التدوير
+Pan Behind (Anchor Point) Tool	أداة التحريك خلفاً (نقطة الارتكاز)
+Rectangle Tool	أداة المستطيل
+Rounded Rectangle Tool	أداة المستطيل المدوّر
+Ellipse Tool	أداة القطع الناقص
+Polygon Tool	أداة المضلع
+Star Tool	أداة النجمة
+Pen Tool	أداة القلم
+Add Vertex Tool	أداة إضافة رأس
+Delete Vertex Tool	أداة حذف رأس
+Convert Vertex Tool	أداة تحويل الرأس
+Mask Feather Tool	أداة تنعيم القناع
+Horizontal Type Tool	أداة النص الأفقي
+Vertical Type Tool	أداة النص العمودي
+Brush Tool	أداة الفرشاة
+Clone Stamp Tool	أداة ختم الاستنساخ
+Eraser Tool	أداة الممحاة
+Roto Brush Tool	أداة فرشاة الروتوسكوبي
+Refine Edge Tool	أداة تنقيح الحواف
+Object Matte Tool	أداة قناع الكائن
+Puppet Position Pin Tool	أداة دبوس موضع الدمية
+Puppet Starch Pin Tool	أداة دبوس تثبيت الدمية
+Puppet Bend Pin Tool	أداة دبوس انحناء الدمية
+Puppet Advanced Pin Tool	أداة الدبوس المتقدم للدمية
+Puppet Overlap Pin Tool	أداة دبوس التداخل للدمية
+Shortcut	اختصار
+Play From	تشغيل من
+Force alphabetical order	فرض الترتيب الأبجدي
+Frame rate (fps)	معدل الإطارات (fps)
+Import Kind	نوع الاستيراد
+Delay (s)	التأخير (ث)
+Amount (%)	المقدار (%)
+Cascade (farther pins trail longer)	متتالي (الدبابيس الأبعد تتأخر أكثر)
+Speed (%)	السرعة (%)
+Use Draft Deformation	استخدام تشوّه المسودة
+Show Mesh	إظهار الشبكة
+Scale X (%)	المقياس X (%)
+Scale Y (%)	المقياس Y (%)
+Rotation (degrees)	الدوران (درجات)
+Move X	تحريك X
+Move Y	تحريك Y
+Position (pixels)	الموضع (بكسلات)
+Position (percent of the composition)	الموضع (نسبة مئوية من التركيب)
+Use Dimensions From	استخدام الأبعاد من
+Still Duration (seconds)	مدة الصورة الثابتة (ثوانٍ)
+Sequence Layers	تسلسل الطبقات
+Duration (seconds)	المدة (ثوانٍ)
+Matte color (premultiplied)	لون القناع (مضروب بالألفا مسبقاً)
+Invert Alpha	عكس الألفا
+Assume this frame rate	افتراض معدل الإطارات هذا
+Separate Fields	فصل الحقول
+Pixel Aspect Ratio	نسبة أبعاد البكسل
+Loop (times)	تكرار (مرات)
+Assign Profile	تعيين ملف التعريف
+Preserve RGB	الحفاظ على RGB
+Interpret As Linear Light	التفسير كضوء خطي
+Start Timecode	كود الوقت الابتدائي
+Override Start	تجاوز البداية
+Time display style	نمط عرض الوقت
+Color engine	محرك الألوان
+Working space	مساحة العمل
+Working gamma	جاما العمل
+Linearize working space	تخطيط مساحة العمل خطياً
+Blend colors using 1.0 gamma	دمج الألوان بجاما 1.0
+Output color space	مساحة ألوان الإخراج
+Video rendering and effects	تصيير الفيديو والمؤثرات
+Time Span	فترة زمنية
+Blur (pixels before auto-trace)	الطمس (بكسلات قبل التتبع التلقائي)
+Tolerance (pixels)	التسامح (بكسلات)
+Threshold (%)	العتبة (%)
+Minimum Area (pixels)	الحد الأدنى للمساحة (بكسلات)
+Corner Roundness (%)	استدارة الزوايا (%)
+Apply To New Layer	التطبيق على طبقة جديدة
+Sensitivity threshold (0–1, lower finds more)	عتبة الحساسية (0–1، كلما قلّت زادت النتائج)
+Time field (empty: automatic)	حقل الزمن (فارغ: تلقائي)
+Video start (ISO date-time, hh:mm:ss, timecode; empty: file date)	بداية الفيديو (تاريخ ووقت ISO، أو hh:mm:ss، أو كود زمني؛ فارغ: تاريخ الملف)
+First sample at (comp seconds)	أول عينة عند (ثوانٍ من التركيب)
+Frame rate	معدل الإطارات
+Color (#rrggbb)	اللون (#rrggbb)
+Embed footage files	تضمين ملفات المادة
+Embed up to (MB)	تضمين حتى (ميغابايت)
+Orient Along Path	التوجيه على طول المسار
+Orient Towards Camera	التوجيه نحو الكاميرا
+Orient Towards Point of Interest	التوجيه نحو نقطة الاهتمام
+Single Composition	تركيب واحد
+Multiple Compositions	تركيبات متعددة
+Dissolve Front Layer	تلاشي الطبقة الأمامية
+Cross Dissolve Front and Back Layers	تلاشٍ متقاطع للطبقتين الأمامية والخلفية
+Interpret Straight - Unmatted	تفسير مستقيم: بلا مات
+Interpret Premultiplied - Matted With Color	تفسير مضروب مسبقاً: مع مات لوني
+Upper Field First	الحقل العلوي أولاً
+Lower Field First	الحقل السفلي أولاً
+Rec. 2020	Rec. 2020
+Use Source File Timecode	استخدام كود الوقت لملف المصدر
+Feet + Frames (35mm)	قدم + إطارات (35 ملم)
+Feet + Frames (16mm)	قدم + إطارات (16 ملم)
+Current Frame	الإطار الحالي
+Work Area	منطقة العمل
+Create Markers	إنشاء علامات
+Split Layers	تقسيم الطبقات
+Split and Precompose	تقسيم وتركيب مسبق
+All layers	كل الطبقات
+None (leave them out)	لا شيء (استبعادها)
+Nested sequences	تسلسلات متداخلة
+Solid…	لون صلب…
+Light…	ضوء…
+Camera…	كاميرا…
+Layer Settings…	إعدادات الطبقة…
+Pre-compose…	تركيب مسبق…
+Continuous Bezier	بيزييه متصل
+Auto Bezier	بيزييه تلقائي
+Lock To Time	قفل على الزمن
+Rove Across Time	تدرّج عبر الزمن
+Animate:	تحريك:
+Add property or selector	إضافة خاصية أو محدد
+Animate text	تحريك النص
+Fill Color: RGB	لون التعبئة: RGB
+Fill Color: Hue	لون التعبئة: الصبغة
+Fill Color: Saturation	لون التعبئة: التشبع
+Fill Color: Brightness	لون التعبئة: السطوع
+Fill Color: Opacity	لون التعبئة: العتامة
+Stroke Color: RGB	لون الحد: RGB
+Stroke Color: Hue	لون الحد: الصبغة
+Stroke Color: Saturation	لون الحد: التشبع
+Stroke Color: Brightness	لون الحد: السطوع
+Stroke Color: Opacity	لون الحد: العتامة
+Front: Color	أمامي: اللون
+Bevel: Color	شطب: اللون
+Side: Color	جانبي: اللون
+Back: Color	خلفي: اللون
+ScriptUI Panel	لوحة ScriptUI
+Media Duration	مدة الوسائط
+Frame Rate	معدل الإطارات
+Overlays	التراكبات
+Layer Controls	عناصر تحكم الطبقة
+Loop	تكرار
+Cache Before Playback	التخزين المؤقت قبل التشغيل
+Pre-roll	تمهيدي
+Post-roll	لاحق
+If caching, play cached frames	عند التخزين المؤقت، شغّل الإطارات المخزنة مؤقتاً
+File Path	مسار الملف
+Create a new Folder	إنشاء مجلد جديد
+Create a new Composition	إنشاء تركيب جديد
+First Frame	الإطار الأول
+Previous Frame	الإطار السابق
+Next Frame	الإطار التالي
+Last Frame	الإطار الأخير
+Nodalia website	موقع Nodalia
+Source code on GitHub	الكود المصدري على GitHub
+3D Renderer	المعالج ثلاثي الأبعاد
+Composition Settings	إعدادات التركيب
+Preset Name	اسم الإعداد المسبق
+Save Preset…	حفظ إعداد مسبق…
+Delete Preset	حذف الإعداد المسبق
+Lock Aspect Ratio	قفل نسبة العرض إلى الارتفاع
+Frame Rate presets	إعدادات معدل الإطارات المسبقة
+Background Color	لون الخلفية
+Basic	أساسي
+Shutter Angle	زاوية الغالق
+Shutter Phase	طور الغالق
+Samples Per Frame	عينات لكل إطار
+Adaptive Sample Limit	حد العينات التكيفية
+X and Y	X وY
+X only	X فقط
+Y only	Y فقط
+Warp Stabilizer	مثبّت التشوّه
+Motion Source:	مصدر الحركة:
+Current Track:	المسار الحالي:
+Track Type:	نوع التتبع:
+Motion Target:	هدف الحركة:
+Track Mask:	قناع التتبع:
+Analyze forward	تحليل للأمام
+Analyze backward	تحليل للخلف
+Continue Tracking	متابعة التتبع
+Stop Tracking	إيقاف التتبع
+Adapt Feature	تكييف الميزة
+Extrapolate Motion	استقراء الحركة
+Attach Point	نقطة الإرساء
+Track Name	اسم التتبع
+Motion Tracker Options	خيارات متعقب الحركة
+Motion Tracker Apply Options	خيارات تطبيق متعقب الحركة
+Edit Value Graph	تحرير مخطط القيم
+Edit Speed Graph	تحرير مخطط السرعة
+Show Reference Graph	إظهار المخطط المرجعي
+Auto-Select Graph Type (speed graph for spatial properties, else value graph)	اختيار نوع المخطط تلقائياً (مخطط السرعة للخصائص المكانية، وإلا مخطط القيم)
+Auto-zoom graph height	تكبير ارتفاع المخطط تلقائياً
+Fit all graphs to view	ملاءمة كل المخططات للعرض
+Fit selection to view	ملاءمة التحديد للعرض
+Snap (key drags snap to the current time and other keys)	الالتصاق (تُلتصق الإطارات المفتاحية المسحوبة بالزمن الحالي وبالإطارات المفتاحية الأخرى)
+Show Transform Box when multiple keys are selected	إظهار صندوق التحويل عند تحديد عدة إطارات مفتاحية
+Separate Dimensions (Position)	فصل الأبعاد (الموضع)
+Convert selected keyframes to Hold	تحويل الإطارات المفتاحية المحددة إلى تثبيت
+Convert selected keyframes to Linear	تحويل الإطارات المفتاحية المحددة إلى خطية
+Convert selected keyframes to Auto Bezier	تحويل الإطارات المفتاحية المحددة إلى بيزييه تلقائي
+Easy Ease (F9)	تسهيل سهل (F9)
+Easy Ease In (Shift+F9)	تسهيل سهل للدخول (Shift+F9)
+Easy Ease Out (Ctrl+Shift+F9)	تسهيل سهل للخروج (Ctrl+Shift+F9)
+Spatial Path	مسار مكاني
+Temporal Path	مسار زمني
+All the Same	كلها متساوية
+All Independently	كلها مستقلة
+Noise Type:	نوع الضوضاء:
+Apply To:	تطبيق على:
+Temporal Graph	مخطط زمني
+Keyframe Rate:	معدل الإطارات المفتاحية:
+Capture speed at:	التقاط السرعة عند:
+Start Capture	بدء الالتقاط
+Cancel Capture	إلغاء الالتقاط
+Small Caps	أحرف صغيرة كبيرة
+All Small Caps	كل الأحرف صغيرة كبيرة
+Superscript / Superior	حرف علوي / مرتفع
+Subscript / Inferior	حرف سفلي / منخفض
+Standard Ligatures	الروابط القياسية
+Discretionary Ligatures	الروابط الاختيارية
+Contextual Alternates	البدائل السياقية
+Stylistic Alternates	البدائل الأسلوبية
+Titling Alternates	بدائل العناوين
+Default Figure Style	نمط الأرقام الافتراضي
+Tabular Lining	أرقام جدولية بخط الأساس
+Proportional Oldstyle	أرقام قديمة متناسبة
+Proportional Lining	أرقام متناسبة بخط الأساس
+Tabular Oldstyle	أرقام قديمة جدولية
+Fill Over Stroke	التعبئة فوق الحد
+Stroke Over Fill	الحد فوق التعبئة
+Stroke order	ترتيب الحد
+Single-line Composer	مُنسِّق السطر الواحد
+Every-line Composer	مُنسِّق كل الأسطر
+Text direction	اتجاه النص
+Recently Used	المستخدمة مؤخراً
+User Presets	إعدادات المستخدم المسبقة
+Remove from Favorites	إزالة من المفضلة
+Show Animation Presets	إظهار الإعدادات المسبقة للرسوم المتحركة
+    Refresh List	    تحديث القائمة
+    Clear Recently Used	    مسح المستخدمة مؤخراً
+Show 32 bpc Effects Only	إظهار مؤثرات 32 بت فقط
+Show GPU Accelerated Effects Only	إظهار المؤثرات المسرّعة بـ GPU فقط
+Show Effects for All Color Depths	إظهار المؤثرات لكل أعماق الألوان
+* Animation Presets	* الإعدادات المسبقة للرسوم المتحركة
+Select a layer to apply to	اختر طبقة لتطبيقه عليها
+Search effects and presets	البحث عن المؤثرات والإعدادات المسبقة
+Building waveform…	جارٍ إنشاء شكل الموجة…
+No effects. Drag one from Effects & Presets.	لا توجد مؤثرات. اسحب واحداً من التأثيرات والإعدادات المسبقة.
+Click the ring to add a colour; Alt-click a stop (or drag it off) to remove it	انقر على الحلقة لإضافة لون؛ Alt+نقرة على نقطة توقف (أو اسحبها للخارج) لإزالتها
+Start from a ready-made project. Opening a template makes an untitled copy.	ابدأ من مشروع جاهز. فتح قالب يُنشئ نسخة بلا عنوان.
+Square Pixels	بكسلات مربعة
+Alpha Expansion:	توسيع ألفا:
+Fill Method:	طريقة التعبئة:
+Edge Blend	دمج الحواف
+Entire Duration	المدة كاملة
+Reference Frame:	إطار المرجع:
+Use Current Time	استخدام الوقت الحالي
+Generate Fill Layer	إنشاء طبقة تعبئة
+Lighting Correction:	تصحيح الإضاءة:
+Create Text and Camera	إنشاء نص وكاميرا
+Create Solid and Camera	إنشاء لون صلب وكاميرا
+Create Null and Camera	إنشاء كائن فارغ وكاميرا
+Create Shadow Catcher, Camera and Light	إنشاء مستقبِل ظلال وكاميرا وضوء
+Unable to solve camera	تعذّر حل الكاميرا
+Waiting to solve	بانتظار الحل
+Create Camera	إنشاء كاميرا
+track point	نقطة تتبع
+Ruler zero point	نقطة صفر المسطرة
+Vertical ruler	مسطرة عمودية
+Horizontal ruler	مسطرة أفقية
+Viewer controls	عناصر تحكم العارض
+Resolution/Down Sample Factor	الدقة/عامل أخذ العينات المخفض
+Adjust Exposure	ضبط التعريض
+Snapshot taken	تم التقاط اللقطة
+Fast Previews	معاينات سريعة
+3D View	عرض ثلاثي الأبعاد
+Current time	الوقت الحالي
+Layer Transform	تحويل الطبقة
+Reset Transform	إعادة تعيين التحويل
+Text Animation	رسوم النص المتحركة
+Tool Creates Shape	الأداة تنشئ شكلاً
+Tool Creates Mask	الأداة تنشئ قناعاً
+Blend Mode	وضع المزج
+Show mesh	إظهار الشبكة
+Record Options...	خيارات التسجيل...
+Apply	تطبيق
+Analyze	تحليل
+Add Point	إضافة نقطة
+Remove Point	إزالة نقطة
+Render	تصيير
+Save Current as Template…	حفظ الحالي كقالب…
+New Composition From Footage	تركيب جديد من المادة
+All	الكل
+Available	متاح
+Missing	مفقود
+Filter by footage status	تصفية حسب حالة المادة
+Search project	البحث في المشروع
+Search	بحث
+(no composition)	(لا يوجد تركيب)
+per second	في الثانية
+Waveform	شكل الموجة
+steps	خطوات
+GPU Acceleration (no GPU: software)	تسريع GPU (بلا GPU: برمجيات)
+Export Scene to Blender...	تصدير المشهد إلى Blender...
+A built-in preset has this name	يحمل ضبط مسبق مدمج هذا الاسم
+Cannot import dropped files: {}	تعذّر استيراد الملفات المُسقطة: {}
+Cannot open dropped project {}: {}	تعذّر فتح المشروع المُسقط {}: {}
+Imported footage has an unlabeled alpha channel: choose how to interpret it in File ▸ Interpret Footage ▸ Main…	المادة المستوردة لها قناة ألفا غير مسمّاة: اختر طريقة تفسيرها من ملف ▸ تفسير المادة ▸ رئيسي…
+Skipped {} more file(s) while a dialog is open; import them again after it	تم تخطي {} ملف(ات) إضافية أثناء فتح حوار؛ استورِدها مجدداً بعده
+Click in the Composition panel to sample text {}	انقر في لوحة التركيب لأخذ عينة من النص {}
+Click to sample text {}	انقر لأخذ عينة من النص {}
+Comment of {}: {}	تعليق {}: {}
+Drop file to import	أفلِت الملف للاستيراد
+Drop {} files to import	أفلِت {} ملفات للاستيراد
+Label of {}: {}	تسمية {}: {}
+Only one project can be opened per drop; skipped {} more	يمكن فتح مشروع واحد فقط في كل إفلات؛ تم تخطي {} إضافية
+Original color: click to go back to it	اللون الأصلي: انقر للعودة إليه
+Project color depth: {}	عمق لون المشروع: {}
+Replaces your preset with this name	يستبدل ضبطك المسبق بهذا الاسم
+Resize floating panel	تغيير حجم اللوحة العائمة
+Skipped {} dropped file(s) without a local path. Use File ▸ Import ▸ File…	تم تخطي {} ملف(ات) مُسقطة بلا مسار محلي. استخدم ملف ▸ استيراد ▸ ملف…
+Sort by {}	ترتيب حسب {}
+Sort by {}, {}	ترتيب حسب {}، {}
+Video preview is off (Preview panel): audio only	معاينة الفيديو معطّلة (لوحة المعاينة): صوت فقط
+Video preview off: audio only	معاينة الفيديو معطّلة: صوت فقط
+Check for Updates	التحقق من التحديثات
+Close font search	إغلاق البحث عن الخطوط
+Update check is not supported in the web browser.	التحقق من التحديثات غير مدعوم في متصفح الويب.
+Hands-on tutorials that run inside Pulso. Do each step yourself, or press Show me.	دروس عملية تعمل داخل Pulso. نفّذ كل خطوة بنفسك، أو اضغط على أرني كيف.
+JavaScript with the After Effects scripting object model — try app.project.numItems	JavaScript بنموذج كائنات برمجة After Effects — جرّب app.project.numItems
+Label {} color	لون التسمية {}
+Label {} name	اسم التسمية {}
+Output file name template	قالب اسم ملف الإخراج
+Output file: {}	ملف الإخراج: {}
+Stroke width presets	الإعدادات المسبقة لعرض الحد
+Select an item to see its details	حدد عنصراً لعرض تفاصيله
+A/V Features	ميزات الصوت والفيديو
+Keys	الإطارات المفتاحية
+Layer Name	اسم الطبقة
+Source Name	اسم المصدر
+Modes	الأوضاع
+Parent & Link	الأب والربط
+In	دخول
+Out	خروج
+Render every n-th pixel	عرض كل بكسل رقم n
+Rename to	إعادة التسمية إلى
+Open	فتح
+Custom Resolution	دقة مخصصة
+New Workspace	مساحة عمل جديدة
+Edit Workspaces	تحرير مساحات العمل
+A script wants to open a file	يريد برنامج نصي فتح ملف
+Null Settings	إعدادات الكائن الفارغ
+Change the frame rate, alpha and start frame later with File ▸ Interpret Footage.	غيّر لاحقاً معدل الإطارات والألفا وإطار البداية من ملف ▸ تفسير المادة.
+Page	صفحة
+Smoothing	تنعيم
+Frame	إطار
+Orientation	الاتجاه
+Overlap	التراكب
+Transition	انتقال
+Depth	العمق
+HDR on SDR displays and outputs	HDR على شاشات SDR والمخرجات
+Invert	عكس
+Action	إجراء
+Data	بيانات
+Writes Final Cut Pro XML (.xml), which Premiere Pro opens with File ▸ Import. Native .prproj files are not written.	يكتب XML من Final Cut Pro (.xml) الذي يفتحه Premiere Pro عبر ملف ▸ استيراد. لا تُكتب ملفات .prproj الأصلية.
+Format	التنسيق
+Pre-render (ProRes 4444)	التصيير المسبق (ProRes 4444)
+Precomps	التركيبات المسبقة
+Description	الوصف
+Category	الفئة
+Use the sRGB curve (ignore Gamma)	استخدام منحنى sRGB (تجاهل gamma)
+ICC profile (replaces the numbers)	ملف تعريف ICC (يستبدل الأرقام)
+Rectangle	مستطيل
+Ellipse	قطع ناقص
+Embedded / sRGB	مضمّن / sRGB
+Timecode	كود الوقت
+Frames	إطارات
+Clip	قص
+Compand	ضغط المدى الديناميكي
+Luminance	الإضاءة
+CMX 3600 EDL (.edl, V1 only)	CMX 3600 EDL (.edl، V1 فقط)
+OMF (.omf, audio)	OMF (.omf، صوت)
+Layers Premiere can't show (text, shapes, effects…)	طبقات لا يستطيع Premiere عرضها (نص، أشكال، مؤثرات…)
+Pre-render	تصيير مسبق
+Puppet Follow-Through	استمرارية حركة الدمية
+Puppet Record Options	خيارات تسجيل الدمية
+Mask Shape	شكل القناع
+Auto-Orientation	التوجيه التلقائي
+Go to Time	الانتقال إلى الوقت
+Add Guide	إضافة دليل
+Add Percentage Guide	إضافة دليل نسبة مئوية
+New Composition from Selection	تركيب جديد من التحديد
+Project Settings	إعدادات المشروع
+Auto-trace	تتبع تلقائي
+Scene Edit Detection	اكتشاف تحرير المشاهد
+Export Adobe Premiere Pro Project	تصدير مشروع Adobe Premiere Pro
+New Placeholder	عنصر نائب جديد
+Solid Settings	إعدادات اللون الصلب
+Save as Template	حفظ كقالب
+My Custom RGB	RGB المخصص
+Start (s)	البداية (ث)
+Duration (s)	المدة (ث)
+Bitrate (kbps)	معدل البت (kbps)
+Frames between key frames (0 = every 2 s)	الإطارات بين الإطارات المفتاحية (0 = كل ثانيتين)
+Remove this object's strokes	إزالة خطوط هذا الكائن
+Object {}	الكائن {}
+Object {} ({})	الكائن {} ({})
+Source	المصدر
+Comment	تعليق
+Duration	المدة
+Width	العرض
+Height	الارتفاع
+Shape	الشكل
+Frames per second	إطارات في الثانية
+Some parts of this project cannot be exported exactly (left out or changed):	لا يمكن تصدير بعض أجزاء هذا المشروع بدقة (تُحذف أو تتغير):
+Export Anyway	التصدير على أي حال
+Partial solve: {} of {} frames solved	حل جزئي: تم حل {} من {} إطاراً
+Unpacking this pre-comp layer changes the picture or drops something:	فك هذه الطبقة المركّبة مسبقاً يغيّر الصورة أو يُسقط شيئاً:
+What the pre-comp layer itself carries is dropped. You can undo this.	ما تحمله طبقة التركيب المسبق نفسها يُفقد. يمكنك التراجع عن هذا.
+Unpack Anyway	فك التركيب على أي حال
+Click IDs in the Composition panel: Shift adds, {} removes, Esc ends	انقر على المعرّفات في لوحة التركيب: Shift للإضافة، {} للإزالة، Esc للإنهاء
+Solid	لون صلب
+{}, {}, uses {}	{}، {}، يستخدم {}
+{}, {}	{}، {}
+Red: {}	أحمر: {}
+Green: {}	أخضر: {}
+Blue: {}	أزرق: {}
+Alpha: {}	ألفا: {}
+X: {}	X: {}
+Y: {}	Y: {}
+Color under the pointer: {}	اللون تحت المؤشر: {}
+Selected layers: {}	الطبقات المحددة: {}
+Resize the Name column	تغيير حجم عمود الاسم
+Script Console output	مخرجات وحدة تحكم البرامج النصية
+Disk cache limit in effect: {} MB	حد الذاكرة المؤقتة للقرص المعمول به: {} ميغابايت
+Limited by free disk space: Pulso keeps {} GB of this disk free.	محدود بالمساحة الحرة على القرص: يحتفظ Pulso بـ {} غيغابايت حرة من هذا القرص.
+Limited by free disk space: Pulso keeps 5% of the disk free (at least {} GB, at most {} GB).	محدود بالمساحة الحرة على القرص: يحتفظ Pulso بنسبة 5% من القرص حرة (على الأقل {} غيغابايت، وعلى الأكثر {} غيغابايت).
+No room left: nothing is written to the disk cache until disk space is freed.	لا توجد مساحة متبقية: لا يُكتب شيء في ذاكرة القرص المؤقتة حتى يُفرَّغ مكان.
+The Plug-in Library is available in the desktop app.	مكتبة المكونات الإضافية متاحة في تطبيق سطح المكتب.
+Catalog fetched {} (UTC)	تم جلب الكتالوج {} (UTC)
+Test catalog: {} (Refresh returns to the community catalog)	كتالوج تجريبي: {} (التحديث يعود إلى كتالوج المجتمع)
+Nothing is downloaded until you fetch the catalog.	لا يُنزَّل شيء حتى تجلب الكتالوج.
+The catalog lists no plug-ins yet.	الكتالوج لا يسرد أي مكونات إضافية بعد.
+No plug-ins match the search.	لا توجد مكونات إضافية تطابق البحث.
+Plug-ins folder: {}	مجلد المكونات الإضافية: {}
+Search plug-ins and effects	البحث عن المكونات الإضافية والمؤثرات
+Refresh	تحديث
+Fetch Catalog	جلب الكتالوج
+Update All ({})	تحديث الكل ({})
+Restart Pulso to finish	أعد تشغيل Pulso لإكمال العملية
+Installed {}: update available	{} مثبّت: يتوفر تحديث
+Installed {}	{} مثبّت
+Needs a newer Pulso	يحتاج إلى إصدار أحدث من Pulso
+By {}	بواسطة {}
+Open on GitHub	فتح على GitHub
+Watch video	مشاهدة الفيديو
+Hide Preview	إخفاء المعاينة
+Install	تثبيت
+Update	تحديث
+Rendering a preview in the sandbox…	جارٍ تصيير معاينة في البيئة المعزولة…
+Before	قبل
+After	بعد
+{} ({}) at default settings, on a sample frame	{} ({}) بالإعدادات الافتراضية، على إطار عيّنة
+Parameters: {}	المعاملات: {}
+At its default settings this effect leaves the sample frame unchanged.	بإعداداته الافتراضية، يترك هذا التأثير إطار العينة دون تغيير.
+Main Menu	القائمة الرئيسية
+Minimize	تصغير
+Maximize	تكبير
+Restore	استعادة
+Preferences…	التفضيلات…
+Keyboard Shortcuts…	اختصارات لوحة المفاتيح…
+Quit	إنهاء
+Version {}	الإصدار {}
+Window Controls on Linux	عناصر التحكم في النافذة على Linux
+Desktop's Own	عناصر سطح المكتب
+Window controls change the next time Pulso starts.	تتغير عناصر التحكم في النافذة عند تشغيل Pulso في المرة القادمة.
+Rendering script	جارٍ تصيير السكربت
+The script will continue when rendering finishes. Editing is paused to preserve its undo group.	سيستمر السكربت عند انتهاء التصيير. التحرير متوقف للحفاظ على مجموعة التراجع الخاصة به.
+Stop Render	إيقاف التصيير
+{} / {} frames	{} / {} إطاراً
+Width: {}% of comp\nHeight: {}% of comp\nFrame Aspect Ratio: {}	العرض: {}% من التركيب\nالارتفاع: {}% من التركيب\nنسبة أبعاد الإطار: {}
+Overridden in this instance	مُعدَّل في هذه النسخة
+Follows the source composition	يتبع تركيب المصدر
+Push	دفع
+Push to Comp	دفع إلى التركيب
++ Parameter	+ معامل
+Add Parameter	إضافة معامل
+Move all attributes into the new composition	نقل كل السمات إلى التركيب الجديد
+Move all attributes	نقل كل السمات
+Use this option to create a new intermediate composition with only "{}" in it. The new composition will become the source to the current layer.	استخدم هذا الخيار لإنشاء تركيب وسيط جديد يحتوي فقط على "{}". سيصبح التركيب الجديد مصدر الطبقة الحالية.
+{} keyframe selected	إطار مفتاحي واحد محدد: {}
+{} keyframes selected	{} إطارات مفتاحية محددة
+Proxy: {} ({})	البديل: {} ({})
+in use	قيد الاستخدام
+off	إيقاف
+Delete Template	حذف القالب
+Delete the template “{}”?	هل تريد حذف القالب “{}”؟
+ pixels	 بكسل
+Blur pixels	طمس البكسلات
+Fill Options	خيارات التعبئة
+Stroke Options	خيارات الحد
+Fill	تعبئة
+Hide Shy Layers	إخفاء الطبقات الخجولة
+Enable Frame Blending	تفعيل مزج الإطارات
+Enable Motion Blur	تفعيل طمس الحركة
+Draft 3D	مسودة ثلاثية الأبعاد
+View Options…	خيارات العرض…
+Create Multiple Text Layers and Camera	إنشاء عدة طبقات نص وكاميرا
+Create Multiple Solids and Camera	إنشاء عدة ألوان صلبة وكاميرا
+Create Multiple Nulls and Camera	إنشاء عدة كائنات فارغة وكاميرا
+Mine	خاصتي
+{} of {} commands	{} من {} أوامر
+Delete the preset “{}”?	هل تريد حذف الإعداد المسبق «{}»؟
+Z Rotation	دوران Z
+3D Channel Extract	استخراج قناة ثلاثية الأبعاد
+3D Layer Instance	نسخة طبقة ثلاثية الأبعاد
+Cryptomatte	Cryptomatte
+Depth Matte	قناع العمق
+EXtractoR	EXtractoR
+Fog 3D	ضباب ثلاثي الأبعاد
+ID Matte	قناع المعرّف
+IDentifier	المعرّف
+Backwards	إلى الخلف
+Bass & Treble	الجهير والحاد
+Compressor	ضاغط
+Delay	تأخير
+Distortion	تشويه
+Flange & Chorus	فلانج وكورس
+Gate	بوابة
+High-Low Pass	مرشح عالٍ-منخفض
+Modulator	مُعدِّل
+Parametric EQ	معادل بارامتري
+Reverb	صدى
+Stereo Mixer	مازج ستيريو
+Tone	نغمة
+Bilateral Blur	طمس ثنائي الاتجاه
+Camera Lens Blur	طمس عدسة الكاميرا
+Camera-Shake Deblur	إزالة اهتزاز الكاميرا
+Channel Blur	طمس القنوات
+Compound Blur	طمس مركّب
+Cross Blur	طمس متقاطع
+Directional Blur	طمس اتجاهي
+Fast Box Blur	طمس صندوقي سريع
+Fast Radial Blur	طمس شعاعي سريع
+Gaussian Blur	طمس غاوسي
+Radial Blur	طمس شعاعي
+Sharpen	شحذ
+Smart Blur	طمس ذكي
+Unsharp Mask	قناع غير حاد
+Variable Radial Blur	طمس شعاعي متغير
+Vector Blur	طمس المتجهات
+Arithmetic	حسابي
+Blend	مزج
+Calculations	حسابات
+Channel Combiner	مجمّع القنوات
+Compound Arithmetic	حسابي مركّب
+Minimax	أدنى-أقصى
+Remove Color Matting	إزالة تلوين الحواف
+Set Channels	تعيين القنوات
+Set Matte	تعيين القناع
+Shift Channels	إزاحة القنوات
+Solid Composite	تركيب لون صلب
+Source Composite	تركيب المصدر
+Auto Color	لون تلقائي
+Auto Contrast	تباين تلقائي
+Auto Levels	مستويات تلقائية
+Black & White	أبيض وأسود
+Brightness & Contrast	السطوع والتباين
+Broadcast Colors	ألوان البث
+Change Color	تغيير اللون
+Change to Color	تغيير إلى لون
+Channel Mixer	مازج القنوات
+Channel Offset	إزاحة القنوات
+Color Balance	توازن الألوان
+Color Balance (HLS)	توازن الألوان (HLS)
+Color Grading	تدرج الألوان
+Color Link	ربط الألوان
+Color Neutralizer	محايد الألوان
+Color Stabilizer	مثبّت الألوان
+Colorama	Colorama
+Convolution Kernel	نواة الالتفاف
+Curves	المنحنيات
+Equalize	موازنة
+Exposure	التعريض
+Gamma/Pedestal/Gain	Gamma/Pedestal/Gain
+Hue/Saturation	الصبغة/التشبع
+Leave Color	ترك اللون
+Levels	المستويات
+Levels (Individual Controls)	المستويات (عناصر تحكم فردية)
+Multi-Tone Tint	تلوين متعدد النغمات
+OCIO CDL Transform	تحويل OCIO CDL
+OCIO Color Space Transform	تحويل مساحة ألوان OCIO
+OCIO Display Transform	تحويل عرض OCIO
+OCIO File Transform	تحويل ملف OCIO
+OCIO Look Transform	تحويل مظهر OCIO
+PS Arbitrary Map	خريطة PS اعتباطية
+Photo Filter	مرشح تصوير
+Selective Color	لون انتقائي
+Shadow/Highlight	الظل/الضوء
+Tint	تلوين
+Tritone	ثلاثي النغمة
+Vibrance	الحيوية
+Video Limiter	محدد الفيديو
+Bezier Warp	تشويه بيزييه
+Bulge	انتفاخ
+Corner Pin	تثبيت الزوايا
+Detail-preserving Upscale	تكبير يحافظ على التفاصيل
+Directional Smear	تمسيح اتجاهي
+Displacement Map	خريطة الإزاحة
+Dual Lens Warp	تشويه بعدسة مزدوجة
+Dual Split Warp	تشويه بتقسيم مزدوج
+Flexible Bend	انحناء مرن
+Lens Distortion	تشويه العدسة
+Liquify	تمييع
+Magnify	تكبير
+Mesh Warp	تشويه الشبكة
+Mirror	مرآة
+Offset	إزاحة
+Optics Compensation	تعويض البصريات
+Organic Displacement	إزاحة عضوية
+Page Curl	انحناء الصفحة
+Perspective Pin	تثبيت المنظور
+Polar Coordinates	إحداثيات قطبية
+Pulsed Ripple	تموج نبضي
+Puppet	دمية
+Reshape	إعادة تشكيل
+Ripple	تموج
+Rolling Shutter Repair	إصلاح المصراع المتدحرج
+Scaled Tiles	بلاط مُقياس
+Slant	ميل
+Smear	تمسيح
+Spherize	تكوير
+Split Warp	تشويه منقسم
+Tile Grid	شبكة بلاط
+Turbulent Displace	إزاحة مضطربة
+Twirl	دوامة
+Twirl (Legacy)	دوامة (قديم)
+Two-Point Bend	انحناء بنقطتين
+Warp	تشويه
+Wave Warp	تشويه موجي
+3D Point Control	التحكم بنقطة ثلاثية الأبعاد
+Angle Control	التحكم بالزاوية
+Checkbox Control	التحكم بمربع الاختيار
+Color Control	التحكم باللون
+Dropdown Menu Control	التحكم بقائمة منسدلة
+Layer Control	التحكم بالطبقة
+Point Control	التحكم بالنقطة
+Slider Control	التحكم بالمنزلق
+Stereo 3D Controls	عناصر تحكم ستيريو ثلاثي الأبعاد
+4-Color Gradient	تدرج 4 ألوان
+Advanced Lightning	برق متقدم
+Audio Spectrum	طيف الصوت
+Audio Waveform	شكل موجة الصوت
+Beam	شعاع
+Cell Pattern	نمط الخلايا
+Checkerboard	رقعة الشطرنج
+Circle	دائرة
+Eyedropper Fill	تعبئة بقطارة
+Fractal	كسري
+Gradient Ramp	منحدر تدرج
+Lens Flare	توهج العدسة
+Light Rays	أشعة الضوء
+Light Sweep	مسح ضوئي
+Paint Beads	خرز الطلاء
+Paint Bucket	دلو الطلاء
+Radial Light Burst	انفجار ضوئي شعاعي
+Radio Waves	موجات الراديو
+Scribble	خربشة
+Vegas	Vegas
+Woven Threads	خيوط منسوجة
+Write-on	كتابة تدريجية
+VR Blur	طمس VR
+VR Chromatic Aberrations	زيغ لوني VR
+VR Color Gradients	تدرجات ألوان VR
+VR Converter	محوّل VR
+VR De-Noise	إزالة الضوضاء VR
+VR Digital Glitch	عطل رقمي VR
+VR Fractal Noise	ضجيج كسري VR
+VR Glow	توهج VR
+VR Plane to Sphere	من مستوى إلى كرة VR
+VR Rotate Sphere	تدوير الكرة VR
+VR Sharpen	شحذ VR
+VR Sphere to Plane	من كرة إلى مستوى VR
+Advanced Spill Suppressor	مانع الانسكاب المتقدم
+Color Difference Key	مفتاح فرق الألوان
+Color Range	نطاق الألوان
+Difference Matte	قناع الفرق
+Extract	استخراج
+Inner/Outer Key	مفتاح داخلي/خارجي
+Key Cleaner	منظّف المفتاح
+Line Removal	إزالة الخطوط
+Linear Color Key	مفتاح لون خطي
+Screen Color Key	مفتاح لون الشاشة
+Screen Key	مفتاح الشاشة
+Unmult	إلغاء الضرب
+Matte Choker	خانق القناع
+Object Matte	قناع الكائن
+Refine Hard Matte	تنقيح القناع الصلب
+Refine Soft Matte	تنقيح القناع الناعم
+Roto Brush & Refine Edge	فرشاة الروتوسكوبي وتنقيح الحواف
+Simple Choker	خانق بسيط
+Tracked Shape Matte	قناع الشكل المتعقَّب
+Add Grain	إضافة حبيبات
+Curl Noise	ضوضاء الدوامة
+Dust & Scratches	الغبار والخدوش
+Fractal Noise	ضوضاء كسرية
+Match Grain	مطابقة الحبيبات
+Median	وسيط
+Median (Legacy)	وسيط (قديم)
+Noise	ضوضاء
+Noise Alpha	ضوضاء ألفا
+Noise HLS	ضوضاء HLS
+Noise HLS Auto	ضوضاء HLS تلقائي
+Remove Grain	إزالة الحبيبات
+Turbulent Noise	ضوضاء مضطربة
+Basic 3D	ثلاثي الأبعاد الأساسي
+Basic Text	نص أساسي
+Color Key	مفتاح لوني
+Gaussian Blur (Legacy)	طمس غاوسي (قديم)
+Lightning	برق
+Luma Key	مفتاح اللوما
+Path Text	نص على مسار
+Reduce Interlace Flicker	تقليل وميض التشابك
+Spill Suppressor	مانع الانسكاب
+3D Camera Tracker	متعقب الكاميرا ثلاثي الأبعاد
+3D Glasses	نظارات ثلاثية الأبعاد
+Bevel Alpha	حواف ألفا مشطوفة
+Bevel Edges	حواف مشطوفة
+Cylinder Wrap	لف أسطواني
+Environment Map	خريطة البيئة
+Radial Shadow	ظل شعاعي
+Sphere Wrap	لف كروي
+Surface Spotlight	بؤرة ضوء السطح
+Ball Grid	شبكة كرات
+Bubbles	فقاعات
+Card Dance	رقص البطاقات
+Caustics	الكاوستيكس
+Foam	رغوة
+Liquid Particles	جزيئات السائل
+Particle Emitter 2D	باعث جزيئات ثنائي الأبعاد
+Particle Emitter 3D	باعث جزيئات ثلاثي الأبعاد
+Particle Playground	ملعب الجزيئات
+Pixel Scatter	تبعثر البكسلات
+Pixel Shatter	تحطّم البكسلات
+Rainfall	مطر
+Shatter	تحطّم
+Snowfall	ثلج
+Starfield	حقل النجوم
+Surface Fibers	ألياف السطح
+Water Ripples	تموجات الماء
+Wave World	عالم الموجات
+Block Reveal	كشف الكتل
+Brush Strokes	ضربات الفرشاة
+Cartoon	كرتون
+Channel Threshold	عتبة القناة
+Color Emboss	نقش ملوّن
+Edge Tile Repeat	تكرار حواف البلاط
+Emboss	نقش بارز
+Film Burn	احتراق الفيلم
+Find Edges	إيجاد الحواف
+Glass Relief	نقش الزجاج
+Glow	توهج
+Hexagonal Tiles	بلاط سداسي
+Kaleidoscope	منظار الألوان
+Mosaic	فسيفساء
+Motion Tile	بلاط متحرك
+Palette Map	خريطة اللوحة
+Plastic Shading	تظليل بلاستيكي
+Posterize	تقليل الألوان
+RGB Threshold	عتبة RGB
+Roughen Edges	تخشين الحواف
+Scatter	تبعثر
+Strobe Light	ضوء ستروبي
+Texturize	إضفاء الملمس
+Threshold	عتبة
+Vignette	تظليل الحواف
+Numbers	الأرقام
+Echo	صدى
+Pixel Motion Blur	طمس حركة البكسل
+Posterize Time	تقليل الألوان الزمني
+Temporal Blend	مزج زمني
+Temporal Motion Blur	طمس حركة زمني
+Time Difference	فرق الزمن
+Time Displacement	إزاحة الزمن
+Timewarp	تشويه الزمن
+Block Dissolve	تلاشي بالكتل
+Card Wipe	مسح بالبطاقات
+Glass Wipe	مسح زجاجي
+Gradient Wipe	مسح بالتدرج
+Grid Wipe	مسح بالشبكة
+Iris Wipe	مسح بالحدقة
+Light Wipe	مسح بالضوء
+Line Sweep	مسح بالخط
+Linear Wipe	مسح خطي
+Luminance Image Wipe	مسح بصورة اللمعان
+Radial Scale Wipe	مسح بالمقياس الشعاعي
+Radial Wipe	مسح شعاعي
+Scale Wipe	مسح بالمقياس
+Serrated Wipe	مسح مسنن
+Twist Wipe	مسح بالدوران
+Venetian Blinds	ستائر البندقية
+Warp Dissolve	تلاشي بالتشويه
+Apply Color LUT	تطبيق جدول ألوان LUT
+Cineon Converter	محوّل Cineon
+Color Profile Converter	محوّل ملف تعريف الألوان
+Face Measurements	قياسات الوجه
+Face Track Points	نقاط تتبع الوجه
+Grow Bounds	توسيع الحدود
+HDR Compander	ضاغط HDR
+HDR Highlight Compression	ضغط إبرازات HDR
+Out-of-Range Display	عرض خارج النطاق
+3D Channel	قناة ثلاثية الأبعاد
+Blur & Sharpen	طمس وشحذ
+Color Correction	تصحيح الألوان
+Distort	تشويه
+Expression Controls	عناصر تحكم التعبير
+Generate	توليد
+Immersive Video	فيديو غامر
+Keying	المفاتيح
+Matte	المات
+Noise & Grain	الضوضاء والحبيبات
+Obsolete	قديم
+Perspective	المنظور
+Simulation	المحاكاة
+Stylize	الأسلوب
+Utility	الأدوات المساعدة
+Assign Shortcut to “{}” Workspace	تعيين اختصار لمساحة العمل “{}”
+Assign Shortcut to “{}”	تعيين اختصار لـ “{}”
+Reveal in Explorer	إظهار في Explorer
+Reveal in File Manager	إظهار في مدير الملفات
+Can't Undo	لا يمكن التراجع
+Can't Redo	لا يمكن الإعادة

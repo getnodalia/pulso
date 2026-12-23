@@ -22,6 +22,12 @@ interface; Arabic and Hebrew text *in layers* is supported through its Middle Ea
   entries (630 catalog rows each at this tree, counted; 629 in Georgian). The generated Effect menu is not part of
   that fixed tree: its entries and category submenus take their labels from the effect catalog
   below.
+- **Table languages:** Arabic, Bulgarian, Bosnian, Danish, Finnish, Hebrew, Hungarian,
+  Indonesian, Italian, Korean, Norwegian bokmål, Dutch, Romanian, Serbian, Turkish and Vietnamese
+  are one `English<TAB>translation` table each (`crates/ui-egui/src/i18n/tsv/`, 2,081 rows), shared
+  by the menu bar, the panels and the effect names; a test
+  (`every_table_is_complete_and_keeps_placeholders`) fails on a missing row. AI-assisted, not yet
+  native-speaker proofread; the layout is not mirrored for right-to-left languages.
 - **Panels, dialogs, buttons, tooltips:** `crates/ui-egui/src/i18n/ui.rs`, keyed by the English
   source string, with English fallback. Catalogs exist for Japanese (996 rows), Simplified
   Chinese (998), Traditional Chinese (951, after #2244 pruned the table), Ukrainian (524),
@@ -120,6 +126,7 @@ can give; only Georgian, contributed by a native speaker (#1843), has had it.
 
 | Date | Change | Summary |
 |---|---|---|
+| 2026-12-23 | major | 16 more languages (ar, bg, bs, da, fi, he, hu, id, it, ko, nb, nl, ro, sr, tr, vi) with complete menu, panel and effect-name tables: 29 languages besides English. AI-assisted, not yet native-speaker proofread |
 | 2026-12-22 | minor | Panel menus, shape tool options, several dialogs and the script rendering screen go through the catalogs; 480 rows added across the 13 panel catalogs (AI-assisted, not yet native-speaker proofread) |
 | 2026-11-19 | minor | Japanese, Simplified Chinese and Traditional Chinese reach the full panel source list: 188, 201 and 246 new panel rows (the panel catalogs now carry every string a panel draws, 1,268 sources) and 14 new menu rows each (Quick Set Anchor, Un-precompose, plug-in install and library); AI-assisted, not yet native-speaker proofread |
 | 2026-11-19 | minor | Spanish (`es`): effect names complete, 308 names and 21 categories in `i18n/effects.rs`, written from the meaning of the English ones; panels already at the source list of the other catalogs (1,268 rows). Share rises from ≈ 29% to ≈ 52% |

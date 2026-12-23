@@ -1,0 +1,2081 @@
+Front	Ön
+Bevel	Pah
+Side	Yan
+Back	Arka
+Color	Renk
+Pulso	Pulso
+About Pulso...	Pulso hakkında...
+Settings...	Ayarlar...
+General...	Genel...
+Startup & Repair...	Başlangıç ve onarım...
+Project...	Proje...
+Composition...	Kompozisyon...
+Previews...	Önizlemeler...
+Appearance...	Görünüm...
+Grids & Guides...	Izgaralar ve kılavuzlar...
+Labels...	Etiketler...
+Type...	Metin...
+Import...	İçe aktar...
+Export...	Dışa aktar...
+Audio...	Ses...
+Disk...	Disk...
+Memory & CPU...	Bellek ve CPU...
+Video...	Video...
+3D...	3B...
+Scripting & Expressions...	Betikler ve ifadeler...
+Hide Pulso	Pulso'yu gizle
+Hide Others	Diğerlerini gizle
+Show All	Tümünü göster
+Quit Pulso	Pulso'dan çık
+File	Dosya
+New	Yeni
+New Project	Yeni proje
+New Project from Template...	Şablondan yeni proje...
+New Folder	Yeni klasör
+Open Project...	Proje aç...
+Open Recent	Son açılanları aç
+Clear Recent Projects	Son projeleri temizle
+Close	Kapat
+Close Project	Projeyi kapat
+Save	Kaydet
+Save As	Farklı kaydet
+Save As...	Farklı kaydet...
+Save a Copy...	Kopyasını kaydet...
+Save a Copy As XML...	XML olarak kopyasını kaydet...
+Save as Template...	Şablon olarak kaydet...
+Increment and Save	Artır ve kaydet
+Revert	Geri dön
+Import	İçe aktar
+File...	Dosya...
+Multiple Files...	Birden çok dosya...
+Adobe Premiere Pro Project...	Adobe Premiere Pro projesi...
+Adobe After Effects Project...	Adobe After Effects projesi...
+Pulso Project...	Pulso projesi...
+Placeholder...	Yer tutucu...
+Solid...	Katı...
+Lottie...	Lottie...
+Vanishing Point (.vpe)...	Kayboluş noktası (.vpe)...
+Essential Graphics Template...	Temel Grafikler şablonu...
+Import Recent Footage	Son medyayı içe aktar
+Clear Recent Footage	Son medyayı temizle
+Export	Dışa aktar
+Add to Render Queue	İşleme kuyruğuna ekle
+Lottie JSON...	Lottie JSON...
+Find	Bul
+Add Footage to Comp	Medyayı kompozisyona ekle
+New Comp from Selection...	Seçimden yeni kompozisyon...
+Dependencies	Bağımlılıklar
+Collect Files...	Dosyaları topla...
+Consolidate All Footage	Tüm medyayı birleştir
+Remove Unused Footage	Kullanılmayan medyayı kaldır
+Reduce Project	Projeyi küçült
+Find Missing Effects	Eksik efektleri bul
+Find Missing Fonts	Eksik yazı tiplerini bul
+Find Missing Footage	Eksik medyayı bul
+Relink Missing Footage...	Eksik medyayı yeniden bağla...
+Watch Folder...	Klasörü izle...
+Scripts	Betikler
+Install Script File...	Betik dosyası yükle...
+Install ScriptUI Panel...	ScriptUI paneli yükle...
+Run Script File...	Betik dosyasını çalıştır...
+Recent Script Files	Son betik dosyaları
+Create Proxy	Vekil oluştur
+Still...	Durağan...
+Movie...	Film...
+Set Proxy	Vekili ayarla
+None	Yok
+Interpret Footage	Medyayı yorumla
+Main...	Ana...
+Proxy...	Vekil...
+Remember Interpretation	Yorumu hatırla
+Apply Interpretation	Yorumu uygula
+Replace Footage	Medyayı değiştir
+With Layered Comp	Katmanlı kompozisyonla
+Reload Footage	Medyayı yeniden yükle
+Reveal in Finder	Finder'da göster
+Project Settings...	Proje ayarları...
+Exit	Çık
+Edit	Düzenle
+Undo	Geri al
+Redo	Yinele
+History	Geçmiş
+Quick Apply...	Hızlı uygula...
+Cut	Kes
+Copy	Kopyala
+Copy with Property Links	Özellik bağlantılarıyla kopyala
+Copy with Relative Property Links	Göreli özellik bağlantılarıyla kopyala
+Copy Expression Only	Yalnızca ifadeyi kopyala
+Paste	Yapıştır
+Paste Reversed Keyframes	Ters anahtar kareleri yapıştır
+Paste Text and Match Formatting	Metni yapıştır ve biçimi eşleştir
+Paste Text Formatting Only	Yalnızca metin biçimini yapıştır
+Clear	Temizle
+Duplicate	Çoğalt
+Split Layer	Katmanı böl
+Lift Work Area	Çalışma alanını kaldır
+Extract Work Area	Çalışma alanını çıkar
+Select All	Tümünü seç
+Deselect All	Seçimi kaldır
+Label	Etiket
+Select Label Group	Etiket grubunu seç
+Red	Kırmızı
+Yellow	Sarı
+Aqua	Akua
+Pink	Pembe
+Lavender	Lavanta
+Peach	Şeftali
+Sea Foam	Deniz köpüğü
+Blue	Mavi
+Green	Yeşil
+Purple	Mor
+Orange	Turuncu
+Brown	Kahverengi
+Fuchsia	Fuşya
+Cyan	Camgöbeği
+Sandstone	Kumtaşı
+Dark Green	Koyu yeşil
+Edit Label Colors...	Etiket renklerini düzenle...
+Select Keyframe Label Group	Anahtar kare etiket grubunu seç
+On Selected Layers	Seçili katmanlarda
+On All Layers	Tüm katmanlarda
+Visible Keyframes on Selected Layers	Seçili katmanlardaki görünür anahtar kareler
+Visible Keyframes on All Layers	Tüm katmanlardaki görünür anahtar kareler
+Purge	Temizle
+All Cache...	Tüm önbellek...
+All Memory & Disk Cache...	Tüm bellek ve disk önbelleği...
+All Memory	Tüm bellek
+All Disk Cache...	Tüm disk önbelleği...
+All 3D Cache...	Tüm 3B önbellek...
+Image Cache Memory	Görüntü önbellek belleği
+Snapshot	Anlık görüntü
+Edit Original...	Orijinali düzenle...
+Templates	Şablonlar
+Render Settings...	İşleme ayarları...
+Output Module...	Çıktı modülü...
+Keyboard Shortcuts	Klavye kısayolları
+Preferences	Tercihler
+Composition	Kompozisyon
+New Composition...	Yeni kompozisyon...
+Composition Settings...	Kompozisyon ayarları...
+Set Poster Time	Poster zamanını ayarla
+Trim Comp to Work Area	Kompozisyonu çalışma alanına kırp
+Crop Comp to Region of Interest	Kompozisyonu ilgi bölgesine kırp
+Crop Comp to Selected Layer(s) Bounds	Kompozisyonu seçili katman sınırlarına kırp
+Add Output Module	Çıktı modülü ekle
+Preview	Önizleme
+Play Current Preview	Geçerli önizlemeyi oynat
+Cache Frames When Idle	Boşta kalınca kareleri önbelleğe al
+Audio	Ses
+Save Frame As	Kareyi farklı kaydet
+Photoshop Layers...	Photoshop katmanları...
+ProEXR...	ProEXR...
+Copy Frame to Clipboard	Kareyi panoya kopyala
+Pre-render...	Ön işleme...
+Save Current Preview...	Geçerli önizlemeyi kaydet...
+Open in Essential Graphics	Temel Grafiklerde aç
+Responsive Design — Time	Duyarlı tasarım — Zaman
+Create Intro	Giriş oluştur
+Create Outro	Çıkış oluştur
+Create Protected Region from Work Area	Çalışma alanından korumalı bölge oluştur
+Composition Flowchart	Kompozisyon akış şeması
+Composition Mini-Flowchart	Kompozisyon mini akış şeması
+VR	VR
+Create VR Environment...	VR ortamı oluştur...
+Extract Cubemap...	Küp haritasını çıkar...
+Layer	Katman
+Text	Metin
+Light...	Işık...
+Camera...	Kamera...
+Null Object	Boş nesne
+Shape Layer	Şekil katmanı
+Adjustment Layer	Ayarlama katmanı
+Content-Aware Fill Layer...	İçeriğe duyarlı dolgu katmanı...
+3D Primitive...	3B ilkel...
+Cube	Küp
+Sphere	Küre
+Plane	Düzlem
+Torus	Simit
+Cone	Koni
+Cylinder	Silindir
+Layer Settings...	Katman ayarları...
+Open Layer	Katmanı aç
+Open Layer Source	Katman kaynağını aç
+Mask	Maske
+New Mask	Yeni maske
+Mask Shape...	Maske şekli...
+Mask Feather...	Maske yumuşatma...
+Mask Opacity...	Maske opaklığı...
+Mask Expansion...	Maske genişletme...
+Reset Mask	Maskeyi sıfırla
+Remove Mask	Maskeyi kaldır
+Remove All Masks	Tüm maskeleri kaldır
+Track Mask	Maskeyi izle
+Mode	Mod
+Add	Ekle
+Subtract	Çıkar
+Intersect	Kesiştir
+Lighten	Aydınlat
+Darken	Karart
+Difference	Fark
+Inverted	Ters
+Locked	Kilitli
+Motion Blur	Hareket bulanıklığı
+Same As Layer	Katmanla aynı
+On	Açık
+Off	Kapalı
+Feather Falloff	Yumuşatma düşüşü
+Smooth	Yumuşak
+Linear	Doğrusal
+Unlock All Masks	Tüm maskelerin kilidini aç
+Lock Other Masks	Diğer maskeleri kilitle
+Hide Locked Masks	Kilitli maskeleri gizle
+Mask and Shape Path	Maske ve şekil yolu
+RotoBezier	RotoBezier
+Closed	Kapalı
+Convert To Bezier Path	Bézier yoluna dönüştür
+Set First Vertex	İlk köşeyi ayarla
+Free Transform Points	Serbest dönüşüm noktaları
+Quality	Kalite
+Best	En iyi
+Draft	Taslak
+Wireframe	Tel kafes
+Bilinear	Çift doğrusal
+Bicubic	Çift kübik
+Switches	Anahtarlar
+Hide Other Video	Diğer videoları gizle
+Show All Video	Tüm videoları göster
+Unlock All Layers	Tüm katmanların kilidini aç
+Enable Expressions	İfadeleri etkinleştir
+Disable Expressions	İfadeleri devre dışı bırak
+Shy	Çekingen
+Lock	Kilitle
+Video	Video
+Solo	Solo
+Effect	Efekt
+Collapse	Daralt
+Transform	Dönüştür
+Reset	Sıfırla
+Anchor Point...	Çapa noktası...
+Position...	Konum...
+Scale...	Ölçek...
+Orientation...	Yönelim...
+Rotation...	Döndürme...
+Opacity...	Opaklık...
+Flip Horizontal	Yatay çevir
+Flip Vertical	Dikey çevir
+Center In View	Görünümde ortala
+Center Anchor Point in Layer Content	Çapa noktasını katman içeriğinde ortala
+Fit to Comp	Kompozisyona sığdır
+Fit to Comp Width	Kompozisyon genişliğine sığdır
+Fit to Comp Height	Kompozisyon yüksekliğine sığdır
+Auto-Orient...	Otomatik yönlendir...
+Time	Zaman
+Enable Time Remapping	Zaman yeniden eşlemeyi etkinleştir
+Time-Reverse Layer	Katmanın zamanını ters çevir
+Time Stretch...	Zamanı uzat...
+Freeze Frame	Kareyi dondur
+Freeze On Last Frame	Son karede dondur
+Align Video to Data	Videoyu verilerle hizala
+Frame Blending	Kare karıştırma
+Frame Mix	Kare karışımı
+Pixel Motion	Piksel hareketi
+3D Layer	3B katman
+Guide Layer	Kılavuz katmanı
+Environment Layer	Ortam katmanı
+Markers	İşaretçiler
+Add Marker	İşaretçi ekle
+Update Markers From Source	İşaretçileri kaynaktan güncelle
+Lock Markers	İşaretçileri kilitle
+Delete All Markers	Tüm işaretçileri sil
+Preserve Transparency	Saydamlığı koru
+Blending Mode	Karışım modu
+Normal	Normal
+Dissolve	Çözülme
+Dancing Dissolve	Dans eden çözülme
+Multiply	Çarp
+Color Burn	Renk yakma
+Classic Color Burn	Klasik renk yakma
+Linear Burn	Doğrusal yakma
+Darker Color	Daha koyu renk
+Screen	Ekran
+Color Dodge	Renk açma
+Classic Color Dodge	Klasik renk açma
+Linear Dodge	Doğrusal açma
+Lighter Color	Daha açık renk
+Overlay	Bindirme
+Soft Light	Yumuşak ışık
+Hard Light	Sert ışık
+Linear Light	Doğrusal ışık
+Vivid Light	Canlı ışık
+Pin Light	Pin ışığı
+Hard Mix	Sert karışım
+Classic Difference	Klasik fark
+Exclusion	Dışlama
+Divide	Böl
+Hue	Ton
+Saturation	Doygunluk
+Luminosity	Parlaklık
+Stencil Alpha	Şablon alfa
+Stencil Luma	Şablon luma
+Silhouette Alpha	Siluet alfa
+Silhouette Luma	Siluet luma
+Alpha Add	Alfa ekleme
+Luminescent Premul	Işıldayan önçarpım
+Next Blending Mode	Sonraki karışım modu
+Previous Blending Mode	Önceki karışım modu
+Track Matte	İz mat
+No Track Matte	İz mat yok
+Alpha Matte	Alfa mat
+Alpha Inverted Matte	Ters alfa mat
+Luma Matte	Luma mat
+Luma Inverted Matte	Ters luma mat
+Matte with Layer Above	Üstteki katmanla mat
+Matte with Layer Below	Alttaki katmanla mat
+Layer Styles	Katman stilleri
+Layer Style Options...	Katman stili seçenekleri...
+Convert to Editable Styles	Düzenlenebilir stillere dönüştür
+Remove All	Tümünü kaldır
+Drop Shadow	Gölge düşür
+Inner Shadow	İç gölge
+Outer Glow	Dış parlama
+Inner Glow	İç parlama
+Bevel and Emboss	Pah ve kabartma
+Satin	Saten
+Color Overlay	Renk kaplaması
+Gradient Overlay	Degrade kaplaması
+Stroke	Kontur
+Group Shapes	Şekilleri grupla
+Ungroup Shapes	Şekilleri çöz
+Arrange	Düzenle
+Bring Layer to Front	Katmanı öne getir
+Bring Layer Forward	Katmanı bir öne getir
+Send Layer Backward	Katmanı bir geriye gönder
+Send Layer to Back	Katmanı en arkaya gönder
+Reveal	Göster
+Reveal Layer Source in Project	Katman kaynağını projede göster
+Reveal Layer in Project Flowchart	Katmanı proje akış şemasında göster
+Reveal Composition in Project	Kompozisyonu projede göster
+Reveal Expression Errors	İfade hatalarını göster
+Create	Oluştur
+Convert to Editable Text	Düzenlenebilir metne dönüştür
+Create Shapes from Text	Metinden şekiller oluştur
+Create Masks from Text	Metinden maskeler oluştur
+Create Shapes from Vector Layer	Vektör katmanından şekiller oluştur
+Create Keyframes from Data	Verilerden anahtar kareler oluştur
+Null Controllers for Positional Points	Konum noktaları için boş denetleyiciler
+Null Controllers for Path Points	Yol noktaları için boş denetleyiciler
+Nulls Following Path Points	Yol noktalarını izleyen boş nesneler
+Null Tracing Along Path	Yol boyunca boş izleme
+Create 3D Layer Instance	3B katman örneği oluştur
+Camera	Kamera
+Create Camera from 3D View	3B görünümden kamera oluştur
+Create Stereo 3D Rig	Stereo 3B düzeni oluştur
+Create Orbit Null	Yörünge boş nesnesi oluştur
+Create Cameras from 3D Model	3B modelden kameralar oluştur
+Link Focus Distance to Point of Interest	Odak mesafesini ilgi noktasına bağla
+Link Focus Distance to Layer	Odak mesafesini katmana bağla
+Set Focus Distance to Layer	Odak mesafesini katmana ayarla
+Camera Settings...	Kamera ayarları...
+Reset 3D View	3B görünümü sıfırla
+Light	Işık
+Create Lights from 3D Model	3B modelden ışıklar oluştur
+Control Light with Camera	Işığı kamerayla denetle
+Create Environment Light Background Layer	Ortam ışığı arka plan katmanı oluştur
+Material	Malzeme
+Reveal Material Source in Project	Malzeme kaynağını projede göster
+Reset Material	Malzemeyi sıfırla
+Duplicate and Assign Material	Malzemeyi çoğalt ve ata
+Auto-trace...	Otomatik izleme...
+Pre-compose...	Önkompozisyon...
+Scene Edit Detection...	Sahne düzenleme algılama...
+Effect Controls	Efekt denetimleri
+Last Effect	Son efekt
+Manage Effects...	Efektleri yönet...
+Load Effect Plug-in...	Efekt eklentisi yükle...
+Load Plug-ins Through Helper...	Eklentileri yardımcı aracılığıyla yükle...
+Scan for Effect Helpers	Efekt yardımcılarını tara
+Animation	Animasyon
+Save Animation Preset...	Animasyon ön ayarını kaydet...
+Apply Animation Preset...	Animasyon ön ayarını uygula...
+Recent Animation Presets	Son animasyon ön ayarları
+Clear Recent Presets	Son ön ayarları temizle
+Browse Presets...	Ön ayarlara göz at...
+Text Animation Presets	Metin animasyonu ön ayarları
+Typewriter	Daktilo
+Fade Up Characters	Karakterleri yukarı doğru soluklaştır
+Bounce In Words	Sözcükleri zıplayarak getir
+Tracking In	İzleme aralığı girişi
+Scramble	Karıştır
+Blur In	Bulanıklıktan getir
+Jitter	Titreme
+Drop In Lines	Satırları düşürerek getir
+Add Keyframe	Anahtar kare ekle
+Toggle Hold Keyframe	Sabit anahtar kareyi aç/kapat
+Mute Keyframes	Anahtar kareleri sustur
+Unmute Keyframes	Anahtar karelerin sesini aç
+Keyframe Interpolation...	Anahtar kare enterpolasyonu...
+Keyframe Velocity...	Anahtar kare hızı...
+Keyframe Assistant	Anahtar kare asistanı
+Convert Audio to Keyframes	Sesi anahtar karelere dönüştür
+Convert Expression to Keyframes	İfadeyi anahtar karelere dönüştür
+Easy Ease	Kolay yumuşatma
+Easy Ease In	Kolay yumuşatma girişi
+Easy Ease Out	Kolay yumuşatma çıkışı
+Exponential Scale	Üstel ölçek
+RPF Camera Import	RPF kamera içe aktarma
+Sequence Layers...	Katmanları sıralı diz...
+Time-Reverse Keyframes	Anahtar karelerin zamanını ters çevir
+Animate Text	Metni animasyonlu yap
+Enable Per-character 3D	Karakter başına 3B'yi etkinleştir
+Anchor Point	Çapa noktası
+Position	Konum
+Scale	Ölçek
+Skew	Eğme
+Rotation	Döndürme
+Opacity	Opaklık
+All Transform Properties	Tüm dönüştürme özellikleri
+Fill Color	Dolgu rengi
+RGB	RGB
+Brightness	Parlaklık
+Stroke Color	Kontur rengi
+Stroke Width	Kontur genişliği
+Tracking	İzleme aralığı
+Line Anchor	Satır çapası
+Line Spacing	Satır aralığı
+Character Offset	Karakter kayması
+Character Value	Karakter değeri
+Blur	Bulanıklık
+Variable Font Axes	Değişken yazı tipi eksenleri
+Add Text Selector	Metin seçici ekle
+Range	Aralık
+Wiggly	Dalgalı
+Expression	İfade
+Remove All Text Animators	Tüm metin animatörlerini kaldır
+Add Expression	İfade ekle
+Add Property to Essential Graphics	Temel Grafiklere özellik ekle
+Separate Dimensions	Boyutları ayır
+Track Camera	Kamerayı izle
+Warp Stabilizer VFX	Bükme sabitleyici VFX
+Track Motion	Hareketi izle
+Stabilize Motion	Hareketi sabitle
+Track this Property	Bu özelliği izle
+Reveal Properties with Keyframes	Anahtar kareli özellikleri göster
+Reveal Properties with Animation	Animasyonlu özellikleri göster
+Reveal All Modified Properties	Değiştirilen tüm özellikleri göster
+View	Görünüm
+New Viewer	Yeni görüntüleyici
+Split with New Locked Viewer	Yeni kilitli görüntüleyiciyle böl
+Zoom In	Yakınlaştır
+Zoom Out	Uzaklaştır
+Resolution	Çözünürlük
+Full	Tam
+Half	Yarım
+Third	Üçte bir
+Quarter	Dörtte bir
+Custom...	Özel...
+Use Display Color Management	Ekran renk yönetimini kullan
+Simulate Output	Çıktıyı simüle et
+No Output Simulation	Çıktı simülasyonu yok
+HDTV (Rec. 709)	HDTV (Rec. 709)
+SDTV NTSC	SDTV NTSC
+SDTV PAL	SDTV PAL
+Legacy Macintosh RGB (Gamma 1.8)	Eski Macintosh RGB (gama 1,8)
+Internet Standard RGB (sRGB)	İnternet standart RGB (sRGB)
+UHDTV (Rec. 2020)	UHDTV (Rec. 2020)
+Display P3	Display P3
+Linear (1.0 Gamma)	Doğrusal (1,0 gama)
+My Custom RGB...	Özel RGB'm...
+Show Rulers	Cetvelleri göster
+Panel Background Color	Panel arka plan rengi
+Black	Siyah
+Dark Gray	Koyu gri
+Medium Gray (Default)	Orta gri (varsayılan)
+Light Gray	Açık gri
+White	Beyaz
+Custom	Özel
+Select Custom Background Color...	Özel arka plan rengi seç...
+Show Guides	Kılavuzları göster
+Snap to Guides	Kılavuzlara yapıştır
+Lock Guides	Kılavuzları kilitle
+Add Guide...	Kılavuz ekle...
+Add Percentage Guide...	Yüzde kılavuzu ekle...
+Convert Guides to Percentage	Kılavuzları yüzdeye dönüştür
+Convert Guides to Pixels	Kılavuzları piksele dönüştür
+Clear Guides	Kılavuzları temizle
+Import Guides...	Kılavuzları içe aktar...
+Export Guides...	Kılavuzları dışa aktar...
+Show Grid	Izgarayı göster
+Snap to Grid	Izgaraya yapıştır
+Snapping	Yapıştırma
+View Options...	Görünüm seçenekleri...
+Show Layer Controls	Katman denetimlerini göster
+Switch View Layout	Görünüm düzenini değiştir
+1 View	1 görünüm
+2 Views	2 görünüm
+4 Views	4 görünüm
+Share View Options	Görünüm seçeneklerini paylaş
+Switch 3D View	3B görünümü değiştir
+Active Camera	Etkin kamera
+Default	Varsayılan
+Left	Sol
+Top	Üst
+Right	Sağ
+Bottom	Alt
+Custom View 1	Özel görünüm 1
+Custom View 2	Özel görünüm 2
+Custom View 3	Özel görünüm 3
+Assign Shortcut to 3D View	3B görünüme kısayol ata
+Switch to Last 3D View	Son 3B görünüme geç
+Look at Selected Layers	Seçili katmanlara bak
+Look at All Layers	Tüm katmanlara bak
+Go to Time...	Zamana git...
+Enter Full Screen	Tam ekrana geç
+Window	Pencere
+Workspace	Çalışma alanı
+Review	İnceleme
+Learn	Öğren
+Small Screen	Küçük ekran
+Standard	Standart
+All Panels	Tüm paneller
+Effects	Efektler
+Essential Graphics	Temel Grafikler
+Minimal	Asgari
+Motion Tracking	Hareket izleme
+Paint	Boya
+Undocked Panels	Ayrılmış paneller
+Reset to Saved Layout	Kaydedilen düzene sıfırla
+Save Changes to this Workspace	Bu çalışma alanındaki değişiklikleri kaydet
+Save as New Workspace...	Yeni çalışma alanı olarak kaydet...
+Edit Workspaces...	Çalışma alanlarını düzenle...
+Assign Shortcut to Workspace	Çalışma alanına kısayol ata
+Align	Hizala
+Brushes	Fırçalar
+Character	Karakter
+Content-Aware Fill	İçeriğe duyarlı dolgu
+Effects & Presets	Efektler ve ön ayarlar
+Info	Bilgi
+Video Scopes	Video ölçekleri
+Mask Interpolation	Maske enterpolasyonu
+Media Browser	Medya tarayıcısı
+Metadata	Üst veri
+Motion Sketch	Hareket taslağı
+Paragraph	Paragraf
+Progress	İlerleme
+Properties	Özellikler
+Script Console	Betik konsolu
+Smoother	Yumuşatıcı
+Tools	Araçlar
+Tracker	İzleyici
+Wiggler	Titreştirici
+Flowchart	Akış şeması
+Footage	Medya
+Project	Proje
+Render Queue	İşleme kuyruğu
+Timeline	Zaman çizelgesi
+Create Nulls From Paths	Yollardan boş nesneler oluştur
+VR Comp Editor	VR kompozisyon düzenleyicisi
+Help	Yardım
+Pulso Help...	Pulso yardımı...
+Scripting Help...	Betik yardımı...
+Expression Reference...	İfade başvurusu...
+Effect Reference...	Efekt başvurusu...
+Animation Presets...	Animasyon ön ayarları...
+Keyboard Shortcuts...	Klavye kısayolları...
+In-App Tutorials...	Uygulama içi eğitimler...
+Online Tutorials...	Çevrimiçi eğitimler...
+System Compatibility Report...	Sistem uyumluluk raporu...
+Enable Logging	Günlük tutmayı etkinleştir
+Reveal Logging File	Günlük dosyasını göster
+Provide Feedback...	Geri bildirim gönder...
+Nodalia Website	Nodalia web sitesi
+Pulso Home Page	Pulso ana sayfası
+Pulso on GitHub	GitHub'da Pulso
+Open Demo Project	Demo projesini aç
+Quick Set Anchor	Hızlı çapa ayarı
+Top Left	Sol üst
+Top Right	Sağ üst
+Center	Merkez
+Bottom Left	Sol alt
+Bottom Right	Sağ alt
+Un-precompose	Önkompozisyonu çöz
+Install Effect Plug-in...	Efekt eklentisi yükle...
+Install Effect Plug-in Bundle (Folder)...	Efekt eklentisi paketi yükle (klasör)...
+Plug-in Library...	Eklenti kitaplığı...
+Click to sample color	Renk örneklemek için tıkla
+Add to favorites	Favorilere ekle
+Remove from favorites	Favorilerden kaldır
+   OK   	   Tamam\s\s\s
+  Delete  	  Sil\s\s
+ Open Auto-Save 	 Otomatik kaydetmeyi aç\s
+(missing)	(eksik)
+360 View Orientation	360° görünüm yönü
+3:2 Pulldown: {}	3:2 çekme: {}
+A clean-room, open-source compositor for motion graphics and visual effects: native on macOS, Windows and Linux, and in the browser. Part of the Nodalia family of creative apps.	Görsel efektler ve hareketli grafikler için, sıfırdan geliştirilmiş, açık kaynaklı bir kompozitör: macOS, Windows ve Linux'ta yerel olarak, tarayıcıda da çalışır. Nodalia uygulama ailesinin bir parçasıdır.
+About Pulso	Pulso hakkında
+About...	Hakkında...
+Active	Etkin
+Active Camera ({})	Etkin kamera ({})
+Alpha	Alfa
+Adapt Feature On Every Frame	Özelliği her karede uyarla
+Adaptive Sample Limit:	Uyarlanabilir örnek sınırı:
+Add Animator	Animatör ekle
+Add Comment	Yorum ekle
+Add Formatting	Biçimlendirme ekle
+Add Group	Grup ekle
+Add Mirror	Ayna ekle
+Add Selected As	Seçilenleri şöyle ekle
+Add a comment	Bir yorum ekleyin
+Add a shape, fill, stroke or path operation	Bir şekil, dolgu, kontur veya yol işlemi ekleyin
+Add to Composition	Kompozisyona ekle
+Add to Favorites	Favorilere ekle
+Add:	Ekle:
+Adjust Exposure (stops)	Pozlamayı ayarla (durak)
+Adjust composition duration to the time span of the selected layers	Kompozisyon süresini seçili katmanların zaman aralığına ayarla
+Advanced	Gelişmiş
+Advanced 3D	Gelişmiş 3B
+Align Layers to:	Katmanları şuna göre hizala:
+All six face cameras turn together; the scene is not changed.	Altı yüz kamerası birlikte döner; sahne değişmez.
+Anchor:	Çapa:
+Aperture	Diyafram
+Appearance Mode	Görünüm modu
+Apply Dimensions:	Boyutları uygula:
+Apply Motion To:	Hareketi şuna uygula:
+Assign	Ata
+Auto	Otomatik
+Auto-saves	Otomatik kaydetmeler
+Background Color:	Arka plan rengi:
+Blend Mode:	Karışım modu:
+Blur Level	Bulanıklık düzeyi
+Boundary	Sınır
+Browser Storage	Tarayıcı depolama alanı
+Browse…	Gözat…
+Brush Dynamics	Fırça dinamikleri
+Caching frames	Kareler önbelleğe alınıyor
+Cancel	İptal
+Import Adobe After Effects Project	Adobe After Effects projesini içe aktar
+Some parts of this project cannot be imported exactly (left out or changed):	Bu projenin bazı bölümleri tam olarak içe aktarılamaz (atlanır veya değiştirilir):
+Import Anyway	Yine de içe aktar
+Casts Shadows	Gölge düşürür
+Change Renderer…	İşleyiciyi değiştir…
+Changing a shortcut creates a custom preset; the default stays as it is.	Bir kısayolu değiştirmek özel bir ön ayar oluşturur; varsayılan olan değişmez.
+Channel	Kanal
+Channel:	Kanal:
+Chapter:	Bölüm:
+Choose...	Seç...
+Classic 3D	Klasik 3B
+Clear list	Listeyi temizle
+Click a key to see its commands.	Komutlarını görmek için bir tuşa tıkla.
+Click above the bar to add an opacity stop, below it to add a color stop.	Opaklık durağı eklemek için çubuğun üstüne, renk durağı eklemek için altına tıkla.
+Click adds a point (½ height = no change)	Tıklama bir nokta ekler (½ yükseklik = değişiklik yok)
+Click adds a point; drag one off to remove	Tıklama bir nokta ekler; kaldırmak için birini dışarı sürükle
+Click to make this viewer active	Bu görüntüleyiciyi etkinleştirmek için tıkla
+Click to reveal the expression in the timeline	İfadeyi zaman çizelgesinde göstermek için tıkla
+Click to show the active composition here	Etkin kompozisyonu burada göstermek için tıkla
+Click, then click in the Composition panel	Tıkla, ardından Kompozisyon panelinde tıkla
+Clone Options	Klonlama seçenekleri
+Clone Source Overlay:	Klon kaynağı üst katmanı:
+Close Panel	Paneli kapat
+Close tutorial	Eğitimi kapat
+Color Depth: {}	Renk derinliği: {}
+Color:	Renk:
+Colour map	Renk haritası
+Columns	Sütunlar
+Comment:	Yorum:
+Community	Topluluk
+Composition Name:	Kompozisyon adı:
+Composition Settings ▸ 3D Renderer	Kompozisyon ayarları ▸ 3B işleyici
+Composition Settings…	Kompozisyon ayarları…
+Composition marker bin: drag a marker to the time ruler	Kompozisyon işaretçi kutusu: işaretçiyi zaman cetveline sürükle
+Cone Angle	Koni açısı
+Cone Feather	Koni yumuşatma
+Constrain Proportions	Oranları kilitle
+Continuous (Lock Outgoing to Incoming)	Sürekli (çıkışı girişe kilitle)
+Cue Point	İşaret noktası
+Current Render	Geçerli işleme
+Dark	Koyu
+Dark Theme	Koyu tema
+Darker	Daha koyu
+Default Output:	Varsayılan çıktı:
+Default: {}	Varsayılan: {}
+Defaults	Varsayılanlar
+Delete	Sil
+Delete Selected Points	Seçili noktaları sil
+Delete selected project items	Seçili proje öğelerini sil
+Delete this template	Bu şablonu sil
+Depth of Field	Alan derinliği
+Distribute Layers:	Katmanları dağıt:
+Don't Recover	Kurtarma
+Don't Save	Kaydetme
+Double-click a layer to open it in the Layer panel	Katmanı Katman panelinde açmak için çift tıkla
+Double-click footage in the Project panel to open it here	Medyayı burada açmak için Proje panelindeki medyaya çift tıkla
+Double-click to edit the comment	Yorumu düzenlemek için çift tıkla
+Download	İndir
+Drag properties here from the timeline,\nor use Animation > Add Property to Essential Graphics.	Özellikleri zaman çizelgesinden buraya sürükle,\nveya Animasyon > Temel Grafiklere özellik ekle seçeneğini kullan.
+Drag to change	Değiştirmek için sürükle
+Drag to create a guide	Kılavuz oluşturmak için sürükle
+Drag to slip the source	Kaynağı kaydırmak için sürükle
+Drop Frame	Düşen kare
+Edit Value…	Değeri düzenle…
+Remove Expression	İfadeyi kaldır
+Duration:	Süre:
+Edit Gradient…	Degradeyi düzenle…
+Edit Target: {}	Düzenleme hedefi: {}
+Pulso didn't quit normally last time.	Pulso geçen seferinde düzgün kapanmadı.
+Effects & Presets options	Efektler ve ön ayarlar seçenekleri
+Copy Presets Folder Path	Ön ayarlar klasörü yolunu kopyala
+Copy Source Path	Kaynak yolunu kopyala
+Effects: {}	Efektler: {}
+EXR Bit Depth: {}	EXR bit derinliği: {}
+EXR Compression: {}	EXR sıkıştırma: {}
+EXR Compression: {} (lossy)	EXR sıkıştırma: {} (kayıplı)
+EXR Compression: {} (uncompressed at float)	EXR sıkıştırma: {} (float'ta sıkıştırılmamış)
+Empty folder	Boş klasör
+Enable Depth of Field	Alan derinliğini etkinleştir
+Enable Expression	İfadeyi etkinleştir
+Enhance	Geliştir
+Essential Properties — {}	Temel özellikler — {}
+Event	Olay
+Export Template…	Şablonu dışa aktar…
+Expression Language Menu	İfade dili menüsü
+Expression pick whip: drag onto a property	İfade seçici: bir özelliğe sürükle
+Expression:	İfade:
+Eyedropper: click, then click in the Composition panel	Damlalık: tıkla, ardından Kompozisyon panelinde tıkla
+Falloff	Düşüş
+Falloff Distance	Düşüş mesafesi
+Favorites	Favoriler
+Field Render: {}	Alan işleme: {}
+Figures	Şekiller
+Fill Target	Dolgu hedefi
+Finished	Tamamlandı
+Flowchart: {}	Akış şeması: {}
+Focus Distance	Odak mesafesi
+Follow Feature Rotation and Scale	Özellik döndürme ve ölçeğini izle
+Footage: {}	Medya: {}
+Format: {}	Biçim: {}
+Frame Aspect Ratio: {}	Kare en-boy oranı: {}
+Frame Blending: {}	Kare karıştırma: {}
+Frame Rate:	Kare hızı:
+Resolution:	Çözünürlük:
+Frame Render Time  {}ms	Kare işleme süresi  {}ms
+Frame Target:	Kare hedefi:
+Freeze	Dondur
+Gradient Editor	Degrade düzenleyici
+Grid	Izgara
+Guide Layers: {}	Kılavuz katmanları: {}
+Guides	Kılavuzlar
+Height:	Yükseklik:
+Hide This	Bunu gizle
+Histogram	Histogram
+Hold In Place	Yerinde tut
+Home	Başlangıç
+If Confidence is Below	Güven şundan düşükse
+Import and Add to Composition	İçe aktar ve kompozisyona ekle
+Imported media	İçe aktarılan medya
+Influence:	Etki:
+Install from File…	Dosyadan yükle…
+Intensity	Yoğunluk
+Key: {}	Tuş: {}
+LEARN	ÖĞREN
+Label Colors and Names:	Etiket renkleri ve adları:
+Label:	Etiket:
+Latest auto-save: {}	Son otomatik kaydetme: {}
+Layer controls	Katman denetimleri
+Layer:	Katman:
+Layer: {}	Katman: {}
+Leave all attributes in "{}"	Tüm öznitelikleri "{}" içinde bırak
+Licence: {}	Lisans: {}
+Ligatures	Bağlaçlar (ligatür)
+Light Theme	Açık tema
+Light Type	Işık türü
+Lighter	Daha açık
+Link Selected Property	Seçili özelliği bağla
+Location:	Konum:
+Lock Aspect Ratio to {}	En-boy oranını {} olarak kilitle
+Lock to Zoom	Yakınlaştırmaya kilitle
+Locked: {} — {}	Kilitli: {} — {}
+Log:	Günlük:
+Loop (Trace Path)	Döngü (yolu izle)
+MIT OR Apache-2.0 • Fonts: Inter, JetBrains Mono (OFL)	MIT OR Apache-2.0 • Yazı tipleri: Inter, JetBrains Mono (OFL)
+Magnification ratio popup	Büyütme oranı açılır penceresi
+Make Comp Size	Kompozisyon boyutu yap
+Masks	Maskeler
+Maximize Panel	Paneli büyüt
+Media Replacement	Medya değiştirme
+Mesh:	Ağ:
+Diameter:	Çap:
+Method Used: {}    Average Error: {} pixels	Kullanılan yöntem: {}    Ortalama hata: {} piksel
+Models folder: {}	Modeller klasörü: {}
+Modifiers:	Değiştiriciler:
+More	Daha fazla
+More Nodalia apps	Daha fazla Nodalia uygulaması
+More tutorials	Daha fazla eğitim
+Motion Blur: {}	Hareket bulanıklığı: {}
+Motion Sketch: drag to record	Hareket taslağı: kaydetmek için sürükle
+Move Down	Aşağı taşı
+Move Up	Yukarı taşı
+Move to Project Root	Proje köküne taşı
+Name	Ad
+Name:	Ad:
+Navigation	Gezinme
+New Comp from Selection	Seçimden yeni kompozisyon
+Replace with Precomposition	Önkompozisyonla değiştir
+New Duration:	Yeni süre:
+New composition name:	Yeni kompozisyon adı:
+New from Render Queue item:	İşleme kuyruğu öğesinden yeni:
+New from Template	Şablondan yeni
+Next	Sonraki
+Nice work. Pick another tutorial on the Home screen's Learn tab.	Harika iş. Başlangıç ekranının Öğren sekmesinden başka bir eğitim seç.
+No VR environments yet. Create one with Composition ▸ VR ▸ Create VR Environment…	Henüz VR ortamı yok. Kompozisyon ▸ VR ▸ VR ortamı oluştur…
+No audio layer selected	Hiçbir ses katmanı seçili değil
+No background jobs running	Çalışan arka plan işi yok
+No composition markers	Kompozisyon işaretçisi yok
+No device list from this host; the system default output is used.	Bu ana bilgisayardan aygıt listesi alınamadı; sistemin varsayılan çıkışı kullanılıyor.
+No layer selected	Hiçbir katman seçili değil
+No matching effects or presets	Eşleşen efekt veya ön ayar yok
+No matching fonts	Eşleşen yazı tipi yok
+Rescan Fonts	Yazı tiplerini yeniden tara
+Variable fonts only	Yalnızca değişken yazı tipleri
+No nested compositions	İç içe kompozisyon yok
+No shortcut	Kısayol yok
+No unlocked layer selected	Kilitli olmayan katman seçili değil
+No video	Video yok
+Not applied: tick it in the list to add it.	Uygulanmadı: eklemek için listede işaretle.
+Not assigned	Atanmadı
+Note: Shadows are only cast from layers with Cast Shadows enabled.	Not: Gölgeler yalnızca Gölge düşür etkin olan katmanlardan düşer.
+Notify	Bildir
+OK	Tamam
+Offset:	Kayma:
+On ({}) stop:	({}) durduğunda:
+One-Node Camera	Tek düğümlü kamera
+Opacity:	Opaklık:
+Open Composition	Kompozisyonu aç
+used once	bir kez kullanıldı
+used {} times	{} kez kullanıldı
+Compositions that use this item	Bu öğeyi kullanan kompozisyonlar
+Open Last Saved Project	Son kaydedilen projeyi aç
+Open New Composition	Yeni kompozisyonu aç
+Open Output	Çıktıyı aç
+Open a composition to build Essential Graphics	Temel Grafikler oluşturmak için bir kompozisyon aç
+Open a composition to see its scopes	Ölçeklerini görmek için bir kompozisyon aç
+Open a composition to track motion.	Hareketi izlemek için bir kompozisyon aç.
+Opus Tuning: {}	Opus ayarı: {}
+Original Duration:	Özgün süre:
+Output Cycle: {}	Çıktı döngüsü: {}
+Output To:	Çıktı hedefi:
+Parameter Name:	Parametre adı:
+Parent pick whip: drag onto a layer	Üst katman seçici: bir katmana sürükle
+Track Matte pick whip: drag onto a layer	İz mat seçici: bir katmana sürükle
+Pixel Aspect Ratio:	Piksel en-boy oranı:
+Play/Stop	Oynat/Durdur
+Playing on Video Preview	Video önizlemesinde oynatılıyor
+Post-Render Action: {}	İşleme sonrası eylem: {}
+Preserve frame rate when nested or in render queue	İç içe veya işleme kuyruğundayken kare hızını koru
+Preserve resolution when nested	İç içeyken çözünürlüğü koru
+Preset	Ön ayar
+Preset:	Ön ayar:
+Presets	Ön ayarlar
+Previous	Önceki
+Primary:	Birincil:
+Process Before Match	Eşleştirmeden önce işle
+Profile: {}	Profil: {}
+Project color depth: click to cycle 8/16/32 bpc, Alt-click for Project Settings	Proje renk derinliği: 8/16/32 bpc arasında geçmek için tıkla; Proje ayarları için Alt+tıkla
+Project: {}	Proje: {}
+Projects	Projeler
+Property pick whip: drag onto a property	Özellik seçici: bir özelliğe sürükle
+Protected Region	Korumalı bölge
+Proxy Use: {}	Vekil kullanımı: {}
+Push All to Comp	Tümünü kompozisyona gönder
+Radius	Yarıçap
+Rate Control: {}	Hız denetimi: {}
+Recent	Son kullanılan
+Recording	Kaydediliyor
+Remove	Kaldır
+Rename	Yeniden adlandır
+Render: {} ms  •  UI {} fps{}	İşleme: {} ms  •  Arayüz {} fps{}
+Renderer:	İşleyici:
+Request Persistent Storage	Kalıcı depolama iste
+Reset Labels	Etiketleri sıfırla
+Reset Preset	Ön ayarı sıfırla
+Reset to Default	Varsayılana sıfırla
+Resolution/Down Sample Factor Popup	Çözünürlük/alt örnekleme faktörü açılır penceresi
+Restore Panel Size	Panel boyutunu geri yükle
+Revert All	Tümünü geri al
+Roman Hanging Punctuation	Latin asılı noktalama
+Roving:	Gezici:
+Ruler zero point (drag to move, double-click to reset)	Cetvel sıfır noktası (taşımak için sürükle, sıfırlamak için çift tıkla)
+Rulers	Cetveller
+Run	Çalıştır
+Sample Format: {}	Örnek biçimi: {}
+Samples Per Frame:	Kare başına örnek:
+Save from #{}	#{} numarasından kaydet
+Saved {}	Kaydedildi {}
+Script… (⌘/Ctrl+Enter runs)	Betik… (⌘/Ctrl+Enter çalıştırır)
+Search commands or shortcuts	Komutları veya kısayolları ara
+Select	Seç
+Select a command to change its shortcut.	Kısayolunu değiştirmek için bir komut seç.
+Select a layer to see its effects	Efektlerini görmek için bir katman seç
+Select a layer to see its properties	Özelliklerini görmek için bir katman seç
+({}) Selected Objects	({}) seçili nesne
+Select a layer with a mask or shape path (or the path property), or Puppet pins.	Maske veya şekil yolu (ya da yol özelliği) olan bir katman seç ya da kukla pimlerini seç.
+Select a text layer	Bir metin katmanı seç
+Select an item in the Project panel	Proje panelinde bir öğe seç
+Select animated properties to show them in the Graph Editor	Grafik Düzenleyicide göstermek için animasyonlu özellikleri seç
+Select the leader pin, then Shift-click the pins that should trail it (hair, cloth, tails)	Önder pimi seç, ardından onu takip etmesi gereken pimlere Shift+tıkla (saç, kumaş, kuyruklar)
+Set Ground Plane and Origin	Zemin düzlemini ve başlangıcı ayarla
+Set Paint Colors to Black and White (D)	Boya renklerini siyah ve beyaza ayarla (D)
+Settings	Ayarlar
+Settings Name:	Ayar adı:
+Shadow Darkness	Gölge koyuluğu
+Shadow Diffusion	Gölge yayılımı
+Shadows	Gölgeler
+Shape…	Şekil…
+Show	Göster
+Show Layer Name	Katman adını göster
+Show Source Name	Kaynak adını göster
+Show me	Bana göster
+Show:	Göster:
+Shutter Angle:	Enstantane açısı:
+Shutter Phase:	Enstantane fazı:
+Size	Boyut
+Skip	Atla
+Snapping options	Yapıştırma seçenekleri
+Solo Supported Properties	Yalnızca desteklenen özellikleri göster
+Solo Switches: {}	Solo anahtarları: {}
+Spacing:	Aralık:
+Spatial Interpolation:	Uzamsal enterpolasyon:
+Speed:	Hız:
+Start Timecode:	Başlangıç zaman kodu:
+Start: {}   Duration: {}	Başlangıç: {}   Süre: {}
+Step {} of {}: {}	Adım {} / {}: {}
+Stop	Durdur
+Stop {} at {}°	{} durağı {}°'de
+Stored in: {}	Şurada saklanıyor: {}
+Stretch	Uzat
+Stretch Factor:	Uzatma faktörü:
+Stylistic Sets	Üslup kümeleri
+Subpixel Positioning	Alt piksel konumlandırma
+Swap Colors	Renkleri değiştir
+Swap Paint Colors (X)	Boya renklerini değiştir (X)
+Sync with System	Sistemle eşitle
+System Default	Sistem varsayılanı
+Template name	Şablon adı
+Template: {}\n{}	Şablon: {}\n{}
+Temporal Interpolation:	Zamansal enterpolasyon:
+The Media Browser is not available here (use File ▸ Import)	Medya tarayıcısı burada kullanılamaz (Dosya ▸ İçe aktar'ı kullan)
+The OpenEXR layer shown in red, green, blue and alpha	OpenEXR katmanı kırmızı, yeşil, mavi ve alfa olarak gösteriliyor
+The render queue is empty.	İşleme kuyruğu boş.
+These adjacent keyframes cannot interpolate because their stop counts differ.	Bu bitişik anahtar kareler durak sayıları farklı olduğu için enterpole edilemez.
+This ScriptUI panel has closed	Bu ScriptUI paneli kapandı
+This change will create a new solid for this layer.	Bu değişiklik bu katman için yeni bir katı oluşturacak.
+Time Stretch…	Zamanı uzat…
+Time:	Zaman:
+Time: {}	Zaman: {}
+Title/Action Safe	Başlık/eylem güvenli alanı
+Title/action safe	Başlık/eylem güvenli alanı
+Toggle Switches / Modes	Anahtarları / modları aç/kapat
+Track Name:	İz adı:
+Trained models are available in the desktop app; the browser uses the classic engine.	Eğitilmiş modeller masaüstü uygulamasında kullanılabilir; tarayıcı klasik motoru kullanır.
+Transparency grid	Saydamlık ızgarası
+Tutorial complete	Eğitim tamamlandı
+Two-Node Camera	İki düğümlü kamera
+Type	Tür
+Type a command or effect…	Bir komut veya efekt yazın…
+URL:	URL:
+Undock Panel	Paneli ayır
+Move Panel to New Window	Paneli yeni pencereye taşı
+Move Panel to Main Window	Paneli ana pencereye taşı
+Unfreeze	Donmayı kaldır
+Unlink {}	{} bağlantısını kaldır
+Use this option to place the currently selected layers together into a new intermediate composition.	Seçili katmanları yeni bir ara kompozisyonda bir araya getirmek için bu seçeneği kullan.
+VR Environments	VR ortamları
+Value:	Değer:
+Selector: Range	Seçici: Aralık
+Selector: Wiggly	Seçici: Dalgalı
+Selector: Expression	Seçici: İfade
+Property: {}	Özellik: {}
+Variable Font Axes: {}	Değişken yazı tipi eksenleri: {}
+Video Codec: {}	Video kodeki: {}
+View:	Görünüm:
+Welcome to Pulso	Pulso'ya hoş geldin
+Width:	Genişlik:
+You can undo this.	Bunu geri alabilirsin.
+You can't undo this.	Bunu geri alamazsın.
+Your changes will be lost if you don't save them.	Kaydetmezsen değişikliklerin kaybolacak.
+Zoom	Yakınlaştırma
+built-in	yerleşik
+frames per second	saniyedeki kare
+template name	şablon adı
+{} x {}, {}MB per 8bpc frame	{} x {}, kare başına {} MB (8 bpc)
+{} — coming soon	{} — yakında
+{} — double-click to open, {}-click to reveal	{} — açmak için çift tıkla, göstermek için {}-tıkla
+⌘/Ctrl-drag a pin to record its motion	Hareketini kaydetmek için bir pimi ⌘/Ctrl ile sürükle
+▣ {}	▣ {}
+⚠ {} is used by:	⚠ {} şunlar tarafından kullanılıyor:
+3D Reference Axes	3B referans eksenleri
+Affect all layers that use this solid	Bu katıyı kullanan tüm katmanları etkile
+Choose grid and guide options	Izgara ve kılavuz seçeneklerini seç
+Colorize	Renklendir
+Fit	Sığdır
+Fit up to 100%	%100'e kadar sığdır
+Only this layer uses this solid.	Bu katıyı yalnızca bu katman kullanıyor.
+Proportional Grid	Orantılı ızgara
+Region of Interest	İlgi bölgesi
+Reset Exposure	Pozlamayı sıfırla
+Show Channel and Color Management Settings	Kanal ve renk yönetimi ayarlarını göster
+Show Snapshot (hold)	Anlık görüntüyü göster (basılı tut)
+Take Snapshot	Anlık görüntü al
+Toggle Mask and Shape Path Visibility	Maske ve şekil yolu görünürlüğünü aç/kapat
+Toggle Transparency Grid	Saydamlık ızgarasını aç/kapat
+16 bits per channel	Kanal başına 16 bit
+32 bits per channel (float)	Kanal başına 32 bit (kayan nokta)
+8 bits per channel	Kanal başına 8 bit
+Adaptive Resolution	Uyarlanabilir çözünürlük
+Adobe-style built-in	Adobe tarzı yerleşik
+Current Settings	Geçerli ayarlar
+Disable Per-character 3D	Karakter başına 3B'yi devre dışı bırak
+Fast Draft	Hızlı taslak
+Fast Previews (Draft 3D, Faster Effects)	Hızlı önizlemeler (Taslak 3B, daha hızlı efektler)
+Import Image Sequence	Görüntü dizisini içe aktar
+Import PDF / Illustrator File	PDF / Illustrator dosyasını içe aktar
+Import Photoshop File	Photoshop dosyasını içe aktar
+Interpret Unlabeled Alpha As	Etiketsiz alfayı şöyle yorumla
+Report an Issue	Sorun bildir
+GPU Acceleration ({})	GPU hızlandırma ({})
+Software Rendering	Yazılım işleme
+OCIO (built-in ACES config)	OCIO (yerleşik ACES yapılandırması)
+Off (Final Quality)	Kapalı (nihai kalite)
+OpenGL (compatibility)	OpenGL (uyumluluk)
+Opus Bitrate: {} kbps	Opus bit hızı: {} kbps
+RGB Straight	RGB düz
+Tone map	Ton eşleme
+Use In-Window Menu Bar on macOS	macOS'ta pencere içi menü çubuğunu kullan
+sRGB IEC61966-2.1 (default)	sRGB IEC61966-2.1 (varsayılan)
+Open Project…	Proje aç…
+Pulso home page	Pulso ana sayfası
+Motion graphics and visual effects · version {}	Hareketli grafikler ve görsel efektler · sürüm {}
+New Composition	Yeni kompozisyon
+Import Footage…	Medya içe aktar…
+Filter recent files	Son dosyaları filtrele
+NAME	AD
+OPENED	AÇILMA
+SIZE	BOYUT
+KIND	TÜR
+Your recent files will show here	Son dosyaların burada görünecek
+Create a new project, or open the demo project to look around.	Yeni bir proje oluştur veya göz atmak için demo projesini aç.
+No recent files match the filter	Filtreyle eşleşen son dosya yok
+Try another name or folder.	Başka bir ad veya klasör dene.
+Just now	Az önce
+Yesterday	Dün
+{} minute ago	{} dakika önce
+{} minutes ago	{} dakika önce
+{} hour ago	{} saat önce
+{} hours ago	{} saat önce
+{} day ago	{} gün önce
+{} days ago	{} gün önce
+Pulso project	Pulso projesi
+After Effects project	After Effects projesi
+Lottie animation	Lottie animasyonu
+General	Genel
+Language	Dil
+Levels of Undo	Geri alma düzeyleri
+Path Point and Handle Size	Yol noktası ve tutamaç boyutu
+Recent Projects Shown	Gösterilen son projeler
+Options	Seçenekler
+Show Tool Tips	Araç ipuçlarını göster
+Create Layers at Composition Start Time	Katmanları kompozisyonun başlangıç zamanında oluştur
+Switches Affect Nested Comps	Anahtarlar iç içe kompozisyonları etkiler
+Default Spatial Interpolation to Linear	Varsayılan uzamsal enterpolasyonu doğrusal yap
+Preserve Constant Vertex and Feather Point Count when Editing Masks	Maskeleri düzenlerken sabit köşe ve yumuşatma noktası sayısını koru
+Synchronize Time of All Related Items	Tüm ilgili öğelerin zamanını eşitle
+Expression Pick Whip Writes Compact English	İfade seçici kısa İngilizce yazar
+Create Split Layers Above Original Layer	Üstte bölünmüş katmanlar oluştur
+Use System Color Picker	Sistem renk seçiciyi kullan
+Pulso always uses its own colour picker (the same on every platform and the web).	Pulso her zaman kendi renk seçicisini kullanır (her platformda ve web'de aynısı).
+Startup & Repair	Başlangıç ve onarım
+Show Home Screen When Launching	Açılışta Başlangıç ekranını göster
+Show the Loading Banner	Yükleme afişini göster
+Keep the banner on screen	Afişi ekranda tut
+Until the app is ready	Uygulama hazır olana kadar
+At least 1 s	En az 1 sn
+At least 2 s	En az 2 sn
+At least 3 s	En az 3 sn
+At least 5 s	En az 5 sn
+Starting…	Başlatılıyor…
+Show Home Screen When Opening a Project	Proje açarken Başlangıç ekranını göster
+Offer to Open the Latest Auto-Save After a Crash	Çökmeden sonra son otomatik kaydı açmayı öner
+Window Graphics	Pencere grafikleri
+Automatic	Otomatik
+Window Graphics applies from the next launch. When the graphics driver stops Pulso as its window opens, the next launch switches to OpenGL.	Pencere grafikleri bir sonraki açılışta uygulanır. Grafik sürücüsü pencere açılırken Pulso'yu durdurursa, bir sonraki açılışta OpenGL'e geçilir.
+Repair	Onar
+Reset Settings	Ayarları sıfırla
+Reset Keyboard Shortcuts	Klavye kısayollarını sıfırla
+Empty Disk Cache	Disk önbelleğini boşalt
+New Project Loads Template	Yeni proje şablon yükler
+Template Project	Şablon projesi
+Auto-Save	Otomatik kaydet
+Automatically Save Projects	Projeleri otomatik kaydet
+Save Every	Her şu sürede kaydet
+Minutes	Dakika
+Maximum Project Versions	En fazla proje sürümü
+Auto-Save Location	Otomatik kaydetme konumu
+Next to Project	Projenin yanında
+Custom Location	Özel konum
+Save When Starting Render Queue	İşleme kuyruğunu başlatırken kaydet
+Save Now	Şimdi kaydet
+Motion Path	Hareket yolu
+All Keyframes	Tüm anahtar kareler
+No Motion Path	Hareket yolu yok
+No More Than (Seconds)	En fazla (saniye)
+No More Than (Keyframes)	En fazla (anahtar kare)
+Seconds	Saniye
+Keyframes	Anahtar kareler
+Display	Ekran
+Show Rendering Progress in Info Panel and Flowchart	Bilgi panelinde ve akış şemasında işleme ilerlemesini göster
+Hardware Accelerate Composition, Layer and Footage Panels	Kompozisyon, Katman ve Medya panellerini donanımla hızlandır
+Panels are always drawn by the GPU (wgpu).	Paneller her zaman GPU (wgpu) ile çizilir.
+Previews	Önizlemeler
+Adaptive Resolution Limit	Uyarlanabilir çözünürlük sınırı
+Show Internal Wireframes	İç tel kafesleri göster
+Viewer Zoom Quality	Görüntüleyici yakınlaştırma kalitesi
+Faster	Daha hızlı
+More Accurate	Daha doğru
+Display Color Space	Ekran renk uzayı
+GPU Information...	GPU bilgisi...
+Appearance	Görünüm
+UI Scale	Arayüz ölçeği
+Labels and Colors	Etiketler ve renkler
+Use Label Color for Layer Handles and Paths	Katman tutamaçları ve yolları için etiket rengini kullan
+Use Label Color for Related Tabs	İlgili sekmeler için etiket rengini kullan
+Cycle Mask Colors	Maske renklerini döngüye al
+Use Gradients	Degrade kullan
+Menu Bar	Menü çubuğu
+Grids & Guides	Izgaralar ve kılavuzlar
+Gridline Every	Her şu aralıkta ızgara çizgisi
+Subdivisions	Alt bölümler
+Style	Stil
+Lines	Çizgiler
+Dashed Lines	Kesikli çizgiler
+Dots	Noktalar
+Horizontal	Yatay
+Vertical	Dikey
+Safe Margins	Güvenli kenar boşlukları
+Action-safe	Eylem güvenli alanı
+Title-safe	Başlık güvenli alanı
+Labels	Etiketler
+Text Engine	Metin motoru
+Latin	Latin
+South Asian and Middle Eastern	Güney Asya ve Orta Doğu
+Show Font Preview	Yazı tipi önizlemesini göster
+Number of Recent Fonts to Display	Gösterilecek son yazı tipi sayısı
+Show Font Names in English	Yazı tipi adlarını İngilizce göster
+Still Footage	Durağan medya
+Length of Composition	Kompozisyon uzunluğu
+Duration (Seconds)	Süre (saniye)
+Still Duration	Durağan süre
+Sequence Footage	Dizi medyası
+Report Missing Frames	Eksik kareleri bildir
+Automatically Reload Footage	Medyayı otomatik yeniden yükle
+Non-Sequence Footage	Dizi olmayan medya
+All Footage	Tüm medya
+Ask User	Kullanıcıya sor
+Guess	Tahmin et
+Ignore	Yoksay
+Straight	Düz
+Premultiplied	Önçarpımlı
+Default Drag Import As	Sürükleyerek içe aktarmanın varsayılan türü
+Composition - Retain Layer Sizes	Kompozisyon: katman boyutlarını koru
+Default Output Folder	Varsayılan çıktı klasörü
+Segment Sequences	Dizileri parçalara ayır
+Files per Segment	Parça başına dosya
+files	dosya
+Segment Movie Files	Film dosyalarını parçalara ayır
+Segment Size	Parça boyutu
+Append Bit Depth to File Name	Dosya adına bit derinliğini ekle
+Audio Hardware	Ses donanımı
+Preview Sample Rate	Önizleme örnekleme hızı
+Audio Output Mapping	Ses çıkış eşlemesi
+channel	kanal
+Disk	Disk
+Disk Cache	Disk önbelleği
+Enable Disk Cache	Disk önbelleğini etkinleştir
+Maximum Disk Cache Size	En büyük disk önbelleği boyutu
+Disk Cache Folder	Disk önbelleği klasörü
+Media Cache	Medya önbelleği
+Database and Cache Folder	Veritabanı ve önbellek klasörü
+Conformed Audio Folder	Uyumlu ses klasörü
+Memory & CPU	Bellek ve CPU
+RAM Reserved for Other Applications	Diğer uygulamalar için ayrılmış RAM
+Cache Budgets	Önbellek bütçeleri
+Layer Cache	Katman önbelleği
+Footage Frame Cache	Medya kare önbelleği
+Preview (RAM) Cache	Önizleme (RAM) önbelleği
+Reduce Cache Size When System Is Low on Memory	Sistemde bellek azaldığında önbellek boyutunu küçült
+GPU Frames Rendered at Once	Aynı anda GPU ile işlenen kare sayısı
+Enable Video Preview Output	Video önizleme çıkışını etkinleştir
+Video Device	Video aygıtı
+Floating Window	Yüzen pencere
+Full Screen	Tam ekran
+Video Output During Playback	Oynatma sırasında video çıkışı
+Mirror on Computer Monitor	Bilgisayar monitöründe yansıt
+Disable Video Output When in Background	Arka plandayken video çıkışını devre dışı bırak
+Default 3D Renderer	Varsayılan 3B işleyici
+Show 3D Reference Axes	3B referans eksenlerini göster
+Extended Viewer	Genişletilmiş görüntüleyici
+Realtime Shadows in Draft	Taslakta gerçek zamanlı gölgeler
+Scripting & Expressions	Betikler ve ifadeler
+Application Scripting	Uygulama betikleri
+Allow Scripts to Write Files and Access Network	Betiklerin dosya yazmasına ve ağa erişmesine izin ver
+Warn User When Executing Files	Dosyaları çalıştırırken kullanıcıyı uyar
+Enable JavaScript Debugger	JavaScript hata ayıklayıcısını etkinleştir
+Expressions Editor	İfade düzenleyicisi
+Font Size	Yazı tipi boyutu
+Syntax Highlighting	Sözdizimi vurgulama
+Line Numbers	Satır numaraları
+Auto-complete	Otomatik tamamlama
+Bracket Matching	Parantez eşleştirme
+Word Wrap	Sözcük kaydırma
+Show Expression Error Banner	İfade hatası afişini göster
+Expressions use the JavaScript engine. Script errors report their file and line in the Script Console; there is no step debugger.	İfadeler JavaScript motorunu kullanır. Betik hataları dosyasını ve satırını Betik konsolunda gösterir; adım adım hata ayıklayıcı yoktur.
+Roto Brush	Roto Fırça
+Segmentation Model	Bölütleme modeli
+Roto Brush 2.0 and 3.0 use the model chosen here (Version 1.0 always uses the classic engine). Models are open source, downloaded only when you ask, and checked against their published SHA-256.	Roto Fırça 2.0 ve 3.0 burada seçilen modeli kullanır (1.0 sürümü her zaman klasik motoru kullanır). Modeller açık kaynaklıdır, yalnızca istediğinde indirilir ve yayımlanmış SHA-256 değerleriyle denetlenir.
+Face Tracking	Yüz izleme
+Face Model	Yüz modeli
+Face tracking in the Tracker panel (Outline Only and Detailed Features) uses the model chosen here. Models are open source, downloaded only when you ask, and checked against their published SHA-256.	İzleyici panelindeki yüz izleme (Yalnızca ana hatlar ve Ayrıntılı özellikler) burada seçilen modeli kullanır. Modeller açık kaynaklıdır, yalnızca istediğinde indirilir ve yayımlanmış SHA-256 değerleriyle denetlenir.
+Match System	Sistemle eşleştir
+Stored, but not used by Pulso yet	Kaydedildi, ama Pulso henüz kullanmıyor
+Total Offset	Toplam kayma
+Per Layer	Katman başına
+Track	İzle
+Selection Tool	Seçim aracı
+Hand Tool	El aracı
+Zoom Tool	Yakınlaştırma aracı
+Orbit Around Cursor Tool	İmleç çevresinde yörünge aracı
+Pan Under Cursor Tool	İmleç altında kaydırma aracı
+Dolly Towards Cursor Tool	İmleç yönünde yaklaştırma aracı
+Rotation Tool	Döndürme aracı
+Pan Behind (Anchor Point) Tool	Arkadan kaydır (çapa noktası) aracı
+Rectangle Tool	Dikdörtgen aracı
+Rounded Rectangle Tool	Yuvarlatılmış dikdörtgen aracı
+Ellipse Tool	Elips aracı
+Polygon Tool	Çokgen aracı
+Star Tool	Yıldız aracı
+Pen Tool	Kalem aracı
+Add Vertex Tool	Köşe ekleme aracı
+Delete Vertex Tool	Köşe silme aracı
+Convert Vertex Tool	Köşe dönüştürme aracı
+Mask Feather Tool	Maske yumuşatma aracı
+Horizontal Type Tool	Yatay metin aracı
+Vertical Type Tool	Dikey metin aracı
+Brush Tool	Fırça aracı
+Clone Stamp Tool	Klon damgası aracı
+Eraser Tool	Silgi aracı
+Roto Brush Tool	Roto Fırça aracı
+Refine Edge Tool	Kenar iyileştirme aracı
+Object Matte Tool	Nesne mat aracı
+Puppet Position Pin Tool	Kukla konum pimi aracı
+Puppet Starch Pin Tool	Kukla sertlik pimi aracı
+Puppet Bend Pin Tool	Kukla eğme pimi aracı
+Puppet Advanced Pin Tool	Kukla gelişmiş pim aracı
+Puppet Overlap Pin Tool	Kukla üst üste binme pimi aracı
+Shortcut	Kısayol
+Play From	Buradan oynat
+Force alphabetical order	Alfabetik sırayı zorla
+Frame rate (fps)	Kare hızı (fps)
+Import Kind	İçe aktarma türü
+Delay (s)	Gecikme (sn)
+Amount (%)	Miktar (%)
+Cascade (farther pins trail longer)	Kademeli (uzaktaki pimler daha uzun gecikir)
+Speed (%)	Hız (%)
+Use Draft Deformation	Taslak deformasyonunu kullan
+Show Mesh	Ağı göster
+Scale X (%)	Ölçek X (%)
+Scale Y (%)	Ölçek Y (%)
+Rotation (degrees)	Döndürme (derece)
+Move X	X taşı
+Move Y	Y taşı
+Position (pixels)	Konum (piksel)
+Position (percent of the composition)	Konum (kompozisyonun yüzdesi)
+Use Dimensions From	Boyutları şuradan kullan
+Still Duration (seconds)	Durağan süre (saniye)
+Sequence Layers	Katmanları sıralı diz
+Duration (seconds)	Süre (saniye)
+Matte color (premultiplied)	Mat rengi (önçarpımlı)
+Invert Alpha	Alfayı ters çevir
+Assume this frame rate	Bu kare hızını varsay
+Separate Fields	Alanları ayır
+Pixel Aspect Ratio	Piksel en-boy oranı
+Loop (times)	Döngü (kez)
+Assign Profile	Profil ata
+Preserve RGB	RGB'yi koru
+Interpret As Linear Light	Doğrusal ışık olarak yorumla
+Start Timecode	Başlangıç zaman kodu
+Override Start	Başlangıcı geçersiz kıl
+Time display style	Zaman gösterim stili
+Color engine	Renk motoru
+Working space	Çalışma alanı
+Working gamma	Çalışma gama değeri
+Linearize working space	Çalışma alanını doğrusallaştır
+Blend colors using 1.0 gamma	Renkleri 1,0 gama ile karıştır
+Output color space	Çıktı renk uzayı
+Video rendering and effects	Video işleme ve efektler
+Time Span	Zaman aralığı
+Blur (pixels before auto-trace)	Bulanıklık (otomatik izlemeden önce piksel)
+Tolerance (pixels)	Tolerans (piksel)
+Threshold (%)	Eşik (%)
+Minimum Area (pixels)	En küçük alan (piksel)
+Corner Roundness (%)	Köşe yuvarlaklığı (%)
+Apply To New Layer	Yeni katmana uygula
+Sensitivity threshold (0–1, lower finds more)	Hassasiyet eşiği (0–1, düşük değer daha fazlasını bulur)
+Time field (empty: automatic)	Zaman alanı (boş: otomatik)
+Video start (ISO date-time, hh:mm:ss, timecode; empty: file date)	Video başlangıcı (ISO tarih-saat, ss:dd:sn, zaman kodu; boş: dosya tarihi)
+First sample at (comp seconds)	İlk örnek şurada (kompozisyon saniyesi)
+Frame rate	Kare hızı
+Color (#rrggbb)	Renk (#rrggbb)
+Embed footage files	Medya dosyalarını göm
+Embed up to (MB)	En fazla şu kadar göm (MB)
+Orient Along Path	Yol boyunca yönlendir
+Orient Towards Camera	Kameraya doğru yönlendir
+Orient Towards Point of Interest	İlgi noktasına doğru yönlendir
+Single Composition	Tek kompozisyon
+Multiple Compositions	Birden çok kompozisyon
+Dissolve Front Layer	Ön katmanı çöz
+Cross Dissolve Front and Back Layers	Ön ve arka katmanları çapraz çözme
+Interpret Straight - Unmatted	Düz olarak yorumla: matsız
+Interpret Premultiplied - Matted With Color	Önçarpımlı olarak yorumla: renkli matla
+Upper Field First	Üst alan önce
+Lower Field First	Alt alan önce
+Rec. 2020	Rec. 2020
+Use Source File Timecode	Kaynak dosyanın zaman kodunu kullan
+Feet + Frames (35mm)	Fit + kare (35 mm)
+Feet + Frames (16mm)	Fit + kare (16 mm)
+Current Frame	Geçerli kare
+Work Area	Çalışma alanı
+Create Markers	İşaretçi oluştur
+Split Layers	Katmanları böl
+Split and Precompose	Böl ve önkompozisyon yap
+All layers	Tüm katmanlar
+None (leave them out)	Hiçbiri (dışarıda bırak)
+Nested sequences	İç içe diziler
+Solid…	Katı…
+Light…	Işık…
+Camera…	Kamera…
+Layer Settings…	Katman ayarları…
+Pre-compose…	Önkompozisyon…
+Continuous Bezier	Sürekli Bézier
+Auto Bezier	Otomatik Bézier
+Lock To Time	Zamana kilitle
+Rove Across Time	Zaman boyunca gezdir
+Animate:	Animasyon:
+Add property or selector	Özellik veya seçici ekle
+Animate text	Metni animasyonlu yap
+Fill Color: RGB	Dolgu rengi: RGB
+Fill Color: Hue	Dolgu rengi: ton
+Fill Color: Saturation	Dolgu rengi: doygunluk
+Fill Color: Brightness	Dolgu rengi: parlaklık
+Fill Color: Opacity	Dolgu rengi: opaklık
+Stroke Color: RGB	Kontur rengi: RGB
+Stroke Color: Hue	Kontur rengi: ton
+Stroke Color: Saturation	Kontur rengi: doygunluk
+Stroke Color: Brightness	Kontur rengi: parlaklık
+Stroke Color: Opacity	Kontur rengi: opaklık
+Front: Color	Ön: renk
+Bevel: Color	Pah: renk
+Side: Color	Yan: renk
+Back: Color	Arka: renk
+ScriptUI Panel	ScriptUI paneli
+Media Duration	Medya süresi
+Frame Rate	Kare hızı
+Overlays	Üst katmanlar
+Layer Controls	Katman denetimleri
+Loop	Döngü
+Cache Before Playback	Oynatmadan önce önbelleğe al
+Pre-roll	Ön yuvarlama
+Post-roll	Son yuvarlama
+If caching, play cached frames	Önbelleğe alıyorsa, önbelleğe alınmış kareleri oynat
+File Path	Dosya yolu
+Create a new Folder	Yeni bir klasör oluştur
+Create a new Composition	Yeni bir kompozisyon oluştur
+First Frame	İlk kare
+Previous Frame	Önceki kare
+Next Frame	Sonraki kare
+Last Frame	Son kare
+Nodalia website	Nodalia web sitesi
+Source code on GitHub	GitHub'da kaynak kod
+3D Renderer	3B işleyici
+Composition Settings	Kompozisyon ayarları
+Preset Name	Ön ayar adı
+Save Preset…	Ön ayarı kaydet…
+Delete Preset	Ön ayarı sil
+Lock Aspect Ratio	En-boy oranını kilitle
+Frame Rate presets	Kare hızı ön ayarları
+Background Color	Arka plan rengi
+Basic	Temel
+Shutter Angle	Enstantane açısı
+Shutter Phase	Enstantane fazı
+Samples Per Frame	Kare başına örnek
+Adaptive Sample Limit	Uyarlanabilir örnek sınırı
+X and Y	X ve Y
+X only	Yalnızca X
+Y only	Yalnızca Y
+Warp Stabilizer	Bükme sabitleyici
+Motion Source:	Hareket kaynağı:
+Current Track:	Geçerli iz:
+Track Type:	İz türü:
+Motion Target:	Hareket hedefi:
+Track Mask:	İz maskesi:
+Analyze forward	İleriye doğru analiz et
+Analyze backward	Geriye doğru analiz et
+Continue Tracking	İzlemeye devam et
+Stop Tracking	İzlemeyi durdur
+Adapt Feature	Özelliği uyarla
+Extrapolate Motion	Hareketi ekstrapole et
+Attach Point	Bağlantı noktası
+Track Name	İz adı
+Motion Tracker Options	Hareket izleyici seçenekleri
+Motion Tracker Apply Options	Hareket izleyici uygulama seçenekleri
+Edit Value Graph	Değer grafiğini düzenle
+Edit Speed Graph	Hız grafiğini düzenle
+Show Reference Graph	Referans grafiğini göster
+Auto-Select Graph Type (speed graph for spatial properties, else value graph)	Grafik türünü otomatik seç (uzamsal özellikler için hız grafiği, diğerleri için değer grafiği)
+Auto-zoom graph height	Grafik yüksekliğini otomatik yakınlaştır
+Fit all graphs to view	Tüm grafikleri görünüme sığdır
+Fit selection to view	Seçimi görünüme sığdır
+Snap (key drags snap to the current time and other keys)	Yapıştır (sürüklenen anahtar kareler geçerli zamana ve diğer anahtar karelere yapışır)
+Show Transform Box when multiple keys are selected	Birden çok anahtar kare seçiliyken dönüştürme kutusunu göster
+Separate Dimensions (Position)	Boyutları ayır (konum)
+Convert selected keyframes to Hold	Seçili anahtar kareleri Sabit'e dönüştür
+Convert selected keyframes to Linear	Seçili anahtar kareleri Doğrusal'a dönüştür
+Convert selected keyframes to Auto Bezier	Seçili anahtar kareleri Otomatik Bézier'e dönüştür
+Easy Ease (F9)	Kolay yumuşatma (F9)
+Easy Ease In (Shift+F9)	Kolay yumuşatma girişi (Shift+F9)
+Easy Ease Out (Ctrl+Shift+F9)	Kolay yumuşatma çıkışı (Ctrl+Shift+F9)
+Spatial Path	Uzamsal yol
+Temporal Path	Zamansal yol
+All the Same	Hepsi aynı
+All Independently	Hepsi bağımsız
+Noise Type:	Gürültü türü:
+Apply To:	Uygula:
+Temporal Graph	Zamansal grafik
+Keyframe Rate:	Anahtar kare hızı:
+Capture speed at:	Hızı şuradan yakala:
+Start Capture	Yakalamayı başlat
+Cancel Capture	Yakalamayı iptal et
+Small Caps	Küçük büyük harfler
+All Small Caps	Tümü küçük büyük harf
+Superscript / Superior	Üst simge / üst
+Subscript / Inferior	Alt simge / alt
+Standard Ligatures	Standart ligatürler
+Discretionary Ligatures	İsteğe bağlı ligatürler
+Contextual Alternates	Bağlamsal alternatifler
+Stylistic Alternates	Üslup alternatifleri
+Titling Alternates	Başlık alternatifleri
+Default Figure Style	Varsayılan rakam stili
+Tabular Lining	Tablo rakamları (büyük)
+Proportional Oldstyle	Orantılı eski stil rakamlar
+Proportional Lining	Orantılı büyük rakamlar
+Tabular Oldstyle	Tablo eski stil rakamlar
+Fill Over Stroke	Dolguyu konturun üstüne al
+Stroke Over Fill	Konturu dolgunun üstüne al
+Stroke order	Kontur sırası
+Single-line Composer	Tek satır yerleştirici
+Every-line Composer	Her satır yerleştirici
+Text direction	Metin yönü
+Recently Used	Yakın zamanda kullanılanlar
+User Presets	Kullanıcı ön ayarları
+Remove from Favorites	Favorilerden kaldır
+Show Animation Presets	Animasyon ön ayarlarını göster
+    Refresh List	    Listeyi yenile
+    Clear Recently Used	    Yakın zamanda kullanılanları temizle
+Show 32 bpc Effects Only	Yalnızca 32 bpc efektlerini göster
+Show GPU Accelerated Effects Only	Yalnızca GPU hızlandırmalı efektleri göster
+Show Effects for All Color Depths	Tüm renk derinlikleri için efektleri göster
+* Animation Presets	* Animasyon ön ayarları
+Select a layer to apply to	Uygulanacak bir katman seç
+Search effects and presets	Efekt ve ön ayarları ara
+Building waveform…	Dalga biçimi oluşturuluyor…
+No effects. Drag one from Effects & Presets.	Efekt yok. Efekler ve ön ayarlar bölümünden bir tane sürükle.
+Click the ring to add a colour; Alt-click a stop (or drag it off) to remove it	Renk eklemek için halkaya tıkla; bir durağı kaldırmak için Alt+tıkla (ya da dışarı sürükle)
+Start from a ready-made project. Opening a template makes an untitled copy.	Hazır bir projeyle başla. Bir şablonu açmak adsız bir kopya oluşturur.
+Square Pixels	Kare pikseller
+Alpha Expansion:	Alfa genişletme:
+Fill Method:	Doldurma yöntemi:
+Edge Blend	Kenar karıştırma
+Entire Duration	Tüm süre
+Reference Frame:	Referans kare:
+Use Current Time	Geçerli zamanı kullan
+Generate Fill Layer	Dolgu katmanı oluştur
+Lighting Correction:	Aydınlatma düzeltmesi:
+Create Text and Camera	Metin ve kamera oluştur
+Create Solid and Camera	Katı ve kamera oluştur
+Create Null and Camera	Boş nesne ve kamera oluştur
+Create Shadow Catcher, Camera and Light	Gölge yakalayıcı, kamera ve ışık oluştur
+Unable to solve camera	Kamera çözülemedi
+Waiting to solve	Çözülmesi bekleniyor
+Create Camera	Kamera oluştur
+track point	iz noktası
+Ruler zero point	Cetvel sıfır noktası
+Vertical ruler	Dikey cetvel
+Horizontal ruler	Yatay cetvel
+Viewer controls	Görüntüleyici denetimleri
+Resolution/Down Sample Factor	Çözünürlük/alt örnekleme faktörü
+Adjust Exposure	Pozlamayı ayarla
+Snapshot taken	Anlık görüntü alındı
+Fast Previews	Hızlı önizlemeler
+3D View	3B görünüm
+Current time	Geçerli zaman
+Layer Transform	Katman dönüşümü
+Reset Transform	Dönüşümü sıfırla
+Text Animation	Metin animasyonu
+Tool Creates Shape	Araç şekil oluşturur
+Tool Creates Mask	Araç maske oluşturur
+Blend Mode	Karışım modu
+Show mesh	Ağı göster
+Record Options...	Kayıt seçenekleri...
+Apply	Uygula
+Analyze	Analiz et
+Add Point	Nokta ekle
+Remove Point	Noktayı kaldır
+Render	İşle
+Save Current as Template…	Geçerli olanı şablon olarak kaydet…
+New Composition From Footage	Medyadan yeni kompozisyon
+All	Tümü
+Available	Kullanılabilir
+Missing	Eksik
+Filter by footage status	Medya durumuna göre filtrele
+Search project	Projede ara
+Search	Ara
+(no composition)	(kompozisyon yok)
+per second	saniyede
+Waveform	Dalga biçimi
+steps	adım
+GPU Acceleration (no GPU: software)	GPU hızlandırma (GPU yok: yazılım)
+Export Scene to Blender...	Sahneyi Blender'a dışa aktar...
+A built-in preset has this name	Bu adda yerleşik bir ön ayar var
+Cannot import dropped files: {}	Bırakılan dosyalar içe aktarılamıyor: {}
+Cannot open dropped project {}: {}	Bırakılan proje {} açılamıyor: {}
+Imported footage has an unlabeled alpha channel: choose how to interpret it in File ▸ Interpret Footage ▸ Main…	İçe aktarılan medyada etiketsiz bir alfa kanalı var. Nasıl yorumlanacağını şuradan seç: Dosya ▸ Medyayı yorumla ▸ Ana…
+Skipped {} more file(s) while a dialog is open; import them again after it	Bir iletişim kutusu açıkken {} dosya daha atlandı; bundan sonra yeniden içe aktar
+Click in the Composition panel to sample text {}	Metin {} örneklemek için Kompozisyon panelinde tıkla
+Click to sample text {}	Metin {} örneklemek için tıkla
+Comment of {}: {}	{} yorumu: {}
+Drop file to import	İçe aktarmak için dosyayı bırak
+Drop {} files to import	İçe aktarmak için {} dosyayı bırak
+Label of {}: {}	{} etiketi: {}
+Only one project can be opened per drop; skipped {} more	Her bırakmada yalnızca bir proje açılabilir; {} tane daha atlandı
+Original color: click to go back to it	Özgün renk: dönmek için tıkla
+Project color depth: {}	Proje renk derinliği: {}
+Replaces your preset with this name	Bu adla ön ayarını değiştirir
+Resize floating panel	Yüzen paneli yeniden boyutlandır
+Skipped {} dropped file(s) without a local path. Use File ▸ Import ▸ File…	Yerel yolu olmayan {} bırakılan dosya atlandı. Şunu kullan: Dosya ▸ İçe aktar ▸ Dosya…
+Sort by {}	{} göre sırala
+Sort by {}, {}	{}, {} göre sırala
+Video preview is off (Preview panel): audio only	Video önizlemesi kapalı (Önizleme paneli): yalnızca ses
+Video preview off: audio only	Video önizlemesi kapalı: yalnızca ses
+Check for Updates	Güncellemeleri denetle
+Close font search	Yazı tipi aramasını kapat
+Update check is not supported in the web browser.	Güncelleme denetimi web tarayıcısında desteklenmiyor.
+Hands-on tutorials that run inside Pulso. Do each step yourself, or press Show me.	Pulso içinde çalışan uygulamalı eğitimler. Her adımı kendin yap ya da Bana göster'e bas.
+JavaScript with the After Effects scripting object model — try app.project.numItems	After Effects betik nesne modeliyle JavaScript: app.project.numItems deneyin
+Label {} color	{} etiket rengi
+Label {} name	{} etiket adı
+Output file name template	Çıktı dosya adı şablonu
+Output file: {}	Çıktı dosyası: {}
+Stroke width presets	Kontur genişliği ön ayarları
+Select an item to see its details	Ayrıntılarını görmek için bir öğe seç
+A/V Features	A/V özellikleri
+Keys	Anahtarlar
+Layer Name	Katman adı
+Source Name	Kaynak adı
+Modes	Modlar
+Parent & Link	Üst ve bağlantı
+In	Giriş
+Out	Çıkış
+Render every n-th pixel	Her n. pikseli işle
+Rename to	Şu şekilde yeniden adlandır
+Open	Aç
+Custom Resolution	Özel çözünürlük
+New Workspace	Yeni çalışma alanı
+Edit Workspaces	Çalışma alanlarını düzenle
+A script wants to open a file	Bir betik bir dosya açmak istiyor
+Null Settings	Boş nesne ayarları
+Change the frame rate, alpha and start frame later with File ▸ Interpret Footage.	Kare hızını, alfayı ve başlangıç karesini daha sonra Dosya ▸ Medyayı yorumla ile değiştir.
+Page	Sayfa
+Smoothing	Yumuşatma
+Frame	Kare
+Orientation	Yönelim
+Overlap	Üst üste binme
+Transition	Geçiş
+Depth	Derinlik
+HDR on SDR displays and outputs	SDR ekranlarda ve çıktılarda HDR
+Invert	Ters çevir
+Action	Eylem
+Data	Veri
+Writes Final Cut Pro XML (.xml), which Premiere Pro opens with File ▸ Import. Native .prproj files are not written.	Final Cut Pro XML (.xml) yazar; Premiere Pro bunu Dosya ▸ İçe aktar ile açar. Yerel .prproj dosyaları yazılmaz.
+Format	Biçim
+Pre-render (ProRes 4444)	Ön işleme (ProRes 4444)
+Precomps	Önkompozisyonlar
+Description	Açıklama
+Category	Kategori
+Use the sRGB curve (ignore Gamma)	sRGB eğrisini kullan (gamayı yok say)
+ICC profile (replaces the numbers)	ICC profili (sayıların yerini alır)
+Rectangle	Dikdörtgen
+Ellipse	Elips
+Embedded / sRGB	Gömülü / sRGB
+Timecode	Zaman kodu
+Frames	Kareler
+Clip	Klip
+Compand	Sıkıştır-genişlet
+Luminance	Parlaklık
+CMX 3600 EDL (.edl, V1 only)	CMX 3600 EDL (.edl, yalnızca V1)
+OMF (.omf, audio)	OMF (.omf, ses)
+Layers Premiere can't show (text, shapes, effects…)	Premiere'in gösteremediği katmanlar (metin, şekiller, efektler…)
+Pre-render	Ön işleme
+Puppet Follow-Through	Kukla takip hareketi
+Puppet Record Options	Kukla kayıt seçenekleri
+Mask Shape	Maske şekli
+Auto-Orientation	Otomatik yönlendirme
+Go to Time	Zamana git
+Add Guide	Kılavuz ekle
+Add Percentage Guide	Yüzde kılavuzu ekle
+New Composition from Selection	Seçimden yeni kompozisyon
+Project Settings	Proje ayarları
+Auto-trace	Otomatik izleme
+Scene Edit Detection	Sahne düzenleme algılama
+Export Adobe Premiere Pro Project	Adobe Premiere Pro projesini dışa aktar
+New Placeholder	Yeni yer tutucu
+Solid Settings	Katı ayarları
+Save as Template	Şablon olarak kaydet
+My Custom RGB	Özel RGB'm
+Start (s)	Başlangıç (sn)
+Duration (s)	Süre (sn)
+Bitrate (kbps)	Bit hızı (kbps)
+Frames between key frames (0 = every 2 s)	Anahtar kareler arası kare (0 = her 2 sn)
+Remove this object's strokes	Bu nesnenin konturlarını kaldır
+Object {}	Nesne {}
+Object {} ({})	Nesne {} ({})
+Source	Kaynak
+Comment	Yorum
+Duration	Süre
+Width	Genişlik
+Height	Yükseklik
+Shape	Şekil
+Frames per second	Saniyedeki kare
+Some parts of this project cannot be exported exactly (left out or changed):	Bu projenin bazı bölümleri tam olarak dışa aktarılamaz (atlanır veya değiştirilir):
+Export Anyway	Yine de dışa aktar
+Partial solve: {} of {} frames solved	Kısmi çözüm: {} / {} kare çözüldü
+Unpacking this pre-comp layer changes the picture or drops something:	Bu önkompozisyon katmanını açmak görüntüyü değiştirir veya bir şeyi düşürür:
+What the pre-comp layer itself carries is dropped. You can undo this.	Önkompozisyon katmanının kendi taşıdığı veriler düşürülür. Bunu geri alabilirsin.
+Unpack Anyway	Yine de aç
+Click IDs in the Composition panel: Shift adds, {} removes, Esc ends	Kompozisyon panelindeki kimliklere tıkla: Shift ekler, {} kaldırır, Esc bitirir
+Solid	Katı
+{}, {}, uses {}	{}, {}, {} kullanıyor
+{}, {}	{}, {}
+Red: {}	Kırmızı: {}
+Green: {}	Yeşil: {}
+Blue: {}	Mavi: {}
+Alpha: {}	Alfa: {}
+X: {}	X: {}
+Y: {}	Y: {}
+Color under the pointer: {}	İmlecin altındaki renk: {}
+Selected layers: {}	Seçili katmanlar: {}
+Resize the Name column	Ad sütununu yeniden boyutlandır
+Script Console output	Betik konsolu çıktısı
+Disk cache limit in effect: {} MB	Geçerli disk önbelleği sınırı: {} MB
+Limited by free disk space: Pulso keeps {} GB of this disk free.	Boş disk alanıyla sınırlı: Pulso bu diskte {} GB boş tutar.
+Limited by free disk space: Pulso keeps 5% of the disk free (at least {} GB, at most {} GB).	Boş disk alanıyla sınırlı: Pulso diskin %5'ini boş tutar (en az {} GB, en fazla {} GB).
+No room left: nothing is written to the disk cache until disk space is freed.	Yer kalmadı: disk alanı açılana kadar disk önbelleğine hiçbir şey yazılmaz.
+The Plug-in Library is available in the desktop app.	Eklenti kitaplığı masaüstü uygulamasında kullanılabilir.
+Catalog fetched {} (UTC)	Katalog alındı {} (UTC)
+Test catalog: {} (Refresh returns to the community catalog)	Deneme kataloğu: {} (Yenile, topluluk kataloğuna döner)
+Nothing is downloaded until you fetch the catalog.	Katalog alınana kadar hiçbir şey indirilmez.
+The catalog lists no plug-ins yet.	Katalogda henüz eklenti yok.
+No plug-ins match the search.	Aramayla eşleşen eklenti yok.
+Plug-ins folder: {}	Eklentiler klasörü: {}
+Search plug-ins and effects	Eklenti ve efektlerde ara
+Refresh	Yenile
+Fetch Catalog	Katalogu al
+Update All ({})	Tümünü güncelle ({})
+Restart Pulso to finish	Bitirmek için Pulso'yu yeniden başlat
+Installed {}: update available	{} yüklü: güncelleme var
+Installed {}	{} yüklü
+Needs a newer Pulso	Daha yeni bir Pulso gerekiyor
+By {}	{} tarafından
+Open on GitHub	GitHub'da aç
+Watch video	Videoyu izle
+Hide Preview	Önizlemeyi gizle
+Install	Yükle
+Update	Güncelle
+Rendering a preview in the sandbox…	Önizleme korumalı alanda işleniyor…
+Before	Önce
+After	Sonra
+{} ({}) at default settings, on a sample frame	{} ({}), varsayılan ayarlarla, örnek bir karede
+Parameters: {}	Parametreler: {}
+At its default settings this effect leaves the sample frame unchanged.	Varsayılan ayarlarıyla bu efekt örnek kareyi değiştirmez.
+Main Menu	Ana menü
+Minimize	Küçült
+Maximize	Büyüt
+Restore	Geri yükle
+Preferences…	Tercihler…
+Keyboard Shortcuts…	Klavye kısayolları…
+Quit	Çık
+Version {}	Sürüm {}
+Window Controls on Linux	Linux'ta pencere denetimleri
+Desktop's Own	Masaüstünün kendi denetimleri
+Window controls change the next time Pulso starts.	Pencere denetimleri Pulso bir sonraki kez başladığında değişir.
+Rendering script	Betik işleniyor
+The script will continue when rendering finishes. Editing is paused to preserve its undo group.	İşleme bittiğinde betik devam edecek. Geri alma grubunu korumak için düzenleme duraklatıldı.
+Stop Render	İşlemeyi durdur
+{} / {} frames	{} / {} kare
+Width: {}% of comp\nHeight: {}% of comp\nFrame Aspect Ratio: {}	Genişlik: kompozisyonun %{}\nYükseklik: kompozisyonun %{}\nKare en-boy oranı: {}
+Overridden in this instance	Bu örnekte geçersiz kılındı
+Follows the source composition	Kaynak kompozisyonu izler
+Push	Gönder
+Push to Comp	Kompozisyona gönder
++ Parameter	+ Parametre
+Add Parameter	Parametre ekle
+Move all attributes into the new composition	Tüm öznitelikleri yeni kompozisyona taşı
+Move all attributes	Tüm öznitelikleri taşı
+Use this option to create a new intermediate composition with only "{}" in it. The new composition will become the source to the current layer.	Yalnızca "{}" içeren yeni bir ara kompozisyon oluşturmak için bu seçeneği kullan. Yeni kompozisyon geçerli katmanın kaynağı olur.
+{} keyframe selected	{} anahtar kare seçili
+{} keyframes selected	{} anahtar kare seçili
+Proxy: {} ({})	Vekil: {} ({})
+in use	kullanımda
+off	kapalı
+Delete Template	Şablonu sil
+Delete the template “{}”?	“{}” şablonunu silmek istiyor musun?
+ pixels	 piksel
+Blur pixels	Piksel bulanıklaştır
+Fill Options	Dolgu seçenekleri
+Stroke Options	Kontur seçenekleri
+Fill	Dolgu
+Hide Shy Layers	Çekingen katmanları gizle
+Enable Frame Blending	Kare karıştırmayı etkinleştir
+Enable Motion Blur	Hareket bulanıklığını etkinleştir
+Draft 3D	Taslak 3B
+View Options…	Görünüm seçenekleri…
+Create Multiple Text Layers and Camera	Birden çok metin katmanı ve kamera oluştur
+Create Multiple Solids and Camera	Birden çok katı ve kamera oluştur
+Create Multiple Nulls and Camera	Birden çok boş nesne ve kamera oluştur
+Mine	Benimkiler
+{} of {} commands	{} / {} komut
+Delete the preset “{}”?	“{}” ön ayarını silmek istiyor musun?
+Z Rotation	Z döndürme
+3D Channel Extract	3B kanal çıkarma
+3D Layer Instance	3B katman örneği
+Cryptomatte	Cryptomatte
+Depth Matte	Derinlik matı
+EXtractoR	EXtractoR
+Fog 3D	Sis 3B
+ID Matte	Kimlik matı
+IDentifier	IDentifier
+Backwards	Geriye
+Bass & Treble	Bas ve tiz
+Compressor	Sıkıştırıcı
+Delay	Gecikme
+Distortion	Bozulma
+Flange & Chorus	Flanger ve koro
+Gate	Kapı
+High-Low Pass	Yüksek-alçak geçiren
+Modulator	Modülatör
+Parametric EQ	Parametrik EQ
+Reverb	Yankı
+Stereo Mixer	Stereo karıştırıcı
+Tone	Ton
+Bilateral Blur	İki yönlü bulanıklık
+Camera Lens Blur	Kamera mercek bulanıklığı
+Camera-Shake Deblur	Kamera titreşimi giderme
+Channel Blur	Kanal bulanıklığı
+Compound Blur	Bileşik bulanıklık
+Cross Blur	Çapraz bulanıklık
+Directional Blur	Yönlü bulanıklık
+Fast Box Blur	Hızlı kutu bulanıklığı
+Fast Radial Blur	Hızlı radyal bulanıklık
+Gaussian Blur	Gauss bulanıklığı
+Radial Blur	Radyal bulanıklık
+Sharpen	Keskinleştir
+Smart Blur	Akıllı bulanıklık
+Unsharp Mask	Keskinleştirme maskesi
+Variable Radial Blur	Değişken radyal bulanıklık
+Vector Blur	Vektör bulanıklığı
+Arithmetic	Aritmetik
+Blend	Karıştır
+Calculations	Hesaplamalar
+Channel Combiner	Kanal birleştirici
+Compound Arithmetic	Bileşik aritmetik
+Minimax	Minimaks
+Remove Color Matting	Renk matını kaldır
+Set Channels	Kanalları ayarla
+Set Matte	Mat ayarla
+Shift Channels	Kanalları kaydır
+Solid Composite	Katı kompozit
+Source Composite	Kaynak kompozit
+Auto Color	Otomatik renk
+Auto Contrast	Otomatik kontrast
+Auto Levels	Otomatik seviyeler
+Black & White	Siyah ve beyaz
+Brightness & Contrast	Parlaklık ve kontrast
+Broadcast Colors	Yayın renkleri
+Change Color	Rengi değiştir
+Change to Color	Renge dönüştür
+Channel Mixer	Kanal karıştırıcı
+Channel Offset	Kanal kayması
+Color Balance	Renk dengesi
+Color Balance (HLS)	Renk dengesi (HLS)
+Color Grading	Renk derecelendirme
+Color Link	Renk bağlantısı
+Color Neutralizer	Renk nötrleştirici
+Color Stabilizer	Renk sabitleyici
+Colorama	Colorama
+Convolution Kernel	Evrişim çekirdeği
+Curves	Eğriler
+Equalize	Eşitle
+Exposure	Pozlama
+Gamma/Pedestal/Gain	Gama/taban/kazanç
+Hue/Saturation	Ton/doygunluk
+Leave Color	Rengi bırak
+Levels	Seviyeler
+Levels (Individual Controls)	Seviyeler (ayrı denetimler)
+Multi-Tone Tint	Çok tonlu renklendirme
+OCIO CDL Transform	OCIO CDL dönüşümü
+OCIO Color Space Transform	OCIO renk uzayı dönüşümü
+OCIO Display Transform	OCIO ekran dönüşümü
+OCIO File Transform	OCIO dosya dönüşümü
+OCIO Look Transform	OCIO görünüm dönüşümü
+PS Arbitrary Map	PS serbest harita
+Photo Filter	Fotoğraf filtresi
+Selective Color	Seçmeli renk
+Shadow/Highlight	Gölge/vurgu
+Tint	Renklendirme
+Tritone	Üçlü ton
+Vibrance	Canlılık
+Video Limiter	Video sınırlayıcı
+Bezier Warp	Bézier bükme
+Bulge	Şişirme
+Corner Pin	Köşe pimi
+Detail-preserving Upscale	Ayrıntı koruyan büyütme
+Directional Smear	Yönlü yayma
+Displacement Map	Yer değiştirme haritası
+Dual Lens Warp	Çift mercek bükme
+Dual Split Warp	Çift bölme bükme
+Flexible Bend	Esnek eğme
+Lens Distortion	Mercek bozulması
+Liquify	Sıvılaştır
+Magnify	Büyüteç
+Mesh Warp	Ağ bükme
+Mirror	Ayna
+Offset	Kaydırma
+Optics Compensation	Optik düzeltme
+Organic Displacement	Organik yer değiştirme
+Page Curl	Sayfa kıvrımı
+Perspective Pin	Perspektif pimi
+Polar Coordinates	Kutupsal koordinatlar
+Pulsed Ripple	Darbeli dalgalanma
+Puppet	Kukla
+Reshape	Yeniden şekillendir
+Ripple	Dalgalanma
+Rolling Shutter Repair	Yuvarlanan enstantane onarımı
+Scaled Tiles	Ölçekli karolar
+Slant	Eğim
+Smear	Yayma
+Spherize	Küreselleştir
+Split Warp	Bölünmüş bükme
+Tile Grid	Karo ızgarası
+Turbulent Displace	Türbülanslı yer değiştirme
+Twirl	Burgu
+Twirl (Legacy)	Burgu (eski)
+Two-Point Bend	İki noktalı eğme
+Warp	Bükme
+Wave Warp	Dalga bükme
+3D Point Control	3B nokta denetimi
+Angle Control	Açı denetimi
+Checkbox Control	Onay kutusu denetimi
+Color Control	Renk denetimi
+Dropdown Menu Control	Açılır menü denetimi
+Layer Control	Katman denetimi
+Point Control	Nokta denetimi
+Slider Control	Kaydırıcı denetimi
+Stereo 3D Controls	Stereo 3B denetimleri
+4-Color Gradient	4 renkli degrade
+Advanced Lightning	Gelişmiş şimşek
+Audio Spectrum	Ses spektrumu
+Audio Waveform	Ses dalga biçimi
+Beam	Işın
+Cell Pattern	Hücre deseni
+Checkerboard	Dama tahtası
+Circle	Daire
+Eyedropper Fill	Damlalık dolgusu
+Fractal	Fraktal
+Gradient Ramp	Degrade rampası
+Lens Flare	Mercek parlaması
+Light Rays	Işık ışınları
+Light Sweep	Işık taraması
+Paint Beads	Boya damlacıkları
+Paint Bucket	Boya kovası
+Radial Light Burst	Radyal ışık patlaması
+Radio Waves	Radyo dalgaları
+Scribble	Karalama
+Vegas	Vegas
+Woven Threads	Dokuma iplikler
+Write-on	Yazılı çizim
+VR Blur	VR bulanıklık
+VR Chromatic Aberrations	VR kromatik sapmalar
+VR Color Gradients	VR renk degradeleri
+VR Converter	VR dönüştürücü
+VR De-Noise	VR gürültü giderme
+VR Digital Glitch	VR dijital bozulma
+VR Fractal Noise	VR fraktal gürültü
+VR Glow	VR parlama
+VR Plane to Sphere	VR düzlemden küreye
+VR Rotate Sphere	VR küreyi döndür
+VR Sharpen	VR keskinleştir
+VR Sphere to Plane	VR küreden düzleme
+Advanced Spill Suppressor	Gelişmiş sızıntı bastırıcı
+Color Difference Key	Renk farkı anahtarı
+Color Range	Renk aralığı
+Difference Matte	Fark matı
+Extract	Çıkar
+Inner/Outer Key	İç/dış anahtar
+Key Cleaner	Anahtar temizleyici
+Line Removal	Çizgi kaldırma
+Linear Color Key	Doğrusal renk anahtarı
+Screen Color Key	Ekran renk anahtarı
+Screen Key	Ekran anahtarı
+Unmult	Önçarpımı kaldır
+Matte Choker	Mat daraltıcı
+Object Matte	Nesne matı
+Refine Hard Matte	Sert matı iyileştir
+Refine Soft Matte	Yumuşak matı iyileştir
+Roto Brush & Refine Edge	Roto Fırça ve kenarı iyileştir
+Simple Choker	Basit daraltıcı
+Tracked Shape Matte	İzlenen şekil matı
+Add Grain	Gren ekle
+Curl Noise	Kıvrım gürültüsü
+Dust & Scratches	Toz ve çizikler
+Fractal Noise	Fraktal gürültü
+Match Grain	Grenı eşleştir
+Median	Medyan
+Median (Legacy)	Medyan (eski)
+Noise	Gürültü
+Noise Alpha	Gürültü alfası
+Noise HLS	Gürültü HLS
+Noise HLS Auto	Gürültü HLS otomatik
+Remove Grain	Grenı kaldır
+Turbulent Noise	Türbülanslı gürültü
+Basic 3D	Temel 3B
+Basic Text	Temel metin
+Color Key	Renk anahtarı
+Gaussian Blur (Legacy)	Gauss bulanıklığı (eski)
+Lightning	Şimşek
+Luma Key	Luma anahtarı
+Path Text	Yol metni
+Reduce Interlace Flicker	Satır atlamalı titremeyi azalt
+Spill Suppressor	Sızıntı bastırıcı
+3D Camera Tracker	3B kamera izleyici
+3D Glasses	3B gözlük
+Bevel Alpha	Alfa pahı
+Bevel Edges	Kenar pahı
+Cylinder Wrap	Silindir sarma
+Environment Map	Ortam haritası
+Radial Shadow	Radyal gölge
+Sphere Wrap	Küre sarma
+Surface Spotlight	Yüzey spot ışığı
+Ball Grid	Top ızgarası
+Bubbles	Kabarcıklar
+Card Dance	Kart dansı
+Caustics	Kostikler
+Foam	Köpük
+Liquid Particles	Sıvı parçacıkları
+Particle Emitter 2D	Parçacık yayıcı 2B
+Particle Emitter 3D	Parçacık yayıcı 3B
+Particle Playground	Parçacık oyun alanı
+Pixel Scatter	Piksel dağıtma
+Pixel Shatter	Piksel parçalama
+Rainfall	Yağmur
+Shatter	Parçalama
+Snowfall	Kar yağışı
+Starfield	Yıldız alanı
+Surface Fibers	Yüzey lifleri
+Water Ripples	Su dalgacıkları
+Wave World	Dalga dünyası
+Block Reveal	Blok açığa çıkarma
+Brush Strokes	Fırça vuruşları
+Cartoon	Karikatür
+Channel Threshold	Kanal eşiği
+Color Emboss	Renkli kabartma
+Edge Tile Repeat	Kenar karo tekrarı
+Emboss	Kabartma
+Film Burn	Film yanığı
+Find Edges	Kenarları bul
+Glass Relief	Cam kabartma
+Glow	Parıltı
+Hexagonal Tiles	Altıgen karolar
+Kaleidoscope	Kaleydoskop
+Mosaic	Mozaik
+Motion Tile	Hareketli karo
+Palette Map	Palet haritası
+Plastic Shading	Plastik gölgelendirme
+Posterize	Posterize
+RGB Threshold	RGB eşiği
+Roughen Edges	Kenarları pürüzlendir
+Scatter	Dağıtma
+Strobe Light	Strobo ışığı
+Texturize	Dokulandırma
+Threshold	Eşik
+Vignette	Vinyet
+Numbers	Sayılar
+Echo	Yankı
+Pixel Motion Blur	Piksel hareket bulanıklığı
+Posterize Time	Zamanı posterize et
+Temporal Blend	Zamansal karıştırma
+Temporal Motion Blur	Zamansal hareket bulanıklığı
+Time Difference	Zaman farkı
+Time Displacement	Zaman yer değiştirmesi
+Timewarp	Zaman bükme
+Block Dissolve	Blok çözülme
+Card Wipe	Kart silme
+Glass Wipe	Cam silme
+Gradient Wipe	Degrade silme
+Grid Wipe	Izgara silme
+Iris Wipe	İris silme
+Light Wipe	Işık silme
+Line Sweep	Çizgi süpürme
+Linear Wipe	Doğrusal silme
+Luminance Image Wipe	Parlaklık görüntü silme
+Radial Scale Wipe	Radyal ölçek silme
+Radial Wipe	Radyal silme
+Scale Wipe	Ölçek silme
+Serrated Wipe	Testere dişi silme
+Twist Wipe	Burgu silme
+Venetian Blinds	Venedik panjurları
+Warp Dissolve	Bükme çözülme
+Apply Color LUT	Renk LUT uygula
+Cineon Converter	Cineon dönüştürücü
+Color Profile Converter	Renk profili dönüştürücü
+Face Measurements	Yüz ölçümleri
+Face Track Points	Yüz izleme noktaları
+Grow Bounds	Sınırları büyüt
+HDR Compander	HDR sıkıştırıcı (compander)
+HDR Highlight Compression	HDR parlak alan sıkıştırma
+Out-of-Range Display	Aralık dışı görüntüleme
+3D Channel	3B kanal
+Blur & Sharpen	Bulanıklaştır ve keskinleştir
+Color Correction	Renk düzeltme
+Distort	Bozdur
+Expression Controls	İfade denetimleri
+Generate	Üret
+Immersive Video	Sürükleyici video
+Keying	Anahtarlama
+Matte	Mat
+Noise & Grain	Gürültü ve gren
+Obsolete	Eskimiş
+Perspective	Perspektif
+Simulation	Simülasyon
+Stylize	Stilize et
+Utility	Yardımcı
+Assign Shortcut to “{}” Workspace	“{}” çalışma alanına kısayol ata
+Assign Shortcut to “{}”	“{}” için kısayol ata
+Reveal in Explorer	Explorer'da göster
+Reveal in File Manager	Dosya yöneticisinde göster
+Can't Undo	Geri alınamaz
+Can't Redo	Yinelenemez
