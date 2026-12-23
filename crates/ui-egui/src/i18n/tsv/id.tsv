@@ -1,0 +1,2081 @@
+Front	Depan
+Bevel	Bevel
+Side	Samping
+Back	Belakang
+Color	Warna
+Pulso	Pulso
+About Pulso...	Tentang Pulso...
+Settings...	Pengaturan...
+General...	Umum...
+Startup & Repair...	Mulai & Perbaikan...
+Project...	Proyek...
+Composition...	Komposisi...
+Previews...	Pratinjau...
+Appearance...	Tampilan...
+Grids & Guides...	Kisi & Panduan...
+Labels...	Label...
+Type...	Jenis...
+Import...	Impor...
+Export...	Ekspor...
+Audio...	Audio...
+Disk...	Disk...
+Memory & CPU...	Memori & CPU...
+Video...	Video...
+3D...	3D...
+Scripting & Expressions...	Skrip & Ekspresi...
+Hide Pulso	Sembunyikan Pulso
+Hide Others	Sembunyikan Lainnya
+Show All	Tampilkan Semua
+Quit Pulso	Keluar dari Pulso
+File	Berkas
+New	Baru
+New Project	Proyek Baru
+New Project from Template...	Proyek Baru dari Templat...
+New Folder	Folder Baru
+Open Project...	Buka Proyek...
+Open Recent	Buka Terbaru
+Clear Recent Projects	Hapus Proyek Terbaru
+Close	Tutup
+Close Project	Tutup Proyek
+Save	Simpan
+Save As	Simpan Sebagai
+Save As...	Simpan Sebagai...
+Save a Copy...	Simpan Salinan...
+Save a Copy As XML...	Simpan Salinan sebagai XML...
+Save as Template...	Simpan sebagai Templat...
+Increment and Save	Tambah Nomor dan Simpan
+Revert	Kembalikan
+Import	Impor
+File...	Berkas...
+Multiple Files...	Beberapa Berkas...
+Adobe Premiere Pro Project...	Proyek Adobe Premiere Pro...
+Adobe After Effects Project...	Proyek Adobe After Effects...
+Pulso Project...	Proyek Pulso...
+Placeholder...	Placeholder...
+Solid...	Solid...
+Lottie...	Lottie...
+Vanishing Point (.vpe)...	Titik Hilang (.vpe)...
+Essential Graphics Template...	Templat Essential Graphics...
+Import Recent Footage	Impor Materi Terbaru
+Clear Recent Footage	Hapus Materi Terbaru
+Export	Ekspor
+Add to Render Queue	Tambahkan ke Antrean Render
+Lottie JSON...	Lottie JSON...
+Find	Cari
+Add Footage to Comp	Tambahkan Materi ke Komposisi
+New Comp from Selection...	Komposisi Baru dari Pilihan...
+Dependencies	Dependensi
+Collect Files...	Kumpulkan Berkas...
+Consolidate All Footage	Konsolidasikan Semua Materi
+Remove Unused Footage	Hapus Materi yang Tidak Digunakan
+Reduce Project	Kecilkan Proyek
+Find Missing Effects	Cari Efek yang Hilang
+Find Missing Fonts	Cari Font yang Hilang
+Find Missing Footage	Cari Materi yang Hilang
+Relink Missing Footage...	Tautkan Ulang Materi yang Hilang...
+Watch Folder...	Pantau Folder...
+Scripts	Skrip
+Install Script File...	Pasang Berkas Skrip...
+Install ScriptUI Panel...	Pasang Panel ScriptUI...
+Run Script File...	Jalankan Berkas Skrip...
+Recent Script Files	Berkas Skrip Terbaru
+Create Proxy	Buat Proxy
+Still...	Gambar Diam...
+Movie...	Film...
+Set Proxy	Atur Proxy
+None	Tidak Ada
+Interpret Footage	Tafsirkan Materi
+Main...	Utama...
+Proxy...	Proxy...
+Remember Interpretation	Ingat Tafsiran
+Apply Interpretation	Terapkan Tafsiran
+Replace Footage	Ganti Materi
+With Layered Comp	dengan Komposisi Berlapis
+Reload Footage	Muat Ulang Materi
+Reveal in Finder	Tampilkan di Finder
+Project Settings...	Pengaturan Proyek...
+Exit	Keluar
+Edit	Sunting
+Undo	Urungkan
+Redo	Ulangi
+History	Riwayat
+Quick Apply...	Terapkan Cepat...
+Cut	Potong
+Copy	Salin
+Copy with Property Links	Salin dengan Tautan Properti
+Copy with Relative Property Links	Salin dengan Tautan Properti Relatif
+Copy Expression Only	Salin Ekspresi Saja
+Paste	Tempel
+Paste Reversed Keyframes	Tempel Keyframe Terbalik
+Paste Text and Match Formatting	Tempel Teks dan Samakan Format
+Paste Text Formatting Only	Tempel Format Teks Saja
+Clear	Hapus
+Duplicate	Duplikat
+Split Layer	Pisahkan Lapisan
+Lift Work Area	Angkat Area Kerja
+Extract Work Area	Ekstrak Area Kerja
+Select All	Pilih Semua
+Deselect All	Batalkan Pilihan Semua
+Label	Label
+Select Label Group	Pilih Grup Label
+Red	Merah
+Yellow	Kuning
+Aqua	Akua
+Pink	Merah Muda
+Lavender	Lavender
+Peach	Persik
+Sea Foam	Busa Laut
+Blue	Biru
+Green	Hijau
+Purple	Ungu
+Orange	Oranye
+Brown	Cokelat
+Fuchsia	Fuchsia
+Cyan	Sian
+Sandstone	Batu Pasir
+Dark Green	Hijau Tua
+Edit Label Colors...	Sunting Warna Label...
+Select Keyframe Label Group	Pilih Grup Label Keyframe
+On Selected Layers	Pada Lapisan Terpilih
+On All Layers	Pada Semua Lapisan
+Visible Keyframes on Selected Layers	Keyframe Terlihat pada Lapisan Terpilih
+Visible Keyframes on All Layers	Keyframe Terlihat pada Semua Lapisan
+Purge	Bersihkan
+All Cache...	Semua Cache...
+All Memory & Disk Cache...	Semua Cache Memori & Disk...
+All Memory	Semua Memori
+All Disk Cache...	Semua Cache Disk...
+All 3D Cache...	Semua Cache 3D...
+Image Cache Memory	Memori Cache Gambar
+Snapshot	Cuplikan
+Edit Original...	Sunting Asli...
+Templates	Templat
+Render Settings...	Pengaturan Render...
+Output Module...	Modul Output...
+Keyboard Shortcuts	Pintasan Papan Ketik
+Preferences	Preferensi
+Composition	Komposisi
+New Composition...	Komposisi Baru...
+Composition Settings...	Pengaturan Komposisi...
+Set Poster Time	Atur Waktu Poster
+Trim Comp to Work Area	Potong Komposisi ke Area Kerja
+Crop Comp to Region of Interest	Pangkas Komposisi ke Area Minat
+Crop Comp to Selected Layer(s) Bounds	Pangkas Komposisi ke Batas Lapisan Terpilih
+Add Output Module	Tambahkan Modul Output
+Preview	Pratinjau
+Play Current Preview	Putar Pratinjau Saat Ini
+Cache Frames When Idle	Cache Bingkai Saat Diam
+Audio	Audio
+Save Frame As	Simpan Bingkai Sebagai
+Photoshop Layers...	Lapisan Photoshop...
+ProEXR...	ProEXR...
+Copy Frame to Clipboard	Salin Bingkai ke Papan Klip
+Pre-render...	Pra-render...
+Save Current Preview...	Simpan Pratinjau Saat Ini...
+Open in Essential Graphics	Buka di Essential Graphics
+Responsive Design — Time	Desain Responsif — Waktu
+Create Intro	Buat Intro
+Create Outro	Buat Outro
+Create Protected Region from Work Area	Buat Area Terlindungi dari Area Kerja
+Composition Flowchart	Bagan Alur Komposisi
+Composition Mini-Flowchart	Bagan Alur Mini Komposisi
+VR	VR
+Create VR Environment...	Buat Lingkungan VR...
+Extract Cubemap...	Ekstrak Cubemap...
+Layer	Lapisan
+Text	Teks
+Light...	Lampu...
+Camera...	Kamera...
+Null Object	Objek Null
+Shape Layer	Lapisan Bentuk
+Adjustment Layer	Lapisan Penyesuaian
+Content-Aware Fill Layer...	Lapisan Isi Berbasis Konten...
+3D Primitive...	Primitif 3D...
+Cube	Kubus
+Sphere	Bola
+Plane	Bidang
+Torus	Torus
+Cone	Kerucut
+Cylinder	Silinder
+Layer Settings...	Pengaturan Lapisan...
+Open Layer	Buka Lapisan
+Open Layer Source	Buka Sumber Lapisan
+Mask	Masker
+New Mask	Masker Baru
+Mask Shape...	Bentuk Masker...
+Mask Feather...	Bulu Masker...
+Mask Opacity...	Opasitas Masker...
+Mask Expansion...	Perluasan Masker...
+Reset Mask	Atur Ulang Masker
+Remove Mask	Hapus Masker
+Remove All Masks	Hapus Semua Masker
+Track Mask	Lacak Masker
+Mode	Mode
+Add	Tambah
+Subtract	Kurangi
+Intersect	Irisan
+Lighten	Terang
+Darken	Gelap
+Difference	Selisih
+Inverted	Terbalik
+Locked	Terkunci
+Motion Blur	Motion Blur
+Same As Layer	Sama dengan Lapisan
+On	Aktif
+Off	Nonaktif
+Feather Falloff	Penurunan Bulu
+Smooth	Halus
+Linear	Linear
+Unlock All Masks	Buka Kunci Semua Masker
+Lock Other Masks	Kunci Masker Lainnya
+Hide Locked Masks	Sembunyikan Masker Terkunci
+Mask and Shape Path	Jalur Masker dan Bentuk
+RotoBezier	RotoBezier
+Closed	Tertutup
+Convert To Bezier Path	Ubah ke Jalur Bezier
+Set First Vertex	Atur Simpul Pertama
+Free Transform Points	Titik Transformasi Bebas
+Quality	Kualitas
+Best	Terbaik
+Draft	Draf
+Wireframe	Kerangka Kawat
+Bilinear	Bilinear
+Bicubic	Bikubik
+Switches	Sakelar
+Hide Other Video	Sembunyikan Video Lainnya
+Show All Video	Tampilkan Semua Video
+Unlock All Layers	Buka Kunci Semua Lapisan
+Enable Expressions	Aktifkan Ekspresi
+Disable Expressions	Nonaktifkan Ekspresi
+Shy	Tersembunyi
+Lock	Kunci
+Video	Video
+Solo	Solo
+Effect	Efek
+Collapse	Rasterisasi Kolaps
+Transform	Transformasi
+Reset	Atur Ulang
+Anchor Point...	Titik Jangkar...
+Position...	Posisi...
+Scale...	Skala...
+Orientation...	Orientasi...
+Rotation...	Rotasi...
+Opacity...	Opasitas...
+Flip Horizontal	Balik Horizontal
+Flip Vertical	Balik Vertikal
+Center In View	Pusatkan di Tampilan
+Center Anchor Point in Layer Content	Pusatkan Titik Jangkar di Konten Lapisan
+Fit to Comp	Sesuaikan dengan Komposisi
+Fit to Comp Width	Sesuaikan Lebar dengan Komposisi
+Fit to Comp Height	Sesuaikan Tinggi dengan Komposisi
+Auto-Orient...	Orientasi Otomatis...
+Time	Waktu
+Enable Time Remapping	Aktifkan Pemetaan Ulang Waktu
+Time-Reverse Layer	Balikkan Waktu Lapisan
+Time Stretch...	Regangkan Waktu...
+Freeze Frame	Bekukan Bingkai
+Freeze On Last Frame	Bekukan pada Bingkai Terakhir
+Align Video to Data	Selaraskan Video ke Data
+Frame Blending	Pencampuran Bingkai
+Frame Mix	Campuran Bingkai
+Pixel Motion	Gerakan Piksel
+3D Layer	Lapisan 3D
+Guide Layer	Lapisan Panduan
+Environment Layer	Lapisan Lingkungan
+Markers	Penanda
+Add Marker	Tambahkan Penanda
+Update Markers From Source	Perbarui Penanda dari Sumber
+Lock Markers	Kunci Penanda
+Delete All Markers	Hapus Semua Penanda
+Preserve Transparency	Pertahankan Transparansi
+Blending Mode	Mode Campuran
+Normal	Normal
+Dissolve	Dissolve
+Dancing Dissolve	Dancing Dissolve
+Multiply	Multiply
+Color Burn	Color Burn
+Classic Color Burn	Color Burn Klasik
+Linear Burn	Linear Burn
+Darker Color	Warna Lebih Gelap
+Screen	Screen
+Color Dodge	Color Dodge
+Classic Color Dodge	Color Dodge Klasik
+Linear Dodge	Linear Dodge
+Lighter Color	Warna Lebih Terang
+Overlay	Overlay
+Soft Light	Soft Light
+Hard Light	Hard Light
+Linear Light	Linear Light
+Vivid Light	Vivid Light
+Pin Light	Pin Light
+Hard Mix	Hard Mix
+Classic Difference	Difference Klasik
+Exclusion	Eksklusi
+Divide	Bagi
+Hue	Hue
+Saturation	Saturasi
+Luminosity	Luminositas
+Stencil Alpha	Stencil Alpha
+Stencil Luma	Stencil Luma
+Silhouette Alpha	Siluet Alpha
+Silhouette Luma	Siluet Luma
+Alpha Add	Alpha Add
+Luminescent Premul	Luminescent Premul
+Next Blending Mode	Mode Campuran Berikutnya
+Previous Blending Mode	Mode Campuran Sebelumnya
+Track Matte	Track Matte
+No Track Matte	Tanpa Track Matte
+Alpha Matte	Alpha Matte
+Alpha Inverted Matte	Alpha Matte Terbalik
+Luma Matte	Luma Matte
+Luma Inverted Matte	Luma Matte Terbalik
+Matte with Layer Above	Matte dengan Lapisan di Atas
+Matte with Layer Below	Matte dengan Lapisan di Bawah
+Layer Styles	Gaya Lapisan
+Layer Style Options...	Opsi Gaya Lapisan...
+Convert to Editable Styles	Ubah ke Gaya yang Dapat Disunting
+Remove All	Hapus Semua
+Drop Shadow	Bayangan Jatuh
+Inner Shadow	Bayangan Dalam
+Outer Glow	Pendaran Luar
+Inner Glow	Pendaran Dalam
+Bevel and Emboss	Bevel dan Emboss
+Satin	Satin
+Color Overlay	Overlay Warna
+Gradient Overlay	Overlay Gradasi
+Stroke	Goresan
+Group Shapes	Kelompokkan Bentuk
+Ungroup Shapes	Batalkan Pengelompokan Bentuk
+Arrange	Atur Susunan
+Bring Layer to Front	Bawa Lapisan ke Depan
+Bring Layer Forward	Majukan Lapisan
+Send Layer Backward	Mundurkan Lapisan
+Send Layer to Back	Kirim Lapisan ke Belakang
+Reveal	Tampilkan
+Reveal Layer Source in Project	Tampilkan Sumber Lapisan di Proyek
+Reveal Layer in Project Flowchart	Tampilkan Lapisan di Bagan Alur Proyek
+Reveal Composition in Project	Tampilkan Komposisi di Proyek
+Reveal Expression Errors	Tampilkan Galat Ekspresi
+Create	Buat
+Convert to Editable Text	Ubah ke Teks yang Dapat Disunting
+Create Shapes from Text	Buat Bentuk dari Teks
+Create Masks from Text	Buat Masker dari Teks
+Create Shapes from Vector Layer	Buat Bentuk dari Lapisan Vektor
+Create Keyframes from Data	Buat Keyframe dari Data
+Null Controllers for Positional Points	Kontroler Null untuk Titik Posisi
+Null Controllers for Path Points	Kontroler Null untuk Titik Jalur
+Nulls Following Path Points	Null yang Mengikuti Titik Jalur
+Null Tracing Along Path	Null Menelusuri Sepanjang Jalur
+Create 3D Layer Instance	Buat Instans Lapisan 3D
+Camera	Kamera
+Create Camera from 3D View	Buat Kamera dari Tampilan 3D
+Create Stereo 3D Rig	Buat Rig 3D Stereo
+Create Orbit Null	Buat Null Orbit
+Create Cameras from 3D Model	Buat Kamera dari Model 3D
+Link Focus Distance to Point of Interest	Tautkan Jarak Fokus ke Titik Minat
+Link Focus Distance to Layer	Tautkan Jarak Fokus ke Lapisan
+Set Focus Distance to Layer	Atur Jarak Fokus ke Lapisan
+Camera Settings...	Pengaturan Kamera...
+Reset 3D View	Atur Ulang Tampilan 3D
+Light	Lampu
+Create Lights from 3D Model	Buat Lampu dari Model 3D
+Control Light with Camera	Kontrol Lampu dengan Kamera
+Create Environment Light Background Layer	Buat Lapisan Latar Cahaya Lingkungan
+Material	Material
+Reveal Material Source in Project	Tampilkan Sumber Material di Proyek
+Reset Material	Atur Ulang Material
+Duplicate and Assign Material	Duplikat dan Tetapkan Material
+Auto-trace...	Lacak Otomatis...
+Pre-compose...	Pra-komposisi...
+Scene Edit Detection...	Deteksi Pemotongan Adegan...
+Effect Controls	Kontrol Efek
+Last Effect	Efek Terakhir
+Manage Effects...	Kelola Efek...
+Load Effect Plug-in...	Muat Plugin Efek...
+Load Plug-ins Through Helper...	Muat Plugin Melalui Helper...
+Scan for Effect Helpers	Pindai Helper Efek
+Animation	Animasi
+Save Animation Preset...	Simpan Preset Animasi...
+Apply Animation Preset...	Terapkan Preset Animasi...
+Recent Animation Presets	Preset Animasi Terbaru
+Clear Recent Presets	Hapus Preset Terbaru
+Browse Presets...	Telusuri Preset...
+Text Animation Presets	Preset Animasi Teks
+Typewriter	Mesin Tik
+Fade Up Characters	Karakter Memudar ke Atas
+Bounce In Words	Kata Memantul Masuk
+Tracking In	Pelacakan Masuk
+Scramble	Acak
+Blur In	Blur Masuk
+Jitter	Jitter
+Drop In Lines	Baris Jatuh Masuk
+Add Keyframe	Tambahkan Keyframe
+Toggle Hold Keyframe	Alihkan Keyframe Tahan
+Mute Keyframes	Bisukan Keyframe
+Unmute Keyframes	Batalkan Pembisuan Keyframe
+Keyframe Interpolation...	Interpolasi Keyframe...
+Keyframe Velocity...	Kecepatan Keyframe...
+Keyframe Assistant	Asisten Keyframe
+Convert Audio to Keyframes	Ubah Audio ke Keyframe
+Convert Expression to Keyframes	Ubah Ekspresi ke Keyframe
+Easy Ease	Easy Ease
+Easy Ease In	Perlambatan Masuk
+Easy Ease Out	Perlambatan Keluar
+Exponential Scale	Skala Eksponensial
+RPF Camera Import	Impor Kamera RPF
+Sequence Layers...	Urutkan Lapisan...
+Time-Reverse Keyframes	Balikkan Waktu Keyframe
+Animate Text	Animasikan Teks
+Enable Per-character 3D	Aktifkan 3D per Karakter
+Anchor Point	Titik Jangkar
+Position	Posisi
+Scale	Skala
+Skew	Kemiringan
+Rotation	Rotasi
+Opacity	Opasitas
+All Transform Properties	Semua Properti Transformasi
+Fill Color	Warna Isian
+RGB	RGB
+Brightness	Kecerahan
+Stroke Color	Warna Goresan
+Stroke Width	Lebar Goresan
+Tracking	Tracking
+Line Anchor	Jangkar Baris
+Line Spacing	Spasi Baris
+Character Offset	Offset Karakter
+Character Value	Nilai Karakter
+Blur	Blur
+Variable Font Axes	Sumbu Font Variabel
+Add Text Selector	Tambahkan Pemilih Teks
+Range	Rentang
+Wiggly	Bergelombang
+Expression	Ekspresi
+Remove All Text Animators	Hapus Semua Animator Teks
+Add Expression	Tambahkan Ekspresi
+Add Property to Essential Graphics	Tambahkan Properti ke Essential Graphics
+Separate Dimensions	Pisahkan Dimensi
+Track Camera	Lacak Kamera
+Warp Stabilizer VFX	Warp Stabilizer VFX
+Track Motion	Lacak Gerakan
+Stabilize Motion	Stabilkan Gerakan
+Track this Property	Lacak Properti Ini
+Reveal Properties with Keyframes	Tampilkan Properti dengan Keyframe
+Reveal Properties with Animation	Tampilkan Properti dengan Animasi
+Reveal All Modified Properties	Tampilkan Semua Properti yang Diubah
+View	Tampilan
+New Viewer	Penampil Baru
+Split with New Locked Viewer	Bagi dengan Penampil Terkunci Baru
+Zoom In	Perbesar
+Zoom Out	Perkecil
+Resolution	Resolusi
+Full	Penuh
+Half	Setengah
+Third	Sepertiga
+Quarter	Seperempat
+Custom...	Kustom...
+Use Display Color Management	Gunakan Manajemen Warna Layar
+Simulate Output	Simulasikan Output
+No Output Simulation	Tanpa Simulasi Output
+HDTV (Rec. 709)	HDTV (Rec. 709)
+SDTV NTSC	SDTV NTSC
+SDTV PAL	SDTV PAL
+Legacy Macintosh RGB (Gamma 1.8)	RGB Macintosh Lama (Gamma 1,8)
+Internet Standard RGB (sRGB)	RGB Standar Internet (sRGB)
+UHDTV (Rec. 2020)	UHDTV (Rec. 2020)
+Display P3	Display P3
+Linear (1.0 Gamma)	Linear (Gamma 1,0)
+My Custom RGB...	RGB Kustom Saya...
+Show Rulers	Tampilkan Penggaris
+Panel Background Color	Warna Latar Panel
+Black	Hitam
+Dark Gray	Abu-abu Tua
+Medium Gray (Default)	Abu-abu Sedang (Default)
+Light Gray	Abu-abu Muda
+White	Putih
+Custom	Kustom
+Select Custom Background Color...	Pilih Warna Latar Kustom...
+Show Guides	Tampilkan Panduan
+Snap to Guides	Lekatkan ke Panduan
+Lock Guides	Kunci Panduan
+Add Guide...	Tambahkan Panduan...
+Add Percentage Guide...	Tambahkan Panduan Persentase...
+Convert Guides to Percentage	Ubah Panduan ke Persentase
+Convert Guides to Pixels	Ubah Panduan ke Piksel
+Clear Guides	Hapus Panduan
+Import Guides...	Impor Panduan...
+Export Guides...	Ekspor Panduan...
+Show Grid	Tampilkan Kisi
+Snap to Grid	Lekatkan ke Kisi
+Snapping	Penjepretan
+View Options...	Opsi Tampilan...
+Show Layer Controls	Tampilkan Kontrol Lapisan
+Switch View Layout	Ganti Tata Letak Tampilan
+1 View	1 Tampilan
+2 Views	2 Tampilan
+4 Views	4 Tampilan
+Share View Options	Bagikan Opsi Tampilan
+Switch 3D View	Ganti Tampilan 3D
+Active Camera	Kamera Aktif
+Default	Default
+Left	Kiri
+Top	Atas
+Right	Kanan
+Bottom	Bawah
+Custom View 1	Tampilan Kustom 1
+Custom View 2	Tampilan Kustom 2
+Custom View 3	Tampilan Kustom 3
+Assign Shortcut to 3D View	Tetapkan Pintasan ke Tampilan 3D
+Switch to Last 3D View	Beralih ke Tampilan 3D Terakhir
+Look at Selected Layers	Lihat Lapisan Terpilih
+Look at All Layers	Lihat Semua Lapisan
+Go to Time...	Pergi ke Waktu...
+Enter Full Screen	Masuk ke Layar Penuh
+Window	Jendela
+Workspace	Ruang Kerja
+Review	Tinjau
+Learn	Pelajari
+Small Screen	Layar Kecil
+Standard	Standar
+All Panels	Semua Panel
+Effects	Efek
+Essential Graphics	Essential Graphics
+Minimal	Minimal
+Motion Tracking	Pelacakan Gerakan
+Paint	Lukis
+Undocked Panels	Panel Tidak Terpasang
+Reset to Saved Layout	Kembali ke Tata Letak Tersimpan
+Save Changes to this Workspace	Simpan Perubahan pada Ruang Kerja Ini
+Save as New Workspace...	Simpan sebagai Ruang Kerja Baru...
+Edit Workspaces...	Sunting Ruang Kerja...
+Assign Shortcut to Workspace	Tetapkan Pintasan ke Ruang Kerja
+Align	Rata
+Brushes	Kuas
+Character	Karakter
+Content-Aware Fill	Isi Berbasis Konten
+Effects & Presets	Efek & Preset
+Info	Info
+Video Scopes	Scope Video
+Mask Interpolation	Interpolasi Masker
+Media Browser	Penelusur Media
+Metadata	Metadata
+Motion Sketch	Sketsa Gerakan
+Paragraph	Paragraf
+Progress	Progres
+Properties	Properti
+Script Console	Konsol Skrip
+Smoother	Penghalus
+Tools	Alat
+Tracker	Pelacak
+Wiggler	Wiggler
+Flowchart	Bagan Alur
+Footage	Materi
+Project	Proyek
+Render Queue	Antrean Render
+Timeline	Linimasa
+Create Nulls From Paths	Buat Null dari Jalur
+VR Comp Editor	Editor Komposisi VR
+Help	Bantuan
+Pulso Help...	Bantuan Pulso...
+Scripting Help...	Bantuan Skrip...
+Expression Reference...	Referensi Ekspresi...
+Effect Reference...	Referensi Efek...
+Animation Presets...	Preset Animasi...
+Keyboard Shortcuts...	Pintasan Papan Ketik...
+In-App Tutorials...	Tutorial dalam Aplikasi...
+Online Tutorials...	Tutorial Daring...
+System Compatibility Report...	Laporan Kompatibilitas Sistem...
+Enable Logging	Aktifkan Pencatatan
+Reveal Logging File	Tampilkan Berkas Log
+Provide Feedback...	Kirim Masukan...
+Nodalia Website	Situs Web Nodalia
+Pulso Home Page	Beranda Pulso
+Pulso on GitHub	Pulso di GitHub
+Open Demo Project	Buka Proyek Demo
+Quick Set Anchor	Atur Jangkar Cepat
+Top Left	Kiri Atas
+Top Right	Kanan Atas
+Center	Tengah
+Bottom Left	Kiri Bawah
+Bottom Right	Kanan Bawah
+Un-precompose	Batalkan Pra-komposisi
+Install Effect Plug-in...	Pasang Plugin Efek...
+Install Effect Plug-in Bundle (Folder)...	Pasang Paket Plugin Efek (Folder)...
+Plug-in Library...	Pustaka Plugin...
+Click to sample color	Klik untuk mengambil warna
+Add to favorites	Tambahkan ke favorit
+Remove from favorites	Hapus dari favorit
+   OK   	   OK\s\s\s
+  Delete  	  Hapus\s\s
+ Open Auto-Save 	 Buka Simpan Otomatis\s
+(missing)	(hilang)
+360 View Orientation	Orientasi Tampilan 360°
+3:2 Pulldown: {}	Pulldown 3:2: {}
+A clean-room, open-source compositor for motion graphics and visual effects: native on macOS, Windows and Linux, and in the browser. Part of the Nodalia family of creative apps.	Kompositor sumber terbuka yang dikembangkan dengan metode clean-room untuk motion graphics dan efek visual: berjalan secara native di macOS, Windows, dan Linux, serta di peramban. Bagian dari keluarga aplikasi kreatif Nodalia.
+About Pulso	Tentang Pulso
+About...	Tentang...
+Active	Aktif
+Active Camera ({})	Kamera Aktif ({})
+Alpha	Alfa
+Adapt Feature On Every Frame	Sesuaikan Fitur di Setiap Bingkai
+Adaptive Sample Limit:	Batas Sampel Adaptif:
+Add Animator	Tambahkan Animator
+Add Comment	Tambahkan Komentar
+Add Formatting	Tambahkan Pemformatan
+Add Group	Tambahkan Grup
+Add Mirror	Tambahkan Cermin
+Add Selected As	Tambahkan Pilihan Sebagai
+Add a comment	Tambahkan komentar
+Add a shape, fill, stroke or path operation	Tambahkan bentuk, isian, goresan, atau operasi jalur
+Add to Composition	Tambahkan ke Komposisi
+Add to Favorites	Tambahkan ke Favorit
+Add:	Tambahkan:
+Adjust Exposure (stops)	Sesuaikan Eksposur (stop)
+Adjust composition duration to the time span of the selected layers	Sesuaikan durasi komposisi dengan rentang waktu lapisan terpilih
+Advanced	Lanjutan
+Advanced 3D	3D Lanjutan
+Align Layers to:	Sejajarkan Lapisan ke:
+All six face cameras turn together; the scene is not changed.	Keenam kamera sisi bergerak bersama; adegan tidak berubah.
+Anchor:	Jangkar:
+Aperture	Bukaan
+Appearance Mode	Mode Tampilan
+Apply Dimensions:	Terapkan Dimensi:
+Apply Motion To:	Terapkan Gerakan ke:
+Assign	Tetapkan
+Auto	Otomatis
+Auto-saves	Simpan otomatis
+Background Color:	Warna Latar:
+Blend Mode:	Mode Campuran:
+Blur Level	Tingkat Blur
+Boundary	Batas
+Browser Storage	Penyimpanan Peramban
+Browse…	Telusuri…
+Brush Dynamics	Dinamika Kuas
+Caching frames	Mencache bingkai
+Cancel	Batal
+Import Adobe After Effects Project	Impor Proyek Adobe After Effects
+Some parts of this project cannot be imported exactly (left out or changed):	Beberapa bagian proyek ini tidak dapat diimpor persis (dihilangkan atau diubah):
+Import Anyway	Tetap Impor
+Casts Shadows	Menghasilkan Bayangan
+Change Renderer…	Ubah Renderer…
+Changing a shortcut creates a custom preset; the default stays as it is.	Mengubah pintasan membuat preset kustom; preset bawaan tetap sama.
+Channel	Saluran
+Channel:	Saluran:
+Chapter:	Bab:
+Choose...	Pilih...
+Classic 3D	3D Klasik
+Clear list	Hapus daftar
+Click a key to see its commands.	Klik tombol untuk melihat perintahnya.
+Click above the bar to add an opacity stop, below it to add a color stop.	Klik di atas bilah untuk menambah henti opasitas, di bawahnya untuk menambah henti warna.
+Click adds a point (½ height = no change)	Klik menambahkan titik (½ tinggi = tanpa perubahan)
+Click adds a point; drag one off to remove	Klik menambahkan titik; seret keluar untuk menghapus
+Click to make this viewer active	Klik untuk mengaktifkan penampil ini
+Click to reveal the expression in the timeline	Klik untuk menampilkan ekspresi di linimasa
+Click to show the active composition here	Klik untuk menampilkan komposisi aktif di sini
+Click, then click in the Composition panel	Klik, lalu klik di panel Komposisi
+Clone Options	Opsi Kloning
+Clone Source Overlay:	Overlay Sumber Klon:
+Close Panel	Tutup Panel
+Close tutorial	Tutup tutorial
+Color Depth: {}	Kedalaman Warna: {}
+Color:	Warna:
+Colour map	Peta Warna
+Columns	Kolom
+Comment:	Komentar:
+Community	Komunitas
+Composition Name:	Nama Komposisi:
+Composition Settings ▸ 3D Renderer	Pengaturan Komposisi ▸ Renderer 3D
+Composition Settings…	Pengaturan Komposisi…
+Composition marker bin: drag a marker to the time ruler	Wadah penanda komposisi: seret penanda ke penggaris waktu
+Cone Angle	Sudut Kerucut
+Cone Feather	Bulu Kerucut
+Constrain Proportions	Batasi Proporsi
+Continuous (Lock Outgoing to Incoming)	Kontinu (samakan kecepatan keluar dengan masuk)
+Cue Point	Titik Cue
+Current Render	Render Saat Ini
+Dark	Gelap
+Dark Theme	Tema Gelap
+Darker	Lebih Gelap
+Default Output:	Output Default:
+Default: {}	Default: {}
+Defaults	Default
+Delete	Hapus
+Delete Selected Points	Hapus Titik yang Dipilih
+Delete selected project items	Hapus item proyek yang dipilih
+Delete this template	Hapus templat ini
+Depth of Field	Kedalaman Bidang
+Distribute Layers:	Distribusikan Lapisan:
+Don't Recover	Jangan Pulihkan
+Don't Save	Jangan Simpan
+Double-click a layer to open it in the Layer panel	Klik dua kali lapisan untuk membukanya di panel Lapisan
+Double-click footage in the Project panel to open it here	Klik dua kali materi di panel Proyek untuk membukanya di sini
+Double-click to edit the comment	Klik dua kali untuk menyunting komentar
+Download	Unduh
+Drag properties here from the timeline,\nor use Animation > Add Property to Essential Graphics.	Seret properti ke sini dari linimasa,\natau gunakan Animasi > Tambahkan Properti ke Essential Graphics.
+Drag to change	Seret untuk mengubah
+Drag to create a guide	Seret untuk membuat panduan
+Drag to slip the source	Seret untuk menggeser sumber
+Drop Frame	Drop Frame
+Edit Value…	Sunting Nilai…
+Remove Expression	Hapus Ekspresi
+Duration:	Durasi:
+Edit Gradient…	Sunting Gradasi…
+Edit Target: {}	Target Pengeditan: {}
+Pulso didn't quit normally last time.	Pulso tidak ditutup dengan normal terakhir kali.
+Effects & Presets options	Opsi Efek & Preset
+Copy Presets Folder Path	Salin Jalur Folder Preset
+Copy Source Path	Salin Jalur Sumber
+Effects: {}	Efek: {}
+EXR Bit Depth: {}	Kedalaman Bit EXR: {}
+EXR Compression: {}	Kompresi EXR: {}
+EXR Compression: {} (lossy)	Kompresi EXR: {} (lossy)
+EXR Compression: {} (uncompressed at float)	Kompresi EXR: {} (tanpa kompresi pada float)
+Empty folder	Folder kosong
+Enable Depth of Field	Aktifkan Kedalaman Bidang
+Enable Expression	Aktifkan Ekspresi
+Enhance	Tingkatkan
+Essential Properties — {}	Properti Esensial — {}
+Event	Peristiwa
+Export Template…	Ekspor Templat…
+Expression Language Menu	Menu Bahasa Ekspresi
+Expression pick whip: drag onto a property	Alat pemilih ekspresi: seret ke properti
+Expression:	Ekspresi:
+Eyedropper: click, then click in the Composition panel	Pipet: klik, lalu klik di panel Komposisi
+Falloff	Penurunan
+Falloff Distance	Jarak Penurunan
+Favorites	Favorit
+Field Render: {}	Render Bidang: {}
+Figures	Angka
+Fill Target	Target Isian
+Finished	Selesai
+Flowchart: {}	Bagan Alur: {}
+Focus Distance	Jarak Fokus
+Follow Feature Rotation and Scale	Ikuti Rotasi dan Skala Fitur
+Footage: {}	Materi: {}
+Format: {}	Format: {}
+Frame Aspect Ratio: {}	Rasio Aspek Bingkai: {}
+Frame Blending: {}	Pencampuran Bingkai: {}
+Frame Rate:	Frame Rate:
+Resolution:	Resolusi:
+Frame Render Time  {}ms	Waktu Render Bingkai  {}ms
+Frame Target:	Bingkai Target:
+Freeze	Bekukan
+Gradient Editor	Editor Gradasi
+Grid	Kisi
+Guide Layers: {}	Lapisan Panduan: {}
+Guides	Panduan
+Height:	Tinggi:
+Hide This	Sembunyikan Ini
+Histogram	Histogram
+Hold In Place	Tahan di Tempat
+Home	Beranda
+If Confidence is Below	Jika Keyakinan di Bawah
+Import and Add to Composition	Impor dan Tambahkan ke Komposisi
+Imported media	Media yang diimpor
+Influence:	Pengaruh:
+Install from File…	Pasang dari Berkas…
+Intensity	Intensitas
+Key: {}	Kunci: {}
+LEARN	PELAJARI
+Label Colors and Names:	Warna dan Nama Label:
+Label:	Label:
+Latest auto-save: {}	Simpan otomatis terakhir: {}
+Layer controls	Kontrol lapisan
+Layer:	Lapisan:
+Layer: {}	Lapisan: {}
+Leave all attributes in "{}"	Biarkan semua atribut di "{}"
+Licence: {}	Lisensi: {}
+Ligatures	Ligatur
+Light Theme	Tema Terang
+Light Type	Jenis Lampu
+Lighter	Lebih Terang
+Link Selected Property	Tautkan Properti Terpilih
+Location:	Lokasi:
+Lock Aspect Ratio to {}	Kunci Rasio Aspek ke {}
+Lock to Zoom	Kunci ke Zoom
+Locked: {} — {}	Terkunci: {} — {}
+Log:	Log:
+Loop (Trace Path)	Loop (Telusuri Jalur)
+MIT OR Apache-2.0 • Fonts: Inter, JetBrains Mono (OFL)	MIT OR Apache-2.0 • Font: Inter, JetBrains Mono (OFL)
+Magnification ratio popup	Popup rasio pembesaran
+Make Comp Size	Sesuaikan ke Ukuran Komposisi
+Masks	Masker
+Maximize Panel	Maksimalkan Panel
+Media Replacement	Penggantian Media
+Mesh:	Mesh:
+Diameter:	Diameter:
+Method Used: {}    Average Error: {} pixels	Metode Digunakan: {}    Galat Rata-rata: {} piksel
+Models folder: {}	Folder model: {}
+Modifiers:	Modifier:
+More	Lainnya
+More Nodalia apps	Aplikasi Nodalia lainnya
+More tutorials	Tutorial lainnya
+Motion Blur: {}	Buram Gerak: {}
+Motion Sketch: drag to record	Sketsa gerakan: seret untuk merekam
+Move Down	Pindah ke Bawah
+Move Up	Pindah ke Atas
+Move to Project Root	Pindahkan ke Akar Proyek
+Name	Nama
+Name:	Nama:
+Navigation	Navigasi
+New Comp from Selection	Komposisi Baru dari Pilihan
+Replace with Precomposition	Ganti dengan Pra-komposisi
+New Duration:	Durasi Baru:
+New composition name:	Nama komposisi baru:
+New from Render Queue item:	Baru dari item Antrean Render:
+New from Template	Baru dari Templat
+Next	Berikutnya
+Nice work. Pick another tutorial on the Home screen's Learn tab.	Kerja bagus. Pilih tutorial lain di tab Pelajari pada layar Beranda.
+No VR environments yet. Create one with Composition ▸ VR ▸ Create VR Environment…	Belum ada lingkungan VR. Buat satu dengan Komposisi ▸ VR ▸ Buat Lingkungan VR…
+No audio layer selected	Tidak ada lapisan audio yang dipilih
+No background jobs running	Tidak ada tugas latar belakang yang berjalan
+No composition markers	Tidak ada penanda komposisi
+No device list from this host; the system default output is used.	Host ini tidak memberikan daftar perangkat; keluaran default sistem digunakan.
+No layer selected	Tidak ada lapisan yang dipilih
+No matching effects or presets	Tidak ada efek atau preset yang cocok
+No matching fonts	Tidak ada font yang cocok
+Rescan Fonts	Pindai Ulang Font
+Variable fonts only	Hanya font variabel
+No nested compositions	Tidak ada komposisi bersarang
+No shortcut	Tanpa pintasan
+No unlocked layer selected	Tidak ada lapisan tak terkunci yang dipilih
+No video	Tanpa video
+Not applied: tick it in the list to add it.	Belum diterapkan: centang di daftar untuk menambahkannya.
+Not assigned	Belum ditetapkan
+Note: Shadows are only cast from layers with Cast Shadows enabled.	Catatan: Bayangan hanya dihasilkan dari lapisan dengan Menghasilkan Bayangan aktif.
+Notify	Beri Tahu
+OK	OK
+Offset:	Offset:
+On ({}) stop:	Saat ({}) berhenti:
+One-Node Camera	Kamera Satu Node
+Opacity:	Opasitas:
+Open Composition	Buka Komposisi
+used once	dipakai sekali
+used {} times	dipakai {} kali
+Compositions that use this item	Komposisi yang memakai item ini
+Open Last Saved Project	Buka Proyek Terakhir yang Disimpan
+Open New Composition	Buka Komposisi Baru
+Open Output	Buka Output
+Open a composition to build Essential Graphics	Buka komposisi untuk membuat Essential Graphics
+Open a composition to see its scopes	Buka komposisi untuk melihat scope-nya
+Open a composition to track motion.	Buka komposisi untuk melacak gerakan.
+Opus Tuning: {}	Penyetelan Opus: {}
+Original Duration:	Durasi Asli:
+Output Cycle: {}	Siklus Output: {}
+Output To:	Keluarkan Ke:
+Parameter Name:	Nama Parameter:
+Parent pick whip: drag onto a layer	Alat pemilih induk: seret ke lapisan
+Track Matte pick whip: drag onto a layer	Alat pemilih track matte: seret ke lapisan
+Pixel Aspect Ratio:	Rasio Aspek Piksel:
+Play/Stop	Putar/Berhenti
+Playing on Video Preview	Diputar di Pratinjau Video
+Post-Render Action: {}	Aksi Pasca-Render: {}
+Preserve frame rate when nested or in render queue	Pertahankan frame rate saat bersarang atau berada di antrean render
+Preserve resolution when nested	Pertahankan resolusi saat bersarang
+Preset	Preset
+Preset:	Preset:
+Presets	Preset
+Previous	Sebelumnya
+Primary:	Utama:
+Process Before Match	Proses Sebelum Pencocokan
+Profile: {}	Profil: {}
+Project color depth: click to cycle 8/16/32 bpc, Alt-click for Project Settings	Kedalaman warna proyek: klik untuk bergantian 8/16/32 bpc, Alt-klik untuk Pengaturan Proyek
+Project: {}	Proyek: {}
+Projects	Proyek
+Property pick whip: drag onto a property	Alat pemilih properti: seret ke properti
+Protected Region	Wilayah Terlindungi
+Proxy Use: {}	Penggunaan Proxy: {}
+Push All to Comp	Dorong Semua ke Komposisi
+Radius	Radius
+Rate Control: {}	Kontrol Laju: {}
+Recent	Terbaru
+Recording	Merekam
+Remove	Hapus
+Rename	Ganti Nama
+Render: {} ms  •  UI {} fps{}	Render: {} ms  •  UI {} fps{}
+Renderer:	Renderer:
+Request Persistent Storage	Minta Penyimpanan Persisten
+Reset Labels	Atur Ulang Label
+Reset Preset	Atur Ulang Preset
+Reset to Default	Kembalikan ke Default
+Resolution/Down Sample Factor Popup	Popup Resolusi/Faktor Down Sample
+Restore Panel Size	Pulihkan Ukuran Panel
+Revert All	Kembalikan Semua
+Roman Hanging Punctuation	Tanda Baca Gantung Romawi
+Roving:	Roving:
+Ruler zero point (drag to move, double-click to reset)	Titik nol penggaris (seret untuk memindah, klik ganda untuk mengatur ulang)
+Rulers	Penggaris
+Run	Jalankan
+Sample Format: {}	Format Sampel: {}
+Samples Per Frame:	Sampel per Bingkai:
+Save from #{}	Simpan dari #{}
+Saved {}	Tersimpan {}
+Script… (⌘/Ctrl+Enter runs)	Skrip… (⌘/Ctrl+Enter untuk menjalankan)
+Search commands or shortcuts	Cari perintah atau pintasan
+Select	Pilih
+Select a command to change its shortcut.	Pilih perintah untuk mengubah pintasannya.
+Select a layer to see its effects	Pilih lapisan untuk melihat efeknya
+Select a layer to see its properties	Pilih lapisan untuk melihat propertinya
+({}) Selected Objects	({}) Objek Terpilih
+Select a layer with a mask or shape path (or the path property), or Puppet pins.	Pilih lapisan dengan masker atau jalur bentuk (atau properti jalur), atau pin Puppet.
+Select a text layer	Pilih lapisan teks
+Select an item in the Project panel	Pilih item di panel Proyek
+Select animated properties to show them in the Graph Editor	Pilih properti beranimasi untuk menampilkannya di Graph Editor
+Select the leader pin, then Shift-click the pins that should trail it (hair, cloth, tails)	Pilih pin pemimpin, lalu Shift-klik pin yang harus mengikutinya (rambut, kain, ekor)
+Set Ground Plane and Origin	Atur Bidang Dasar dan Titik Asal
+Set Paint Colors to Black and White (D)	Atur Warna Lukis ke Hitam dan Putih (D)
+Settings	Pengaturan
+Settings Name:	Nama Pengaturan:
+Shadow Darkness	Kegelapan Bayangan
+Shadow Diffusion	Difusi Bayangan
+Shadows	Bayangan
+Shape…	Bentuk…
+Show	Tampilkan
+Show Layer Name	Tampilkan Nama Lapisan
+Show Source Name	Tampilkan Nama Sumber
+Show me	Tunjukkan caranya
+Show:	Tampilkan:
+Shutter Angle:	Sudut Rana:
+Shutter Phase:	Fase Rana:
+Size	Ukuran
+Skip	Lewati
+Snapping options	Opsi penjepretan
+Solo Supported Properties	Hanya Properti yang Didukung
+Solo Switches: {}	Sakelar Solo: {}
+Spacing:	Jarak:
+Spatial Interpolation:	Interpolasi Spasial:
+Speed:	Kecepatan:
+Start Timecode:	Timecode Awal:
+Start: {}   Duration: {}	Mulai: {}   Durasi: {}
+Step {} of {}: {}	Langkah {} dari {}: {}
+Stop	Berhenti
+Stop {} at {}°	Berhenti {} pada {}°
+Stored in: {}	Disimpan di: {}
+Stretch	Regangkan
+Stretch Factor:	Faktor Regang:
+Stylistic Sets	Set Stilistik
+Subpixel Positioning	Penempatan Subpiksel
+Swap Colors	Tukar Warna
+Swap Paint Colors (X)	Tukar Warna Lukis (X)
+Sync with System	Sinkron dengan Sistem
+System Default	Default Sistem
+Template name	Nama templat
+Template: {}\n{}	Templat: {}\n{}
+Temporal Interpolation:	Interpolasi Temporal:
+The Media Browser is not available here (use File ▸ Import)	Penelusur Media tidak tersedia di sini (gunakan Berkas ▸ Impor)
+The OpenEXR layer shown in red, green, blue and alpha	Lapisan OpenEXR ditampilkan dalam merah, hijau, biru, dan alfa
+The render queue is empty.	Antrean render kosong.
+These adjacent keyframes cannot interpolate because their stop counts differ.	Keyframe bersebelahan ini tidak dapat diinterpolasi karena jumlah hentinya berbeda.
+This ScriptUI panel has closed	Panel ScriptUI ini telah ditutup
+This change will create a new solid for this layer.	Perubahan ini akan membuat solid baru untuk lapisan ini.
+Time Stretch…	Regangkan Waktu…
+Time:	Waktu:
+Time: {}	Waktu: {}
+Title/Action Safe	Area Aman Judul/Aksi
+Title/action safe	Area aman judul/aksi
+Toggle Switches / Modes	Alihkan Sakelar / Mode
+Track Name:	Nama Trek:
+Trained models are available in the desktop app; the browser uses the classic engine.	Model terlatih tersedia di aplikasi desktop; peramban menggunakan mesin klasik.
+Transparency grid	Kisi transparansi
+Tutorial complete	Tutorial selesai
+Two-Node Camera	Kamera Dua Node
+Type	Jenis
+Type a command or effect…	Ketik perintah atau efek…
+URL:	URL:
+Undock Panel	Lepas Panel
+Move Panel to New Window	Pindahkan Panel ke Jendela Baru
+Move Panel to Main Window	Pindahkan Panel ke Jendela Utama
+Unfreeze	Cairkan
+Unlink {}	Lepas tautan {}
+Use this option to place the currently selected layers together into a new intermediate composition.	Gunakan opsi ini untuk menempatkan lapisan yang dipilih bersama-sama ke dalam komposisi perantara baru.
+VR Environments	Lingkungan VR
+Value:	Nilai:
+Selector: Range	Selektor: Rentang
+Selector: Wiggly	Selektor: Bergelombang
+Selector: Expression	Selektor: Ekspresi
+Property: {}	Properti: {}
+Variable Font Axes: {}	Sumbu Font Variabel: {}
+Video Codec: {}	Codec Video: {}
+View:	Tampilan:
+Welcome to Pulso	Selamat datang di Pulso
+Width:	Lebar:
+You can undo this.	Anda dapat mengurungkan ini.
+You can't undo this.	Anda tidak dapat mengurungkan ini.
+Your changes will be lost if you don't save them.	Perubahan Anda akan hilang jika tidak disimpan.
+Zoom	Zoom
+built-in	bawaan
+frames per second	bingkai per detik
+template name	nama templat
+{} x {}, {}MB per 8bpc frame	{} x {}, {}MB per bingkai 8bpc
+{} — coming soon	{} — segera hadir
+{} — double-click to open, {}-click to reveal	{} — klik dua kali untuk membuka, klik {} untuk menampilkan
+⌘/Ctrl-drag a pin to record its motion	⌘/Ctrl-seret pin untuk merekam geraknya
+▣ {}	▣ {}
+⚠ {} is used by:	⚠ {} digunakan oleh:
+3D Reference Axes	Sumbu Referensi 3D
+Affect all layers that use this solid	Terapkan ke semua lapisan yang memakai solid ini
+Choose grid and guide options	Pilih opsi kisi dan panduan
+Colorize	Pewarnaan
+Fit	Sesuaikan
+Fit up to 100%	Sesuaikan hingga 100%
+Only this layer uses this solid.	Hanya lapisan ini yang memakai solid ini.
+Proportional Grid	Kisi Proporsional
+Region of Interest	Area Minat
+Reset Exposure	Atur Ulang Eksposur
+Show Channel and Color Management Settings	Tampilkan Pengaturan Saluran dan Manajemen Warna
+Show Snapshot (hold)	Tampilkan Cuplikan (tahan)
+Take Snapshot	Ambil Cuplikan
+Toggle Mask and Shape Path Visibility	Alihkan Visibilitas Jalur Masker dan Bentuk
+Toggle Transparency Grid	Alihkan Kisi Transparansi
+16 bits per channel	16 bit per saluran
+32 bits per channel (float)	32 bit per saluran (float)
+8 bits per channel	8 bit per saluran
+Adaptive Resolution	Resolusi Adaptif
+Adobe-style built-in	Bawaan gaya Adobe
+Current Settings	Pengaturan Saat Ini
+Disable Per-character 3D	Nonaktifkan 3D per Karakter
+Fast Draft	Draf Cepat
+Fast Previews (Draft 3D, Faster Effects)	Pratinjau Cepat (Draf 3D, Efek Lebih Cepat)
+Import Image Sequence	Impor Urutan Gambar
+Import PDF / Illustrator File	Impor Berkas PDF / Illustrator
+Import Photoshop File	Impor Berkas Photoshop
+Interpret Unlabeled Alpha As	Tafsirkan Alfa Tanpa Label sebagai
+Report an Issue	Laporkan Masalah
+GPU Acceleration ({})	Akselerasi GPU ({})
+Software Rendering	Render Perangkat Lunak
+OCIO (built-in ACES config)	OCIO (konfigurasi ACES bawaan)
+Off (Final Quality)	Mati (Kualitas Final)
+OpenGL (compatibility)	OpenGL (kompatibilitas)
+Opus Bitrate: {} kbps	Bitrate Opus: {} kbps
+RGB Straight	RGB Lurus
+Tone map	Pemetaan nada
+Use In-Window Menu Bar on macOS	Gunakan Bilah Menu di Jendela pada macOS
+sRGB IEC61966-2.1 (default)	sRGB IEC61966-2.1 (default)
+Open Project…	Buka Proyek…
+Pulso home page	Beranda Pulso
+Motion graphics and visual effects · version {}	Motion graphics dan efek visual · versi {}
+New Composition	Komposisi Baru
+Import Footage…	Impor Materi…
+Filter recent files	Saring berkas terbaru
+NAME	NAMA
+OPENED	DIBUKA
+SIZE	UKURAN
+KIND	JENIS
+Your recent files will show here	Berkas terbaru Anda akan tampil di sini
+Create a new project, or open the demo project to look around.	Buat proyek baru, atau buka proyek demo untuk melihat-lihat.
+No recent files match the filter	Tidak ada berkas terbaru yang cocok dengan saringan
+Try another name or folder.	Coba nama atau folder lain.
+Just now	Baru saja
+Yesterday	Kemarin
+{} minute ago	{} menit lalu
+{} minutes ago	{} menit lalu
+{} hour ago	{} jam lalu
+{} hours ago	{} jam lalu
+{} day ago	{} hari lalu
+{} days ago	{} hari lalu
+Pulso project	Proyek Pulso
+After Effects project	Proyek After Effects
+Lottie animation	Animasi Lottie
+General	Umum
+Language	Bahasa
+Levels of Undo	Tingkat Urung
+Path Point and Handle Size	Ukuran Titik Jalur dan Handel
+Recent Projects Shown	Jumlah Proyek Terbaru yang Ditampilkan
+Options	Opsi
+Show Tool Tips	Tampilkan Tooltip
+Create Layers at Composition Start Time	Buat Lapisan pada Waktu Mulai Komposisi
+Switches Affect Nested Comps	Sakelar Memengaruhi Komposisi Bersarang
+Default Spatial Interpolation to Linear	Interpolasi Spasial Default ke Linear
+Preserve Constant Vertex and Feather Point Count when Editing Masks	Pertahankan Jumlah Simpul dan Titik Feather Konstan saat Mengedit Masker
+Synchronize Time of All Related Items	Sinkronkan Waktu Semua Item Terkait
+Expression Pick Whip Writes Compact English	Alat Pemilih Ekspresi Menulis Bahasa Inggris Ringkas
+Create Split Layers Above Original Layer	Buat Lapisan Terbagi di Atas Lapisan Asli
+Use System Color Picker	Gunakan Pemilih Warna Sistem
+Pulso always uses its own colour picker (the same on every platform and the web).	Pulso selalu menggunakan pemilih warnanya sendiri (sama di setiap platform dan web).
+Startup & Repair	Mulai & Perbaikan
+Show Home Screen When Launching	Tampilkan Layar Beranda saat Membuka Aplikasi
+Show the Loading Banner	Tampilkan Spanduk Pemuatan
+Keep the banner on screen	Biarkan spanduk tetap di layar
+Until the app is ready	Sampai aplikasi siap
+At least 1 s	Minimal 1 detik
+At least 2 s	Minimal 2 detik
+At least 3 s	Minimal 3 detik
+At least 5 s	Minimal 5 detik
+Starting…	Memulai…
+Show Home Screen When Opening a Project	Tampilkan Layar Beranda saat Membuka Proyek
+Offer to Open the Latest Auto-Save After a Crash	Tawarkan Membuka Simpan Otomatis Terbaru Setelah Crash
+Window Graphics	Grafis Jendela
+Automatic	Otomatis
+Window Graphics applies from the next launch. When the graphics driver stops Pulso as its window opens, the next launch switches to OpenGL.	Grafis Jendela berlaku mulai peluncuran berikutnya. Jika driver grafis menghentikan Pulso saat jendelanya dibuka, peluncuran berikutnya beralih ke OpenGL.
+Repair	Perbaiki
+Reset Settings	Atur Ulang Pengaturan
+Reset Keyboard Shortcuts	Atur Ulang Pintasan Papan Ketik
+Empty Disk Cache	Kosongkan Cache Disk
+New Project Loads Template	Proyek Baru Memuat Templat
+Template Project	Proyek Templat
+Auto-Save	Simpan Otomatis
+Automatically Save Projects	Simpan Proyek Secara Otomatis
+Save Every	Simpan Setiap
+Minutes	Menit
+Maximum Project Versions	Jumlah Maksimum Versi Proyek
+Auto-Save Location	Lokasi Simpan Otomatis
+Next to Project	Di Sebelah Proyek
+Custom Location	Lokasi Kustom
+Save When Starting Render Queue	Simpan saat Memulai Antrean Render
+Save Now	Simpan Sekarang
+Motion Path	Jalur Gerakan
+All Keyframes	Semua Keyframe
+No Motion Path	Tanpa Jalur Gerakan
+No More Than (Seconds)	Tidak Lebih dari (Detik)
+No More Than (Keyframes)	Tidak Lebih dari (Keyframe)
+Seconds	Detik
+Keyframes	Keyframe
+Display	Tampilan
+Show Rendering Progress in Info Panel and Flowchart	Tampilkan Progres Render di Panel Info dan Bagan Alur
+Hardware Accelerate Composition, Layer and Footage Panels	Akselerasi Perangkat Keras untuk Panel Komposisi, Lapisan, dan Materi
+Panels are always drawn by the GPU (wgpu).	Panel selalu digambar oleh GPU (wgpu).
+Previews	Pratinjau
+Adaptive Resolution Limit	Batas Resolusi Adaptif
+Show Internal Wireframes	Tampilkan Kerangka Kawat Internal
+Viewer Zoom Quality	Kualitas Zoom Penampil
+Faster	Lebih Cepat
+More Accurate	Lebih Akurat
+Display Color Space	Ruang Warna Tampilan
+GPU Information...	Informasi GPU...
+Appearance	Tampilan
+UI Scale	Skala UI
+Labels and Colors	Label dan Warna
+Use Label Color for Layer Handles and Paths	Gunakan Warna Label untuk Handel dan Jalur Lapisan
+Use Label Color for Related Tabs	Gunakan Warna Label untuk Tab Terkait
+Cycle Mask Colors	Ganti Warna Masker
+Use Gradients	Gunakan Gradasi
+Menu Bar	Bilah Menu
+Grids & Guides	Kisi & Panduan
+Gridline Every	Garis Kisi Setiap
+Subdivisions	Subdivisi
+Style	Gaya
+Lines	Garis
+Dashed Lines	Garis Putus-putus
+Dots	Titik
+Horizontal	Horizontal
+Vertical	Vertikal
+Safe Margins	Margin Aman
+Action-safe	Aman Aksi
+Title-safe	Aman Judul
+Labels	Label
+Text Engine	Mesin Teks
+Latin	Latin
+South Asian and Middle Eastern	Asia Selatan dan Timur Tengah
+Show Font Preview	Tampilkan Pratinjau Font
+Number of Recent Fonts to Display	Jumlah Font Terbaru yang Ditampilkan
+Show Font Names in English	Tampilkan Nama Font dalam Bahasa Inggris
+Still Footage	Materi Diam
+Length of Composition	Panjang Komposisi
+Duration (Seconds)	Durasi (Detik)
+Still Duration	Durasi Gambar Diam
+Sequence Footage	Materi Urutan
+Report Missing Frames	Laporkan Bingkai yang Hilang
+Automatically Reload Footage	Muat Ulang Materi Secara Otomatis
+Non-Sequence Footage	Materi Bukan Urutan
+All Footage	Semua Materi
+Ask User	Tanya Pengguna
+Guess	Tebak
+Ignore	Abaikan
+Straight	Lurus
+Premultiplied	Premultiplied
+Default Drag Import As	Impor Seret sebagai Default
+Composition - Retain Layer Sizes	Komposisi - Pertahankan Ukuran Lapisan
+Default Output Folder	Folder Output Default
+Segment Sequences	Segmentasi Urutan
+Files per Segment	Berkas per Segmen
+files	berkas
+Segment Movie Files	Segmentasi Berkas Film
+Segment Size	Ukuran Segmen
+Append Bit Depth to File Name	Tambahkan Kedalaman Bit ke Nama Berkas
+Audio Hardware	Perangkat Keras Audio
+Preview Sample Rate	Sample Rate Pratinjau
+Audio Output Mapping	Pemetaan Keluaran Audio
+channel	saluran
+Disk	Disk
+Disk Cache	Cache Disk
+Enable Disk Cache	Aktifkan Cache Disk
+Maximum Disk Cache Size	Ukuran Maksimum Cache Disk
+Disk Cache Folder	Folder Cache Disk
+Media Cache	Cache Media
+Database and Cache Folder	Folder Basis Data dan Cache
+Conformed Audio Folder	Folder Audio Terkonversi
+Memory & CPU	Memori & CPU
+RAM Reserved for Other Applications	RAM yang Disediakan untuk Aplikasi Lain
+Cache Budgets	Anggaran Cache
+Layer Cache	Cache Lapisan
+Footage Frame Cache	Cache Bingkai Materi
+Preview (RAM) Cache	Cache Pratinjau (RAM)
+Reduce Cache Size When System Is Low on Memory	Kurangi Ukuran Cache Saat Memori Sistem Hampir Habis
+GPU Frames Rendered at Once	Bingkai GPU yang Dirender Sekaligus
+Enable Video Preview Output	Aktifkan Keluaran Pratinjau Video
+Video Device	Perangkat Video
+Floating Window	Jendela Mengambang
+Full Screen	Layar Penuh
+Video Output During Playback	Keluaran Video Saat Pemutaran
+Mirror on Computer Monitor	Cerminkan di Monitor Komputer
+Disable Video Output When in Background	Nonaktifkan Keluaran Video Saat di Latar Belakang
+Default 3D Renderer	Renderer 3D Default
+Show 3D Reference Axes	Tampilkan Sumbu Referensi 3D
+Extended Viewer	Penampil Diperluas
+Realtime Shadows in Draft	Bayangan Real-time pada Draf
+Scripting & Expressions	Skrip & Ekspresi
+Application Scripting	Skrip Aplikasi
+Allow Scripts to Write Files and Access Network	Izinkan Skrip Menulis Berkas dan Mengakses Jaringan
+Warn User When Executing Files	Peringatkan Pengguna Saat Menjalankan Berkas
+Enable JavaScript Debugger	Aktifkan Debugger JavaScript
+Expressions Editor	Editor Ekspresi
+Font Size	Ukuran Font
+Syntax Highlighting	Penyorotan Sintaksis
+Line Numbers	Nomor Baris
+Auto-complete	Pelengkapan Otomatis
+Bracket Matching	Pencocokan Tanda Kurung
+Word Wrap	Pembungkusan Kata
+Show Expression Error Banner	Tampilkan Banner Galat Ekspresi
+Expressions use the JavaScript engine. Script errors report their file and line in the Script Console; there is no step debugger.	Ekspresi menggunakan mesin JavaScript. Galat skrip menampilkan berkas dan barisnya di Konsol Skrip; tidak ada debugger langkah demi langkah.
+Roto Brush	Roto Brush
+Segmentation Model	Model Segmentasi
+Roto Brush 2.0 and 3.0 use the model chosen here (Version 1.0 always uses the classic engine). Models are open source, downloaded only when you ask, and checked against their published SHA-256.	Roto Brush 2.0 dan 3.0 menggunakan model yang dipilih di sini (Versi 1.0 selalu menggunakan mesin klasik). Model bersifat sumber terbuka, hanya diunduh saat Anda memintanya, dan diperiksa dengan SHA-256 yang dipublikasikan.
+Face Tracking	Pelacakan Wajah
+Face Model	Model Wajah
+Face tracking in the Tracker panel (Outline Only and Detailed Features) uses the model chosen here. Models are open source, downloaded only when you ask, and checked against their published SHA-256.	Pelacakan wajah di panel Pelacak (Hanya Garis Besar dan Fitur Detail) menggunakan model yang dipilih di sini. Model bersifat sumber terbuka, hanya diunduh saat Anda memintanya, dan diperiksa dengan SHA-256 yang dipublikasikan.
+Match System	Ikuti Sistem
+Stored, but not used by Pulso yet	Tersimpan, tetapi belum digunakan oleh Pulso
+Total Offset	Offset Total
+Per Layer	Per Lapisan
+Track	Lacak
+Selection Tool	Alat Seleksi
+Hand Tool	Alat Tangan
+Zoom Tool	Alat Zoom
+Orbit Around Cursor Tool	Alat Orbit di Sekitar Kursor
+Pan Under Cursor Tool	Alat Geser di Bawah Kursor
+Dolly Towards Cursor Tool	Alat Dolly ke Arah Kursor
+Rotation Tool	Alat Rotasi
+Pan Behind (Anchor Point) Tool	Alat Geser Belakang (Titik Jangkar)
+Rectangle Tool	Alat Persegi Panjang
+Rounded Rectangle Tool	Alat Persegi Panjang Membulat
+Ellipse Tool	Alat Elips
+Polygon Tool	Alat Poligon
+Star Tool	Alat Bintang
+Pen Tool	Alat Pena
+Add Vertex Tool	Alat Tambah Simpul
+Delete Vertex Tool	Alat Hapus Simpul
+Convert Vertex Tool	Alat Ubah Simpul
+Mask Feather Tool	Alat Bulu Masker
+Horizontal Type Tool	Alat Teks Horizontal
+Vertical Type Tool	Alat Teks Vertikal
+Brush Tool	Alat Kuas
+Clone Stamp Tool	Alat Stempel Klon
+Eraser Tool	Alat Penghapus
+Roto Brush Tool	Alat Roto Brush
+Refine Edge Tool	Alat Perhalus Tepi
+Object Matte Tool	Alat Matte Objek
+Puppet Position Pin Tool	Alat Pin Posisi Puppet
+Puppet Starch Pin Tool	Alat Pin Kaku Puppet
+Puppet Bend Pin Tool	Alat Pin Tekuk Puppet
+Puppet Advanced Pin Tool	Alat Pin Lanjutan Puppet
+Puppet Overlap Pin Tool	Alat Pin Tumpang Tindih Puppet
+Shortcut	Pintasan
+Play From	Putar Dari
+Force alphabetical order	Paksa urutan abjad
+Frame rate (fps)	Laju bingkai (fps)
+Import Kind	Jenis Impor
+Delay (s)	Tunda (detik)
+Amount (%)	Jumlah (%)
+Cascade (farther pins trail longer)	Berjenjang (pin yang lebih jauh tertinggal lebih lama)
+Speed (%)	Kecepatan (%)
+Use Draft Deformation	Gunakan Deformasi Draf
+Show Mesh	Tampilkan Mesh
+Scale X (%)	Skala X (%)
+Scale Y (%)	Skala Y (%)
+Rotation (degrees)	Rotasi (derajat)
+Move X	Pindah X
+Move Y	Pindah Y
+Position (pixels)	Posisi (piksel)
+Position (percent of the composition)	Posisi (persen dari komposisi)
+Use Dimensions From	Gunakan Dimensi Dari
+Still Duration (seconds)	Durasi Gambar Diam (detik)
+Sequence Layers	Urutkan Lapisan
+Duration (seconds)	Durasi (detik)
+Matte color (premultiplied)	Warna matte (premultiplied)
+Invert Alpha	Balikkan Alfa
+Assume this frame rate	Anggap frame rate ini
+Separate Fields	Pisahkan Bidang
+Pixel Aspect Ratio	Rasio Aspek Piksel
+Loop (times)	Ulangi (kali)
+Assign Profile	Tetapkan Profil
+Preserve RGB	Pertahankan RGB
+Interpret As Linear Light	Tafsirkan sebagai Cahaya Linear
+Start Timecode	Timecode Awal
+Override Start	Timpa Awal
+Time display style	Gaya tampilan waktu
+Color engine	Mesin warna
+Working space	Ruang kerja
+Working gamma	Gamma kerja
+Linearize working space	Linearkan ruang kerja
+Blend colors using 1.0 gamma	Campurkan warna dengan gamma 1.0
+Output color space	Ruang warna keluaran
+Video rendering and effects	Rendering dan efek video
+Time Span	Rentang Waktu
+Blur (pixels before auto-trace)	Blur (piksel sebelum lacak otomatis)
+Tolerance (pixels)	Toleransi (piksel)
+Threshold (%)	Ambang (%)
+Minimum Area (pixels)	Area Minimum (piksel)
+Corner Roundness (%)	Kebulatan Sudut (%)
+Apply To New Layer	Terapkan ke Lapisan Baru
+Sensitivity threshold (0–1, lower finds more)	Ambang sensitivitas (0–1, makin rendah makin banyak yang ditemukan)
+Time field (empty: automatic)	Kolom waktu (kosong: otomatis)
+Video start (ISO date-time, hh:mm:ss, timecode; empty: file date)	Awal video (tanggal-waktu ISO, hh:mm:ss, timecode; kosong: tanggal berkas)
+First sample at (comp seconds)	Sampel pertama pada (detik komposisi)
+Frame rate	Frame rate
+Color (#rrggbb)	Warna (#rrggbb)
+Embed footage files	Sematkan berkas materi
+Embed up to (MB)	Sematkan hingga (MB)
+Orient Along Path	Orientasikan Sepanjang Jalur
+Orient Towards Camera	Orientasikan ke Kamera
+Orient Towards Point of Interest	Orientasikan ke Titik Minat
+Single Composition	Komposisi Tunggal
+Multiple Compositions	Beberapa Komposisi
+Dissolve Front Layer	Dissolve Lapisan Depan
+Cross Dissolve Front and Back Layers	Cross Dissolve Lapisan Depan dan Belakang
+Interpret Straight - Unmatted	Tafsirkan Lurus - Tanpa Matte
+Interpret Premultiplied - Matted With Color	Tafsirkan Premultiplied - Dengan Matte Warna
+Upper Field First	Bidang Atas Dahulu
+Lower Field First	Bidang Bawah Dahulu
+Rec. 2020	Rec. 2020
+Use Source File Timecode	Gunakan Timecode Berkas Sumber
+Feet + Frames (35mm)	Kaki + Bingkai (35mm)
+Feet + Frames (16mm)	Kaki + Bingkai (16mm)
+Current Frame	Bingkai Saat Ini
+Work Area	Area Kerja
+Create Markers	Buat Penanda
+Split Layers	Pisahkan Lapisan
+Split and Precompose	Pisahkan dan Pra-komposisi
+All layers	Semua lapisan
+None (leave them out)	Tidak ada (kecualikan)
+Nested sequences	Urutan bersarang
+Solid…	Solid…
+Light…	Lampu…
+Camera…	Kamera…
+Layer Settings…	Pengaturan Lapisan…
+Pre-compose…	Pra-komposisi…
+Continuous Bezier	Bezier Kontinu
+Auto Bezier	Bezier Otomatis
+Lock To Time	Kunci ke Waktu
+Rove Across Time	Geser Melintasi Waktu
+Animate:	Animasikan:
+Add property or selector	Tambahkan properti atau selektor
+Animate text	Animasikan teks
+Fill Color: RGB	Warna Isian: RGB
+Fill Color: Hue	Warna Isian: Hue
+Fill Color: Saturation	Warna Isian: Saturasi
+Fill Color: Brightness	Warna Isian: Kecerahan
+Fill Color: Opacity	Warna Isian: Opasitas
+Stroke Color: RGB	Warna Goresan: RGB
+Stroke Color: Hue	Warna Goresan: Hue
+Stroke Color: Saturation	Warna Goresan: Saturasi
+Stroke Color: Brightness	Warna Goresan: Kecerahan
+Stroke Color: Opacity	Warna Goresan: Opasitas
+Front: Color	Depan: Warna
+Bevel: Color	Bevel: Warna
+Side: Color	Samping: Warna
+Back: Color	Belakang: Warna
+ScriptUI Panel	Panel ScriptUI
+Media Duration	Durasi Media
+Frame Rate	Frame Rate
+Overlays	Overlay
+Layer Controls	Kontrol Lapisan
+Loop	Loop
+Cache Before Playback	Cache Sebelum Pemutaran
+Pre-roll	Pra-roll
+Post-roll	Pasca-roll
+If caching, play cached frames	Jika sedang caching, putar bingkai yang sudah di-cache
+File Path	Jalur Berkas
+Create a new Folder	Buat folder baru
+Create a new Composition	Buat komposisi baru
+First Frame	Bingkai Pertama
+Previous Frame	Bingkai Sebelumnya
+Next Frame	Bingkai Berikutnya
+Last Frame	Bingkai Terakhir
+Nodalia website	Situs web Nodalia
+Source code on GitHub	Kode sumber di GitHub
+3D Renderer	Renderer 3D
+Composition Settings	Pengaturan Komposisi
+Preset Name	Nama Preset
+Save Preset…	Simpan Preset…
+Delete Preset	Hapus Preset
+Lock Aspect Ratio	Kunci Rasio Aspek
+Frame Rate presets	Preset Frame Rate
+Background Color	Warna Latar
+Basic	Dasar
+Shutter Angle	Sudut Rana
+Shutter Phase	Fase Rana
+Samples Per Frame	Sampel per Bingkai
+Adaptive Sample Limit	Batas Sampel Adaptif
+X and Y	X dan Y
+X only	Hanya X
+Y only	Hanya Y
+Warp Stabilizer	Warp Stabilizer
+Motion Source:	Sumber Gerakan:
+Current Track:	Lacak Saat Ini:
+Track Type:	Jenis Lacak:
+Motion Target:	Target Gerakan:
+Track Mask:	Masker Lacak:
+Analyze forward	Analisis maju
+Analyze backward	Analisis mundur
+Continue Tracking	Lanjutkan Pelacakan
+Stop Tracking	Hentikan Pelacakan
+Adapt Feature	Sesuaikan Fitur
+Extrapolate Motion	Ekstrapolasi Gerakan
+Attach Point	Titik Lampiran
+Track Name	Nama Lacak
+Motion Tracker Options	Opsi Pelacak Gerakan
+Motion Tracker Apply Options	Opsi Terapkan Pelacak Gerakan
+Edit Value Graph	Sunting Grafik Nilai
+Edit Speed Graph	Sunting Grafik Kecepatan
+Show Reference Graph	Tampilkan Grafik Referensi
+Auto-Select Graph Type (speed graph for spatial properties, else value graph)	Pilih Otomatis Jenis Grafik (grafik kecepatan untuk properti spasial, selainnya grafik nilai)
+Auto-zoom graph height	Zoom otomatis tinggi grafik
+Fit all graphs to view	Sesuaikan semua grafik ke tampilan
+Fit selection to view	Sesuaikan pilihan ke tampilan
+Snap (key drags snap to the current time and other keys)	Penjepretan (keyframe yang diseret menjepret ke waktu saat ini dan keyframe lain)
+Show Transform Box when multiple keys are selected	Tampilkan Kotak Transformasi saat beberapa keyframe dipilih
+Separate Dimensions (Position)	Pisahkan Dimensi (Posisi)
+Convert selected keyframes to Hold	Ubah keyframe terpilih menjadi Tahan
+Convert selected keyframes to Linear	Ubah keyframe terpilih menjadi Linear
+Convert selected keyframes to Auto Bezier	Ubah keyframe terpilih menjadi Bezier Otomatis
+Easy Ease (F9)	Perlambatan Halus (F9)
+Easy Ease In (Shift+F9)	Perlambatan Masuk (Shift+F9)
+Easy Ease Out (Ctrl+Shift+F9)	Perlambatan Keluar (Ctrl+Shift+F9)
+Spatial Path	Jalur Spasial
+Temporal Path	Jalur Temporal
+All the Same	Semua Sama
+All Independently	Semua Terpisah
+Noise Type:	Jenis Noise:
+Apply To:	Terapkan ke:
+Temporal Graph	Grafik Temporal
+Keyframe Rate:	Frekuensi Keyframe:
+Capture speed at:	Tangkap kecepatan pada:
+Start Capture	Mulai Tangkap
+Cancel Capture	Batalkan Tangkap
+Small Caps	Small Caps
+All Small Caps	Semua Small Caps
+Superscript / Superior	Superskrip / Superior
+Subscript / Inferior	Subskrip / Inferior
+Standard Ligatures	Ligatur Standar
+Discretionary Ligatures	Ligatur Diskresioner
+Contextual Alternates	Alternatif Kontekstual
+Stylistic Alternates	Alternatif Stilistik
+Titling Alternates	Alternatif Judul
+Default Figure Style	Gaya Angka Default
+Tabular Lining	Lining Tabular
+Proportional Oldstyle	Oldstyle Proporsional
+Proportional Lining	Lining Proporsional
+Tabular Oldstyle	Oldstyle Tabular
+Fill Over Stroke	Isi di Atas Goresan
+Stroke Over Fill	Goresan di Atas Isi
+Stroke order	Urutan goresan
+Single-line Composer	Penyusun Satu Baris
+Every-line Composer	Penyusun Setiap Baris
+Text direction	Arah teks
+Recently Used	Baru Digunakan
+User Presets	Preset Pengguna
+Remove from Favorites	Hapus dari Favorit
+Show Animation Presets	Tampilkan Preset Animasi
+    Refresh List	    Segarkan Daftar
+    Clear Recently Used	    Bersihkan Baru Digunakan
+Show 32 bpc Effects Only	Tampilkan Efek 32 bpc Saja
+Show GPU Accelerated Effects Only	Tampilkan Efek yang Dipercepat GPU Saja
+Show Effects for All Color Depths	Tampilkan Efek untuk Semua Kedalaman Warna
+* Animation Presets	* Preset Animasi
+Select a layer to apply to	Pilih lapisan untuk menerapkan
+Search effects and presets	Cari efek dan preset
+Building waveform…	Membangun bentuk gelombang…
+No effects. Drag one from Effects & Presets.	Tidak ada efek. Seret satu dari Efek & Preset.
+Click the ring to add a colour; Alt-click a stop (or drag it off) to remove it	Klik cincin untuk menambah warna; Alt-klik henti (atau seret keluar) untuk menghapusnya
+Start from a ready-made project. Opening a template makes an untitled copy.	Mulai dari proyek siap pakai. Membuka templat akan membuat salinan tanpa judul.
+Square Pixels	Piksel Persegi
+Alpha Expansion:	Ekspansi Alfa:
+Fill Method:	Metode Isi:
+Edge Blend	Campuran Tepi
+Entire Duration	Seluruh Durasi
+Reference Frame:	Bingkai Referensi:
+Use Current Time	Gunakan Waktu Saat Ini
+Generate Fill Layer	Buat Lapisan Isi
+Lighting Correction:	Koreksi Pencahayaan:
+Create Text and Camera	Buat Teks dan Kamera
+Create Solid and Camera	Buat Solid dan Kamera
+Create Null and Camera	Buat Null dan Kamera
+Create Shadow Catcher, Camera and Light	Buat Penangkap Bayangan, Kamera, dan Lampu
+Unable to solve camera	Kamera tidak dapat diselesaikan
+Waiting to solve	Menunggu untuk diselesaikan
+Create Camera	Buat Kamera
+track point	titik lacak
+Ruler zero point	Titik nol penggaris
+Vertical ruler	Penggaris vertikal
+Horizontal ruler	Penggaris horizontal
+Viewer controls	Kontrol penampil
+Resolution/Down Sample Factor	Resolusi/Faktor Down Sample
+Adjust Exposure	Sesuaikan Eksposur
+Snapshot taken	Cuplikan diambil
+Fast Previews	Pratinjau Cepat
+3D View	Tampilan 3D
+Current time	Waktu saat ini
+Layer Transform	Transformasi Lapisan
+Reset Transform	Atur Ulang Transformasi
+Text Animation	Animasi Teks
+Tool Creates Shape	Alat membuat bentuk
+Tool Creates Mask	Alat membuat masker
+Blend Mode	Mode Campuran
+Show mesh	Tampilkan mesh
+Record Options...	Opsi Rekam...
+Apply	Terapkan
+Analyze	Analisis
+Add Point	Tambah Titik
+Remove Point	Hapus Titik
+Render	Render
+Save Current as Template…	Simpan Saat Ini sebagai Templat…
+New Composition From Footage	Komposisi Baru dari Materi
+All	Semua
+Available	Tersedia
+Missing	Hilang
+Filter by footage status	Saring berdasarkan status materi
+Search project	Cari proyek
+Search	Cari
+(no composition)	(tanpa komposisi)
+per second	per detik
+Waveform	Bentuk gelombang
+steps	langkah
+GPU Acceleration (no GPU: software)	Akselerasi GPU (tanpa GPU: perangkat lunak)
+Export Scene to Blender...	Ekspor Adegan ke Blender...
+A built-in preset has this name	Preset bawaan memakai nama ini
+Cannot import dropped files: {}	Tidak dapat mengimpor berkas yang dijatuhkan: {}
+Cannot open dropped project {}: {}	Tidak dapat membuka proyek yang dijatuhkan {}: {}
+Imported footage has an unlabeled alpha channel: choose how to interpret it in File ▸ Interpret Footage ▸ Main…	Materi yang diimpor memiliki saluran alfa tanpa label: pilih cara menafsirkannya di Berkas ▸ Tafsirkan Materi ▸ Utama…
+Skipped {} more file(s) while a dialog is open; import them again after it	Melewati {} berkas lagi saat dialog terbuka; impor lagi setelah dialog ditutup
+Click in the Composition panel to sample text {}	Klik di panel Komposisi untuk mengambil teks {}
+Click to sample text {}	Klik untuk mengambil teks {}
+Comment of {}: {}	Komentar {}: {}
+Drop file to import	Jatuhkan berkas untuk mengimpor
+Drop {} files to import	Jatuhkan {} berkas untuk mengimpor
+Label of {}: {}	Label {}: {}
+Only one project can be opened per drop; skipped {} more	Hanya satu proyek yang dapat dibuka per jatuhan; {} lainnya dilewati
+Original color: click to go back to it	Warna asli: klik untuk kembali ke warna ini
+Project color depth: {}	Kedalaman warna proyek: {}
+Replaces your preset with this name	Menggantikan preset Anda dengan nama ini
+Resize floating panel	Ubah ukuran panel mengambang
+Skipped {} dropped file(s) without a local path. Use File ▸ Import ▸ File…	Melewati {} berkas yang dijatuhkan tanpa jalur lokal. Gunakan Berkas ▸ Impor ▸ Berkas…
+Sort by {}	Urutkan menurut {}
+Sort by {}, {}	Urutkan menurut {}, {}
+Video preview is off (Preview panel): audio only	Pratinjau video mati (panel Pratinjau): hanya audio
+Video preview off: audio only	Pratinjau video mati: hanya audio
+Check for Updates	Periksa Pembaruan
+Close font search	Tutup pencarian font
+Update check is not supported in the web browser.	Pemeriksaan pembaruan tidak didukung di peramban web.
+Hands-on tutorials that run inside Pulso. Do each step yourself, or press Show me.	Tutorial langsung yang berjalan di dalam Pulso. Lakukan setiap langkah sendiri, atau tekan Tunjukkan caranya.
+JavaScript with the After Effects scripting object model — try app.project.numItems	JavaScript dengan model objek skrip After Effects — coba app.project.numItems
+Label {} color	Warna label {}
+Label {} name	Nama label {}
+Output file name template	Templat nama berkas output
+Output file: {}	Berkas output: {}
+Stroke width presets	Preset lebar goresan
+Select an item to see its details	Pilih item untuk melihat detailnya
+A/V Features	Fitur A/V
+Keys	Keyframe
+Layer Name	Nama Lapisan
+Source Name	Nama Sumber
+Modes	Mode
+Parent & Link	Induk & Tautan
+In	Masuk
+Out	Keluar
+Render every n-th pixel	Render setiap piksel ke-n
+Rename to	Ganti nama menjadi
+Open	Buka
+Custom Resolution	Resolusi Kustom
+New Workspace	Ruang Kerja Baru
+Edit Workspaces	Sunting Ruang Kerja
+A script wants to open a file	Sebuah skrip ingin membuka berkas
+Null Settings	Pengaturan Null
+Change the frame rate, alpha and start frame later with File ▸ Interpret Footage.	Ubah frame rate, alfa, dan bingkai awal nanti melalui Berkas ▸ Tafsirkan Materi.
+Page	Halaman
+Smoothing	Penghalusan
+Frame	Bingkai
+Orientation	Orientasi
+Overlap	Tumpang tindih
+Transition	Transisi
+Depth	Kedalaman
+HDR on SDR displays and outputs	HDR pada layar dan keluaran SDR
+Invert	Balikkan
+Action	Aksi
+Data	Data
+Writes Final Cut Pro XML (.xml), which Premiere Pro opens with File ▸ Import. Native .prproj files are not written.	Menulis XML Final Cut Pro (.xml) yang dapat dibuka Premiere Pro dengan Berkas ▸ Impor. Berkas .prproj asli tidak ditulis.
+Format	Format
+Pre-render (ProRes 4444)	Pra-render (ProRes 4444)
+Precomps	Pra-komposisi
+Description	Deskripsi
+Category	Kategori
+Use the sRGB curve (ignore Gamma)	Gunakan kurva sRGB (abaikan Gamma)
+ICC profile (replaces the numbers)	Profil ICC (menggantikan angka)
+Rectangle	Persegi Panjang
+Ellipse	Elips
+Embedded / sRGB	Tertanam / sRGB
+Timecode	Timecode
+Frames	Bingkai
+Clip	Klip
+Compand	Compand
+Luminance	Luminans
+CMX 3600 EDL (.edl, V1 only)	CMX 3600 EDL (.edl, hanya V1)
+OMF (.omf, audio)	OMF (.omf, audio)
+Layers Premiere can't show (text, shapes, effects…)	Lapisan yang tidak dapat ditampilkan Premiere (teks, bentuk, efek…)
+Pre-render	Pra-render
+Puppet Follow-Through	Follow-Through Puppet
+Puppet Record Options	Opsi Rekam Puppet
+Mask Shape	Bentuk Masker
+Auto-Orientation	Orientasi Otomatis
+Go to Time	Pergi ke Waktu
+Add Guide	Tambahkan Panduan
+Add Percentage Guide	Tambahkan Panduan Persentase
+New Composition from Selection	Komposisi Baru dari Pilihan
+Project Settings	Pengaturan Proyek
+Auto-trace	Lacak Otomatis
+Scene Edit Detection	Deteksi Pemotongan Adegan
+Export Adobe Premiere Pro Project	Ekspor Proyek Adobe Premiere Pro
+New Placeholder	Placeholder Baru
+Solid Settings	Pengaturan Solid
+Save as Template	Simpan sebagai Templat
+My Custom RGB	RGB Kustom Saya
+Start (s)	Mulai (detik)
+Duration (s)	Durasi (detik)
+Bitrate (kbps)	Bitrate (kbps)
+Frames between key frames (0 = every 2 s)	Bingkai di antara keyframe (0 = setiap 2 detik)
+Remove this object's strokes	Hapus goresan objek ini
+Object {}	Objek {}
+Object {} ({})	Objek {} ({})
+Source	Sumber
+Comment	Komentar
+Duration	Durasi
+Width	Lebar
+Height	Tinggi
+Shape	Bentuk
+Frames per second	Frame per detik
+Some parts of this project cannot be exported exactly (left out or changed):	Beberapa bagian proyek ini tidak dapat diekspor persis (dihilangkan atau diubah):
+Export Anyway	Tetap Ekspor
+Partial solve: {} of {} frames solved	Solusi parsial: {} dari {} bingkai terselesaikan
+Unpacking this pre-comp layer changes the picture or drops something:	Membongkar lapisan pra-komposisi ini mengubah gambar atau menghilangkan sesuatu:
+What the pre-comp layer itself carries is dropped. You can undo this.	Apa yang dibawa lapisan pra-komposisi itu sendiri akan hilang. Anda dapat mengurungkannya.
+Unpack Anyway	Tetap Bongkar
+Click IDs in the Composition panel: Shift adds, {} removes, Esc ends	Klik ID di panel Komposisi: Shift menambah, {} menghapus, Esc mengakhiri
+Solid	Solid
+{}, {}, uses {}	{}, {}, memakai {}
+{}, {}	{}, {}
+Red: {}	Merah: {}
+Green: {}	Hijau: {}
+Blue: {}	Biru: {}
+Alpha: {}	Alfa: {}
+X: {}	X: {}
+Y: {}	Y: {}
+Color under the pointer: {}	Warna di bawah penunjuk: {}
+Selected layers: {}	Lapisan terpilih: {}
+Resize the Name column	Ubah ukuran kolom Nama
+Script Console output	Keluaran Konsol Skrip
+Disk cache limit in effect: {} MB	Batas cache disk yang berlaku: {} MB
+Limited by free disk space: Pulso keeps {} GB of this disk free.	Dibatasi oleh ruang disk kosong: Pulso menyisakan {} GB pada disk ini.
+Limited by free disk space: Pulso keeps 5% of the disk free (at least {} GB, at most {} GB).	Dibatasi oleh ruang disk kosong: Pulso menyisakan 5% disk (minimal {} GB, maksimal {} GB).
+No room left: nothing is written to the disk cache until disk space is freed.	Tidak ada ruang tersisa: tidak ada yang ditulis ke cache disk sampai ruang disk dibebaskan.
+The Plug-in Library is available in the desktop app.	Pustaka Plugin tersedia di aplikasi desktop.
+Catalog fetched {} (UTC)	Katalog diambil {} (UTC)
+Test catalog: {} (Refresh returns to the community catalog)	Katalog uji: {} (Segarkan kembali ke katalog komunitas)
+Nothing is downloaded until you fetch the catalog.	Tidak ada yang diunduh sampai Anda mengambil katalog.
+The catalog lists no plug-ins yet.	Katalog belum mencantumkan plugin.
+No plug-ins match the search.	Tidak ada plugin yang cocok dengan pencarian.
+Plug-ins folder: {}	Folder plugin: {}
+Search plug-ins and effects	Cari plugin dan efek
+Refresh	Segarkan
+Fetch Catalog	Ambil Katalog
+Update All ({})	Perbarui Semua ({})
+Restart Pulso to finish	Mulai ulang Pulso untuk menyelesaikan
+Installed {}: update available	{} terpasang: pembaruan tersedia
+Installed {}	{} terpasang
+Needs a newer Pulso	Memerlukan Pulso yang lebih baru
+By {}	Oleh {}
+Open on GitHub	Buka di GitHub
+Watch video	Tonton video
+Hide Preview	Sembunyikan Pratinjau
+Install	Pasang
+Update	Perbarui
+Rendering a preview in the sandbox…	Merender pratinjau di sandbox…
+Before	Sebelum
+After	Sesudah
+{} ({}) at default settings, on a sample frame	{} ({}) pada pengaturan default, pada bingkai contoh
+Parameters: {}	Parameter: {}
+At its default settings this effect leaves the sample frame unchanged.	Pada pengaturan default, efek ini tidak mengubah bingkai contoh.
+Main Menu	Menu Utama
+Minimize	Perkecil
+Maximize	Perbesar
+Restore	Pulihkan
+Preferences…	Preferensi…
+Keyboard Shortcuts…	Pintasan Papan Ketik…
+Quit	Keluar
+Version {}	Versi {}
+Window Controls on Linux	Kontrol Jendela di Linux
+Desktop's Own	Milik Desktop
+Window controls change the next time Pulso starts.	Kontrol jendela berubah saat Pulso dimulai berikutnya.
+Rendering script	Merender skrip
+The script will continue when rendering finishes. Editing is paused to preserve its undo group.	Skrip akan dilanjutkan saat render selesai. Penyuntingan dijeda untuk menjaga grup urungnya.
+Stop Render	Hentikan Render
+{} / {} frames	{} / {} bingkai
+Width: {}% of comp\nHeight: {}% of comp\nFrame Aspect Ratio: {}	Lebar: {}% dari komposisi\nTinggi: {}% dari komposisi\nRasio Aspek Bingkai: {}
+Overridden in this instance	Ditimpa di instans ini
+Follows the source composition	Mengikuti komposisi sumber
+Push	Dorong
+Push to Comp	Dorong ke Komposisi
++ Parameter	+ Parameter
+Add Parameter	Tambahkan Parameter
+Move all attributes into the new composition	Pindahkan semua atribut ke komposisi baru
+Move all attributes	Pindahkan semua atribut
+Use this option to create a new intermediate composition with only "{}" in it. The new composition will become the source to the current layer.	Gunakan opsi ini untuk membuat komposisi perantara baru yang hanya berisi "{}". Komposisi baru akan menjadi sumber untuk lapisan saat ini.
+{} keyframe selected	{} keyframe terpilih
+{} keyframes selected	{} keyframe terpilih
+Proxy: {} ({})	Proxy: {} ({})
+in use	sedang dipakai
+off	mati
+Delete Template	Hapus Templat
+Delete the template “{}”?	Hapus templat “{}”?
+ pixels	 piksel
+Blur pixels	Blur piksel
+Fill Options	Opsi Isi
+Stroke Options	Opsi Goresan
+Fill	Isi
+Hide Shy Layers	Sembunyikan Lapisan Shy
+Enable Frame Blending	Aktifkan Pencampuran Bingkai
+Enable Motion Blur	Aktifkan Motion Blur
+Draft 3D	Draf 3D
+View Options…	Opsi Tampilan…
+Create Multiple Text Layers and Camera	Buat Beberapa Lapisan Teks dan Kamera
+Create Multiple Solids and Camera	Buat Beberapa Solid dan Kamera
+Create Multiple Nulls and Camera	Buat Beberapa Null dan Kamera
+Mine	Milik saya
+{} of {} commands	{} dari {} perintah
+Delete the preset “{}”?	Hapus preset “{}”?
+Z Rotation	Rotasi Z
+3D Channel Extract	Ekstrak Saluran 3D
+3D Layer Instance	Instans Lapisan 3D
+Cryptomatte	Cryptomatte
+Depth Matte	Matte Kedalaman
+EXtractoR	EXtractoR
+Fog 3D	Kabut 3D
+ID Matte	ID Matte
+IDentifier	IDentifier
+Backwards	Mundur
+Bass & Treble	Bas & Trebel
+Compressor	Kompresor
+Delay	Delay
+Distortion	Distorsi
+Flange & Chorus	Flange & Korus
+Gate	Gate
+High-Low Pass	Lolos Tinggi-Rendah
+Modulator	Modulator
+Parametric EQ	EQ Parametrik
+Reverb	Reverb
+Stereo Mixer	Mixer Stereo
+Tone	Nada
+Bilateral Blur	Blur Bilateral
+Camera Lens Blur	Blur Lensa Kamera
+Camera-Shake Deblur	Deblur Guncangan Kamera
+Channel Blur	Blur Saluran
+Compound Blur	Blur Majemuk
+Cross Blur	Blur Silang
+Directional Blur	Blur Arah
+Fast Box Blur	Blur Kotak Cepat
+Fast Radial Blur	Blur Radial Cepat
+Gaussian Blur	Blur Gaussian
+Radial Blur	Blur Radial
+Sharpen	Pertajam
+Smart Blur	Blur Cerdas
+Unsharp Mask	Unsharp Mask
+Variable Radial Blur	Blur Radial Variabel
+Vector Blur	Blur Vektor
+Arithmetic	Aritmetika
+Blend	Campur
+Calculations	Kalkulasi
+Channel Combiner	Penggabung Saluran
+Compound Arithmetic	Aritmetika Majemuk
+Minimax	Minimax
+Remove Color Matting	Hapus Matting Warna
+Set Channels	Atur Saluran
+Set Matte	Atur Matte
+Shift Channels	Geser Saluran
+Solid Composite	Komposit Solid
+Source Composite	Komposit Sumber
+Auto Color	Warna Otomatis
+Auto Contrast	Kontras Otomatis
+Auto Levels	Level Otomatis
+Black & White	Hitam Putih
+Brightness & Contrast	Kecerahan & Kontras
+Broadcast Colors	Warna Siaran
+Change Color	Ubah Warna
+Change to Color	Ubah ke Warna
+Channel Mixer	Mixer Saluran
+Channel Offset	Offset Saluran
+Color Balance	Keseimbangan Warna
+Color Balance (HLS)	Keseimbangan Warna (HLS)
+Color Grading	Grading Warna
+Color Link	Tautan Warna
+Color Neutralizer	Penetral Warna
+Color Stabilizer	Penstabil Warna
+Colorama	Colorama
+Convolution Kernel	Kernel Konvolusi
+Curves	Kurva
+Equalize	Ekualisasi
+Exposure	Eksposur
+Gamma/Pedestal/Gain	Gamma/Pedestal/Gain
+Hue/Saturation	Rona/Saturasi
+Leave Color	Pertahankan Warna
+Levels	Level
+Levels (Individual Controls)	Level (Kontrol Terpisah)
+Multi-Tone Tint	Tint Multi-Nada
+OCIO CDL Transform	Transformasi OCIO CDL
+OCIO Color Space Transform	Transformasi Ruang Warna OCIO
+OCIO Display Transform	Transformasi Tampilan OCIO
+OCIO File Transform	Transformasi Berkas OCIO
+OCIO Look Transform	Transformasi Look OCIO
+PS Arbitrary Map	Peta Arbitrer PS
+Photo Filter	Filter Foto
+Selective Color	Warna Selektif
+Shadow/Highlight	Bayangan/Sorotan
+Tint	Tint
+Tritone	Tritone
+Vibrance	Vibrance
+Video Limiter	Pembatas Video
+Bezier Warp	Bezier Warp
+Bulge	Bulge
+Corner Pin	Corner Pin
+Detail-preserving Upscale	Upscale Pelestarian Detail
+Directional Smear	Smear Arah
+Displacement Map	Peta Perpindahan
+Dual Lens Warp	Distorsi Lensa Ganda
+Dual Split Warp	Distorsi Belah Ganda
+Flexible Bend	Bengkokan Fleksibel
+Lens Distortion	Distorsi Lensa
+Liquify	Liquify
+Magnify	Perbesar
+Mesh Warp	Mesh Warp
+Mirror	Cermin
+Offset	Offset
+Optics Compensation	Kompensasi Optik
+Organic Displacement	Perpindahan Organik
+Page Curl	Page Curl
+Perspective Pin	Perspective Pin
+Polar Coordinates	Koordinat Polar
+Pulsed Ripple	Pulsed Ripple
+Puppet	Puppet
+Reshape	Bentuk Ulang
+Ripple	Ripple
+Rolling Shutter Repair	Perbaikan Rolling Shutter
+Scaled Tiles	Ubin Berskala
+Slant	Miring
+Smear	Smear
+Spherize	Spherize
+Split Warp	Split Warp
+Tile Grid	Kisi Ubin
+Turbulent Displace	Turbulent Displace
+Twirl	Pilin
+Twirl (Legacy)	Pilin (Lama)
+Two-Point Bend	Bengkokan Dua Titik
+Warp	Warp
+Wave Warp	Wave Warp
+3D Point Control	Kontrol Titik 3D
+Angle Control	Kontrol Sudut
+Checkbox Control	Kontrol Kotak Centang
+Color Control	Kontrol Warna
+Dropdown Menu Control	Kontrol Menu Tarik Turun
+Layer Control	Kontrol Lapisan
+Point Control	Kontrol Titik
+Slider Control	Kontrol Penggeser
+Stereo 3D Controls	Kontrol Stereo 3D
+4-Color Gradient	Gradasi 4 Warna
+Advanced Lightning	Petir Lanjutan
+Audio Spectrum	Spektrum Audio
+Audio Waveform	Bentuk Gelombang Audio
+Beam	Balok
+Cell Pattern	Pola Sel
+Checkerboard	Papan Catur
+Circle	Lingkaran
+Eyedropper Fill	Isi Pipet
+Fractal	Fraktal
+Gradient Ramp	Ramp Gradasi
+Lens Flare	Lens Flare
+Light Rays	Sinar Cahaya
+Light Sweep	Sapuan Cahaya
+Paint Beads	Manik Cat
+Paint Bucket	Ember Cat
+Radial Light Burst	Ledakan Cahaya Radial
+Radio Waves	Gelombang Radio
+Scribble	Coretan
+Vegas	Vegas
+Woven Threads	Benang Tenun
+Write-on	Tulis Otomatis
+VR Blur	Blur VR
+VR Chromatic Aberrations	Aberasi Kromatik VR
+VR Color Gradients	Gradasi Warna VR
+VR Converter	Konverter VR
+VR De-Noise	Peredam Noise VR
+VR Digital Glitch	Glitch Digital VR
+VR Fractal Noise	Noise Fraktal VR
+VR Glow	Glow VR
+VR Plane to Sphere	Bidang ke Bola VR
+VR Rotate Sphere	Putar Bola VR
+VR Sharpen	Pertajam VR
+VR Sphere to Plane	Bola ke Bidang VR
+Advanced Spill Suppressor	Penekan Spill Lanjutan
+Color Difference Key	Kunci Selisih Warna
+Color Range	Rentang Warna
+Difference Matte	Difference Matte
+Extract	Ekstrak
+Inner/Outer Key	Inner/Outer Key
+Key Cleaner	Key Cleaner
+Line Removal	Penghapusan Garis
+Linear Color Key	Kunci Warna Linear
+Screen Color Key	Kunci Warna Layar
+Screen Key	Screen Key
+Unmult	Unmult
+Matte Choker	Matte Choker
+Object Matte	Matte Objek
+Refine Hard Matte	Perhalus Hard Matte
+Refine Soft Matte	Perhalus Soft Matte
+Roto Brush & Refine Edge	Roto Brush & Perhalus Tepi
+Simple Choker	Simple Choker
+Tracked Shape Matte	Matte Bentuk Terlacak
+Add Grain	Tambah Grain
+Curl Noise	Curl Noise
+Dust & Scratches	Debu & Goresan
+Fractal Noise	Fractal Noise
+Match Grain	Cocokkan Grain
+Median	Median
+Median (Legacy)	Median (Lama)
+Noise	Noise
+Noise Alpha	Noise Alfa
+Noise HLS	Noise HLS
+Noise HLS Auto	Noise HLS Otomatis
+Remove Grain	Hapus Grain
+Turbulent Noise	Turbulent Noise
+Basic 3D	Basic 3D
+Basic Text	Basic Text
+Color Key	Color Key
+Gaussian Blur (Legacy)	Gaussian Blur (Lama)
+Lightning	Petir
+Luma Key	Luma Key
+Path Text	Teks Jalur
+Reduce Interlace Flicker	Kurangi Kedip Interlace
+Spill Suppressor	Penekan Spill
+3D Camera Tracker	Pelacak Kamera 3D
+3D Glasses	Kacamata 3D
+Bevel Alpha	Bevel Alfa
+Bevel Edges	Bevel Tepi
+Cylinder Wrap	Pembungkus Silinder
+Environment Map	Peta Lingkungan
+Radial Shadow	Bayangan Radial
+Sphere Wrap	Pembungkus Bola
+Surface Spotlight	Sorotan Permukaan
+Ball Grid	Kisi Bola
+Bubbles	Gelembung
+Card Dance	Tarian Kartu
+Caustics	Caustics
+Foam	Busa
+Liquid Particles	Partikel Cair
+Particle Emitter 2D	Emitter Partikel 2D
+Particle Emitter 3D	Emitter Partikel 3D
+Particle Playground	Playground Partikel
+Pixel Scatter	Hamburan Piksel
+Pixel Shatter	Pecahan Piksel
+Rainfall	Hujan
+Shatter	Pecah
+Snowfall	Salju
+Starfield	Medan Bintang
+Surface Fibers	Serat Permukaan
+Water Ripples	Riak Air
+Wave World	Dunia Ombak
+Block Reveal	Block Reveal
+Brush Strokes	Brush Strokes
+Cartoon	Kartun
+Channel Threshold	Channel Threshold
+Color Emboss	Color Emboss
+Edge Tile Repeat	Pengulangan Ubin Tepi
+Emboss	Emboss
+Film Burn	Film Burn
+Find Edges	Find Edges
+Glass Relief	Glass Relief
+Glow	Glow
+Hexagonal Tiles	Ubin Heksagonal
+Kaleidoscope	Kaleidoskop
+Mosaic	Mosaik
+Motion Tile	Motion Tile
+Palette Map	Palette Map
+Plastic Shading	Plastic Shading
+Posterize	Posterize
+RGB Threshold	RGB Threshold
+Roughen Edges	Roughen Edges
+Scatter	Scatter
+Strobe Light	Strobe Light
+Texturize	Texturize
+Threshold	Threshold
+Vignette	Vignette
+Numbers	Numbers
+Echo	Echo
+Pixel Motion Blur	Buram Gerak Piksel
+Posterize Time	Posterize Time
+Temporal Blend	Temporal Blend
+Temporal Motion Blur	Buram Gerak Temporal
+Time Difference	Time Difference
+Time Displacement	Time Displacement
+Timewarp	Timewarp
+Block Dissolve	Block Dissolve
+Card Wipe	Card Wipe
+Glass Wipe	Glass Wipe
+Gradient Wipe	Gradient Wipe
+Grid Wipe	Grid Wipe
+Iris Wipe	Iris Wipe
+Light Wipe	Light Wipe
+Line Sweep	Line Sweep
+Linear Wipe	Linear Wipe
+Luminance Image Wipe	Sapuan Gambar Luminans
+Radial Scale Wipe	Sapuan Skala Radial
+Radial Wipe	Radial Wipe
+Scale Wipe	Scale Wipe
+Serrated Wipe	Serrated Wipe
+Twist Wipe	Twist Wipe
+Venetian Blinds	Venetian Blinds
+Warp Dissolve	Warp Dissolve
+Apply Color LUT	Terapkan LUT Warna
+Cineon Converter	Cineon Converter
+Color Profile Converter	Konverter Profil Warna
+Face Measurements	Pengukuran Wajah
+Face Track Points	Titik Lacak Wajah
+Grow Bounds	Grow Bounds
+HDR Compander	HDR Compander
+HDR Highlight Compression	Kompresi Sorotan HDR
+Out-of-Range Display	Tampilan Di Luar Rentang
+3D Channel	3D Channel
+Blur & Sharpen	Buram & Pertajam
+Color Correction	Koreksi Warna
+Distort	Distort
+Expression Controls	Kontrol Ekspresi
+Generate	Generate
+Immersive Video	Video Imersif
+Keying	Keying
+Matte	Matte
+Noise & Grain	Derau & Butiran
+Obsolete	Usang
+Perspective	Perspektif
+Simulation	Simulasi
+Stylize	Stylize
+Utility	Utilitas
+Assign Shortcut to “{}” Workspace	Tetapkan Pintasan ke Ruang Kerja “{}”
+Assign Shortcut to “{}”	Tetapkan Pintasan ke “{}”
+Reveal in Explorer	Tampilkan di Explorer
+Reveal in File Manager	Tampilkan di Pengelola Berkas
+Can't Undo	Tidak Dapat Mengurungkan
+Can't Redo	Tidak Dapat Mengulangi

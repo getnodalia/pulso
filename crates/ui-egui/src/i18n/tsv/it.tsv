@@ -1,0 +1,2081 @@
+Front	Fronte
+Bevel	Smusso
+Side	Lato
+Back	Retro
+Color	Colore
+Pulso	Pulso
+About Pulso...	Informazioni su Pulso...
+Settings...	Impostazioni...
+General...	Generali...
+Startup & Repair...	Avvio e riparazione...
+Project...	Progetto...
+Composition...	Composizione...
+Previews...	Anteprime...
+Appearance...	Aspetto...
+Grids & Guides...	Griglie e guide...
+Labels...	Etichette...
+Type...	Testo...
+Import...	Importa...
+Export...	Esporta...
+Audio...	Audio...
+Disk...	Disco...
+Memory & CPU...	Memoria e CPU...
+Video...	Video...
+3D...	3D...
+Scripting & Expressions...	Script ed espressioni...
+Hide Pulso	Nascondi Pulso
+Hide Others	Nascondi altre
+Show All	Mostra tutto
+Quit Pulso	Esci da Pulso
+File	File
+New	Nuovo
+New Project	Nuovo progetto
+New Project from Template...	Nuovo progetto da modello...
+New Folder	Nuova cartella
+Open Project...	Apri progetto...
+Open Recent	Apri recenti
+Clear Recent Projects	Cancella progetti recenti
+Close	Chiudi
+Close Project	Chiudi progetto
+Save	Salva
+Save As	Salva con nome
+Save As...	Salva con nome...
+Save a Copy...	Salva una copia...
+Save a Copy As XML...	Salva una copia come XML...
+Save as Template...	Salva come modello...
+Increment and Save	Incrementa e salva
+Revert	Ripristina
+Import	Importa
+File...	File...
+Multiple Files...	Più file...
+Adobe Premiere Pro Project...	Progetto di Adobe Premiere Pro...
+Adobe After Effects Project...	Progetto di Adobe After Effects...
+Pulso Project...	Progetto di Pulso...
+Placeholder...	Segnaposto...
+Solid...	Solido...
+Lottie...	Lottie...
+Vanishing Point (.vpe)...	Punto di fuga (.vpe)...
+Essential Graphics Template...	Modello di Grafica essenziale...
+Import Recent Footage	Importa filmati recenti
+Clear Recent Footage	Cancella filmati recenti
+Export	Esporta
+Add to Render Queue	Aggiungi alla coda di rendering
+Lottie JSON...	JSON di Lottie...
+Find	Trova
+Add Footage to Comp	Aggiungi filmato alla composizione
+New Comp from Selection...	Nuova composizione dalla selezione...
+Dependencies	Dipendenze
+Collect Files...	Raccogli file...
+Consolidate All Footage	Consolida tutti i filmati
+Remove Unused Footage	Rimuovi filmati inutilizzati
+Reduce Project	Riduci progetto
+Find Missing Effects	Trova effetti mancanti
+Find Missing Fonts	Trova font mancanti
+Find Missing Footage	Trova filmati mancanti
+Relink Missing Footage...	Ricollega filmati mancanti...
+Watch Folder...	Cartella di controllo...
+Scripts	Script
+Install Script File...	Installa file di script...
+Install ScriptUI Panel...	Installa pannello ScriptUI...
+Run Script File...	Esegui file di script...
+Recent Script Files	File di script recenti
+Create Proxy	Crea proxy
+Still...	Fermo immagine...
+Movie...	Filmato...
+Set Proxy	Imposta proxy
+None	Nessuno
+Interpret Footage	Interpreta filmato
+Main...	Principale...
+Proxy...	Proxy...
+Remember Interpretation	Ricorda interpretazione
+Apply Interpretation	Applica interpretazione
+Replace Footage	Sostituisci filmato
+With Layered Comp	Con composizione a livelli
+Reload Footage	Ricarica filmato
+Reveal in Finder	Mostra nel Finder
+Project Settings...	Impostazioni progetto...
+Exit	Esci
+Edit	Modifica
+Undo	Annulla
+Redo	Ripeti
+History	Cronologia
+Quick Apply...	Applicazione rapida...
+Cut	Taglia
+Copy	Copia
+Copy with Property Links	Copia con collegamenti alle proprietà
+Copy with Relative Property Links	Copia con collegamenti relativi alle proprietà
+Copy Expression Only	Copia solo espressione
+Paste	Incolla
+Paste Reversed Keyframes	Incolla fotogrammi chiave invertiti
+Paste Text and Match Formatting	Incolla testo e adatta formato
+Paste Text Formatting Only	Incolla solo formato testo
+Clear	Cancella
+Duplicate	Duplica
+Split Layer	Dividi livello
+Lift Work Area	Rimuovi area di lavoro
+Extract Work Area	Estrai area di lavoro
+Select All	Seleziona tutto
+Deselect All	Deseleziona tutto
+Label	Etichetta
+Select Label Group	Seleziona gruppo di etichette
+Red	Rosso
+Yellow	Giallo
+Aqua	Acqua
+Pink	Rosa
+Lavender	Lavanda
+Peach	Pesca
+Sea Foam	Verde mare
+Blue	Blu
+Green	Verde
+Purple	Viola
+Orange	Arancione
+Brown	Marrone
+Fuchsia	Fucsia
+Cyan	Ciano
+Sandstone	Arenaria
+Dark Green	Verde scuro
+Edit Label Colors...	Modifica colori etichette...
+Select Keyframe Label Group	Seleziona gruppo di etichette dei fotogrammi chiave
+On Selected Layers	Sui livelli selezionati
+On All Layers	Su tutti i livelli
+Visible Keyframes on Selected Layers	Fotogrammi chiave visibili sui livelli selezionati
+Visible Keyframes on All Layers	Fotogrammi chiave visibili su tutti i livelli
+Purge	Svuota
+All Cache...	Tutta la cache...
+All Memory & Disk Cache...	Tutta la memoria e la cache su disco...
+All Memory	Tutta la memoria
+All Disk Cache...	Tutta la cache su disco...
+All 3D Cache...	Tutta la cache 3D...
+Image Cache Memory	Memoria cache immagini
+Snapshot	Istantanea
+Edit Original...	Modifica originale...
+Templates	Modelli
+Render Settings...	Impostazioni di rendering...
+Output Module...	Modulo di uscita...
+Keyboard Shortcuts	Scorciatoie da tastiera
+Preferences	Preferenze
+Composition	Composizione
+New Composition...	Nuova composizione...
+Composition Settings...	Impostazioni composizione...
+Set Poster Time	Imposta tempo del poster
+Trim Comp to Work Area	Ritaglia composizione all'area di lavoro
+Crop Comp to Region of Interest	Ritaglia composizione alla regione di interesse
+Crop Comp to Selected Layer(s) Bounds	Ritaglia composizione ai limiti dei livelli selezionati
+Add Output Module	Aggiungi modulo di uscita
+Preview	Anteprima
+Play Current Preview	Riproduci anteprima corrente
+Cache Frames When Idle	Memorizza fotogrammi in cache quando inattivo
+Audio	Audio
+Save Frame As	Salva fotogramma come
+Photoshop Layers...	Livelli Photoshop...
+ProEXR...	ProEXR...
+Copy Frame to Clipboard	Copia fotogramma negli appunti
+Pre-render...	Pre-rendering...
+Save Current Preview...	Salva anteprima corrente...
+Open in Essential Graphics	Apri in Grafica essenziale
+Responsive Design — Time	Design adattivo — Tempo
+Create Intro	Crea introduzione
+Create Outro	Crea chiusura
+Create Protected Region from Work Area	Crea regione protetta dall'area di lavoro
+Composition Flowchart	Diagramma di flusso della composizione
+Composition Mini-Flowchart	Mini diagramma di flusso della composizione
+VR	VR
+Create VR Environment...	Crea ambiente VR...
+Extract Cubemap...	Estrai cubemap...
+Layer	Livello
+Text	Testo
+Light...	Luce...
+Camera...	Cinepresa...
+Null Object	Oggetto Null
+Shape Layer	Livello forma
+Adjustment Layer	Livello di regolazione
+Content-Aware Fill Layer...	Livello di riempimento in base al contenuto...
+3D Primitive...	Primitiva 3D...
+Cube	Cubo
+Sphere	Sfera
+Plane	Piano
+Torus	Toro
+Cone	Cono
+Cylinder	Cilindro
+Layer Settings...	Impostazioni livello...
+Open Layer	Apri livello
+Open Layer Source	Apri sorgente livello
+Mask	Maschera
+New Mask	Nuova maschera
+Mask Shape...	Forma maschera...
+Mask Feather...	Sfumatura maschera...
+Mask Opacity...	Opacità maschera...
+Mask Expansion...	Espansione maschera...
+Reset Mask	Reimposta maschera
+Remove Mask	Rimuovi maschera
+Remove All Masks	Rimuovi tutte le maschere
+Track Mask	Traccia maschera
+Mode	Modalità
+Add	Aggiungi
+Subtract	Sottrai
+Intersect	Interseca
+Lighten	Schiarisci
+Darken	Scurisci
+Difference	Differenza
+Inverted	Invertita
+Locked	Bloccata
+Motion Blur	Sfocatura movimento
+Same As Layer	Uguale al livello
+On	Attivo
+Off	Disattivo
+Feather Falloff	Sfumatura bordo
+Smooth	Morbida
+Linear	Lineare
+Unlock All Masks	Sblocca tutte le maschere
+Lock Other Masks	Blocca le altre maschere
+Hide Locked Masks	Nascondi maschere bloccate
+Mask and Shape Path	Maschera e tracciato di forma
+RotoBezier	RotoBezier
+Closed	Chiuso
+Convert To Bezier Path	Converti in tracciato Bézier
+Set First Vertex	Imposta primo vertice
+Free Transform Points	Trasforma punti liberamente
+Quality	Qualità
+Best	Migliore
+Draft	Bozza
+Wireframe	Wireframe
+Bilinear	Bilineare
+Bicubic	Bicubica
+Switches	Interruttori
+Hide Other Video	Nascondi altro video
+Show All Video	Mostra tutto il video
+Unlock All Layers	Sblocca tutti i livelli
+Enable Expressions	Abilita espressioni
+Disable Expressions	Disabilita espressioni
+Shy	Riservato
+Lock	Blocca
+Video	Video
+Solo	Isola
+Effect	Effetto
+Collapse	Comprimi
+Transform	Trasforma
+Reset	Reimposta
+Anchor Point...	Punto di ancoraggio...
+Position...	Posizione...
+Scale...	Scala...
+Orientation...	Orientamento...
+Rotation...	Rotazione...
+Opacity...	Opacità...
+Flip Horizontal	Capovolgi orizzontalmente
+Flip Vertical	Capovolgi verticalmente
+Center In View	Centra nella vista
+Center Anchor Point in Layer Content	Centra punto di ancoraggio nel contenuto del livello
+Fit to Comp	Adatta alla composizione
+Fit to Comp Width	Adatta alla larghezza della composizione
+Fit to Comp Height	Adatta all'altezza della composizione
+Auto-Orient...	Orientamento automatico...
+Time	Tempo
+Enable Time Remapping	Abilita rimappatura del tempo
+Time-Reverse Layer	Inverti il tempo del livello
+Time Stretch...	Allunga tempo...
+Freeze Frame	Fermo immagine
+Freeze On Last Frame	Blocca sull'ultimo fotogramma
+Align Video to Data	Allinea video ai dati
+Frame Blending	Fusione fotogrammi
+Frame Mix	Mix fotogrammi
+Pixel Motion	Movimento pixel
+3D Layer	Livello 3D
+Guide Layer	Livello guida
+Environment Layer	Livello ambiente
+Markers	Marcatori
+Add Marker	Aggiungi marcatore
+Update Markers From Source	Aggiorna marcatori dalla sorgente
+Lock Markers	Blocca marcatori
+Delete All Markers	Elimina tutti i marcatori
+Preserve Transparency	Conserva trasparenza
+Blending Mode	Modalità di fusione
+Normal	Normale
+Dissolve	Dissolvenza
+Dancing Dissolve	Dissolvenza dinamica
+Multiply	Moltiplica
+Color Burn	Brucia colore
+Classic Color Burn	Brucia colore classico
+Linear Burn	Brucia lineare
+Darker Color	Colore più scuro
+Screen	Schermo
+Color Dodge	Schiarisci colore
+Classic Color Dodge	Schiarisci colore classico
+Linear Dodge	Schiarisci lineare
+Lighter Color	Colore più chiaro
+Overlay	Sovrapponi
+Soft Light	Luce soffusa
+Hard Light	Luce intensa
+Linear Light	Luce lineare
+Vivid Light	Luce vivida
+Pin Light	Luce puntiforme
+Hard Mix	Miscela forte
+Classic Difference	Differenza classica
+Exclusion	Esclusione
+Divide	Dividi
+Hue	Tonalità
+Saturation	Saturazione
+Luminosity	Luminosità
+Stencil Alpha	Stencil alfa
+Stencil Luma	Stencil luminanza
+Silhouette Alpha	Silhouette alfa
+Silhouette Luma	Silhouette luminanza
+Alpha Add	Addizione alfa
+Luminescent Premul	Luminescente premoltiplicato
+Next Blending Mode	Modalità di fusione successiva
+Previous Blending Mode	Modalità di fusione precedente
+Track Matte	Traccia matte
+No Track Matte	Nessuna traccia matte
+Alpha Matte	Matte alfa
+Alpha Inverted Matte	Matte alfa invertito
+Luma Matte	Matte luminanza
+Luma Inverted Matte	Matte luminanza invertito
+Matte with Layer Above	Matte con livello superiore
+Matte with Layer Below	Matte con livello inferiore
+Layer Styles	Stili livello
+Layer Style Options...	Opzioni stili livello...
+Convert to Editable Styles	Converti in stili modificabili
+Remove All	Rimuovi tutto
+Drop Shadow	Ombra esterna
+Inner Shadow	Ombra interna
+Outer Glow	Bagliore esterno
+Inner Glow	Bagliore interno
+Bevel and Emboss	Smusso e rilievo
+Satin	Raso
+Color Overlay	Sovrapposizione colore
+Gradient Overlay	Sovrapposizione gradiente
+Stroke	Tratto
+Group Shapes	Raggruppa forme
+Ungroup Shapes	Separa gruppo di forme
+Arrange	Disponi
+Bring Layer to Front	Porta livello in primo piano
+Bring Layer Forward	Porta livello avanti
+Send Layer Backward	Porta livello indietro
+Send Layer to Back	Porta livello sullo sfondo
+Reveal	Mostra
+Reveal Layer Source in Project	Mostra sorgente livello nel progetto
+Reveal Layer in Project Flowchart	Mostra livello nel diagramma di flusso del progetto
+Reveal Composition in Project	Mostra composizione nel progetto
+Reveal Expression Errors	Mostra errori di espressione
+Create	Crea
+Convert to Editable Text	Converti in testo modificabile
+Create Shapes from Text	Crea forme dal testo
+Create Masks from Text	Crea maschere dal testo
+Create Shapes from Vector Layer	Crea forme dal livello vettoriale
+Create Keyframes from Data	Crea fotogrammi chiave dai dati
+Null Controllers for Positional Points	Controller nulli per punti di posizione
+Null Controllers for Path Points	Controller nulli per punti del tracciato
+Nulls Following Path Points	Null che seguono i punti del tracciato
+Null Tracing Along Path	Tracciamento nullo lungo il tracciato
+Create 3D Layer Instance	Crea istanza livello 3D
+Camera	Cinepresa
+Create Camera from 3D View	Crea cinepresa dalla vista 3D
+Create Stereo 3D Rig	Crea configurazione 3D stereo
+Create Orbit Null	Crea null orbitale
+Create Cameras from 3D Model	Crea cineprese dal modello 3D
+Link Focus Distance to Point of Interest	Collega distanza di messa a fuoco al punto di interesse
+Link Focus Distance to Layer	Collega distanza di messa a fuoco al livello
+Set Focus Distance to Layer	Imposta distanza di messa a fuoco sul livello
+Camera Settings...	Impostazioni cinepresa...
+Reset 3D View	Reimposta vista 3D
+Light	Luce
+Create Lights from 3D Model	Crea luci dal modello 3D
+Control Light with Camera	Controlla la luce con la cinepresa
+Create Environment Light Background Layer	Crea livello di sfondo luce ambiente
+Material	Materiale
+Reveal Material Source in Project	Mostra sorgente materiale nel progetto
+Reset Material	Reimposta materiale
+Duplicate and Assign Material	Duplica e assegna materiale
+Auto-trace...	Traccia automatica...
+Pre-compose...	Precomponi...
+Scene Edit Detection...	Rilevamento cambio scena...
+Effect Controls	Controlli effetti
+Last Effect	Ultimo effetto
+Manage Effects...	Gestisci effetti...
+Load Effect Plug-in...	Carica plug-in effetto...
+Load Plug-ins Through Helper...	Carica plug-in tramite assistente...
+Scan for Effect Helpers	Cerca assistenti effetti
+Animation	Animazione
+Save Animation Preset...	Salva predefinito di animazione...
+Apply Animation Preset...	Applica predefinito di animazione...
+Recent Animation Presets	Predefiniti di animazione recenti
+Clear Recent Presets	Cancella predefiniti recenti
+Browse Presets...	Sfoglia predefiniti...
+Text Animation Presets	Predefiniti di animazione testo
+Typewriter	Macchina da scrivere
+Fade Up Characters	Dissolvenza caratteri verso l'alto
+Bounce In Words	Entrata parole con rimbalzo
+Tracking In	Entrata spaziatura
+Scramble	Mescola
+Blur In	Entrata con sfocatura
+Jitter	Vibrazione
+Drop In Lines	Entrata righe dall'alto
+Add Keyframe	Aggiungi fotogramma chiave
+Toggle Hold Keyframe	Attiva/disattiva fotogramma chiave fisso
+Mute Keyframes	Silenzia fotogrammi chiave
+Unmute Keyframes	Riattiva fotogrammi chiave
+Keyframe Interpolation...	Interpolazione fotogrammi chiave...
+Keyframe Velocity...	Velocità fotogrammi chiave...
+Keyframe Assistant	Assistente fotogrammi chiave
+Convert Audio to Keyframes	Converti audio in fotogrammi chiave
+Convert Expression to Keyframes	Converti espressione in fotogrammi chiave
+Easy Ease	Attenuazione graduale
+Easy Ease In	Attenuazione graduale in entrata
+Easy Ease Out	Attenuazione graduale in uscita
+Exponential Scale	Scala esponenziale
+RPF Camera Import	Importazione camera RPF
+Sequence Layers...	Sequenza livelli...
+Time-Reverse Keyframes	Inverti il tempo dei fotogrammi chiave
+Animate Text	Anima testo
+Enable Per-character 3D	Abilita 3D per carattere
+Anchor Point	Punto di ancoraggio
+Position	Posizione
+Scale	Scala
+Skew	Inclinazione
+Rotation	Rotazione
+Opacity	Opacità
+All Transform Properties	Tutte le proprietà di trasformazione
+Fill Color	Colore riempimento
+RGB	RGB
+Brightness	Luminosità
+Stroke Color	Colore tratto
+Stroke Width	Spessore tratto
+Tracking	Spaziatura
+Line Anchor	Ancoraggio di linea
+Line Spacing	Interlinea
+Character Offset	Scostamento caratteri
+Character Value	Valore carattere
+Blur	Sfocatura
+Variable Font Axes	Assi del font variabile
+Add Text Selector	Aggiungi selettore testo
+Range	Intervallo
+Wiggly	Ondulato
+Expression	Espressione
+Remove All Text Animators	Rimuovi tutti gli animatori di testo
+Add Expression	Aggiungi espressione
+Add Property to Essential Graphics	Aggiungi proprietà a Grafica essenziale
+Separate Dimensions	Separa dimensioni
+Track Camera	Segui cinepresa
+Warp Stabilizer VFX	Stabilizzatore di deformazione VFX
+Track Motion	Traccia movimento
+Stabilize Motion	Stabilizza movimento
+Track this Property	Traccia questa proprietà
+Reveal Properties with Keyframes	Mostra proprietà con fotogrammi chiave
+Reveal Properties with Animation	Mostra proprietà con animazione
+Reveal All Modified Properties	Mostra tutte le proprietà modificate
+View	Vista
+New Viewer	Nuovo visualizzatore
+Split with New Locked Viewer	Dividi con nuovo visualizzatore bloccato
+Zoom In	Zoom avanti
+Zoom Out	Zoom indietro
+Resolution	Risoluzione
+Full	Intera
+Half	Metà
+Third	Terzo
+Quarter	Quarto
+Custom...	Personalizzata...
+Use Display Color Management	Usa gestione colore del display
+Simulate Output	Simula output
+No Output Simulation	Nessuna simulazione di output
+HDTV (Rec. 709)	HDTV (Rec. 709)
+SDTV NTSC	SDTV NTSC
+SDTV PAL	SDTV PAL
+Legacy Macintosh RGB (Gamma 1.8)	RGB Macintosh legacy (gamma 1,8)
+Internet Standard RGB (sRGB)	RGB standard Internet (sRGB)
+UHDTV (Rec. 2020)	UHDTV (Rec. 2020)
+Display P3	Display P3
+Linear (1.0 Gamma)	Lineare (gamma 1,0)
+My Custom RGB...	RGB personalizzato...
+Show Rulers	Mostra righelli
+Panel Background Color	Colore di sfondo del pannello
+Black	Nero
+Dark Gray	Grigio scuro
+Medium Gray (Default)	Grigio medio (predefinito)
+Light Gray	Grigio chiaro
+White	Bianco
+Custom	Personalizzato
+Select Custom Background Color...	Seleziona colore di sfondo personalizzato...
+Show Guides	Mostra guide
+Snap to Guides	Aggancia alle guide
+Lock Guides	Blocca guide
+Add Guide...	Aggiungi guida...
+Add Percentage Guide...	Aggiungi guida in percentuale...
+Convert Guides to Percentage	Converti guide in percentuale
+Convert Guides to Pixels	Converti guide in pixel
+Clear Guides	Cancella guide
+Import Guides...	Importa guide...
+Export Guides...	Esporta guide...
+Show Grid	Mostra griglia
+Snap to Grid	Aggancia alla griglia
+Snapping	Aggancio
+View Options...	Opzioni vista...
+Show Layer Controls	Mostra controlli livello
+Switch View Layout	Cambia layout vista
+1 View	1 vista
+2 Views	2 viste
+4 Views	4 viste
+Share View Options	Condividi opzioni vista
+Switch 3D View	Cambia vista 3D
+Active Camera	Cinepresa attiva
+Default	Predefinita
+Left	Sinistra
+Top	Superiore
+Right	Destra
+Bottom	Inferiore
+Custom View 1	Vista personalizzata 1
+Custom View 2	Vista personalizzata 2
+Custom View 3	Vista personalizzata 3
+Assign Shortcut to 3D View	Assegna scorciatoia alla vista 3D
+Switch to Last 3D View	Passa all'ultima vista 3D
+Look at Selected Layers	Guarda i livelli selezionati
+Look at All Layers	Guarda tutti i livelli
+Go to Time...	Vai al tempo...
+Enter Full Screen	Entra in schermo intero
+Window	Finestra
+Workspace	Spazio di lavoro
+Review	Revisione
+Learn	Apprendimento
+Small Screen	Schermo piccolo
+Standard	Standard
+All Panels	Tutti i pannelli
+Effects	Effetti
+Essential Graphics	Grafica essenziale
+Minimal	Minimo
+Motion Tracking	Tracciamento movimento
+Paint	Pittura
+Undocked Panels	Pannelli non agganciati
+Reset to Saved Layout	Ripristina il layout salvato
+Save Changes to this Workspace	Salva le modifiche a questo spazio di lavoro
+Save as New Workspace...	Salva come nuovo spazio di lavoro...
+Edit Workspaces...	Modifica spazi di lavoro...
+Assign Shortcut to Workspace	Assegna scorciatoia allo spazio di lavoro
+Align	Allinea
+Brushes	Pennelli
+Character	Carattere
+Content-Aware Fill	Riempimento in base al contenuto
+Effects & Presets	Effetti e predefiniti
+Info	Info
+Video Scopes	Oscilloscopi video
+Mask Interpolation	Interpolazione maschera
+Media Browser	Browser multimediale
+Metadata	Metadati
+Motion Sketch	Schizzo di movimento
+Paragraph	Paragrafo
+Progress	Avanzamento
+Properties	Proprietà
+Script Console	Console di script
+Smoother	Levigatura
+Tools	Strumenti
+Tracker	Tracker
+Wiggler	Oscillatore
+Flowchart	Diagramma di flusso
+Footage	Filmato
+Project	Progetto
+Render Queue	Coda di rendering
+Timeline	Timeline
+Create Nulls From Paths	Crea nulli dai tracciati
+VR Comp Editor	Editor composizione VR
+Help	Guida
+Pulso Help...	Guida di Pulso...
+Scripting Help...	Guida agli script...
+Expression Reference...	Riferimento espressioni...
+Effect Reference...	Riferimento effetti...
+Animation Presets...	Predefiniti di animazione...
+Keyboard Shortcuts...	Scorciatoie da tastiera...
+In-App Tutorials...	Esercitazioni nell'app...
+Online Tutorials...	Esercitazioni online...
+System Compatibility Report...	Rapporto di compatibilità del sistema...
+Enable Logging	Attiva registrazione
+Reveal Logging File	Mostra file di registro
+Provide Feedback...	Invia feedback...
+Nodalia Website	Sito web di Nodalia
+Pulso Home Page	Pagina iniziale di Pulso
+Pulso on GitHub	Pulso su GitHub
+Open Demo Project	Apri progetto dimostrativo
+Quick Set Anchor	Imposta ancoraggio rapido
+Top Left	In alto a sinistra
+Top Right	In alto a destra
+Center	Centro
+Bottom Left	In basso a sinistra
+Bottom Right	In basso a destra
+Un-precompose	Annulla precomposizione
+Install Effect Plug-in...	Installa plug-in effetto...
+Install Effect Plug-in Bundle (Folder)...	Installa pacchetto plug-in effetti (cartella)...
+Plug-in Library...	Libreria plug-in...
+Click to sample color	Clic per campionare il colore
+Add to favorites	Aggiungi ai preferiti
+Remove from favorites	Rimuovi dai preferiti
+   OK   	   OK\s\s\s
+  Delete  	  Elimina\s\s
+ Open Auto-Save 	 Apri salvataggio automatico\s
+(missing)	(mancante)
+360 View Orientation	Orientamento vista 360°
+3:2 Pulldown: {}	Pulldown 3:2: {}
+A clean-room, open-source compositor for motion graphics and visual effects: native on macOS, Windows and Linux, and in the browser. Part of the Nodalia family of creative apps.	Un compositore di grafica in movimento ed effetti visivi open source, sviluppato in clean room: nativo su macOS, Windows e Linux, e nel browser. Fa parte della famiglia di applicazioni creative Nodalia.
+About Pulso	Informazioni su Pulso
+About...	Informazioni...
+Active	Attivo
+Active Camera ({})	Cinepresa attiva ({})
+Alpha	Alfa
+Adapt Feature On Every Frame	Adatta la caratteristica a ogni fotogramma
+Adaptive Sample Limit:	Limite campioni adattivo:
+Add Animator	Aggiungi animatore
+Add Comment	Aggiungi commento
+Add Formatting	Aggiungi formattazione
+Add Group	Aggiungi gruppo
+Add Mirror	Aggiungi specchio
+Add Selected As	Aggiungi selezionati come
+Add a comment	Aggiungi un commento
+Add a shape, fill, stroke or path operation	Aggiungi una forma, un riempimento, un tratto o un'operazione di tracciato
+Add to Composition	Aggiungi alla composizione
+Add to Favorites	Aggiungi ai preferiti
+Add:	Aggiungi:
+Adjust Exposure (stops)	Regola esposizione (stop)
+Adjust composition duration to the time span of the selected layers	Adatta la durata della composizione all'intervallo di tempo dei livelli selezionati
+Advanced	Avanzate
+Advanced 3D	3D avanzato
+Align Layers to:	Allinea livelli a:
+All six face cameras turn together; the scene is not changed.	Le sei cineprese delle facce ruotano insieme; la scena non cambia.
+Anchor:	Ancoraggio:
+Aperture	Apertura
+Appearance Mode	Modalità aspetto
+Apply Dimensions:	Applica dimensioni:
+Apply Motion To:	Applica movimento a:
+Assign	Assegna
+Auto	Automatico
+Auto-saves	Salvataggi automatici
+Background Color:	Colore di sfondo:
+Blend Mode:	Modalità di fusione:
+Blur Level	Livello di sfocatura
+Boundary	Limite
+Browser Storage	Archiviazione del browser
+Browse…	Sfoglia…
+Brush Dynamics	Dinamica pennello
+Caching frames	Memorizzazione dei fotogrammi in cache
+Cancel	Annulla
+Import Adobe After Effects Project	Importa progetto di Adobe After Effects
+Some parts of this project cannot be imported exactly (left out or changed):	Alcune parti di questo progetto non possono essere importate esattamente (omesse o modificate):
+Import Anyway	Importa comunque
+Casts Shadows	Proietta ombre
+Change Renderer…	Cambia motore di rendering…
+Changing a shortcut creates a custom preset; the default stays as it is.	Cambiare una scorciatoia crea un predefinito personalizzato; quello predefinito resta invariato.
+Channel	Canale
+Channel:	Canale:
+Chapter:	Capitolo:
+Choose...	Scegli...
+Classic 3D	3D classico
+Clear list	Svuota elenco
+Click a key to see its commands.	Fai clic su un tasto per vedere i suoi comandi.
+Click above the bar to add an opacity stop, below it to add a color stop.	Fai clic sopra la barra per aggiungere uno stop di opacità, sotto per aggiungere uno stop di colore.
+Click adds a point (½ height = no change)	Il clic aggiunge un punto (½ altezza = nessuna modifica)
+Click adds a point; drag one off to remove	Il clic aggiunge un punto; trascinalo via per rimuoverlo
+Click to make this viewer active	Fai clic per attivare questo visualizzatore
+Click to reveal the expression in the timeline	Fai clic per mostrare l'espressione nella timeline
+Click to show the active composition here	Fai clic per mostrare qui la composizione attiva
+Click, then click in the Composition panel	Fai clic, poi fai clic nel pannello Composizione
+Clone Options	Opzioni clone
+Clone Source Overlay:	Sovrapposizione origine clone:
+Close Panel	Chiudi pannello
+Close tutorial	Chiudi esercitazione
+Color Depth: {}	Profondità colore: {}
+Color:	Colore:
+Colour map	Mappa colori
+Columns	Colonne
+Comment:	Commento:
+Community	Comunità
+Composition Name:	Nome composizione:
+Composition Settings ▸ 3D Renderer	Impostazioni composizione ▸ Motore di rendering 3D
+Composition Settings…	Impostazioni composizione…
+Composition marker bin: drag a marker to the time ruler	Contenitore dei marcatori di composizione: trascina un marcatore sul righello del tempo
+Cone Angle	Angolo del cono
+Cone Feather	Sfumatura del cono
+Constrain Proportions	Vincola proporzioni
+Continuous (Lock Outgoing to Incoming)	Continuo (blocca uscita su entrata)
+Cue Point	Punto di riferimento
+Current Render	Rendering corrente
+Dark	Scuro
+Dark Theme	Tema scuro
+Darker	Più scuro
+Default Output:	Uscita predefinita:
+Default: {}	Predefinito: {}
+Defaults	Predefiniti
+Delete	Elimina
+Delete Selected Points	Elimina punti selezionati
+Delete selected project items	Elimina gli elementi di progetto selezionati
+Delete this template	Elimina questo modello
+Depth of Field	Profondità di campo
+Distribute Layers:	Distribuisci livelli:
+Don't Recover	Non recuperare
+Don't Save	Non salvare
+Double-click a layer to open it in the Layer panel	Fai doppio clic su un livello per aprirlo nel pannello Livello
+Double-click footage in the Project panel to open it here	Fai doppio clic sul filmato nel pannello Progetto per aprirlo qui
+Double-click to edit the comment	Fai doppio clic per modificare il commento
+Download	Scarica
+Drag properties here from the timeline,\nor use Animation > Add Property to Essential Graphics.	Trascina qui le proprietà dalla timeline,\no usa Animazione > Aggiungi proprietà a Grafica essenziale.
+Drag to change	Trascina per modificare
+Drag to create a guide	Trascina per creare una guida
+Drag to slip the source	Trascina per far scorrere la sorgente
+Drop Frame	Drop frame
+Edit Value…	Modifica valore…
+Remove Expression	Rimuovi espressione
+Duration:	Durata:
+Edit Gradient…	Modifica sfumatura…
+Edit Target: {}	Destinazione modifica: {}
+Pulso didn't quit normally last time.	Pulso l'ultima volta non si è chiuso normalmente.
+Effects & Presets options	Opzioni Effetti e predefiniti
+Copy Presets Folder Path	Copia percorso della cartella dei predefiniti
+Copy Source Path	Copia percorso sorgente
+Effects: {}	Effetti: {}
+EXR Bit Depth: {}	Profondità di bit EXR: {}
+EXR Compression: {}	Compressione EXR: {}
+EXR Compression: {} (lossy)	Compressione EXR: {} (con perdita)
+EXR Compression: {} (uncompressed at float)	Compressione EXR: {} (senza compressione in float)
+Empty folder	Cartella vuota
+Enable Depth of Field	Abilita profondità di campo
+Enable Expression	Abilita espressione
+Enhance	Migliora
+Essential Properties — {}	Proprietà essenziali — {}
+Event	Evento
+Export Template…	Esporta modello…
+Expression Language Menu	Menu lingua espressioni
+Expression pick whip: drag onto a property	Pick whip espressione: trascina su una proprietà
+Expression:	Espressione:
+Eyedropper: click, then click in the Composition panel	Contagocce: fai clic, poi fai clic nel pannello Composizione
+Falloff	Attenuazione
+Falloff Distance	Distanza di attenuazione
+Favorites	Preferiti
+Field Render: {}	Rendering dei campi: {}
+Figures	Figure
+Fill Target	Destinazione riempimento
+Finished	Completato
+Flowchart: {}	Diagramma di flusso: {}
+Focus Distance	Distanza di messa a fuoco
+Follow Feature Rotation and Scale	Segui rotazione e scala della caratteristica
+Footage: {}	Filmato: {}
+Format: {}	Formato: {}
+Frame Aspect Ratio: {}	Rapporto d'aspetto del fotogramma: {}
+Frame Blending: {}	Fusione fotogrammi: {}
+Frame Rate:	Frequenza fotogrammi:
+Resolution:	Risoluzione:
+Frame Render Time  {}ms	Tempo di rendering del fotogramma  {}ms
+Frame Target:	Fotogramma di destinazione:
+Freeze	Blocca
+Gradient Editor	Editor di sfumature
+Grid	Griglia
+Guide Layers: {}	Livelli guida: {}
+Guides	Guide
+Height:	Altezza:
+Hide This	Nascondi questo
+Histogram	Istogramma
+Hold In Place	Mantieni in posizione
+Home	Home
+If Confidence is Below	Se la confidenza è inferiore a
+Import and Add to Composition	Importa e aggiungi alla composizione
+Imported media	Media importati
+Influence:	Influenza:
+Install from File…	Installa da file…
+Intensity	Intensità
+Key: {}	Tasto: {}
+LEARN	IMPARA
+Label Colors and Names:	Colori e nomi delle etichette:
+Label:	Etichetta:
+Latest auto-save: {}	Ultimo salvataggio automatico: {}
+Layer controls	Controlli livello
+Layer:	Livello:
+Layer: {}	Livello: {}
+Leave all attributes in "{}"	Lascia tutti gli attributi in "{}"
+Licence: {}	Licenza: {}
+Ligatures	Legature
+Light Theme	Tema chiaro
+Light Type	Tipo di luce
+Lighter	Più chiaro
+Link Selected Property	Collega proprietà selezionata
+Location:	Posizione:
+Lock Aspect Ratio to {}	Blocca proporzioni a {}
+Lock to Zoom	Blocca allo zoom
+Locked: {} — {}	Bloccato: {} — {}
+Log:	Registro:
+Loop (Trace Path)	Ciclo (traccia percorso)
+MIT OR Apache-2.0 • Fonts: Inter, JetBrains Mono (OFL)	MIT OR Apache-2.0 • Font: Inter, JetBrains Mono (OFL)
+Magnification ratio popup	Menu a comparsa del rapporto di ingrandimento
+Make Comp Size	Adatta alle dimensioni della composizione
+Masks	Maschere
+Maximize Panel	Massimizza pannello
+Media Replacement	Sostituzione dei media
+Mesh:	Mesh:
+Diameter:	Diametro:
+Method Used: {}    Average Error: {} pixels	Metodo usato: {}    Errore medio: {} pixel
+Models folder: {}	Cartella dei modelli: {}
+Modifiers:	Modificatori:
+More	Altro
+More Nodalia apps	Altre app Nodalia
+More tutorials	Altre esercitazioni
+Motion Blur: {}	Sfocatura movimento: {}
+Motion Sketch: drag to record	Schizzo di movimento: trascina per registrare
+Move Down	Sposta giù
+Move Up	Sposta su
+Move to Project Root	Sposta nella radice del progetto
+Name	Nome
+Name:	Nome:
+Navigation	Navigazione
+New Comp from Selection	Nuova composizione dalla selezione
+Replace with Precomposition	Sostituisci con precomposizione
+New Duration:	Nuova durata:
+New composition name:	Nome della nuova composizione:
+New from Render Queue item:	Nuovo dall'elemento della coda di rendering:
+New from Template	Nuovo da modello
+Next	Successivo
+Nice work. Pick another tutorial on the Home screen's Learn tab.	Ottimo lavoro. Scegli un'altra esercitazione nella scheda Apprendimento della schermata iniziale.
+No VR environments yet. Create one with Composition ▸ VR ▸ Create VR Environment…	Non ci sono ancora ambienti VR. Creane uno con Composizione ▸ VR ▸ Crea ambiente VR…
+No audio layer selected	Nessun livello audio selezionato
+No background jobs running	Nessuna attività in background in esecuzione
+No composition markers	Nessun marcatore di composizione
+No device list from this host; the system default output is used.	Questo host non ha fornito un elenco di dispositivi; viene usata l'uscita predefinita del sistema.
+No layer selected	Nessun livello selezionato
+No matching effects or presets	Nessun effetto o predefinito corrispondente
+No matching fonts	Nessun font corrispondente
+Rescan Fonts	Riesegui scansione font
+Variable fonts only	Solo font variabili
+No nested compositions	Nessuna composizione annidata
+No shortcut	Nessuna scorciatoia
+No unlocked layer selected	Nessun livello sbloccato selezionato
+No video	Nessun video
+Not applied: tick it in the list to add it.	Non applicato: spuntalo nell'elenco per aggiungerlo.
+Not assigned	Non assegnato
+Note: Shadows are only cast from layers with Cast Shadows enabled.	Nota: le ombre vengono proiettate solo dai livelli con Proietta ombre attivo.
+Notify	Notifica
+OK	OK
+Offset:	Scostamento:
+On ({}) stop:	Allo stop ({}):
+One-Node Camera	Cinepresa a un nodo
+Opacity:	Opacità:
+Open Composition	Apri composizione
+used once	usato una volta
+used {} times	usato {} volte
+Compositions that use this item	Composizioni che usano questo elemento
+Open Last Saved Project	Apri ultimo progetto salvato
+Open New Composition	Apri nuova composizione
+Open Output	Apri uscita
+Open a composition to build Essential Graphics	Apri una composizione per creare Grafica essenziale
+Open a composition to see its scopes	Apri una composizione per vederne gli oscilloscopi
+Open a composition to track motion.	Apri una composizione per tracciare il movimento.
+Opus Tuning: {}	Regolazione Opus: {}
+Original Duration:	Durata originale:
+Output Cycle: {}	Ciclo di uscita: {}
+Output To:	Uscita verso:
+Parameter Name:	Nome parametro:
+Parent pick whip: drag onto a layer	Pick whip del padre: trascina su un livello
+Track Matte pick whip: drag onto a layer	Pick whip del traccia matte: trascina su un livello
+Pixel Aspect Ratio:	Rapporto d'aspetto del pixel:
+Play/Stop	Riproduci/Ferma
+Playing on Video Preview	In riproduzione nell'anteprima video
+Post-Render Action: {}	Azione dopo il rendering: {}
+Preserve frame rate when nested or in render queue	Conserva la frequenza fotogrammi quando annidata o nella coda di rendering
+Preserve resolution when nested	Conserva la risoluzione quando annidata
+Preset	Predefinito
+Preset:	Predefinito:
+Presets	Predefiniti
+Previous	Precedente
+Primary:	Principale:
+Process Before Match	Elabora prima di confrontare
+Profile: {}	Profilo: {}
+Project color depth: click to cycle 8/16/32 bpc, Alt-click for Project Settings	Profondità colore del progetto: fai clic per alternare 8/16/32 bpc; Alt+clic per le impostazioni del progetto
+Project: {}	Progetto: {}
+Projects	Progetti
+Property pick whip: drag onto a property	Pick whip della proprietà: trascina su una proprietà
+Protected Region	Regione protetta
+Proxy Use: {}	Uso del proxy: {}
+Push All to Comp	Invia tutto alla composizione
+Radius	Raggio
+Rate Control: {}	Controllo della frequenza: {}
+Recent	Recenti
+Recording	Registrazione
+Remove	Rimuovi
+Rename	Rinomina
+Render: {} ms  •  UI {} fps{}	Rendering: {} ms  •  UI {} fps{}
+Renderer:	Motore di rendering:
+Request Persistent Storage	Richiedi archiviazione persistente
+Reset Labels	Reimposta etichette
+Reset Preset	Reimposta predefinito
+Reset to Default	Ripristina valori predefiniti
+Resolution/Down Sample Factor Popup	Menu a comparsa risoluzione/fattore di sottocampionamento
+Restore Panel Size	Ripristina dimensione pannello
+Revert All	Ripristina tutto
+Roman Hanging Punctuation	Punteggiatura sospesa romana
+Roving:	Vagante:
+Ruler zero point (drag to move, double-click to reset)	Punto zero del righello (trascina per spostare, doppio clic per reimpostare)
+Rulers	Righelli
+Run	Esegui
+Sample Format: {}	Formato campione: {}
+Samples Per Frame:	Campioni per fotogramma:
+Save from #{}	Salva dal #{}
+Saved {}	Salvato {}
+Script… (⌘/Ctrl+Enter runs)	Script… (⌘/Ctrl+Invio esegue)
+Search commands or shortcuts	Cerca comandi o scorciatoie
+Select	Seleziona
+Select a command to change its shortcut.	Seleziona un comando per cambiarne la scorciatoia.
+Select a layer to see its effects	Seleziona un livello per vederne gli effetti
+Select a layer to see its properties	Seleziona un livello per vederne le proprietà
+({}) Selected Objects	({}) oggetti selezionati
+Select a layer with a mask or shape path (or the path property), or Puppet pins.	Seleziona un livello con una maschera o un tracciato di forma (o la proprietà del tracciato), oppure dei pin marionetta.
+Select a text layer	Seleziona un livello di testo
+Select an item in the Project panel	Seleziona un elemento nel pannello Progetto
+Select animated properties to show them in the Graph Editor	Seleziona proprietà animate per mostrarle nell'Editor grafico
+Select the leader pin, then Shift-click the pins that should trail it (hair, cloth, tails)	Seleziona il pin guida, poi Maiusc+clic sui pin che devono seguirlo (capelli, tessuti, code)
+Set Ground Plane and Origin	Imposta piano di terra e origine
+Set Paint Colors to Black and White (D)	Imposta i colori di pittura su bianco e nero (D)
+Settings	Impostazioni
+Settings Name:	Nome impostazioni:
+Shadow Darkness	Oscurità ombra
+Shadow Diffusion	Diffusione ombra
+Shadows	Ombre
+Shape…	Forma…
+Show	Mostra
+Show Layer Name	Mostra nome livello
+Show Source Name	Mostra nome sorgente
+Show me	Mostrami
+Show:	Mostra:
+Shutter Angle:	Angolo otturatore:
+Shutter Phase:	Fase otturatore:
+Size	Dimensione
+Skip	Salta
+Snapping options	Opzioni di aggancio
+Solo Supported Properties	Mostra solo le proprietà supportate
+Solo Switches: {}	Interruttori isola: {}
+Spacing:	Spaziatura:
+Spatial Interpolation:	Interpolazione spaziale:
+Speed:	Velocità:
+Start Timecode:	Timecode iniziale:
+Start: {}   Duration: {}	Inizio: {}   Durata: {}
+Step {} of {}: {}	Passo {} di {}: {}
+Stop	Ferma
+Stop {} at {}°	Stop {} a {}°
+Stored in: {}	Salvato in: {}
+Stretch	Allunga
+Stretch Factor:	Fattore di allungamento:
+Stylistic Sets	Set stilistici
+Subpixel Positioning	Posizionamento subpixel
+Swap Colors	Scambia colori
+Swap Paint Colors (X)	Scambia colori di pittura (X)
+Sync with System	Sincronizza con il sistema
+System Default	Predefinito di sistema
+Template name	Nome del modello
+Template: {}\n{}	Modello: {}\n{}
+Temporal Interpolation:	Interpolazione temporale:
+The Media Browser is not available here (use File ▸ Import)	Il Browser multimediale non è disponibile qui (usa File ▸ Importa)
+The OpenEXR layer shown in red, green, blue and alpha	Il livello OpenEXR mostrato in rosso, verde, blu e alfa
+The render queue is empty.	La coda di rendering è vuota.
+These adjacent keyframes cannot interpolate because their stop counts differ.	Questi fotogrammi chiave adiacenti non possono essere interpolati perché il numero di stop è diverso.
+This ScriptUI panel has closed	Questo pannello ScriptUI si è chiuso
+This change will create a new solid for this layer.	Questa modifica creerà un nuovo solido per questo livello.
+Time Stretch…	Allunga tempo…
+Time:	Tempo:
+Time: {}	Tempo: {}
+Title/Action Safe	Area sicura titolo/azione
+Title/action safe	Area sicura titolo/azione
+Toggle Switches / Modes	Attiva/disattiva interruttori / modalità
+Track Name:	Nome traccia:
+Trained models are available in the desktop app; the browser uses the classic engine.	I modelli addestrati sono disponibili nell'app desktop; il browser usa il motore classico.
+Transparency grid	Griglia di trasparenza
+Tutorial complete	Esercitazione completata
+Two-Node Camera	Cinepresa a due nodi
+Type	Tipo
+Type a command or effect…	Scrivi un comando o un effetto…
+URL:	URL:
+Undock Panel	Sgancia pannello
+Move Panel to New Window	Sposta pannello in una nuova finestra
+Move Panel to Main Window	Sposta pannello nella finestra principale
+Unfreeze	Scongela
+Unlink {}	Scollega {}
+Use this option to place the currently selected layers together into a new intermediate composition.	Usa questa opzione per collocare insieme i livelli selezionati in una nuova composizione intermedia.
+VR Environments	Ambienti VR
+Value:	Valore:
+Selector: Range	Selettore: Intervallo
+Selector: Wiggly	Selettore: Ondulato
+Selector: Expression	Selettore: Espressione
+Property: {}	Proprietà: {}
+Variable Font Axes: {}	Assi del font variabile: {}
+Video Codec: {}	Codec video: {}
+View:	Vista:
+Welcome to Pulso	Benvenuto in Pulso
+Width:	Larghezza:
+You can undo this.	Puoi annullare questa operazione.
+You can't undo this.	Non puoi annullare questa operazione.
+Your changes will be lost if you don't save them.	Le modifiche andranno perse se non le salvi.
+Zoom	Zoom
+built-in	integrato
+frames per second	fotogrammi al secondo
+template name	nome modello
+{} x {}, {}MB per 8bpc frame	{} x {}, {} MB per fotogramma a 8 bpc
+{} — coming soon	{} — in arrivo
+{} — double-click to open, {}-click to reveal	{} — doppio clic per aprire, clic con {} per mostrare
+⌘/Ctrl-drag a pin to record its motion	⌘/Ctrl-trascina un pin per registrarne il movimento
+▣ {}	▣ {}
+⚠ {} is used by:	⚠ {} è usato da:
+3D Reference Axes	Assi di riferimento 3D
+Affect all layers that use this solid	Influisci su tutti i livelli che usano questo solido
+Choose grid and guide options	Scegli le opzioni di griglia e guide
+Colorize	Colora
+Fit	Adatta
+Fit up to 100%	Adatta fino al 100%
+Only this layer uses this solid.	Solo questo livello usa questo solido.
+Proportional Grid	Griglia proporzionale
+Region of Interest	Regione di interesse
+Reset Exposure	Reimposta esposizione
+Show Channel and Color Management Settings	Mostra impostazioni di canale e gestione colore
+Show Snapshot (hold)	Mostra istantanea (tieni premuto)
+Take Snapshot	Scatta istantanea
+Toggle Mask and Shape Path Visibility	Attiva/disattiva visibilità di maschera e tracciato di forma
+Toggle Transparency Grid	Attiva/disattiva griglia di trasparenza
+16 bits per channel	16 bit per canale
+32 bits per channel (float)	32 bit per canale (virgola mobile)
+8 bits per channel	8 bit per canale
+Adaptive Resolution	Risoluzione adattiva
+Adobe-style built-in	Integrato in stile Adobe
+Current Settings	Impostazioni correnti
+Disable Per-character 3D	Disabilita 3D per carattere
+Fast Draft	Bozza veloce
+Fast Previews (Draft 3D, Faster Effects)	Anteprime rapide (3D in bozza, effetti più veloci)
+Import Image Sequence	Importa sequenza di immagini
+Import PDF / Illustrator File	Importa file PDF / Illustrator
+Import Photoshop File	Importa file di Photoshop
+Interpret Unlabeled Alpha As	Interpreta alfa senza etichetta come
+Report an Issue	Segnala un problema
+GPU Acceleration ({})	Accelerazione GPU ({})
+Software Rendering	Rendering software
+OCIO (built-in ACES config)	OCIO (configurazione ACES integrata)
+Off (Final Quality)	Disattivato (qualità finale)
+OpenGL (compatibility)	OpenGL (compatibilità)
+Opus Bitrate: {} kbps	Bitrate Opus: {} kbps
+RGB Straight	RGB non associato
+Tone map	Mappatura toni
+Use In-Window Menu Bar on macOS	Usa la barra dei menu nella finestra su macOS
+sRGB IEC61966-2.1 (default)	sRGB IEC61966-2.1 (predefinito)
+Open Project…	Apri progetto…
+Pulso home page	Pagina iniziale di Pulso
+Motion graphics and visual effects · version {}	Grafica in movimento ed effetti visivi · versione {}
+New Composition	Nuova composizione
+Import Footage…	Importa filmato…
+Filter recent files	Filtra file recenti
+NAME	NOME
+OPENED	APERTO
+SIZE	DIMENSIONE
+KIND	TIPO
+Your recent files will show here	I file recenti appariranno qui
+Create a new project, or open the demo project to look around.	Crea un nuovo progetto oppure apri il progetto dimostrativo per esplorare.
+No recent files match the filter	Nessun file recente corrisponde al filtro
+Try another name or folder.	Prova un altro nome o un'altra cartella.
+Just now	Adesso
+Yesterday	Ieri
+{} minute ago	{} minuto fa
+{} minutes ago	{} minuti fa
+{} hour ago	{} ora fa
+{} hours ago	{} ore fa
+{} day ago	{} giorno fa
+{} days ago	{} giorni fa
+Pulso project	Progetto di Pulso
+After Effects project	Progetto di After Effects
+Lottie animation	Animazione Lottie
+General	Generali
+Language	Lingua
+Levels of Undo	Livelli di annullamento
+Path Point and Handle Size	Dimensione dei punti e delle maniglie del tracciato
+Recent Projects Shown	Progetti recenti mostrati
+Options	Opzioni
+Show Tool Tips	Mostra suggerimenti
+Create Layers at Composition Start Time	Crea livelli all'ora di inizio della composizione
+Switches Affect Nested Comps	Gli interruttori influiscono sulle composizioni annidate
+Default Spatial Interpolation to Linear	Interpolazione spaziale lineare come predefinita
+Preserve Constant Vertex and Feather Point Count when Editing Masks	Conserva il numero costante di vertici e punti di sfumatura quando modifichi le maschere
+Synchronize Time of All Related Items	Sincronizza il tempo di tutti gli elementi correlati
+Expression Pick Whip Writes Compact English	Il pick whip delle espressioni scrive inglese compatto
+Create Split Layers Above Original Layer	Crea livelli divisi sopra il livello originale
+Use System Color Picker	Usa il selettore colore di sistema
+Pulso always uses its own colour picker (the same on every platform and the web).	Pulso usa sempre il proprio selettore colore (lo stesso su tutte le piattaforme e nel web).
+Startup & Repair	Avvio e riparazione
+Show Home Screen When Launching	Mostra la schermata iniziale all'avvio
+Show the Loading Banner	Mostra la schermata di caricamento
+Keep the banner on screen	Mantieni il banner sullo schermo
+Until the app is ready	Finché l'app non è pronta
+At least 1 s	Almeno 1 s
+At least 2 s	Almeno 2 s
+At least 3 s	Almeno 3 s
+At least 5 s	Almeno 5 s
+Starting…	Avvio in corso…
+Show Home Screen When Opening a Project	Mostra la schermata iniziale all'apertura di un progetto
+Offer to Open the Latest Auto-Save After a Crash	Proponi di aprire l'ultimo salvataggio automatico dopo un arresto anomalo
+Window Graphics	Grafica della finestra
+Automatic	Automatica
+Window Graphics applies from the next launch. When the graphics driver stops Pulso as its window opens, the next launch switches to OpenGL.	La grafica della finestra si applica dal prossimo avvio. Se il driver grafico interrompe Pulso all'apertura della finestra, il prossimo avvio passa a OpenGL.
+Repair	Riparazione
+Reset Settings	Ripristina impostazioni
+Reset Keyboard Shortcuts	Ripristina scorciatoie da tastiera
+Empty Disk Cache	Svuota la cache su disco
+New Project Loads Template	Il nuovo progetto carica un modello
+Template Project	Progetto modello
+Auto-Save	Salvataggio automatico
+Automatically Save Projects	Salva automaticamente i progetti
+Save Every	Salva ogni
+Minutes	Minuti
+Maximum Project Versions	Numero massimo di versioni del progetto
+Auto-Save Location	Posizione del salvataggio automatico
+Next to Project	Accanto al progetto
+Custom Location	Posizione personalizzata
+Save When Starting Render Queue	Salva all'avvio della coda di rendering
+Save Now	Salva ora
+Motion Path	Percorso di movimento
+All Keyframes	Tutti i fotogrammi chiave
+No Motion Path	Nessun percorso di movimento
+No More Than (Seconds)	Non più di (secondi)
+No More Than (Keyframes)	Non più di (fotogrammi chiave)
+Seconds	Secondi
+Keyframes	Fotogrammi chiave
+Display	Visualizzazione
+Show Rendering Progress in Info Panel and Flowchart	Mostra l'avanzamento del rendering nel pannello Informazioni e nel diagramma di flusso
+Hardware Accelerate Composition, Layer and Footage Panels	Accelerazione hardware dei pannelli Composizione, Livello e Filmato
+Panels are always drawn by the GPU (wgpu).	I pannelli sono sempre disegnati dalla GPU (wgpu).
+Previews	Anteprime
+Adaptive Resolution Limit	Limite di risoluzione adattiva
+Show Internal Wireframes	Mostra strutture metalliche interne
+Viewer Zoom Quality	Qualità dello zoom del visualizzatore
+Faster	Più veloce
+More Accurate	Più accurata
+Display Color Space	Spazio colore di visualizzazione
+GPU Information...	Informazioni sulla GPU...
+Appearance	Aspetto
+UI Scale	Scala dell'interfaccia
+Labels and Colors	Etichette e colori
+Use Label Color for Layer Handles and Paths	Usa il colore dell'etichetta per maniglie e tracciati dei livelli
+Use Label Color for Related Tabs	Usa il colore dell'etichetta per le schede correlate
+Cycle Mask Colors	Alterna colori delle maschere
+Use Gradients	Usa sfumature
+Menu Bar	Barra dei menu
+Grids & Guides	Griglie e guide
+Gridline Every	Linea di griglia ogni
+Subdivisions	Suddivisioni
+Style	Stile
+Lines	Linee
+Dashed Lines	Linee tratteggiate
+Dots	Punti
+Horizontal	Orizzontale
+Vertical	Verticale
+Safe Margins	Margini di sicurezza
+Action-safe	Sicurezza azione
+Title-safe	Sicurezza titolo
+Labels	Etichette
+Text Engine	Motore di testo
+Latin	Latino
+South Asian and Middle Eastern	Asia meridionale e Medio Oriente
+Show Font Preview	Mostra anteprima dei font
+Number of Recent Fonts to Display	Numero di font recenti da mostrare
+Show Font Names in English	Mostra i nomi dei font in inglese
+Still Footage	Filmato fisso
+Length of Composition	Durata della composizione
+Duration (Seconds)	Durata (secondi)
+Still Duration	Durata del fermo immagine
+Sequence Footage	Filmato di sequenza
+Report Missing Frames	Segnala fotogrammi mancanti
+Automatically Reload Footage	Ricarica automaticamente i filmati
+Non-Sequence Footage	Filmato non di sequenza
+All Footage	Tutti i filmati
+Ask User	Chiedi all'utente
+Guess	Indovina
+Ignore	Ignora
+Straight	Non associato
+Premultiplied	Premoltiplicato
+Default Drag Import As	Importazione predefinita al trascinamento come
+Composition - Retain Layer Sizes	Composizione - mantieni dimensioni dei livelli
+Default Output Folder	Cartella di output predefinita
+Segment Sequences	Segmenta sequenze
+Files per Segment	File per segmento
+files	file
+Segment Movie Files	Segmenta file video
+Segment Size	Dimensione del segmento
+Append Bit Depth to File Name	Aggiungi la profondità di bit al nome del file
+Audio Hardware	Hardware audio
+Preview Sample Rate	Frequenza di campionamento dell'anteprima
+Audio Output Mapping	Mappatura dell'uscita audio
+channel	canale
+Disk	Disco
+Disk Cache	Cache su disco
+Enable Disk Cache	Attiva cache su disco
+Maximum Disk Cache Size	Dimensione massima della cache su disco
+Disk Cache Folder	Cartella della cache su disco
+Media Cache	Cache multimediale
+Database and Cache Folder	Cartella di database e cache
+Conformed Audio Folder	Cartella dell'audio conformato
+Memory & CPU	Memoria e CPU
+RAM Reserved for Other Applications	RAM riservata ad altre applicazioni
+Cache Budgets	Budget della cache
+Layer Cache	Cache dei livelli
+Footage Frame Cache	Cache dei fotogrammi dei filmati
+Preview (RAM) Cache	Cache di anteprima (RAM)
+Reduce Cache Size When System Is Low on Memory	Riduci la dimensione della cache quando la memoria di sistema è scarsa
+GPU Frames Rendered at Once	Fotogrammi GPU elaborati contemporaneamente
+Enable Video Preview Output	Attiva l'uscita dell'anteprima video
+Video Device	Dispositivo video
+Floating Window	Finestra mobile
+Full Screen	Schermo intero
+Video Output During Playback	Uscita video durante la riproduzione
+Mirror on Computer Monitor	Duplica sul monitor del computer
+Disable Video Output When in Background	Disattiva l'uscita video quando in background
+Default 3D Renderer	Motore 3D predefinito
+Show 3D Reference Axes	Mostra assi di riferimento 3D
+Extended Viewer	Visualizzatore esteso
+Realtime Shadows in Draft	Ombre in tempo reale in bozza
+Scripting & Expressions	Script ed espressioni
+Application Scripting	Script dell'applicazione
+Allow Scripts to Write Files and Access Network	Consenti agli script di scrivere file e accedere alla rete
+Warn User When Executing Files	Avvisa l'utente quando esegue file
+Enable JavaScript Debugger	Attiva il debugger JavaScript
+Expressions Editor	Editor delle espressioni
+Font Size	Dimensione del font
+Syntax Highlighting	Evidenziazione della sintassi
+Line Numbers	Numeri di riga
+Auto-complete	Completamento automatico
+Bracket Matching	Evidenzia parentesi corrispondenti
+Word Wrap	A capo automatico
+Show Expression Error Banner	Mostra il banner di errore delle espressioni
+Expressions use the JavaScript engine. Script errors report their file and line in the Script Console; there is no step debugger.	Le espressioni usano il motore JavaScript. Gli errori di script indicano file e riga nella console di script; non esiste un debugger passo passo.
+Roto Brush	Pennello di rotoscopia
+Segmentation Model	Modello di segmentazione
+Roto Brush 2.0 and 3.0 use the model chosen here (Version 1.0 always uses the classic engine). Models are open source, downloaded only when you ask, and checked against their published SHA-256.	Pennello di rotoscopia 2.0 e 3.0 usano il modello scelto qui (la versione 1.0 usa sempre il motore classico). I modelli sono open source, scaricati solo su richiesta e verificati con il loro SHA-256 pubblicato.
+Face Tracking	Tracciamento dei volti
+Face Model	Modello dei volti
+Face tracking in the Tracker panel (Outline Only and Detailed Features) uses the model chosen here. Models are open source, downloaded only when you ask, and checked against their published SHA-256.	Il tracciamento dei volti nel pannello Tracker (Solo contorno e Caratteristiche dettagliate) usa il modello scelto qui. I modelli sono open source, scaricati solo su richiesta e verificati con il loro SHA-256 pubblicato.
+Match System	Come il sistema
+Stored, but not used by Pulso yet	Memorizzato, ma non ancora usato da Pulso
+Total Offset	Spostamento totale
+Per Layer	Per livello
+Track	Traccia
+Selection Tool	Strumento Selezione
+Hand Tool	Strumento Mano
+Zoom Tool	Strumento Zoom
+Orbit Around Cursor Tool	Strumento Orbita attorno al cursore
+Pan Under Cursor Tool	Strumento Panoramica sotto il cursore
+Dolly Towards Cursor Tool	Strumento Carrello verso il cursore
+Rotation Tool	Strumento Rotazione
+Pan Behind (Anchor Point) Tool	Strumento Panoramica dietro (punto di ancoraggio)
+Rectangle Tool	Strumento Rettangolo
+Rounded Rectangle Tool	Strumento Rettangolo arrotondato
+Ellipse Tool	Strumento Ellisse
+Polygon Tool	Strumento Poligono
+Star Tool	Strumento Stella
+Pen Tool	Strumento Penna
+Add Vertex Tool	Strumento Aggiungi vertice
+Delete Vertex Tool	Strumento Elimina vertice
+Convert Vertex Tool	Strumento Converti vertice
+Mask Feather Tool	Strumento Sfumatura maschera
+Horizontal Type Tool	Strumento Testo orizzontale
+Vertical Type Tool	Strumento Testo verticale
+Brush Tool	Strumento Pennello
+Clone Stamp Tool	Strumento Timbro clone
+Eraser Tool	Strumento Gomma
+Roto Brush Tool	Strumento Pennello di rotoscopia
+Refine Edge Tool	Strumento Perfeziona bordo
+Object Matte Tool	Strumento Matte oggetto
+Puppet Position Pin Tool	Strumento Pin di posizione marionetta
+Puppet Starch Pin Tool	Strumento Pin di rigidità marionetta
+Puppet Bend Pin Tool	Strumento Pin di curvatura marionetta
+Puppet Advanced Pin Tool	Strumento Pin avanzato marionetta
+Puppet Overlap Pin Tool	Strumento Pin di sovrapposizione marionetta
+Shortcut	Scorciatoia
+Play From	Riproduci da
+Force alphabetical order	Forza ordine alfabetico
+Frame rate (fps)	Frequenza fotogrammi (fps)
+Import Kind	Tipo di importazione
+Delay (s)	Ritardo (s)
+Amount (%)	Quantità (%)
+Cascade (farther pins trail longer)	A cascata (i pin più lontani seguono più a lungo)
+Speed (%)	Velocità (%)
+Use Draft Deformation	Usa la deformazione in bozza
+Show Mesh	Mostra mesh
+Scale X (%)	Scala X (%)
+Scale Y (%)	Scala Y (%)
+Rotation (degrees)	Rotazione (gradi)
+Move X	Sposta X
+Move Y	Sposta Y
+Position (pixels)	Posizione (pixel)
+Position (percent of the composition)	Posizione (percentuale della composizione)
+Use Dimensions From	Usa dimensioni da
+Still Duration (seconds)	Durata del fermo immagine (secondi)
+Sequence Layers	Sequenza livelli
+Duration (seconds)	Durata (secondi)
+Matte color (premultiplied)	Colore del matte (premoltiplicato)
+Invert Alpha	Inverti alfa
+Assume this frame rate	Presumi questa frequenza fotogrammi
+Separate Fields	Separa campi
+Pixel Aspect Ratio	Rapporto d'aspetto del pixel
+Loop (times)	Ciclo (volte)
+Assign Profile	Assegna profilo
+Preserve RGB	Conserva RGB
+Interpret As Linear Light	Interpreta come luce lineare
+Start Timecode	Timecode iniziale
+Override Start	Sostituisci inizio
+Time display style	Stile di visualizzazione del tempo
+Color engine	Motore colore
+Working space	Spazio di lavoro
+Working gamma	Gamma di lavoro
+Linearize working space	Linearizza lo spazio di lavoro
+Blend colors using 1.0 gamma	Fondi i colori con gamma 1,0
+Output color space	Spazio colore di uscita
+Video rendering and effects	Elaborazione video ed effetti
+Time Span	Intervallo di tempo
+Blur (pixels before auto-trace)	Sfocatura (pixel prima del tracciamento automatico)
+Tolerance (pixels)	Tolleranza (pixel)
+Threshold (%)	Soglia (%)
+Minimum Area (pixels)	Area minima (pixel)
+Corner Roundness (%)	Arrotondamento degli angoli (%)
+Apply To New Layer	Applica a un nuovo livello
+Sensitivity threshold (0–1, lower finds more)	Soglia di sensibilità (0–1, più basso trova di più)
+Time field (empty: automatic)	Campo tempo (vuoto: automatico)
+Video start (ISO date-time, hh:mm:ss, timecode; empty: file date)	Inizio video (data e ora ISO, hh:mm:ss, timecode; vuoto: data del file)
+First sample at (comp seconds)	Primo campione a (secondi della composizione)
+Frame rate	Frequenza fotogrammi
+Color (#rrggbb)	Colore (#rrggbb)
+Embed footage files	Incorpora i file dei filmati
+Embed up to (MB)	Incorpora fino a (MB)
+Orient Along Path	Orienta lungo il tracciato
+Orient Towards Camera	Orienta verso la cinepresa
+Orient Towards Point of Interest	Orienta verso il punto di interesse
+Single Composition	Composizione singola
+Multiple Compositions	Più composizioni
+Dissolve Front Layer	Dissolvi livello anteriore
+Cross Dissolve Front and Back Layers	Dissolvenza incrociata dei livelli anteriore e posteriore
+Interpret Straight - Unmatted	Interpreta dritto - senza matte
+Interpret Premultiplied - Matted With Color	Interpreta premoltiplicato - con matte di colore
+Upper Field First	Campo superiore per primo
+Lower Field First	Campo inferiore per primo
+Rec. 2020	Rec. 2020
+Use Source File Timecode	Usa il timecode del file di origine
+Feet + Frames (35mm)	Piedi + fotogrammi (35 mm)
+Feet + Frames (16mm)	Piedi + fotogrammi (16 mm)
+Current Frame	Fotogramma corrente
+Work Area	Area di lavoro
+Create Markers	Crea marcatori
+Split Layers	Dividi livelli
+Split and Precompose	Dividi e precomponi
+All layers	Tutti i livelli
+None (leave them out)	Nessuno (escludili)
+Nested sequences	Sequenze annidate
+Solid…	Solido…
+Light…	Luce…
+Camera…	Cinepresa…
+Layer Settings…	Impostazioni livello…
+Pre-compose…	Precomponi…
+Continuous Bezier	Bézier continuo
+Auto Bezier	Bézier automatico
+Lock To Time	Blocca al tempo
+Rove Across Time	Itinerante nel tempo
+Animate:	Anima:
+Add property or selector	Aggiungi proprietà o selettore
+Animate text	Anima testo
+Fill Color: RGB	Colore riempimento: RGB
+Fill Color: Hue	Colore riempimento: tonalità
+Fill Color: Saturation	Colore riempimento: saturazione
+Fill Color: Brightness	Colore riempimento: luminosità
+Fill Color: Opacity	Colore riempimento: opacità
+Stroke Color: RGB	Colore tratto: RGB
+Stroke Color: Hue	Colore tratto: tonalità
+Stroke Color: Saturation	Colore tratto: saturazione
+Stroke Color: Brightness	Colore tratto: luminosità
+Stroke Color: Opacity	Colore tratto: opacità
+Front: Color	Fronte: colore
+Bevel: Color	Smusso: colore
+Side: Color	Lato: colore
+Back: Color	Retro: colore
+ScriptUI Panel	Pannello ScriptUI
+Media Duration	Durata del medio
+Frame Rate	Frequenza fotogrammi
+Overlays	Sovrapposizioni
+Layer Controls	Controlli livello
+Loop	Ciclo
+Cache Before Playback	Metti in cache prima della riproduzione
+Pre-roll	Pre-roll
+Post-roll	Post-roll
+If caching, play cached frames	Se in cache, riproduci i fotogrammi in cache
+File Path	Percorso del file
+Create a new Folder	Crea una nuova cartella
+Create a new Composition	Crea una nuova composizione
+First Frame	Primo fotogramma
+Previous Frame	Fotogramma precedente
+Next Frame	Fotogramma successivo
+Last Frame	Ultimo fotogramma
+Nodalia website	Sito web di Nodalia
+Source code on GitHub	Codice sorgente su GitHub
+3D Renderer	Motore 3D
+Composition Settings	Impostazioni composizione
+Preset Name	Nome del predefinito
+Save Preset…	Salva predefinito…
+Delete Preset	Elimina predefinito
+Lock Aspect Ratio	Blocca proporzioni
+Frame Rate presets	Predefiniti di frequenza fotogrammi
+Background Color	Colore di sfondo
+Basic	Base
+Shutter Angle	Angolo di otturazione
+Shutter Phase	Fase di otturazione
+Samples Per Frame	Campioni per fotogramma
+Adaptive Sample Limit	Limite campioni adattivo
+X and Y	X e Y
+X only	Solo X
+Y only	Solo Y
+Warp Stabilizer	Stabilizzatore di deformazione
+Motion Source:	Origine del movimento:
+Current Track:	Traccia corrente:
+Track Type:	Tipo di tracciamento:
+Motion Target:	Destinazione del movimento:
+Track Mask:	Maschera di tracciamento:
+Analyze forward	Analizza in avanti
+Analyze backward	Analizza all'indietro
+Continue Tracking	Continua il tracciamento
+Stop Tracking	Interrompi il tracciamento
+Adapt Feature	Adatta caratteristica
+Extrapolate Motion	Estrapola movimento
+Attach Point	Punto di aggancio
+Track Name	Nome del tracciamento
+Motion Tracker Options	Opzioni del tracciatore di movimento
+Motion Tracker Apply Options	Opzioni di applicazione del tracciatore di movimento
+Edit Value Graph	Modifica grafico dei valori
+Edit Speed Graph	Modifica grafico della velocità
+Show Reference Graph	Mostra grafico di riferimento
+Auto-Select Graph Type (speed graph for spatial properties, else value graph)	Seleziona automaticamente il tipo di grafico (grafico della velocità per le proprietà spaziali, altrimenti grafico dei valori)
+Auto-zoom graph height	Zoom automatico dell'altezza del grafico
+Fit all graphs to view	Adatta tutti i grafici alla vista
+Fit selection to view	Adatta la selezione alla vista
+Snap (key drags snap to the current time and other keys)	Aggancio (i fotogrammi chiave trascinati si agganciano al tempo corrente e ad altri fotogrammi chiave)
+Show Transform Box when multiple keys are selected	Mostra il riquadro di trasformazione quando sono selezionati più fotogrammi chiave
+Separate Dimensions (Position)	Separa dimensioni (Posizione)
+Convert selected keyframes to Hold	Converti i fotogrammi chiave selezionati in fissi
+Convert selected keyframes to Linear	Converti i fotogrammi chiave selezionati in lineari
+Convert selected keyframes to Auto Bezier	Converti i fotogrammi chiave selezionati in Bézier automatico
+Easy Ease (F9)	Attenuazione graduale (F9)
+Easy Ease In (Shift+F9)	Attenuazione graduale in entrata (Maiusc+F9)
+Easy Ease Out (Ctrl+Shift+F9)	Attenuazione graduale in uscita (Ctrl+Maiusc+F9)
+Spatial Path	Tracciato spaziale
+Temporal Path	Tracciato temporale
+All the Same	Tutti uguali
+All Independently	Tutti indipendenti
+Noise Type:	Tipo di rumore:
+Apply To:	Applica a:
+Temporal Graph	Grafico temporale
+Keyframe Rate:	Frequenza dei fotogrammi chiave:
+Capture speed at:	Cattura la velocità a:
+Start Capture	Avvia cattura
+Cancel Capture	Annulla cattura
+Small Caps	Maiuscoletto
+All Small Caps	Tutto maiuscoletto
+Superscript / Superior	Apice / superiore
+Subscript / Inferior	Pedice / inferiore
+Standard Ligatures	Legature standard
+Discretionary Ligatures	Legature discrezionali
+Contextual Alternates	Alternative contestuali
+Stylistic Alternates	Alternative stilistiche
+Titling Alternates	Alternative di titolazione
+Default Figure Style	Stile di cifre predefinito
+Tabular Lining	Cifre tabulari allineate
+Proportional Oldstyle	Cifre proporzionali elzeviriane
+Proportional Lining	Cifre proporzionali allineate
+Tabular Oldstyle	Cifre tabulari elzeviriane
+Fill Over Stroke	Riempimento sopra il tratto
+Stroke Over Fill	Tratto sopra il riempimento
+Stroke order	Ordine del tratto
+Single-line Composer	Compositore a riga singola
+Every-line Composer	Compositore su ogni riga
+Text direction	Direzione del testo
+Recently Used	Usati di recente
+User Presets	Predefiniti utente
+Remove from Favorites	Rimuovi dai preferiti
+Show Animation Presets	Mostra predefiniti di animazione
+    Refresh List	    Aggiorna elenco
+    Clear Recently Used	    Cancella usati di recente
+Show 32 bpc Effects Only	Mostra solo effetti a 32 bpc
+Show GPU Accelerated Effects Only	Mostra solo effetti con accelerazione GPU
+Show Effects for All Color Depths	Mostra effetti per tutte le profondità di colore
+* Animation Presets	* Predefiniti di animazione
+Select a layer to apply to	Seleziona un livello a cui applicarlo
+Search effects and presets	Cerca effetti e predefiniti
+Building waveform…	Generazione della forma d'onda…
+No effects. Drag one from Effects & Presets.	Nessun effetto. Trascinane uno da Effetti e predefiniti.
+Click the ring to add a colour; Alt-click a stop (or drag it off) to remove it	Fai clic sull'anello per aggiungere un colore; Alt+clic su uno stop (o trascinalo fuori) per rimuoverlo
+Start from a ready-made project. Opening a template makes an untitled copy.	Inizia da un progetto già pronto. Aprire un modello crea una copia senza titolo.
+Square Pixels	Pixel quadrati
+Alpha Expansion:	Espansione alfa:
+Fill Method:	Metodo di riempimento:
+Edge Blend	Fusione dei bordi
+Entire Duration	Durata intera
+Reference Frame:	Fotogramma di riferimento:
+Use Current Time	Usa tempo corrente
+Generate Fill Layer	Genera livello di riempimento
+Lighting Correction:	Correzione dell'illuminazione:
+Create Text and Camera	Crea testo e cinepresa
+Create Solid and Camera	Crea solido e cinepresa
+Create Null and Camera	Crea null e cinepresa
+Create Shadow Catcher, Camera and Light	Crea cattura ombre, cinepresa e luce
+Unable to solve camera	Impossibile risolvere la cinepresa
+Waiting to solve	In attesa di risoluzione
+Create Camera	Crea cinepresa
+track point	punto di tracciamento
+Ruler zero point	Punto zero del righello
+Vertical ruler	Righello verticale
+Horizontal ruler	Righello orizzontale
+Viewer controls	Controlli del visualizzatore
+Resolution/Down Sample Factor	Risoluzione/fattore di sottocampionamento
+Adjust Exposure	Regola esposizione
+Snapshot taken	Istantanea scattata
+Fast Previews	Anteprime rapide
+3D View	Vista 3D
+Current time	Tempo corrente
+Layer Transform	Trasformazione del livello
+Reset Transform	Reimposta trasformazione
+Text Animation	Animazione del testo
+Tool Creates Shape	Lo strumento crea una forma
+Tool Creates Mask	Lo strumento crea una maschera
+Blend Mode	Modalità di fusione
+Show mesh	Mostra mesh
+Record Options...	Opzioni di registrazione...
+Apply	Applica
+Analyze	Analizza
+Add Point	Aggiungi punto
+Remove Point	Rimuovi punto
+Render	Renderizza
+Save Current as Template…	Salva l'attuale come modello…
+New Composition From Footage	Nuova composizione da filmato
+All	Tutti
+Available	Disponibile
+Missing	Mancante
+Filter by footage status	Filtra per stato del filmato
+Search project	Cerca nel progetto
+Search	Cerca
+(no composition)	(nessuna composizione)
+per second	al secondo
+Waveform	Forma d'onda
+steps	passi
+GPU Acceleration (no GPU: software)	Accelerazione GPU (senza GPU: software)
+Export Scene to Blender...	Esporta scena in Blender...
+A built-in preset has this name	Un predefinito integrato ha questo nome
+Cannot import dropped files: {}	Impossibile importare i file trascinati: {}
+Cannot open dropped project {}: {}	Impossibile aprire il progetto trascinato {}: {}
+Imported footage has an unlabeled alpha channel: choose how to interpret it in File ▸ Interpret Footage ▸ Main…	Il filmato importato ha un canale alfa senza etichetta: scegli come interpretarlo in File ▸ Interpreta filmato ▸ Principale…
+Skipped {} more file(s) while a dialog is open; import them again after it	Saltati altri {} file mentre una finestra di dialogo è aperta; importali di nuovo dopo
+Click in the Composition panel to sample text {}	Fai clic nel pannello Composizione per campionare il testo {}
+Click to sample text {}	Fai clic per campionare il testo {}
+Comment of {}: {}	Commento di {}: {}
+Drop file to import	Rilascia il file per importarlo
+Drop {} files to import	Rilascia {} file per importarli
+Label of {}: {}	Etichetta di {}: {}
+Only one project can be opened per drop; skipped {} more	Si può aprire un solo progetto per ogni trascinamento; saltati altri {}
+Original color: click to go back to it	Colore originale: fai clic per tornarvi
+Project color depth: {}	Profondità di colore del progetto: {}
+Replaces your preset with this name	Sostituisce il tuo predefinito con questo nome
+Resize floating panel	Ridimensiona il pannello mobile
+Skipped {} dropped file(s) without a local path. Use File ▸ Import ▸ File…	Saltati {} file trascinati senza percorso locale. Usa File ▸ Importa ▸ File…
+Sort by {}	Ordina per {}
+Sort by {}, {}	Ordina per {}, {}
+Video preview is off (Preview panel): audio only	L'anteprima video è disattivata (pannello Anteprima): solo audio
+Video preview off: audio only	Anteprima video disattivata: solo audio
+Check for Updates	Verifica aggiornamenti
+Close font search	Chiudi ricerca font
+Update check is not supported in the web browser.	Il controllo degli aggiornamenti non è supportato nel browser web.
+Hands-on tutorials that run inside Pulso. Do each step yourself, or press Show me.	Esercitazioni pratiche eseguite dentro Pulso. Svolgi ogni passo tu stesso oppure premi Mostrami.
+JavaScript with the After Effects scripting object model — try app.project.numItems	JavaScript con il modello a oggetti di scripting di After Effects: prova app.project.numItems
+Label {} color	Colore dell'etichetta {}
+Label {} name	Nome dell'etichetta {}
+Output file name template	Modello del nome del file di uscita
+Output file: {}	File di uscita: {}
+Stroke width presets	Predefiniti dello spessore del tratto
+Select an item to see its details	Seleziona un elemento per vederne i dettagli
+A/V Features	Funzioni A/V
+Keys	Fotogrammi chiave
+Layer Name	Nome livello
+Source Name	Nome sorgente
+Modes	Modalità
+Parent & Link	Padre e collegamento
+In	In
+Out	Out
+Render every n-th pixel	Elabora un pixel ogni n
+Rename to	Rinomina in
+Open	Apri
+Custom Resolution	Risoluzione personalizzata
+New Workspace	Nuovo spazio di lavoro
+Edit Workspaces	Modifica spazi di lavoro
+A script wants to open a file	Uno script vuole aprire un file
+Null Settings	Impostazioni oggetto Null
+Change the frame rate, alpha and start frame later with File ▸ Interpret Footage.	Cambia più tardi la frequenza fotogrammi, l'alfa e il fotogramma iniziale in File ▸ Interpreta filmato.
+Page	Pagina
+Smoothing	Levigatura
+Frame	Fotogramma
+Orientation	Orientamento
+Overlap	Sovrapposizione
+Transition	Transizione
+Depth	Profondità
+HDR on SDR displays and outputs	HDR su display e uscite SDR
+Invert	Inverti
+Action	Azione
+Data	Dati
+Writes Final Cut Pro XML (.xml), which Premiere Pro opens with File ▸ Import. Native .prproj files are not written.	Scrive XML di Final Cut Pro (.xml), che Premiere Pro apre con File ▸ Importa. Non vengono scritti file .prproj nativi.
+Format	Formato
+Pre-render (ProRes 4444)	Pre-rendering (ProRes 4444)
+Precomps	Precomposizioni
+Description	Descrizione
+Category	Categoria
+Use the sRGB curve (ignore Gamma)	Usa la curva sRGB (ignora gamma)
+ICC profile (replaces the numbers)	Profilo ICC (sostituisce i valori numerici)
+Rectangle	Rettangolo
+Ellipse	Ellisse
+Embedded / sRGB	Incorporato / sRGB
+Timecode	Timecode
+Frames	Fotogrammi
+Clip	Ritaglia
+Compand	Compandi
+Luminance	Luminanza
+CMX 3600 EDL (.edl, V1 only)	EDL CMX 3600 (.edl, solo V1)
+OMF (.omf, audio)	OMF (.omf, audio)
+Layers Premiere can't show (text, shapes, effects…)	Livelli che Premiere non può mostrare (testo, forme, effetti…)
+Pre-render	Pre-rendering
+Puppet Follow-Through	Continuità della marionetta
+Puppet Record Options	Opzioni di registrazione marionetta
+Mask Shape	Forma maschera
+Auto-Orientation	Orientamento automatico
+Go to Time	Vai al tempo
+Add Guide	Aggiungi guida
+Add Percentage Guide	Aggiungi guida in percentuale
+New Composition from Selection	Nuova composizione dalla selezione
+Project Settings	Impostazioni progetto
+Auto-trace	Traccia automatica
+Scene Edit Detection	Rilevamento cambio scena
+Export Adobe Premiere Pro Project	Esporta progetto di Adobe Premiere Pro
+New Placeholder	Nuovo segnaposto
+Solid Settings	Impostazioni solido
+Save as Template	Salva come modello
+My Custom RGB	RGB personalizzato
+Start (s)	Inizio (s)
+Duration (s)	Durata (s)
+Bitrate (kbps)	Velocità di bit (kbps)
+Frames between key frames (0 = every 2 s)	Fotogrammi tra i fotogrammi chiave (0 = ogni 2 s)
+Remove this object's strokes	Rimuovi i tratti di questo oggetto
+Object {}	Oggetto {}
+Object {} ({})	Oggetto {} ({})
+Source	Sorgente
+Comment	Commento
+Duration	Durata
+Width	Larghezza
+Height	Altezza
+Shape	Forma
+Frames per second	Fotogrammi al secondo
+Some parts of this project cannot be exported exactly (left out or changed):	Alcune parti di questo progetto non possono essere esportate esattamente (omesse o modificate):
+Export Anyway	Esporta comunque
+Partial solve: {} of {} frames solved	Risoluzione parziale: {} di {} fotogrammi risolti
+Unpacking this pre-comp layer changes the picture or drops something:	Disimpacchettare questo livello di precomposizione cambia l'immagine o perde qualcosa:
+What the pre-comp layer itself carries is dropped. You can undo this.	Ciò che trasporta il livello di precomposizione stesso viene perso. Puoi annullare questa operazione.
+Unpack Anyway	Disimpacchetta comunque
+Click IDs in the Composition panel: Shift adds, {} removes, Esc ends	Fai clic sugli ID nel pannello Composizione: Maiusc aggiunge, {} rimuove, Esc termina
+Solid	Solido
+{}, {}, uses {}	{}, {}, usa {}
+{}, {}	{}, {}
+Red: {}	Rosso: {}
+Green: {}	Verde: {}
+Blue: {}	Blu: {}
+Alpha: {}	Alfa: {}
+X: {}	X: {}
+Y: {}	Y: {}
+Color under the pointer: {}	Colore sotto il puntatore: {}
+Selected layers: {}	Livelli selezionati: {}
+Resize the Name column	Ridimensiona la colonna Nome
+Script Console output	Output della console di script
+Disk cache limit in effect: {} MB	Limite della cache su disco in vigore: {} MB
+Limited by free disk space: Pulso keeps {} GB of this disk free.	Limitato dallo spazio libero su disco: Pulso mantiene liberi {} GB di questo disco.
+Limited by free disk space: Pulso keeps 5% of the disk free (at least {} GB, at most {} GB).	Limitato dallo spazio libero su disco: Pulso mantiene libero il 5% del disco (almeno {} GB, al massimo {} GB).
+No room left: nothing is written to the disk cache until disk space is freed.	Spazio esaurito: nulla viene scritto nella cache su disco finché non si libera spazio.
+The Plug-in Library is available in the desktop app.	La libreria dei plug-in è disponibile nell'app desktop.
+Catalog fetched {} (UTC)	Catalogo recuperato {} (UTC)
+Test catalog: {} (Refresh returns to the community catalog)	Catalogo di prova: {} (Aggiorna torna al catalogo della comunità)
+Nothing is downloaded until you fetch the catalog.	Non viene scaricato nulla finché non recuperi il catalogo.
+The catalog lists no plug-ins yet.	Il catalogo non elenca ancora plug-in.
+No plug-ins match the search.	Nessun plug-in corrisponde alla ricerca.
+Plug-ins folder: {}	Cartella dei plug-in: {}
+Search plug-ins and effects	Cerca plug-in ed effetti
+Refresh	Aggiorna
+Fetch Catalog	Recupera catalogo
+Update All ({})	Aggiorna tutti ({})
+Restart Pulso to finish	Riavvia Pulso per completare
+Installed {}: update available	{} installato: è disponibile un aggiornamento
+Installed {}	{} installato
+Needs a newer Pulso	Richiede una versione più recente di Pulso
+By {}	Di {}
+Open on GitHub	Apri su GitHub
+Watch video	Guarda il video
+Hide Preview	Nascondi anteprima
+Install	Installa
+Update	Aggiorna
+Rendering a preview in the sandbox…	Rendering di un'anteprima nell'ambiente isolato…
+Before	Prima
+After	Dopo
+{} ({}) at default settings, on a sample frame	{} ({}) con le impostazioni predefinite, su un fotogramma di esempio
+Parameters: {}	Parametri: {}
+At its default settings this effect leaves the sample frame unchanged.	Con le impostazioni predefinite, questo effetto lascia invariato il fotogramma di esempio.
+Main Menu	Menu principale
+Minimize	Riduci a icona
+Maximize	Ingrandisci
+Restore	Ripristina
+Preferences…	Preferenze…
+Keyboard Shortcuts…	Scorciatoie da tastiera…
+Quit	Esci
+Version {}	Versione {}
+Window Controls on Linux	Controlli della finestra su Linux
+Desktop's Own	Quelli del desktop
+Window controls change the next time Pulso starts.	I controlli della finestra cambiano al prossimo avvio di Pulso.
+Rendering script	Script di rendering in corso
+The script will continue when rendering finishes. Editing is paused to preserve its undo group.	Lo script continuerà al termine del rendering. La modifica è sospesa per conservare il suo gruppo di annullamento.
+Stop Render	Interrompi rendering
+{} / {} frames	{} / {} fotogrammi
+Width: {}% of comp\nHeight: {}% of comp\nFrame Aspect Ratio: {}	Larghezza: {}% della composizione\nAltezza: {}% della composizione\nRapporto d'aspetto del fotogramma: {}
+Overridden in this instance	Sovrascritto in questa istanza
+Follows the source composition	Segue la composizione di origine
+Push	Invia
+Push to Comp	Invia alla composizione
++ Parameter	+ Parametro
+Add Parameter	Aggiungi parametro
+Move all attributes into the new composition	Sposta tutti gli attributi nella nuova composizione
+Move all attributes	Sposta tutti gli attributi
+Use this option to create a new intermediate composition with only "{}" in it. The new composition will become the source to the current layer.	Usa questa opzione per creare una nuova composizione intermedia che contenga solo "{}". La nuova composizione diventerà l'origine del livello corrente.
+{} keyframe selected	{} fotogramma chiave selezionato
+{} keyframes selected	{} fotogrammi chiave selezionati
+Proxy: {} ({})	Proxy: {} ({})
+in use	in uso
+off	disattivato
+Delete Template	Elimina modello
+Delete the template “{}”?	Eliminare il modello “{}”?
+ pixels	 pixel
+Blur pixels	Sfoca pixel
+Fill Options	Opzioni riempimento
+Stroke Options	Opzioni tratto
+Fill	Riempimento
+Hide Shy Layers	Nascondi livelli Riservati
+Enable Frame Blending	Attiva fusione dei fotogrammi
+Enable Motion Blur	Attiva sfocatura del movimento
+Draft 3D	Bozza 3D
+View Options…	Opzioni di vista…
+Create Multiple Text Layers and Camera	Crea più livelli di testo e cinepresa
+Create Multiple Solids and Camera	Crea più solidi e cinepresa
+Create Multiple Nulls and Camera	Crea più null e cinepresa
+Mine	Miei
+{} of {} commands	{} di {} comandi
+Delete the preset “{}”?	Eliminare il predefinito «{}»?
+Z Rotation	Rotazione Z
+3D Channel Extract	Estrai canale 3D
+3D Layer Instance	Istanza di livello 3D
+Cryptomatte	Cryptomatte
+Depth Matte	Matte di profondità
+EXtractoR	EXtractoR
+Fog 3D	Nebbia 3D
+ID Matte	Matte ID
+IDentifier	IDentifier
+Backwards	All'indietro
+Bass & Treble	Bassi e acuti
+Compressor	Compressore
+Delay	Ritardo
+Distortion	Distorsione
+Flange & Chorus	Flanger e coro
+Gate	Gate
+High-Low Pass	Passa-alto/passa-basso
+Modulator	Modulatore
+Parametric EQ	EQ parametrico
+Reverb	Riverbero
+Stereo Mixer	Mixer stereo
+Tone	Tono
+Bilateral Blur	Sfocatura bilaterale
+Camera Lens Blur	Sfocatura lente cinepresa
+Camera-Shake Deblur	Deblur per tremolio della cinepresa
+Channel Blur	Sfocatura canale
+Compound Blur	Sfocatura composta
+Cross Blur	Sfocatura incrociata
+Directional Blur	Sfocatura direzionale
+Fast Box Blur	Sfocatura rapida a riquadro
+Fast Radial Blur	Sfocatura radiale rapida
+Gaussian Blur	Sfocatura gaussiana
+Radial Blur	Sfocatura radiale
+Sharpen	Nitidezza
+Smart Blur	Sfocatura intelligente
+Unsharp Mask	Maschera di contrasto
+Variable Radial Blur	Sfocatura radiale variabile
+Vector Blur	Sfocatura vettoriale
+Arithmetic	Aritmetica
+Blend	Fusione
+Calculations	Calcoli
+Channel Combiner	Combinatore di canali
+Compound Arithmetic	Aritmetica composta
+Minimax	Minimax
+Remove Color Matting	Rimuovi matte di colore
+Set Channels	Imposta canali
+Set Matte	Imposta matte
+Shift Channels	Sposta canali
+Solid Composite	Composito solido
+Source Composite	Composito sorgente
+Auto Color	Colore automatico
+Auto Contrast	Contrasto automatico
+Auto Levels	Livelli automatici
+Black & White	Bianco e nero
+Brightness & Contrast	Luminosità e contrasto
+Broadcast Colors	Colori broadcast
+Change Color	Cambia colore
+Change to Color	Cambia in colore
+Channel Mixer	Mixer dei canali
+Channel Offset	Offset dei canali
+Color Balance	Bilanciamento colore
+Color Balance (HLS)	Bilanciamento colore (HLS)
+Color Grading	Correzione colore
+Color Link	Collegamento colore
+Color Neutralizer	Neutralizzatore colore
+Color Stabilizer	Stabilizzatore colore
+Colorama	Colorama
+Convolution Kernel	Kernel di convoluzione
+Curves	Curve
+Equalize	Equalizza
+Exposure	Esposizione
+Gamma/Pedestal/Gain	Gamma/piedistallo/guadagno
+Hue/Saturation	Tonalità/saturazione
+Leave Color	Lascia colore
+Levels	Livelli
+Levels (Individual Controls)	Livelli (controlli individuali)
+Multi-Tone Tint	Tinta multitono
+OCIO CDL Transform	Trasformazione OCIO CDL
+OCIO Color Space Transform	Trasformazione spazio colore OCIO
+OCIO Display Transform	Trasformazione display OCIO
+OCIO File Transform	Trasformazione file OCIO
+OCIO Look Transform	Trasformazione look OCIO
+PS Arbitrary Map	Mappa arbitraria PS
+Photo Filter	Filtro fotografico
+Selective Color	Colore selettivo
+Shadow/Highlight	Ombre/luci
+Tint	Tinta
+Tritone	Tritono
+Vibrance	Vivacità
+Video Limiter	Limitatore video
+Bezier Warp	Deformazione Bézier
+Bulge	Rigonfiamento
+Corner Pin	Pin d'angolo
+Detail-preserving Upscale	Ingrandimento con conservazione dei dettagli
+Directional Smear	Sfumatura direzionale
+Displacement Map	Mappa di spostamento
+Dual Lens Warp	Deformazione a doppia lente
+Dual Split Warp	Deformazione a doppia divisione
+Flexible Bend	Piegatura flessibile
+Lens Distortion	Distorsione lente
+Liquify	Liquefa
+Magnify	Ingrandisci
+Mesh Warp	Deformazione a mesh
+Mirror	Specchio
+Offset	Offset
+Optics Compensation	Compensazione ottica
+Organic Displacement	Spostamento organico
+Page Curl	Arricciatura pagina
+Perspective Pin	Pin prospettico
+Polar Coordinates	Coordinate polari
+Pulsed Ripple	Onda pulsata
+Puppet	Marionetta
+Reshape	Rimodella
+Ripple	Increspatura
+Rolling Shutter Repair	Correzione otturatore a rullo
+Scaled Tiles	Piastrelle in scala
+Slant	Inclinazione
+Smear	Sfumatura
+Spherize	Sferizza
+Split Warp	Deformazione divisa
+Tile Grid	Griglia di piastrelle
+Turbulent Displace	Spostamento turbolento
+Twirl	Vortice
+Twirl (Legacy)	Vortice (legacy)
+Two-Point Bend	Piegatura a due punti
+Warp	Deformazione
+Wave Warp	Deformazione ondulata
+3D Point Control	Controllo punto 3D
+Angle Control	Controllo angolo
+Checkbox Control	Controllo casella di controllo
+Color Control	Controllo colore
+Dropdown Menu Control	Controllo menu a discesa
+Layer Control	Controllo livello
+Point Control	Controllo punto
+Slider Control	Controllo cursore
+Stereo 3D Controls	Controlli stereo 3D
+4-Color Gradient	Sfumatura a 4 colori
+Advanced Lightning	Fulmine avanzato
+Audio Spectrum	Spettro audio
+Audio Waveform	Forma d'onda audio
+Beam	Raggio
+Cell Pattern	Motivo a cellule
+Checkerboard	Scacchiera
+Circle	Cerchio
+Eyedropper Fill	Riempimento contagocce
+Fractal	Frattale
+Gradient Ramp	Rampa sfumata
+Lens Flare	Riflesso di lente
+Light Rays	Raggi di luce
+Light Sweep	Scia luminosa
+Paint Beads	Perline di colore
+Paint Bucket	Secchiello di riempimento
+Radial Light Burst	Esplosione di luce radiale
+Radio Waves	Onde radio
+Scribble	Scarabocchio
+Vegas	Vegas
+Woven Threads	Fili intrecciati
+Write-on	Scrittura
+VR Blur	Sfocatura VR
+VR Chromatic Aberrations	Aberrazioni cromatiche VR
+VR Color Gradients	Sfumature di colore VR
+VR Converter	Convertitore VR
+VR De-Noise	Riduzione del rumore VR
+VR Digital Glitch	Glitch digitale VR
+VR Fractal Noise	Rumore frattale VR
+VR Glow	Bagliore VR
+VR Plane to Sphere	VR da piano a sfera
+VR Rotate Sphere	Ruota sfera VR
+VR Sharpen	Maschera di contrasto VR
+VR Sphere to Plane	VR da sfera a piano
+Advanced Spill Suppressor	Soppressore di spill avanzato
+Color Difference Key	Chiave per differenza di colore
+Color Range	Gamma di colori
+Difference Matte	Matte di differenza
+Extract	Estrai
+Inner/Outer Key	Chiave interna/esterna
+Key Cleaner	Pulitore di chiave
+Line Removal	Rimozione di linee
+Linear Color Key	Chiave di colore lineare
+Screen Color Key	Chiave di colore schermo
+Screen Key	Chiave schermo
+Unmult	Unmult
+Matte Choker	Restringi matte
+Object Matte	Matte oggetto
+Refine Hard Matte	Affina matte duro
+Refine Soft Matte	Affina matte morbido
+Roto Brush & Refine Edge	Pennello di rotoscopia e perfeziona bordo
+Simple Choker	Restringi semplice
+Tracked Shape Matte	Matte di forma tracciata
+Add Grain	Aggiungi grana
+Curl Noise	Rumore curl
+Dust & Scratches	Polvere e graffi
+Fractal Noise	Rumore frattale
+Match Grain	Abbina grana
+Median	Mediana
+Median (Legacy)	Mediana (legacy)
+Noise	Rumore
+Noise Alpha	Rumore alfa
+Noise HLS	Rumore HLS
+Noise HLS Auto	Rumore HLS automatico
+Remove Grain	Rimuovi grana
+Turbulent Noise	Rumore turbolento
+Basic 3D	3D di base
+Basic Text	Testo di base
+Color Key	Chiave di colore
+Gaussian Blur (Legacy)	Sfocatura gaussiana (legacy)
+Lightning	Fulmine
+Luma Key	Chiave luma
+Path Text	Testo su tracciato
+Reduce Interlace Flicker	Riduci sfarfallio interlacciato
+Spill Suppressor	Soppressore di spill
+3D Camera Tracker	Tracker camera 3D
+3D Glasses	Occhiali 3D
+Bevel Alpha	Smusso alfa
+Bevel Edges	Smusso bordi
+Cylinder Wrap	Avvolgimento cilindrico
+Environment Map	Mappa ambiente
+Radial Shadow	Ombra radiale
+Sphere Wrap	Avvolgimento sferico
+Surface Spotlight	Riflettore di superficie
+Ball Grid	Griglia di sfere
+Bubbles	Bolle
+Card Dance	Danza di carte
+Caustics	Caustiche
+Foam	Schiuma
+Liquid Particles	Particelle liquide
+Particle Emitter 2D	Emettitore di particelle 2D
+Particle Emitter 3D	Emettitore di particelle 3D
+Particle Playground	Playground particelle
+Pixel Scatter	Dispersione di pixel
+Pixel Shatter	Frantumazione di pixel
+Rainfall	Pioggia
+Shatter	Frantumazione
+Snowfall	Nevicata
+Starfield	Campo stellare
+Surface Fibers	Fibre di superficie
+Water Ripples	Onde sull'acqua
+Wave World	Mondo di onde
+Block Reveal	Rivelazione a blocchi
+Brush Strokes	Pennellate
+Cartoon	Cartone animato
+Channel Threshold	Soglia di canale
+Color Emboss	Rilievo a colori
+Edge Tile Repeat	Ripetizione bordi a piastrelle
+Emboss	Rilievo
+Film Burn	Bruciatura pellicola
+Find Edges	Trova bordi
+Glass Relief	Rilievo di vetro
+Glow	Bagliore
+Hexagonal Tiles	Piastrelle esagonali
+Kaleidoscope	Caleidoscopio
+Mosaic	Mosaico
+Motion Tile	Piastrella in movimento
+Palette Map	Mappa tavolozza
+Plastic Shading	Ombreggiatura plastica
+Posterize	Posterizza
+RGB Threshold	Soglia RGB
+Roughen Edges	Bordi irregolari
+Scatter	Dispersione
+Strobe Light	Luce stroboscopica
+Texturize	Testurizza
+Threshold	Soglia
+Vignette	Vignettatura
+Numbers	Numeri
+Echo	Eco
+Pixel Motion Blur	Sfocatura del movimento dei pixel
+Posterize Time	Posterizza tempo
+Temporal Blend	Fusione temporale
+Temporal Motion Blur	Sfocatura del movimento temporale
+Time Difference	Differenza temporale
+Time Displacement	Spostamento temporale
+Timewarp	Timewarp
+Block Dissolve	Dissolvenza a blocchi
+Card Wipe	Tendina a carta
+Glass Wipe	Tendina di vetro
+Gradient Wipe	Tendina a sfumatura
+Grid Wipe	Tendina a griglia
+Iris Wipe	Tendina a iride
+Light Wipe	Tendina di luce
+Line Sweep	Spazzata a linea
+Linear Wipe	Tendina lineare
+Luminance Image Wipe	Tendina per immagine di luminanza
+Radial Scale Wipe	Tendina a scala radiale
+Radial Wipe	Tendina radiale
+Scale Wipe	Tendina a scala
+Serrated Wipe	Tendina dentellata
+Twist Wipe	Tendina a torsione
+Venetian Blinds	Tende veneziane
+Warp Dissolve	Dissolvenza con deformazione
+Apply Color LUT	Applica LUT colore
+Cineon Converter	Convertitore Cineon
+Color Profile Converter	Convertitore profilo colore
+Face Measurements	Misurazioni del volto
+Face Track Points	Punti di tracciamento del volto
+Grow Bounds	Espandi limiti
+HDR Compander	Compressore HDR
+HDR Highlight Compression	Compressione delle alte luci HDR
+Out-of-Range Display	Visualizzazione fuori gamma
+3D Channel	Canale 3D
+Blur & Sharpen	Sfocatura e nitidezza
+Color Correction	Correzione colore
+Distort	Distorsione
+Expression Controls	Controlli espressione
+Generate	Genera
+Immersive Video	Video immersivo
+Keying	Chiavi
+Matte	Matte
+Noise & Grain	Rumore e grana
+Obsolete	Obsoleti
+Perspective	Prospettiva
+Simulation	Simulazione
+Stylize	Stilizza
+Utility	Utilità
+Assign Shortcut to “{}” Workspace	Assegna scorciatoia allo spazio di lavoro “{}”
+Assign Shortcut to “{}”	Assegna scorciatoia a “{}”
+Reveal in Explorer	Mostra in Esplora file
+Reveal in File Manager	Mostra nel gestore di file
+Can't Undo	Impossibile annullare
+Can't Redo	Impossibile ripetere

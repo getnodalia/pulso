@@ -9,6 +9,7 @@ use crate::PulsoApp;
 pub(crate) mod effects;
 #[cfg(test)]
 pub(crate) mod engine_text;
+mod tsv;
 /// Translations for the panels, tooltips and dialogs below the menu bar (see the module docs).
 pub(crate) mod ui;
 use pulso_engine::menus::{MenuEntry, MenuNode};
@@ -17,7 +18,19 @@ pub(crate) use ui::catalog_characters;
 pub(crate) use ui::{set_current, tr, tr_args};
 
 /// Every language with a catalog, in the order Settings ▸ General ▸ Language lists them.
-const CATALOG_CODES: [&str; 13] = ["cs", "de", "es", "fr", "pl", "pt-br", "sv", "ru", "uk", "ka", "ja", "zh-hans", "zh-hant"];
+const CATALOG_CODES: [&str; 29] = [
+    "id", "bs", "cs", "da", "de", "es", "fr", "it", "hu", "nl", "nb", "pl", "pt-br", "ro", "fi", "sv", "vi", "tr", "bg", "ru", "sr", "uk", "ka", "he", "ar",
+    "ko", "ja", "zh-hans", "zh-hant",
+];
+
+/// The languages whose menu catalog is written out below rather than read from a table.
+const WRITTEN_CODES: [&str; 13] = ["cs", "de", "es", "fr", "pl", "pt-br", "sv", "ru", "uk", "ka", "ja", "zh-hans", "zh-hant"];
+
+/// Every (command, English label) pair a written menu catalog lists: the rows a table language
+/// translates.
+fn menu_keys() -> impl Iterator<Item = (&'static str, &'static str)> {
+    WRITTEN_CODES.iter().filter_map(|code| menu_catalog(code)).flatten().map(|(command, en, _)| (*command, *en))
+}
 
 /// The active interface language: the stored preference when it names a catalog, otherwise `en`
 /// (English is the source of every label and needs no lookup).
@@ -135,7 +148,7 @@ fn first_supported(requested: Option<&str>, browser: &[String], drawable: impl F
 /// rather than draw boxes; `?lang=` and a language chosen in Settings still select them.
 #[cfg_attr(not(target_arch = "wasm32"), allow(dead_code))]
 fn web_draws(language: &str) -> bool {
-    !matches!(language, "ja" | "zh-hans" | "zh-hant" | "ka")
+    !matches!(language, "ja" | "zh-hans" | "zh-hant" | "ka" | "ko" | "ar" | "he")
 }
 
 /// The language Pulso shows for a BCP 47 locale (`ja-JP` → `ja`, `zh-Hans-CN` → `zh-hans`,
@@ -157,6 +170,22 @@ fn supported(locale: Option<&str>) -> &'static str {
         "de" => "de",
         "fr" => "fr",
         "sv" => "sv",
+        "ar" => "ar",
+        "bg" => "bg",
+        "bs" => "bs",
+        "da" => "da",
+        "fi" => "fi",
+        "he" | "iw" => "he",
+        "hu" => "hu",
+        "id" | "in" => "id",
+        "it" => "it",
+        "ko" => "ko",
+        "nb" | "nn" | "no" => "nb",
+        "nl" => "nl",
+        "ro" | "mo" => "ro",
+        "sr" => "sr",
+        "tr" => "tr",
+        "vi" => "vi",
         // The only Portuguese catalog: Brazil's, also for Portugal rather than English.
         "pt" => "pt-br",
         "zh" => {
@@ -209,6 +238,11 @@ pub(crate) fn label<'a>(app: &PulsoApp, command: &str, source: &'a str) -> &'a s
             _ => {}
         }
     }
+    if matches!(command, "file.revealInFinder" | "layer.revealInFinder")
+        && let Some(translated) = tsv::map(language).and_then(|table| table.get(source))
+    {
+        return translated;
+    }
     menu_catalog(language).map_or(source, |catalog| lookup(catalog, command, source))
 }
 
@@ -228,7 +262,7 @@ fn menu_catalog(language: &str) -> Option<&'static [(&'static str, &'static str,
         "pl" => POLISH,
         "ka" => GEORGIAN,
         "sv" => SWEDISH,
-        _ => return None,
+        _ => return tsv::menu(language),
     })
 }
 
@@ -317,7 +351,7 @@ pub(crate) fn entry(app: &PulsoApp, e: &MenuEntry, shown: String) -> String {
         // A colon before the history's (untranslated) action name: "Отменить: Comp1".
         "ru" => Some(("Отменить:", "Нечего отменять", "Повторить:", "Нечего повторять")),
         "sv" => Some(("Ångra", "Det går inte att ångra", "Gör om", "Det går inte att göra om")),
-        _ => None,
+        other => tsv::history(other),
     };
     match e.command.as_str() {
         "edit.undo" | "edit.redo" => {
@@ -469,7 +503,19 @@ pub(crate) fn submenu(app: &PulsoApp, source: &str, shown: String) -> String {
                 return format!("Tilldela kortkommando till 3D-vyn ”{name}”");
             }
         }
-        _ => {}
+        other => {
+            let named = shown.strip_prefix("Assign Shortcut to “");
+            let found = match source {
+                "Assign Shortcut to Workspace" => named.and_then(|s| s.strip_suffix("” Workspace")).map(|name| ("Assign Shortcut to “{}” Workspace", name)),
+                "Assign Shortcut to 3D View" => named.and_then(|s| s.strip_suffix('”')).map(|name| ("Assign Shortcut to “{}”", name)),
+                _ => None,
+            };
+            if let Some((key, name)) = found
+                && let Some(template) = tsv::map(other).and_then(|table| table.get(key))
+            {
+                return template.replacen("{}", name, 1);
+            }
+        }
     }
     label(app, "", &shown).into()
 }
@@ -9051,12 +9097,12 @@ mod tests {
         let tags = |t: &[&str]| t.iter().map(|s| s.to_string()).collect::<Vec<_>>();
         let any = |_: &str| true;
         assert_eq!(super::first_supported(None, &tags(&["cs-CZ", "cs", "en"]), any), "cs");
-        assert_eq!(super::first_supported(None, &tags(&["nl-NL", "cs"]), any), "cs");
+        assert_eq!(super::first_supported(None, &tags(&["el-GR", "cs"]), any), "cs");
         assert_eq!(super::first_supported(None, &tags(&["en-US", "cs"]), any), "en");
-        assert_eq!(super::first_supported(None, &tags(&["nl-NL"]), any), "en");
+        assert_eq!(super::first_supported(None, &tags(&["el-GR"]), any), "en");
         assert_eq!(super::first_supported(None, &tags(&[]), any), "en");
         assert_eq!(super::first_supported(Some("uk"), &tags(&["cs"]), any), "uk");
-        assert_eq!(super::first_supported(Some("nl"), &tags(&["cs"]), any), "cs");
+        assert_eq!(super::first_supported(Some("el"), &tags(&["cs"]), any), "cs");
     }
 
     /// The web build installs no CJK or Georgian font: Match System passes over those browser
@@ -9064,7 +9110,7 @@ mod tests {
     #[test]
     fn web_match_system_skips_languages_without_a_font() {
         let tags = |t: &[&str]| t.iter().map(|s| s.to_string()).collect::<Vec<_>>();
-        assert_eq!(super::first_supported(None, &tags(&["ja-JP", "zh-CN", "zh-TW", "ka-GE", "cs"]), super::web_draws), "cs");
+        assert_eq!(super::first_supported(None, &tags(&["ja-JP", "zh-CN", "zh-TW", "ka-GE", "ko-KR", "ar", "he-IL", "cs"]), super::web_draws), "cs");
         assert_eq!(super::first_supported(None, &tags(&["ka"]), super::web_draws), "en");
         assert_eq!(super::first_supported(Some("ka"), &tags(&["cs"]), super::web_draws), "ka");
         assert_eq!(super::first_supported(Some("ja"), &tags(&[]), super::web_draws), "ja");
@@ -9376,7 +9422,12 @@ mod tests {
             (Some("sv_SE.UTF-8"), "sv"),
             (Some("en-US"), "en"),
             (Some("jv-ID"), "en"),
-            (Some("nl-NL"), "en"),
+            (Some("el-GR"), "en"),
+            (Some("nl-NL"), "nl"),
+            (Some("nn_NO.UTF-8"), "nb"),
+            (Some("iw-IL"), "he"),
+            (Some("in-ID"), "id"),
+            (Some("ko-KR"), "ko"),
             (None, "en"),
         ] {
             assert_eq!(supported(locale), language, "{locale:?}");
