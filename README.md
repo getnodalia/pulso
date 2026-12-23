@@ -65,7 +65,7 @@ cargo run --release -p pulso
 
 ## App icon
 
-Nodalia app icons are black-and-white portraits of historical figures over the app colour.
+Nodalia app icons are drawings of historical figures, each suite with its own treatment.
 Pulso's is Eadweard Muybridge, who studied motion frame by frame. Provenance and licence are in [`assets/app-icon/`](assets/app-icon/).
 
 ## The Nodalia suite
