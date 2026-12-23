@@ -115,15 +115,23 @@ fn parse_args(args: impl IntoIterator<Item = String>, env_port: Result<String, s
     Ok(Some(out))
 }
 
+/// macOS draws the window into the title bar, so the app bar holds the traffic lights.
+const INTEGRATED_TITLE_BAR: bool = cfg!(target_os = "macos");
+
+/// Extends the content under a transparent title bar, keeping the system's traffic lights.
+fn integrated_title_bar(viewport: egui::ViewportBuilder, integrated: bool) -> egui::ViewportBuilder {
+    if integrated { viewport.with_fullsize_content_view(true).with_titlebar_shown(false).with_title_shown(false) } else { viewport }
+}
+
 /// Whether the app looks for a newer release when it starts. Not when started for an agent
 /// (`--control`): the "update available" prompt is modal and would block the run until a person
 /// dismisses it. Help ▸ Check for Updates still works.
-/// Whether the window draws Nodalia's own title bar and round window controls: on Linux, unless
-/// Preferences ▸ Appearance ▸ Window Controls asks for the desktop's. macOS and Windows keep the
-/// system's controls. Read once at start, as the window is created with or without decorations.
+/// Whether the window draws Pulso's own title bar and window controls: always on Windows (caption
+/// buttons in Windows' style), and on Linux unless Preferences ▸ Appearance ▸ Window Controls asks
+/// for the desktop's. macOS keeps the system's controls. Read once at start, as the window is created with or without decorations.
 fn nodalia_title_bar() -> bool {
     if !cfg!(target_os = "linux") {
-        return false;
+        return cfg!(windows);
     }
     let saved = pulso_host::config_dir().and_then(|d| std::fs::read_to_string(d.join(pulso_engine::prefs::PREFS_FILE)).ok());
     let controls =
@@ -278,7 +286,7 @@ fn run_desktop(reporter: &crash_report::Shutdown) -> eframe::Result {
     let notice = launch.notice.take();
     let nodalia_frame = nodalia_title_bar();
     let options = eframe::NativeOptions {
-        viewport: egui::ViewportBuilder::default()
+        viewport: integrated_title_bar(egui::ViewportBuilder::default(), INTEGRATED_TITLE_BAR)
             .with_title("Pulso")
             // Linux with Nodalia's window controls: no decorations, the app bar is the title bar.
             .with_decorations(!nodalia_frame)
@@ -394,6 +402,7 @@ fn run_desktop(reporter: &crash_report::Shutdown) -> eframe::Result {
                 let _ = session.execute("window.restoreScriptPanels", json!({}));
                 let mut app = PulsoApp::new(session);
                 app.custom_titlebar = nodalia_frame;
+                app.integrated_titlebar = INTEGRATED_TITLE_BAR;
                 app.set_startup_update_check(startup_update_check(control_port));
                 app.set_gpu_failure_bridge(gpu_failures);
                 app.ui.start_screen = show_home;
@@ -611,6 +620,10 @@ impl eframe::App for Desktop {
 
     fn ui(&mut self, ui: &mut egui::Ui, frame: &mut eframe::Frame) {
         self.app.ui(ui, frame);
+        if INTEGRATED_TITLE_BAR {
+            // AppKit moves them back whenever it lays the window out again.
+            frame.set_traffic_lights_position(ui.ctx(), self.app.title_row(), pulso_ui_egui::titlebar::MAC_LIGHTS_LEFT);
+        }
         if let Some(asked) = &self.file_dialogs {
             sheet_dialogs::show_asked(asked, frame, ui.ctx());
         }
@@ -840,6 +853,13 @@ mod tests {
             let not_utf8 = VarError::NotUnicode(std::ffi::OsString::from_vec(vec![0x39, 0xff]));
             assert_eq!(parse_env(&[], Err(not_utf8)).unwrap_err(), format!("{need}, not `9\u{fffd}`"));
         }
+    }
+
+    #[test]
+    fn the_integrated_title_bar_runs_the_content_under_the_traffic_lights() {
+        let inset = super::integrated_title_bar(egui::ViewportBuilder::default(), true);
+        assert_eq!((inset.fullsize_content_view, inset.titlebar_shown, inset.title_shown), (Some(true), Some(false), Some(false)));
+        assert_eq!(super::integrated_title_bar(egui::ViewportBuilder::default(), false).fullsize_content_view, None);
     }
 
     /// #1275: a blocking desktop-portal dialog on Linux leaves the window not answering the

@@ -43,7 +43,8 @@ Pulso belongs to the creator suite. Done: the creator app bar (44 pt) with the m
 Preferences, Keyboard Shortcuts, Quit), Home and the shared workspace selector; panels as islands
 in the window colour; the NDL palette with Pulso's accent; Nodalia icons where NDL has the glyph;
 the theme selector only in Preferences; NDL's round window controls on Linux only (Preferences >
-Appearance > Window Controls brings back the desktop's), native ones on macOS and Windows; the
+Appearance > Window Controls brings back the desktop's), native ones on macOS, Windows-style
+  ones in the app's own bar on Windows (`nodalia-caption`); the
 menus exported over D-Bus to the shell's top bar on Linux (`apps/pulso/src/linux_menu.rs`); the
 app icon (Eadweard Muybridge) in About.
 

@@ -10,6 +10,7 @@ rust-version.workspace = true
 workspace = true
 
 [dependencies]
+nodalia-caption = { workspace = true }
 nodalia-theme = { workspace = true, features = ["creator"] }
 nodalia-ui = { workspace = true }
 nodalia-quit = { workspace = true, features = ["egui"] }
