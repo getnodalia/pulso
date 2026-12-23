@@ -23,11 +23,31 @@ use crate::theme::Tokens;
 use crate::{PulsoApp, widgets};
 
 /// A stroke being drawn.
-#[derive(Clone, Debug)]
+#[derive(Clone, Debug, Default)]
 struct Drag {
     layer: u64,
-    points: Vec<[f64; 2]>,
+    /// Drawn with the eraser end of a pen.
+    eraser: bool,
+    /// Each with the pen pressure there (1 without a pen).
+    points: Vec<[f64; 3]>,
     started: f64,
+}
+
+/// The points a drag over `resp` goes through this frame, from the press on: with only the last one
+/// of each frame a quick stroke has corners. The release is not one of them, as a pen lifts with no
+/// pressure left.
+pub(super) fn stroke_points(ui: &egui::Ui, resp: &egui::Response) -> Vec<egui::PointerPathPoint> {
+    let mut points = if resp.drag_started() {
+        ui.input(|i| i.pointer_press_path().to_vec())
+    } else if resp.dragged() || resp.drag_stopped() {
+        ui.input(egui::InputState::pointer_path)
+    } else {
+        Vec::new()
+    };
+    if let Some(end) = points.iter().rposition(|q| matches!(q.kind, egui::PointerPathKind::Released(_))) {
+        points.truncate(end);
+    }
+    points
 }
 
 /// Cached texture of the rendered layer: (revision, layer, time, view, scale) → texture and the
@@ -154,15 +174,19 @@ fn paint_stroke(app: &mut PulsoApp, ui: &egui::Ui, painter: &egui::Painter, resp
     if resp.drag_started()
         && let Some(pos) = ui.input(|i| i.pointer.press_origin()).or(resp.interact_pointer_pos())
     {
-        ctx.data_mut(|d| d.insert_temp(did, Drag { layer, points: vec![to_layer(pos)], started: now }));
+        let first = ui.input(|i| i.pointer_press_path().first().copied());
+        let pressure = first.and_then(|q| q.pressure()).map_or(1.0, f64::from);
+        let [x, y] = to_layer(pos);
+        let eraser = first.is_some_and(|q| q.is_eraser());
+        ctx.data_mut(|d| d.insert_temp(did, Drag { layer, eraser, points: vec![[x, y, pressure]], started: now }));
     }
-    if let Some(mut d) = ctx.data(|d| d.get_temp::<Drag>(did)) {
-        if let Some(pos) = resp.interact_pointer_pos() {
-            let lp = to_layer(pos);
-            let last = d.points.last().copied().unwrap_or(lp);
-            if (lp[0] - last[0]).hypot(lp[1] - last[1]) * zoom >= 1.0 {
-                d.points.push(lp);
-                ctx.data_mut(|dd| dd.insert_temp(did, d.clone()));
+    if let Some(mut d) = ctx.data_mut(|d| d.remove_temp::<Drag>(did)) {
+        let kind = if d.eraser { "eraser" } else { kind };
+        for q in stroke_points(ui, resp) {
+            let [x, y] = to_layer(q.pos);
+            let [lx, ly, _] = d.points.last().copied().unwrap_or([x, y, 1.0]);
+            if (x - lx).hypot(y - ly) * zoom >= 1.0 {
+                d.points.push([x, y, q.pressure().map_or(1.0, f64::from)]);
             }
         }
         // Live preview of the stroke.
@@ -172,16 +196,16 @@ fn paint_stroke(app: &mut PulsoApp, ui: &egui::Ui, painter: &egui::Painter, resp
             Color32::from_rgba_unmultiplied((color[0] * 255.0) as u8, (color[1] * 255.0) as u8, (color[2] * 255.0) as u8, 200)
         };
         let width = ((diameter * zoom) as f32).max(1.0);
-        let pts: Vec<Pos2> = d.points.iter().map(|q| to_screen(*q)).collect();
-        if pts.len() == 1 {
-            painter.circle_filled(pts[0], width / 2.0, col);
+        let pts: Vec<Pos2> = d.points.iter().map(|[x, y, _]| to_screen([*x, *y])).collect();
+        if let [dot] = pts[..] {
+            painter.circle_filled(dot, width / 2.0, col);
         } else {
             painter.add(egui::Shape::line(pts, Stroke::new(width, col)));
         }
-        if resp.drag_stopped() {
-            ctx.data_mut(|dd| dd.remove::<Drag>(did));
-            let pts: Vec<[f64; 2]> = d.points.clone();
-            let r = app.session.execute("paint.stroke", json!({"layer": d.layer, "kind": kind, "points": pts, "duration": (now - d.started).max(0.0)}));
+        if !resp.drag_stopped() {
+            ctx.data_mut(|dd| dd.insert_temp(did, d));
+        } else {
+            let r = app.session.execute("paint.stroke", json!({"layer": d.layer, "kind": kind, "points": d.points, "duration": (now - d.started).max(0.0)}));
             if let Err(e) = r {
                 app.ui.status = e.to_string();
             }
@@ -190,7 +214,12 @@ fn paint_stroke(app: &mut PulsoApp, ui: &egui::Ui, painter: &egui::Painter, resp
     if resp.clicked()
         && let Some(pos) = resp.interact_pointer_pos()
     {
-        let r = app.session.execute("paint.stroke", json!({"layer": layer, "kind": kind, "points": [to_layer(pos)], "duration": 0.0}));
+        // A tap is a dot, as wide as the pen pressed at its hardest.
+        let tap = ui.input(|i| i.pointer_press_path().to_vec());
+        let pressure = tap.iter().filter_map(egui::PointerPathPoint::pressure).reduce(f32::max).map_or(1.0, f64::from);
+        let kind = if tap.iter().any(egui::PointerPathPoint::is_eraser) { "eraser" } else { kind };
+        let [x, y] = to_layer(pos);
+        let r = app.session.execute("paint.stroke", json!({"layer": layer, "kind": kind, "points": [[x, y, pressure]], "duration": 0.0}));
         if let Err(e) = r {
             app.ui.status = e.to_string();
         }
