@@ -490,6 +490,15 @@ fn appearance_ui(app: &mut PulsoApp, ui: &mut egui::Ui, cur: &Value, t: &Tokens,
         );
     });
     ui.add_space(6.0);
+    // The web build installs no icon to choose.
+    if nodalia_app_icon::installed(ui.ctx()) {
+        let language = crate::i18n::language(app);
+        ui.horizontal_top(|ui| {
+            ui.add_sized(vec2(250.0, 18.0), egui::Label::new(format!("{}:", nodalia_app_icon::texts(language).title)).truncate());
+            nodalia_app_icon::preferences(ui, language);
+        });
+        ui.add_space(6.0);
+    }
 }
 
 /// Bytes as "12.3 MB".

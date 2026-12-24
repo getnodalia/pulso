@@ -3020,6 +3020,19 @@ dependencies = [
 ]
 
 [[package]]
+name = "nodalia-app-icon"
+version = "0.1.0-alpha.1"
+source = "git+https://github.com/getnodalia/nodalia-design?rev=2b2b30e6b1f6b7330fb17d3b338e4d3593668240#2b2b30e6b1f6b7330fb17d3b338e4d3593668240"
+dependencies = [
+ "egui",
+ "objc2 0.6.5",
+ "objc2-app-kit 0.3.2",
+ "objc2-foundation 0.3.2",
+ "png",
+ "windows-sys 0.59.0",
+]
+
+[[package]]
 name = "nodalia-caption"
 version = "0.1.0-alpha.1"
 source = "git+https://github.com/getnodalia/nodalia-design?rev=e862fd8e6151bde3903a45d0f659fd0087652011#e862fd8e6151bde3903a45d0f659fd0087652011"
@@ -4076,6 +4089,7 @@ dependencies = [
  "egui",
  "log",
  "muda",
+ "nodalia-app-icon",
  "nodalia-global-menu",
  "nodalia-open",
  "nodalia-region",
@@ -4636,6 +4650,7 @@ dependencies = [
  "image",
  "kurbo",
  "log",
+ "nodalia-app-icon",
  "nodalia-caption",
  "nodalia-quit",
  "nodalia-theme",

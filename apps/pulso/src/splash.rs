@@ -1,4 +1,4 @@
-//! The loading banner: Pulso's portrait beside a plate of Muybridge's *Animal Locomotion* while the
+//! The loading banner: Pulso's icon beside a plate of Muybridge's *Animal Locomotion* while the
 //! window gets ready. The Nodalia apps share it (`nodalia-splash`).
 
 use nodalia_splash::{Colors, Splash};
@@ -18,7 +18,7 @@ pub fn banner(ctx: &egui::Context, config: Option<&impl ConfigStore>) -> Option<
     }
     let (t, status) = Tokens::for_loading(&prefs, ctx.system_theme());
     let colors = Colors::new(t.app_bg, t.panel_bg, t.text, t.text_dim, t.accent, t.separator);
-    let icon = crate::app_icon();
+    let icon = crate::app_icon().picture(256);
     let mut splash = Splash::new("Pulso", env!("CARGO_PKG_VERSION"), colors).with_status(&status).with_backdrop_jpeg(BACKDROP).with_credit(CREDIT);
     if icon.width > 0 && icon.height > 0 {
         splash = splash.with_icon_rgba(icon.rgba, icon.width, icon.height);
