@@ -454,7 +454,7 @@ fn usage_err<T>(m: &str) -> Result<T, Failure> {
 }
 
 /// Build the backend: a bridge to the app, or a headless session with the requested project.
-fn backend(args: &Args, default_demo: bool) -> Result<Backend, Failure> {
+fn backend(args: &Args, default_demo: bool) -> Result<Backend<'static>, Failure> {
     if let Some(addr) = args.opt("--bridge") {
         if args.project.is_some() || args.flag("--demo") {
             return usage_err("--bridge drives the running app's project; use `exec file.open` to open another");

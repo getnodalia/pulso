@@ -367,6 +367,12 @@ fn right_side(app: &mut PulsoApp, ui: &mut egui::Ui, p: &egui::Painter, rect: Re
         return;
     }
     let ws_rect = Rect::from_min_size(pos2(rx - ws_w, cy - 15.0), vec2(ws_w, 30.0));
+    #[cfg(not(target_arch = "wasm32"))]
+    if app.assistant_offered() && ws_rect.min.x - 38.0 >= left + 8.0 {
+        let at = Rect::from_min_size(pos2(ws_rect.min.x - 38.0, cy - 15.0), vec2(30.0, 30.0));
+        let mut bu = ui.new_child(egui::UiBuilder::new().id_salt("header-assistant").max_rect(at));
+        app.assistant_button(&mut bu, 30.0);
+    }
     let mut wu = ui.new_child(egui::UiBuilder::new().max_rect(ws_rect).layout(egui::Layout::left_to_right(egui::Align::Center)));
     let saved_from = crate::dock::WORKSPACES.len().min(names.len());
     let refs: Vec<&str> = shown.iter().map(String::as_str).collect();

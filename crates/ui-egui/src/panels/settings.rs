@@ -54,6 +54,11 @@ fn reg(app: &mut PulsoApp, id: &str, r: &egui::Response, label: &str) {
 fn page_ui(app: &mut PulsoApp, ui: &mut egui::Ui, page: &Page, cur: &Value, t: &Tokens, acts: &mut Vec<Act>) {
     let get = |key: &str| cur.pointer(&format!("/{}", key.replace('.', "/"))).cloned().unwrap_or(Value::Null);
     let label_w = 250.0;
+    #[cfg(not(target_arch = "wasm32"))]
+    if page.id == crate::assistant::PAGE {
+        app.assistant_preferences(ui);
+        return;
+    }
     for item in &page.items {
         match *item {
             Item::Section(title) => {
@@ -490,6 +495,15 @@ fn appearance_ui(app: &mut PulsoApp, ui: &mut egui::Ui, cur: &Value, t: &Tokens,
         );
     });
     ui.add_space(6.0);
+    // The web build installs no icon to choose.
+    if nodalia_app_icon::installed(ui.ctx()) {
+        let language = crate::i18n::language(app);
+        // On its own line, so the three drawings fit side by side.
+        ui.label(format!("{}:", nodalia_app_icon::texts(language).title));
+        ui.add_space(4.0);
+        nodalia_app_icon::preferences(ui, language);
+        ui.add_space(6.0);
+    }
 }
 
 /// Bytes as "12.3 MB".
@@ -990,7 +1004,14 @@ fn labels_ui(app: &mut PulsoApp, ui: &mut egui::Ui, cur: &Value, acts: &mut Vec<
 
 /// Draw the Settings dialog, including its translated page list and the selected page's controls.
 pub fn show(app: &mut PulsoApp, ctx: &egui::Context, t: &Tokens) {
-    let all = pages();
+    #[allow(unused_mut)]
+    let mut all = pages();
+    // The assistant's choices are the suite's own page, not Pulso's preferences.
+    #[cfg(not(target_arch = "wasm32"))]
+    if app.has_assistant() {
+        // Second in the list, so it is in view when the chat opens Settings on it.
+        all.insert(1.min(all.len()), Page { id: crate::assistant::PAGE, title: "Assistant", items: Vec::new() });
+    }
     let mut page = app.dialog_state.settings_page.clone();
     if !all.iter().any(|p| p.id == page) {
         page = "general".into();

@@ -267,7 +267,7 @@ impl<'f, 'a> Property<'f, 'a> {
     /// The ARGB fractions of a static colour property (4 components stored as doubles 0..255).
     pub fn color_argb(&self) -> Option<[f64; 4]> {
         let v = self.static_value()?;
-        let [a, r, g, b] = *v.as_slice().first_chunk::<4>()?;
+        let [a, r, g, b] = *v.first_chunk::<4>()?;
         Some([a / 255.0, r / 255.0, g / 255.0, b / 255.0])
     }
 }

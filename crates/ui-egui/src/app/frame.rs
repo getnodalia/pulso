@@ -292,6 +292,8 @@ impl PulsoApp {
             self.advance_playback(ctx, scale, now, active, cid);
         }
         self.drain_control(ctx, now);
+        #[cfg(not(target_arch = "wasm32"))]
+        self.tick_assistant(ctx);
         // A clean project may have passed the close guard before a control script created
         // unsaved edits and suspended. Cancel that same tick's close before the host handles it.
         if self.session.script_ui.render_host.is_some() {
@@ -516,6 +518,16 @@ impl PulsoApp {
         // Nodalia: the panels sit in the window colour as islands, a gap from every edge.
         let gap = crate::theme::ISLAND_GAP;
         let body = egui::Rect::from_min_max(egui::pos2(full.min.x + gap, header.max.y), egui::pos2(full.max.x - gap, full.max.y - gap));
+        // The assistant's chat takes a column at the right; the panels keep the rest.
+        #[cfg(not(target_arch = "wasm32"))]
+        let body = if self.assistant_open() {
+            let width = nodalia_assistant::ui::PANEL_WIDTH.min((body.width() * 0.45).max(280.0)).min(body.width() - gap);
+            let chat = egui::Rect::from_min_max(egui::pos2(body.max.x - width, body.min.y), body.max);
+            self.assistant_panel(ui, chat);
+            egui::Rect::from_min_max(body.min, egui::pos2(chat.min.x - gap, body.max.y))
+        } else {
+            body
+        };
         crate::color_picker::note_dialog(&ctx, self.dialog);
         // After the shortcuts, menus and header, which can replace the project (New, Open).
         self.ui.timeline.scope_links(self.session.script_ui.project_epoch);

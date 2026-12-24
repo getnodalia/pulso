@@ -58,7 +58,7 @@ cargo run --release -p pulso
 | Area | State |
 |---|---|
 | Package and binary names | Done: the desktop binary is called `pulso` |
-| App icon | Done: portrait of Eadweard Muybridge |
+| App icon | Done: the face of Eadweard Muybridge, with two more drawings to choose in Preferences |
 | Nodalia interface | Done: creator-suite app bar, islands and window controls; Pulso's own icons are still to come |
 | Shared interface resources | Done: theme, icons and controls come from nodalia-design |
 | Installable packages | 0.1.0: DMG, MSI, AppImage, deb, rpm and tar.gz |

@@ -96,6 +96,7 @@ const SAME_LAYER: &[(&str, &str)] = &[
     ("script", "engine"),
     ("host", "script"),
     ("cli", "pulso"),
+    ("ui-egui", "automation"),
 ];
 
 /// Crates that must not appear below L5 (UI toolkits, windowing, OS audio/menus).

@@ -2,15 +2,16 @@
 
 **Figure:** Eadweard Muybridge. He studied motion frame by frame, which is what a motion graphics tool does.
 
-**Style:** the figure in flat colours, head and shoulders, with skin, hair and clothes each in
-their own tones and the features in a layer of ink, full colour, over one big drawing of its trade: the frames of his moving pictures, one behind another. Pure vector:
-no raster, no gradients. Nodalia icon family: one historical figure per app, one treatment per suite.
+**Style:** the tile is the figure's face, in flat geometric shapes, and one feature is a piece of what
+the app does: keyframes on the hat. Pure vector: no raster, no gradients. Nodalia icon family: one historical
+figure per app, one treatment per suite. This is the official icon; Preferences offers two more
+drawings of the same idea, which come from the `nodalia-app-icon` crate.
 
 **Tile:** 512 × 512 viewBox, rounded square `rx=112`, clipped; no border or roundel.
 
-**Provenance:** the portrait is "Portrait of Eadweard Muybridge, pioneer of early action photography.png" from
-[Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Portrait_of_Eadweard_Muybridge,_pioneer_of_early_action_photography.png) (public domain). It was redrawn in flat pieces.
-Licence: see [LICENSE.txt](LICENSE.txt).
+**Provenance:** an original drawing by Nodalia, written in code in
+[nodalia-design](https://github.com/getnodalia/nodalia-design)'s `packages/app-icon`. No portrait or
+other picture is traced or copied.
 
 **Linux:** the hicolor icons (`hicolor/scalable` and every PNG size) put the tile on the Nodalix
 app grid, like the Colloid icons around it: a 224 px tile inside a 256 px canvas (16 px margin),

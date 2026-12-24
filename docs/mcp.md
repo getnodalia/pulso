@@ -3,6 +3,13 @@
 Run `pulso-cli mcp` for a headless session, or `pulso-cli mcp --bridge 9877`
 to use the desktop app's control channel. Existing ports are unchanged.
 
+## The open window
+
+`pulso --mcp` answers your own agents over stdio through the window that is open, and the
+assistant in that window uses the same tools. Both are off until you allow them in Settings ▸
+Assistant. The tools offered there are a subset: they edit and look at the open project, and never
+open, save, import, export or render to files, run scripts, drive the window or change settings.
+
 ## Confining file access
 
 `--automation-read-root DIR` and `--automation-write-root DIR` (each repeatable, as in
