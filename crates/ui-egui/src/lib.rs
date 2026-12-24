@@ -14,6 +14,8 @@ pub(crate) mod a11y;
 pub const UPDATE_APP: nodalia_update::App =
     nodalia_update::App { name: "Pulso", repo: "getnodalia/pulso", bundle: "Pulso.app", version: env!("CARGO_PKG_VERSION"), edition: None };
 
+#[cfg(not(target_arch = "wasm32"))]
+pub mod assistant;
 pub mod audio;
 pub mod automation;
 pub mod bench;
@@ -254,6 +256,8 @@ impl Playback {
 
 pub struct PulsoApp {
     pub session: Session,
+    #[cfg(not(target_arch = "wasm32"))]
+    pub(crate) assistant_rt: assistant::Runtime,
     pub ui: UiState,
     workspace_store: workspace_state::WorkspaceStore,
     pub tokens: Tokens,

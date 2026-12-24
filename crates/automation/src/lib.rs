@@ -24,7 +24,7 @@ mod long_job;
 pub mod server;
 pub mod tools;
 
-pub use backend::{Backend, Frame};
+pub use backend::{Backend, Frame, Link};
 pub use bridge::BridgeClient;
 pub use pulso_engine::Session;
 pub use server::McpServer;

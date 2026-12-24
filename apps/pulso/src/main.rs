@@ -201,7 +201,24 @@ fn start_helpers_if_opted_in(session: &mut pulso_engine::Session) {
 /// session log is attached), scan fonts, honor the launch guard's backend choice and open the eframe window.
 /// Builds the session, loads settings, plugins, the requested project/media and the optional control server, then
 /// reports startup failure through `startup_failed`. Returns the event loop's result.
+/// `pulso --mcp` answers the person's own agents over stdio, through the open window.
+fn agent_pipe() -> Option<i32> {
+    if !nodalia_assistant::live::wanted() {
+        return None;
+    }
+    Some(match nodalia_assistant::live::stdio("pulso", "Pulso") {
+        Ok(()) => 0,
+        Err(e) => {
+            eprintln!("pulso: {e}");
+            1
+        }
+    })
+}
+
 fn main() -> eframe::Result {
+    if let Some(code) = agent_pipe() {
+        std::process::exit(code);
+    }
     let args: Vec<_> = std::env::args_os().skip(1).collect();
     if crash_report::maybe_run(&args, |description| {
         rfd::MessageDialog::new().set_level(rfd::MessageLevel::Error).set_title("Pulso diagnostic report").set_description(description).show();
@@ -406,6 +423,7 @@ fn run_desktop(reporter: &crash_report::Shutdown) -> eframe::Result {
                 app.custom_titlebar = nodalia_frame;
                 app.integrated_titlebar = INTEGRATED_TITLE_BAR;
                 app.set_startup_update_check(startup_update_check(control_port));
+                app.enable_assistant();
                 app.set_gpu_failure_bridge(gpu_failures);
                 app.ui.start_screen = show_home;
                 if let Some(n) = notice {

@@ -24,12 +24,12 @@ const INTERNAL_ERROR: i64 = -32603;
 const RESOURCE_NOT_FOUND: i64 = -32002;
 
 pub struct McpServer {
-    backend: Backend,
+    backend: Backend<'static>,
     autosave: Option<AutoSave>,
 }
 
 impl McpServer {
-    pub fn new(backend: Backend) -> Self {
+    pub fn new(backend: Backend<'static>) -> Self {
         Self { backend, autosave: None }
     }
 
@@ -55,7 +55,7 @@ impl McpServer {
         }
     }
 
-    pub fn backend(&mut self) -> &mut Backend {
+    pub fn backend(&mut self) -> &mut Backend<'static> {
         &mut self.backend
     }
 

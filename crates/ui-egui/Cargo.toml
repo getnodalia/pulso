@@ -43,6 +43,9 @@ bytemuck = { workspace = true }
 # Floating panels open in OS windows of their own on desktop; the web keeps them in the page.
 nodalia-ui = { workspace = true, features = ["native-windows"] }
 nodalia-update = { workspace = true }
+# The assistant and its MCP door: desktop only, a browser has no keychain and no sockets.
+nodalia-assistant = { workspace = true, features = ["egui"] }
+pulso-automation = { workspace = true }
 # Waits for the display pass's error scopes (immediately ready on native wgpu).
 pollster = { workspace = true }
 sys-locale = { workspace = true }
