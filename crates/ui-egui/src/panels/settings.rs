@@ -498,10 +498,10 @@ fn appearance_ui(app: &mut PulsoApp, ui: &mut egui::Ui, cur: &Value, t: &Tokens,
     // The web build installs no icon to choose.
     if nodalia_app_icon::installed(ui.ctx()) {
         let language = crate::i18n::language(app);
-        ui.horizontal_top(|ui| {
-            ui.add_sized(vec2(250.0, 18.0), egui::Label::new(format!("{}:", nodalia_app_icon::texts(language).title)).truncate());
-            nodalia_app_icon::preferences(ui, language);
-        });
+        // On its own line, so the three drawings fit side by side.
+        ui.label(format!("{}:", nodalia_app_icon::texts(language).title));
+        ui.add_space(4.0);
+        nodalia_app_icon::preferences(ui, language);
         ui.add_space(6.0);
     }
 }
