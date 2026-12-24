@@ -7,17 +7,29 @@ use serde_json::{Value, json};
 use crate::confine::{ConfinedFootage, ConfinedServices, Confinement, Lookup};
 use crate::{BridgeClient, Error, Result, base64, encode_png, recompress_png};
 
-pub struct Backend {
-    target: Target,
+/// A way into a running app: its control-channel methods. The loopback client is one; the
+/// desktop's own assistant is another, calling the window it lives in.
+pub trait Link {
+    fn call(&mut self, method: &str, params: Value) -> Result<Value>;
+}
+
+impl Link for BridgeClient {
+    fn call(&mut self, method: &str, params: Value) -> Result<Value> {
+        BridgeClient::call(self, method, params)
+    }
+}
+
+pub struct Backend<'a> {
+    target: Target<'a>,
     /// File access confined to folders (`--automation-read-root` / `--automation-write-root`).
     confinement: Option<Confinement>,
 }
 
-enum Target {
+enum Target<'a> {
     /// An in-process session (no window): engine commands, inspection and rendering.
     Headless(Box<Session>),
     /// A running desktop app reached over its control channel: everything, plus the live UI.
-    Bridge(BridgeClient),
+    Bridge(Box<dyn Link + 'a>),
 }
 
 /// A rendered comp frame.
@@ -29,14 +41,19 @@ pub struct Frame {
     pub height: u32,
 }
 
-impl Backend {
+impl<'a> Backend<'a> {
+    /// The running app reached through `link`, with no socket in between.
+    pub fn linked(link: impl Link + 'a) -> Self {
+        Backend { target: Target::Bridge(Box::new(link)), confinement: None }
+    }
+
     pub fn headless(session: Session) -> Self {
         Backend { target: Target::Headless(Box::new(session)), confinement: None }
     }
 
     /// Bridge to the app's control channel at `addr` (`9877` or `127.0.0.1:9877`).
     pub fn bridge(addr: &str) -> Result<Self> {
-        Ok(Backend { target: Target::Bridge(BridgeClient::new(addr)?), confinement: None })
+        Ok(Backend { target: Target::Bridge(Box::new(BridgeClient::new(addr)?)), confinement: None })
     }
 
     /// Confine the files the commands run here may read and write ([`Confinement`]). In-process,

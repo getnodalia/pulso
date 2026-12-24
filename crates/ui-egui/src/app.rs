@@ -63,6 +63,8 @@ impl PulsoApp {
             synthetic_in_flight_events: vec![],
             last_viewer_scale: None,
             control_rx: None,
+            #[cfg(not(target_arch = "wasm32"))]
+            assistant_rt: Default::default(),
             deferred: vec![],
             synthetic: vec![],
             forwarded: ForwardedInput::default(),

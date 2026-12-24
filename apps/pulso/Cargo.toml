@@ -23,6 +23,7 @@ nodalia-app-icon = { workspace = true }
 nodalia-splash = { workspace = true, features = ["boot", "jpeg"] }
 pulso-engine = { workspace = true }
 pulso-host = { workspace = true }
+nodalia-assistant = { workspace = true }
 pulso-ui-egui = { workspace = true }
 egui = { workspace = true }
 # `links`: links (Help menu, About, Settings) open in the system browser.

@@ -154,7 +154,10 @@ pub fn frontend(app: &mut PulsoApp, ctx: &egui::Context, id: &str, p: Value) -> 
         }
         "app.settings" => {
             let page = p.get("page").and_then(Value::as_str).unwrap_or("general");
-            crate::panels::settings::open(app, pulso_engine::prefs::page_id(page).unwrap_or("general"));
+            let id = pulso_engine::prefs::page_id(page).unwrap_or("general");
+            #[cfg(not(target_arch = "wasm32"))]
+            let id = if page == crate::assistant::PAGE { crate::assistant::PAGE } else { id };
+            crate::panels::settings::open(app, id);
             Value::Null
         }
         "app.gpuInfo" => {
