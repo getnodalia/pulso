@@ -1288,7 +1288,7 @@ dependencies = [
 [[package]]
 name = "ecolor"
 version = "0.37.0"
-source = "git+https://github.com/getnodalia/nodalia-ui?rev=385be78aa19234b17c4528a0d0a690377fe1c32c#385be78aa19234b17c4528a0d0a690377fe1c32c"
+source = "git+https://github.com/getnodalia/nodalia-ui?rev=7977e172083c01a21dbc197ca9d4ef01fef43efb#7977e172083c01a21dbc197ca9d4ef01fef43efb"
 dependencies = [
  "bytemuck",
  "emath",
@@ -1297,7 +1297,7 @@ dependencies = [
 [[package]]
 name = "eframe"
 version = "0.37.0"
-source = "git+https://github.com/getnodalia/nodalia-ui?rev=385be78aa19234b17c4528a0d0a690377fe1c32c#385be78aa19234b17c4528a0d0a690377fe1c32c"
+source = "git+https://github.com/getnodalia/nodalia-ui?rev=7977e172083c01a21dbc197ca9d4ef01fef43efb#7977e172083c01a21dbc197ca9d4ef01fef43efb"
 dependencies = [
  "ahash",
  "bytemuck",
@@ -1332,7 +1332,7 @@ dependencies = [
 [[package]]
 name = "egui"
 version = "0.37.0"
-source = "git+https://github.com/getnodalia/nodalia-ui?rev=385be78aa19234b17c4528a0d0a690377fe1c32c#385be78aa19234b17c4528a0d0a690377fe1c32c"
+source = "git+https://github.com/getnodalia/nodalia-ui?rev=7977e172083c01a21dbc197ca9d4ef01fef43efb#7977e172083c01a21dbc197ca9d4ef01fef43efb"
 dependencies = [
  "accesskit",
  "ahash",
@@ -1351,7 +1351,7 @@ dependencies = [
 [[package]]
 name = "egui-wgpu"
 version = "0.37.0"
-source = "git+https://github.com/getnodalia/nodalia-ui?rev=385be78aa19234b17c4528a0d0a690377fe1c32c#385be78aa19234b17c4528a0d0a690377fe1c32c"
+source = "git+https://github.com/getnodalia/nodalia-ui?rev=7977e172083c01a21dbc197ca9d4ef01fef43efb#7977e172083c01a21dbc197ca9d4ef01fef43efb"
 dependencies = [
  "ahash",
  "bytemuck",
@@ -1370,7 +1370,7 @@ dependencies = [
 [[package]]
 name = "egui-winit"
 version = "0.37.0"
-source = "git+https://github.com/getnodalia/nodalia-ui?rev=385be78aa19234b17c4528a0d0a690377fe1c32c#385be78aa19234b17c4528a0d0a690377fe1c32c"
+source = "git+https://github.com/getnodalia/nodalia-ui?rev=7977e172083c01a21dbc197ca9d4ef01fef43efb#7977e172083c01a21dbc197ca9d4ef01fef43efb"
 dependencies = [
  "accesskit_winit",
  "arboard",
@@ -1396,7 +1396,7 @@ dependencies = [
 [[package]]
 name = "egui_extras"
 version = "0.37.0"
-source = "git+https://github.com/getnodalia/nodalia-ui?rev=385be78aa19234b17c4528a0d0a690377fe1c32c#385be78aa19234b17c4528a0d0a690377fe1c32c"
+source = "git+https://github.com/getnodalia/nodalia-ui?rev=7977e172083c01a21dbc197ca9d4ef01fef43efb#7977e172083c01a21dbc197ca9d4ef01fef43efb"
 dependencies = [
  "ahash",
  "egui",
@@ -1409,7 +1409,7 @@ dependencies = [
 [[package]]
 name = "egui_glow"
 version = "0.37.0"
-source = "git+https://github.com/getnodalia/nodalia-ui?rev=385be78aa19234b17c4528a0d0a690377fe1c32c#385be78aa19234b17c4528a0d0a690377fe1c32c"
+source = "git+https://github.com/getnodalia/nodalia-ui?rev=7977e172083c01a21dbc197ca9d4ef01fef43efb#7977e172083c01a21dbc197ca9d4ef01fef43efb"
 dependencies = [
  "bytemuck",
  "egui",
@@ -1422,7 +1422,7 @@ dependencies = [
 [[package]]
 name = "egui_kittest"
 version = "0.37.0"
-source = "git+https://github.com/getnodalia/nodalia-ui?rev=385be78aa19234b17c4528a0d0a690377fe1c32c#385be78aa19234b17c4528a0d0a690377fe1c32c"
+source = "git+https://github.com/getnodalia/nodalia-ui?rev=7977e172083c01a21dbc197ca9d4ef01fef43efb#7977e172083c01a21dbc197ca9d4ef01fef43efb"
 dependencies = [
  "eframe",
  "egui",
@@ -1445,7 +1445,7 @@ checksum = "252afb9ae5eaa683babdc6a068b3f5726eb19e05070c731f9b2a23a7c3e8ed34"
 [[package]]
 name = "emath"
 version = "0.37.0"
-source = "git+https://github.com/getnodalia/nodalia-ui?rev=385be78aa19234b17c4528a0d0a690377fe1c32c#385be78aa19234b17c4528a0d0a690377fe1c32c"
+source = "git+https://github.com/getnodalia/nodalia-ui?rev=7977e172083c01a21dbc197ca9d4ef01fef43efb#7977e172083c01a21dbc197ca9d4ef01fef43efb"
 dependencies = [
  "bytemuck",
 ]
@@ -1526,7 +1526,7 @@ dependencies = [
 [[package]]
 name = "epaint"
 version = "0.37.0"
-source = "git+https://github.com/getnodalia/nodalia-ui?rev=385be78aa19234b17c4528a0d0a690377fe1c32c#385be78aa19234b17c4528a0d0a690377fe1c32c"
+source = "git+https://github.com/getnodalia/nodalia-ui?rev=7977e172083c01a21dbc197ca9d4ef01fef43efb#7977e172083c01a21dbc197ca9d4ef01fef43efb"
 dependencies = [
  "ahash",
  "bytemuck",
@@ -1552,7 +1552,7 @@ dependencies = [
 [[package]]
 name = "epaint_default_fonts"
 version = "0.37.0"
-source = "git+https://github.com/getnodalia/nodalia-ui?rev=385be78aa19234b17c4528a0d0a690377fe1c32c#385be78aa19234b17c4528a0d0a690377fe1c32c"
+source = "git+https://github.com/getnodalia/nodalia-ui?rev=7977e172083c01a21dbc197ca9d4ef01fef43efb#7977e172083c01a21dbc197ca9d4ef01fef43efb"
 
 [[package]]
 name = "equator"
@@ -3120,6 +3120,16 @@ dependencies = [
 ]
 
 [[package]]
+name = "nodalia-region"
+version = "0.1.0-alpha.1"
+source = "git+https://github.com/getnodalia/nodalia-design?rev=52cb30424ba9668129deaf54a210c6ba4ea83802#52cb30424ba9668129deaf54a210c6ba4ea83802"
+dependencies = [
+ "objc2-foundation 0.3.2",
+ "web-sys",
+ "windows-sys 0.59.0",
+]
+
+[[package]]
 name = "nodalia-splash"
 version = "0.2.0-alpha.1"
 source = "git+https://github.com/getnodalia/nodalia-design?rev=b015b4a21a26275705ae4d8d24bdbe20ecb3936d#b015b4a21a26275705ae4d8d24bdbe20ecb3936d"
@@ -3132,7 +3142,7 @@ dependencies = [
 [[package]]
 name = "nodalia-theme"
 version = "0.1.0-alpha.1"
-source = "git+https://github.com/getnodalia/nodalia-design?rev=8118086a9cbe03eb7e734bbffd306bfcffc118b9#8118086a9cbe03eb7e734bbffd306bfcffc118b9"
+source = "git+https://github.com/getnodalia/nodalia-design?rev=c5d6fa758d99dd209a10d31271021f1053bb43d5#c5d6fa758d99dd209a10d31271021f1053bb43d5"
 dependencies = [
  "egui",
 ]
@@ -4058,7 +4068,7 @@ checksum = "1d8f70e07b9c3962945a74e59ca1c511bba65b6419468acc217c457d93f3c740"
 
 [[package]]
 name = "pulso"
-version = "0.8.0"
+version = "0.9.0"
 dependencies = [
  "chrono",
  "cpal",
@@ -4068,6 +4078,7 @@ dependencies = [
  "muda",
  "nodalia-global-menu",
  "nodalia-open",
+ "nodalia-region",
  "nodalia-splash",
  "objc2 0.6.5",
  "objc2-app-kit 0.3.2",
@@ -4087,7 +4098,7 @@ dependencies = [
 
 [[package]]
 name = "pulso-aep"
-version = "0.8.0"
+version = "0.9.0"
 dependencies = [
  "pulso-color",
  "pulso-effects",
@@ -4101,7 +4112,7 @@ dependencies = [
 
 [[package]]
 name = "pulso-automation"
-version = "0.8.0"
+version = "0.9.0"
 dependencies = [
  "image",
  "pulso-engine",
@@ -4115,14 +4126,14 @@ dependencies = [
 
 [[package]]
 name = "pulso-av1enc"
-version = "0.8.0"
+version = "0.9.0"
 dependencies = [
  "toma-av1",
 ]
 
 [[package]]
 name = "pulso-cli"
-version = "0.8.0"
+version = "0.9.0"
 dependencies = [
  "cpu-time",
  "image",
@@ -4141,7 +4152,7 @@ dependencies = [
 
 [[package]]
 name = "pulso-color"
-version = "0.8.0"
+version = "0.9.0"
 dependencies = [
  "proptest",
  "serde",
@@ -4149,7 +4160,7 @@ dependencies = [
 
 [[package]]
 name = "pulso-effects"
-version = "0.8.0"
+version = "0.9.0"
 dependencies = [
  "chrono",
  "log",
@@ -4167,7 +4178,7 @@ dependencies = [
 
 [[package]]
 name = "pulso-engine"
-version = "0.8.0"
+version = "0.9.0"
 dependencies = [
  "chrono",
  "exr",
@@ -4206,7 +4217,7 @@ dependencies = [
 
 [[package]]
 name = "pulso-export"
-version = "0.8.0"
+version = "0.9.0"
 dependencies = [
  "exr",
  "gif",
@@ -4237,7 +4248,7 @@ dependencies = [
 
 [[package]]
 name = "pulso-expr"
-version = "0.8.0"
+version = "0.9.0"
 dependencies = [
  "boa_engine",
  "pulso-color",
@@ -4254,7 +4265,7 @@ dependencies = [
 
 [[package]]
 name = "pulso-geom"
-version = "0.8.0"
+version = "0.9.0"
 dependencies = [
  "proptest",
  "serde",
@@ -4262,7 +4273,7 @@ dependencies = [
 
 [[package]]
 name = "pulso-gpu"
-version = "0.8.0"
+version = "0.9.0"
 dependencies = [
  "bytemuck",
  "js-sys",
@@ -4285,7 +4296,7 @@ dependencies = [
 
 [[package]]
 name = "pulso-helper-host"
-version = "0.8.0"
+version = "0.9.0"
 dependencies = [
  "bytemuck",
  "log",
@@ -4296,14 +4307,14 @@ dependencies = [
 
 [[package]]
 name = "pulso-hevcenc"
-version = "0.8.0"
+version = "0.9.0"
 dependencies = [
  "toma-hevc",
 ]
 
 [[package]]
 name = "pulso-host"
-version = "0.8.0"
+version = "0.9.0"
 dependencies = [
  "exr",
  "gif",
@@ -4330,7 +4341,7 @@ dependencies = [
 
 [[package]]
 name = "pulso-interchange"
-version = "0.8.0"
+version = "0.9.0"
 dependencies = [
  "pulso-color",
  "pulso-keyframe",
@@ -4349,7 +4360,7 @@ dependencies = [
 
 [[package]]
 name = "pulso-keyframe"
-version = "0.8.0"
+version = "0.9.0"
 dependencies = [
  "proptest",
  "pulso-color",
@@ -4361,7 +4372,7 @@ dependencies = [
 
 [[package]]
 name = "pulso-lottie"
-version = "0.8.0"
+version = "0.9.0"
 dependencies = [
  "kurbo",
  "nodalia-docpath",
@@ -4379,7 +4390,7 @@ dependencies = [
 
 [[package]]
 name = "pulso-media"
-version = "0.8.0"
+version = "0.9.0"
 dependencies = [
  "exr",
  "gif",
@@ -4412,7 +4423,7 @@ dependencies = [
 
 [[package]]
 name = "pulso-model"
-version = "0.8.0"
+version = "0.9.0"
 dependencies = [
  "image",
  "log",
@@ -4425,14 +4436,14 @@ dependencies = [
 
 [[package]]
 name = "pulso-opusenc"
-version = "0.8.0"
+version = "0.9.0"
 dependencies = [
  "toma-opus",
 ]
 
 [[package]]
 name = "pulso-path"
-version = "0.8.0"
+version = "0.9.0"
 dependencies = [
  "kurbo",
  "linesweeper",
@@ -4444,7 +4455,7 @@ dependencies = [
 
 [[package]]
 name = "pulso-pdf"
-version = "0.8.0"
+version = "0.9.0"
 dependencies = [
  "image",
  "kurbo",
@@ -4460,7 +4471,7 @@ dependencies = [
 
 [[package]]
 name = "pulso-plugin"
-version = "0.8.0"
+version = "0.9.0"
 dependencies = [
  "pulso-effects",
  "pulso-keyframe",
@@ -4472,7 +4483,7 @@ dependencies = [
 
 [[package]]
 name = "pulso-project"
-version = "0.8.0"
+version = "0.9.0"
 dependencies = [
  "nodalia-ecproj-format",
  "pulso-color",
@@ -4486,14 +4497,14 @@ dependencies = [
 
 [[package]]
 name = "pulso-psd"
-version = "0.8.0"
+version = "0.9.0"
 dependencies = [
  "miniz_oxide 0.9.1",
 ]
 
 [[package]]
 name = "pulso-raster"
-version = "0.8.0"
+version = "0.9.0"
 dependencies = [
  "pulso-color",
  "pulso-geom",
@@ -4503,7 +4514,7 @@ dependencies = [
 
 [[package]]
 name = "pulso-render"
-version = "0.8.0"
+version = "0.9.0"
 dependencies = [
  "kurbo",
  "log",
@@ -4526,7 +4537,7 @@ dependencies = [
 
 [[package]]
 name = "pulso-sam2"
-version = "0.8.0"
+version = "0.9.0"
 dependencies = [
  "bytemuck",
  "candle-core",
@@ -4541,7 +4552,7 @@ dependencies = [
 
 [[package]]
 name = "pulso-script"
-version = "0.8.0"
+version = "0.9.0"
 dependencies = [
  "boa_engine",
  "pulso-engine",
@@ -4559,7 +4570,7 @@ dependencies = [
 
 [[package]]
 name = "pulso-segment"
-version = "0.8.0"
+version = "0.9.0"
 dependencies = [
  "miniz_oxide 0.9.1",
  "ndarray",
@@ -4568,7 +4579,7 @@ dependencies = [
 
 [[package]]
 name = "pulso-svg"
-version = "0.8.0"
+version = "0.9.0"
 dependencies = [
  "kurbo",
  "pulso-geom",
@@ -4580,7 +4591,7 @@ dependencies = [
 
 [[package]]
 name = "pulso-text"
-version = "0.8.0"
+version = "0.9.0"
 dependencies = [
  "harfrust",
  "kurbo",
@@ -4592,7 +4603,7 @@ dependencies = [
 
 [[package]]
 name = "pulso-time"
-version = "0.8.0"
+version = "0.9.0"
 dependencies = [
  "proptest",
  "serde",
@@ -4600,7 +4611,7 @@ dependencies = [
 
 [[package]]
 name = "pulso-track"
-version = "0.8.0"
+version = "0.9.0"
 dependencies = [
  "pulso-raster",
  "pulso-segment",
@@ -4612,7 +4623,7 @@ dependencies = [
 
 [[package]]
 name = "pulso-ui-egui"
-version = "0.8.0"
+version = "0.9.0"
 dependencies = [
  "bytemuck",
  "chrono",
@@ -4654,11 +4665,11 @@ dependencies = [
 
 [[package]]
 name = "pulso-vp9enc"
-version = "0.8.0"
+version = "0.9.0"
 
 [[package]]
 name = "pulso-web"
-version = "0.8.0"
+version = "0.9.0"
 dependencies = [
  "eframe",
  "egui",
@@ -7601,7 +7612,7 @@ checksum = "589f6da84c646204747d1270a2a5661ea66ed1cced2631d546fdfb155959f9ec"
 [[package]]
 name = "winit"
 version = "0.30.13"
-source = "git+https://github.com/getnodalia/nodalia-ui?rev=385be78aa19234b17c4528a0d0a690377fe1c32c#385be78aa19234b17c4528a0d0a690377fe1c32c"
+source = "git+https://github.com/getnodalia/nodalia-ui?rev=7977e172083c01a21dbc197ca9d4ef01fef43efb#7977e172083c01a21dbc197ca9d4ef01fef43efb"
 dependencies = [
  "ahash",
  "android-activity",
@@ -7773,7 +7784,7 @@ checksum = "e450f9b2ed1dff33c94c12589a87338689467b9c4f5d8a5710bd09a847d2c8a7"
 
 [[package]]
 name = "xtask"
-version = "0.8.0"
+version = "0.9.0"
 dependencies = [
  "chrono",
  "pkg-config",

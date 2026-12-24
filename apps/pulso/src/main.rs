@@ -310,6 +310,8 @@ fn run_desktop(reporter: &crash_report::Shutdown) -> eframe::Result {
         "Pulso",
         options,
         Box::new(move |cc| {
+            // Number fields and sliders follow the system's decimal mark.
+            cc.egui_ctx.options_mut(|o| o.decimal_separator = nodalia_region::system().decimal);
             PulsoApp::install_ime_reset_hooks(&cc.egui_ctx);
             match &cc.wgpu_render_state {
                 Some(rs) => {
