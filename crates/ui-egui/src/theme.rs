@@ -533,6 +533,7 @@ pub fn install(ctx: &egui::Context, t: &Tokens, language: &str) {
         stack.push("noto-symbols2".into());
     }
     install_script_fallbacks(&mut fonts, language);
+    nodalia_arco::install!(egui, fonts, UI);
     ctx.set_fonts(fonts);
     apply_visuals(ctx, t);
 }
