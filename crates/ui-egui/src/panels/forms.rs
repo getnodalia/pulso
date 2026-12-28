@@ -902,17 +902,23 @@ fn form_grid(ui: &mut egui::Ui, f: &mut Form, regs: &mut Vec<(String, egui::Rect
                     let cur = options.get(*sel).map(|o| o.0.clone()).unwrap_or_default();
                     // The column keeps its width: a long choice (a GPU adapter's name) ends in an
                     // ellipsis instead of widening the form past the dialog (#978).
-                    nodalia_ui::ComboBox::from_id_salt(("form", fl.key.as_str()))
-                        .selected_text(tr(&cur))
-                        .width(240.0)
-                        .truncate()
-                        .show_ui(ui, |ui| {
-                            for (i, (l, _)) in options.iter().enumerate() {
-                                ui.selectable_value(sel, i, tr(l));
-                            }
-                        })
-                        .response
-                        .rect
+                    // ComboBox::width is a minimum. Bound the text layout as well, even in a grid.
+                    const WIDTH: f32 = 240.0;
+                    ui.scope(|ui| {
+                        ui.set_width(WIDTH);
+                        nodalia_ui::ComboBox::from_id_salt(("form", fl.key.as_str()))
+                            .selected_text(tr(&cur))
+                            .width(WIDTH)
+                            .truncate()
+                            .show_ui(ui, |ui| {
+                                for (i, (l, _)) in options.iter().enumerate() {
+                                    ui.selectable_value(sel, i, tr(l));
+                                }
+                            })
+                            .response
+                            .rect
+                    })
+                    .inner
                 }
             };
             regs.push((format!("form.field.{}", fl.key), r, fl.label.clone()));
