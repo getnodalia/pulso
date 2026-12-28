@@ -59,6 +59,10 @@ fn page_ui(app: &mut PulsoApp, ui: &mut egui::Ui, page: &Page, cur: &Value, t: &
         app.assistant_preferences(ui);
         return;
     }
+    #[cfg(not(target_arch = "wasm32"))]
+    if page.id == "general" {
+        nodalia_cloud_ui::preferences(ui, "pulso", crate::i18n::language(app));
+    }
     for item in &page.items {
         match *item {
             Item::Section(title) => {

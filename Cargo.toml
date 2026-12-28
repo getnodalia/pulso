@@ -25,6 +25,7 @@ nodalia-splash = { git = "https://github.com/getnodalia/nodalia-design", rev = "
 nodalia-caption = { git = "https://github.com/getnodalia/nodalia-design", rev = "e862fd8e6151bde3903a45d0f659fd0087652011" }
 nodalia-theme = { git = "https://github.com/getnodalia/nodalia-design", rev = "011120c7b1f10d776bd5383918013b0120861979" }
 # The suite's assistant; the same commit as the theme.
+nodalia-cloud-ui = { git = "https://github.com/getnodalia/nodalia-design", rev = "58ead60f95cd426ec04c8688108e6444889756f4" }
 nodalia-assistant = { git = "https://github.com/getnodalia/nodalia-design", rev = "011120c7b1f10d776bd5383918013b0120861979" }
 # internal
 pulso-time = { path = "crates/time" }

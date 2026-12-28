@@ -45,6 +45,7 @@ bytemuck = { workspace = true }
 nodalia-ui = { workspace = true, features = ["native-windows"] }
 nodalia-update = { workspace = true }
 # The assistant and its MCP door: desktop only, a browser has no keychain and no sockets.
+nodalia-cloud-ui = { workspace = true }
 nodalia-assistant = { workspace = true, features = ["egui"] }
 pulso-automation = { workspace = true }
 # Waits for the display pass's error scopes (immediately ready on native wgpu).
