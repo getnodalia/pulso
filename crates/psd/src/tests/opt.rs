@@ -1,5 +1,5 @@
 //! The optimised decode / mask / placed-bake paths against the implementations they replaced
-//! (kept below verbatim as references), and counters for the work they no longer do.
+//! (kept below as references), and counters for the work they no longer do.
 
 use std::borrow::Cow;
 
@@ -9,6 +9,15 @@ use crate::write::*;
 use crate::*;
 
 // ------------------------------------------------------------------ the replaced code
+
+// Compare the exact PSD error for truncated streams without including
+// the previous decoder's partial image buffer in the diagnostic.
+fn ref_zip_error(error: miniz_oxide::inflate::DecompressError) -> Error {
+    match error.status {
+        miniz_oxide::inflate::TINFLStatus::FailedCannotMakeProgress => Error::Invalid("zip: truncated DEFLATE data".into()),
+        other => Error::Invalid(format!("zip: {other:?}")),
+    }
+}
 
 fn ref_unpredict(depth: u16, v: &mut [u8], w: usize, h: usize) -> usize {
     let mut allocs = 0;
@@ -69,7 +78,7 @@ fn ref_decode_channel(p: &Psd, offset: usize, len: usize, w: usize, h: usize) ->
         }
         2 | 3 => {
             let rest = r.bytes(r.remaining())?;
-            let mut v = miniz_oxide::inflate::decompress_to_vec_zlib_with_limit(rest, rowb * h).map_err(|e| Error::Invalid(format!("zip: {e:?}")))?;
+            let mut v = miniz_oxide::inflate::decompress_to_vec_zlib_with_limit(rest, rowb * h).map_err(ref_zip_error)?;
             v.resize(rowb * h, 0);
             if comp == 3 {
                 ref_unpredict(p.depth, &mut v, w, h);
@@ -112,7 +121,7 @@ fn ref_composite(p: &Psd) -> Result<Pixels> {
         }
         2 | 3 => {
             let rest = r.bytes(r.remaining())?;
-            let v = miniz_oxide::inflate::decompress_to_vec_zlib_with_limit(rest, want * rowb * h).map_err(|e| Error::Invalid(format!("zip: {e:?}")))?;
+            let v = miniz_oxide::inflate::decompress_to_vec_zlib_with_limit(rest, want * rowb * h).map_err(ref_zip_error)?;
             for (c, pl) in planes.iter_mut().enumerate().take(want) {
                 let mut plane = v.get(c * rowb * h..(c + 1) * rowb * h).ok_or(Error::Truncated)?.to_vec();
                 if comp == 3 {
@@ -493,6 +502,18 @@ fn decode_and_composite_match_the_reference() {
             }
         }
     }
+}
+
+#[test]
+fn damaged_zip_errors_distinguish_truncation_checksum_and_budget() {
+    let mut z = [0x78, 0x9c, 0x4b, 0x04, 0x00, 0x00, 0x62, 0x00, 0x62];
+    assert_eq!(crate::limits::inflate(&z, 1).unwrap(), b"a");
+    let truncated = crate::limits::inflate(&z[..4], 1).unwrap_err();
+    assert_eq!(truncated, Error::Invalid("zip: truncated DEFLATE data".into()));
+    assert_eq!(miniz_oxide::inflate::decompress_to_vec_zlib_with_limit(&z[..4], 256).map_err(ref_zip_error), Err(truncated));
+    assert_eq!(crate::limits::inflate(&z, 0), Err(Error::Invalid("zip: inflated size exceeds limit".into())));
+    z[8] ^= 1;
+    assert_eq!(crate::limits::inflate(&z, 1), Err(Error::Invalid("zip: incorrect decompressed checksum".into())));
 }
 
 #[test]

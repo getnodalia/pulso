@@ -239,6 +239,16 @@ fn filters_decode() {
 }
 
 #[test]
+fn padded_records_respect_exact_and_short_limits() {
+    let source = b"BT (Pulso) Tj ET";
+    for mut bytes in [miniz_oxide::deflate::compress_to_vec_zlib(source, 6), miniz_oxide::deflate::compress_to_vec(source, 6)] {
+        bytes.extend_from_slice(b"\r\n");
+        assert_eq!(object::inflate(&bytes, source.len()).unwrap(), source);
+        assert!(object::inflate(&bytes, source.len() - 1).is_none());
+    }
+}
+
+#[test]
 fn flate_bomb_is_bounded() {
     // A decompression bomb in miniature: 16 MiB of zeros deflate to about 16 KB.
     let zeros = vec![0u8; 16 << 20];

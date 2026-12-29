@@ -2,7 +2,8 @@
 
 **Stage: alpha** · next: beta, ~30 points of "ready for real work" and ~350–620 h away
 
-> **Last reviewed:** 2026-10-22 · **Last updated:** 2026-12-21 · **Change:** minor (moved footage beside the project's folder; ProRes alpha final-run conformance; previously: features of 30 October in the progress log: text Line Join, Timeline drag-reorder and multi-select of effects, viewer edge pan, ScriptUI drag capture and dock size; previously: localization recount after #1774) · **Target:** Adobe After Effects 2026 (26.5.0.89)
+> **Last reviewed:** 2026-10-22 · **Last updated:** 2026-12-29 · **Change:** minor (bounded Foundation DEFLATE readers, scores unchanged).
+> Previous update (moved footage beside the project's folder; ProRes alpha final-run conformance; previously: features of 30 October in the progress log: text Line Join, Timeline drag-reorder and multi-select of effects, viewer edge pan, ScriptUI drag capture and dock size; previously: localization recount after #1774) · **Target:** Adobe After Effects 2026 (26.5.0.89)
 
 Pulso aims to do what After Effects does, with the same panels, menus and behaviour, written
 from scratch in Rust. This page is the one-page summary; the evidence is in
@@ -116,6 +117,8 @@ Ranked; detail in [docs/roadmap.md](docs/roadmap.md) and [docs/gaps.md](docs/gap
 Come tell us what matters most to you in [GitHub issues](https://github.com/getnodalia/pulso/issues).
 
 ## Progress log
+
+- 2026-12-29 · Foundation reads compressed PSD planes, PDF filters, FBX arrays and segmentation checkpoints. Plain FBX arrays borrow their input bytes.
 
 - 2026-12-23: Nodalia's own icon set draws the tools and the panels, and the app icon is redrawn (0.8.0). Scores unchanged
 - 2026-12-21: footage kept in a folder beside the project's is found when both move together
