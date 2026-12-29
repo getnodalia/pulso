@@ -11,6 +11,9 @@ rust-version = "1.95"
 repository = "https://github.com/getnodalia/pulso"
 
 [workspace.dependencies]
+nodalia-deflate = { git = "https://github.com/getnodalia/foundation", rev = "5a4baa723f45a873002aa425bcb8f9ba7c1f7ad9", version = "=1.0.0" }
+nodalia-inflate = { git = "https://github.com/getnodalia/foundation", rev = "5a4baa723f45a873002aa425bcb8f9ba7c1f7ad9", version = "=1.0.0" }
+nodalia-zlib = { git = "https://github.com/getnodalia/foundation", rev = "5a4baa723f45a873002aa425bcb8f9ba7c1f7ad9", version = "=1.0.0" }
 nodalia-region = { git = "https://github.com/getnodalia/nodalia-design", rev = "52cb30424ba9668129deaf54a210c6ba4ea83802" }
 nodalia-pdf = { git = "https://github.com/getnodalia/foundation", rev = "7e52986747f361f86799feaaacc5af8281bdcaa5", version = "=0.1.0", default-features = false, features = ["read"] }
 nodalia-docpath = { version = "=1.0.0", git = "https://github.com/getnodalia/foundation", rev = "98a42a44e8260daa522c950fb3f2a79a62761b12" }
@@ -253,17 +256,17 @@ codegen-units = 1
 [patch.crates-io]
 hayro-syntax = { git = "https://github.com/getnodalia/foundation", rev = "7e52986747f361f86799feaaacc5af8281bdcaa5", version = "=0.7.2" }
 hayro-jbig2 = { git = "https://github.com/getnodalia/foundation", rev = "7e52986747f361f86799feaaacc5af8281bdcaa5", version = "=0.3.0" }
-ecolor = { git = "https://github.com/getnodalia/nodalia-ui", rev = "7977e172083c01a21dbc197ca9d4ef01fef43efb" }
-emath = { git = "https://github.com/getnodalia/nodalia-ui", rev = "7977e172083c01a21dbc197ca9d4ef01fef43efb" }
-epaint = { git = "https://github.com/getnodalia/nodalia-ui", rev = "7977e172083c01a21dbc197ca9d4ef01fef43efb" }
-epaint_default_fonts = { git = "https://github.com/getnodalia/nodalia-ui", rev = "7977e172083c01a21dbc197ca9d4ef01fef43efb" }
-egui = { git = "https://github.com/getnodalia/nodalia-ui", rev = "7977e172083c01a21dbc197ca9d4ef01fef43efb" }
-egui-winit = { git = "https://github.com/getnodalia/nodalia-ui", rev = "7977e172083c01a21dbc197ca9d4ef01fef43efb" }
-egui-wgpu = { git = "https://github.com/getnodalia/nodalia-ui", rev = "7977e172083c01a21dbc197ca9d4ef01fef43efb" }
-egui_glow = { git = "https://github.com/getnodalia/nodalia-ui", rev = "7977e172083c01a21dbc197ca9d4ef01fef43efb" }
-egui_extras = { git = "https://github.com/getnodalia/nodalia-ui", rev = "7977e172083c01a21dbc197ca9d4ef01fef43efb" }
-egui_kittest = { git = "https://github.com/getnodalia/nodalia-ui", rev = "7977e172083c01a21dbc197ca9d4ef01fef43efb" }
-eframe = { git = "https://github.com/getnodalia/nodalia-ui", rev = "7977e172083c01a21dbc197ca9d4ef01fef43efb" }
+ecolor = { git = "https://github.com/getnodalia/nodui", rev = "7977e172083c01a21dbc197ca9d4ef01fef43efb" }
+emath = { git = "https://github.com/getnodalia/nodui", rev = "7977e172083c01a21dbc197ca9d4ef01fef43efb" }
+epaint = { git = "https://github.com/getnodalia/nodui", rev = "7977e172083c01a21dbc197ca9d4ef01fef43efb" }
+epaint_default_fonts = { git = "https://github.com/getnodalia/nodui", rev = "7977e172083c01a21dbc197ca9d4ef01fef43efb" }
+egui = { git = "https://github.com/getnodalia/nodui", rev = "7977e172083c01a21dbc197ca9d4ef01fef43efb" }
+egui-winit = { git = "https://github.com/getnodalia/nodui", rev = "7977e172083c01a21dbc197ca9d4ef01fef43efb" }
+egui-wgpu = { git = "https://github.com/getnodalia/nodui", rev = "7977e172083c01a21dbc197ca9d4ef01fef43efb" }
+egui_glow = { git = "https://github.com/getnodalia/nodui", rev = "7977e172083c01a21dbc197ca9d4ef01fef43efb" }
+egui_extras = { git = "https://github.com/getnodalia/nodui", rev = "7977e172083c01a21dbc197ca9d4ef01fef43efb" }
+egui_kittest = { git = "https://github.com/getnodalia/nodui", rev = "7977e172083c01a21dbc197ca9d4ef01fef43efb" }
+eframe = { git = "https://github.com/getnodalia/nodui", rev = "7977e172083c01a21dbc197ca9d4ef01fef43efb" }
 # Patch a crate only together with the dependency that needs it: an unused patch makes the Nix
 # build, which uses vendored sources, fail (`cargo xtask lock-patches`).
-winit = { git = "https://github.com/getnodalia/nodalia-ui", rev = "7977e172083c01a21dbc197ca9d4ef01fef43efb" }
+winit = { git = "https://github.com/getnodalia/nodui", rev = "7977e172083c01a21dbc197ca9d4ef01fef43efb" }

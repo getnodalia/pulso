@@ -10,17 +10,19 @@ rust-version.workspace = true
 workspace = true
 
 [dependencies]
+nodalia-inflate = { workspace = true }
+nodalia-zlib = { workspace = true }
 nodalia-pdf.workspace = true
 pulso-svg = { workspace = true }
 kurbo = { workspace = true }
 pulso-text = { workspace = true }
-miniz_oxide = "0.9"
 # Embedded TrueType / OpenType font programs (MIT OR Apache-2.0).
 skrifa = { workspace = true }
 # DCT (JPEG) images (MIT OR Apache-2.0 OR Zlib; pure Rust).
 zune-jpeg = "0.5"
 
 [dev-dependencies]
+miniz_oxide = "0.9"
 # Encodes JPEG fixtures for the DCT image test.
 image = { workspace = true }
 pulso-raster = { workspace = true }

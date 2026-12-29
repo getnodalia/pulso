@@ -387,19 +387,25 @@ fn ccitt_params(file: &File, d: Option<&Dict>) -> crate::ccitt::Params {
 /// Inflate zlib data (or raw deflate) to at most `max` bytes. A stream that inflates to more is
 /// undecodable (`None`), not salvaged as a truncated one.
 pub fn inflate(data: &[u8], max: usize) -> Option<Vec<u8>> {
-    use miniz_oxide::inflate::{TINFLStatus, decompress_to_vec_with_limit, decompress_to_vec_zlib_with_limit};
-    for attempt in [decompress_to_vec_zlib_with_limit, decompress_to_vec_with_limit] {
-        match attempt(data, max) {
-            Ok(v) => return Some(v),
-            Err(e) if e.status == TINFLStatus::HasMoreOutput => return None,
-            Err(_) => {}
-        }
+    use std::io::Read as _;
+
+    // A PDF stream can include padding after the compressed record.
+    match nodalia_inflate::read_zlib_bounded_record(data, max) {
+        Ok((bytes, _)) => return Some(bytes),
+        Err(nodalia_inflate::Error::Limit | nodalia_inflate::Error::Capacity) => return None,
+        Err(_) => {}
     }
-    // Truncated streams: keep what inflates.
-    let mut d = miniz_oxide::inflate::stream::InflateState::new_boxed(miniz_oxide::DataFormat::Zlib);
-    let mut out = vec![0u8; salvage_len(data.len(), max)];
-    let r = miniz_oxide::inflate::stream::inflate(&mut d, data, &mut out, miniz_oxide::MZFlush::Finish);
-    (r.bytes_written > 0).then(|| out[..r.bytes_written].to_vec())
+    match nodalia_inflate::read_deflate_record(data, max) {
+        Ok((bytes, _)) => return Some(bytes),
+        Err(nodalia_inflate::Error::Limit | nodalia_inflate::Error::Capacity) => return None,
+        Err(_) => {}
+    }
+    // A damaged stream can still have a useful prefix. Bound recovery independently
+    // and keep only bytes actually decoded, without allocating a full salvage buffer.
+    let mut out = Vec::new();
+    let mut reader = nodalia_inflate::ZlibDecoder::new(data).take(salvage_len(data.len(), max) as u64);
+    let _ = reader.read_to_end(&mut out);
+    (!out.is_empty()).then_some(out)
 }
 
 /// The buffer [`inflate`] salvages a truncated stream of `data_len` bytes into: eight times that
