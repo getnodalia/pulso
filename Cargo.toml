@@ -11,7 +11,6 @@ rust-version = "1.95"
 repository = "https://github.com/getnodalia/pulso"
 
 [workspace.dependencies]
-nodalia-deflate = { git = "https://github.com/getnodalia/foundation", rev = "5a4baa723f45a873002aa425bcb8f9ba7c1f7ad9", version = "=1.0.0" }
 nodalia-inflate = { git = "https://github.com/getnodalia/foundation", rev = "5a4baa723f45a873002aa425bcb8f9ba7c1f7ad9", version = "=1.0.0" }
 nodalia-zlib = { git = "https://github.com/getnodalia/foundation", rev = "5a4baa723f45a873002aa425bcb8f9ba7c1f7ad9", version = "=1.0.0" }
 nodalia-region = { git = "https://github.com/getnodalia/nodalia-design", rev = "52cb30424ba9668129deaf54a210c6ba4ea83802" }
