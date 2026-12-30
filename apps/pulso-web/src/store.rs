@@ -30,7 +30,7 @@ pub const CONFIG: &str = "config/";
 pub const FILES: &str = "files";
 /// The session snapshot (project + editor state), written while the app runs and restored
 /// on the next visit.
-pub const SNAPSHOT: &str = "session.pulso";
+pub const SNAPSHOT: &str = "session.pul";
 /// The snapshot key before project files were renamed: a visit that ended under an older build
 /// is still restored.
 pub const OLDER_SNAPSHOT: &str = "session.ecproj";
@@ -156,7 +156,7 @@ pub fn key_path(key: &str) -> Option<&str> {
 
 /// The project file name typed in the web's Save As prompt (#2788): `None` when it was cancelled or
 /// left empty; folders are dropped (the file table is flat) and a name without the default's
-/// extension gets it (`Intro copy` → `Intro copy.pulso`, `Intro.v2` → `Intro.v2.pulso`), so the
+/// extension gets it (`Intro copy` → `Intro copy.pul`, `Intro.v2` → `Intro.v2.pul`), so the
 /// browser still opens and keeps it as a project.
 pub fn typed_save_name(default: &str, typed: Option<String>) -> Option<String> {
     let typed = typed?;
@@ -305,11 +305,11 @@ impl Store {
 /// What a stored file is (Settings ▸ Disk ▸ Browser Storage).
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 pub enum FileKind {
-    /// A saved project (`.pulso` outside the auto-save folder).
+    /// A saved project (`.pul` outside the auto-save folder).
     Project,
     /// Imported footage and everything else.
     Media,
-    /// Auto-saves (`/Pulso Auto-Save/…`, or `… auto-save N.pulso`).
+    /// Auto-saves (`/Pulso Auto-Save/…`, or `… auto-save N.pul`).
     AutoSave,
 }
 
@@ -454,15 +454,15 @@ mod tests {
     #[test]
     fn typed_save_names() {
         let t = |s: &str| Some(s.to_string());
-        assert_eq!(typed_save_name("Intro.pulso", t("Intro copy")).as_deref(), Some("Intro copy.pulso"));
-        assert_eq!(typed_save_name("Intro.pulso", t("  Other.pulso ")).as_deref(), Some("Other.pulso"));
-        assert_eq!(typed_save_name("Intro.pulso", t("a/b\\Shot.pulso")).as_deref(), Some("Shot.pulso"));
-        assert_eq!(typed_save_name("Intro.pulso", t("Intro.v2")).as_deref(), Some("Intro.v2.pulso"));
-        assert_eq!(typed_save_name("Intro.pulso", t("Intro.PULSO")).as_deref(), Some("Intro.PULSO"));
-        assert_eq!(typed_save_name("Intro.pulsox", t("Intro")).as_deref(), Some("Intro.pulsox"));
-        assert_eq!(typed_save_name("Intro.pulso", t("   ")), None);
-        assert_eq!(typed_save_name("Intro.pulso", t("folder/")), None);
-        assert_eq!(typed_save_name("Intro.pulso", None), None);
+        assert_eq!(typed_save_name("Intro.pul", t("Intro copy")).as_deref(), Some("Intro copy.pul"));
+        assert_eq!(typed_save_name("Intro.pul", t("  Other.pul ")).as_deref(), Some("Other.pul"));
+        assert_eq!(typed_save_name("Intro.pul", t("a/b\\Shot.pul")).as_deref(), Some("Shot.pul"));
+        assert_eq!(typed_save_name("Intro.pul", t("Intro.v2")).as_deref(), Some("Intro.v2.pul"));
+        assert_eq!(typed_save_name("Intro.pul", t("Intro.PULSO")).as_deref(), Some("Intro.PULSO"));
+        assert_eq!(typed_save_name("Intro.pulx", t("Intro")).as_deref(), Some("Intro.pulx"));
+        assert_eq!(typed_save_name("Intro.pul", t("   ")), None);
+        assert_eq!(typed_save_name("Intro.pul", t("folder/")), None);
+        assert_eq!(typed_save_name("Intro.pul", None), None);
     }
 
     fn store() -> Arc<Store> {
@@ -474,20 +474,20 @@ mod tests {
     #[test]
     fn usage_by_kind_and_clearing() {
         let s = store();
-        s.put_file("/a.pulso", Arc::from(&b"proj"[..]), true);
+        s.put_file("/a.pul", Arc::from(&b"proj"[..]), true);
         s.put_file("/clip.mp4", Arc::from(&b"0123456789"[..]), true);
         s.put_file("/still.png", Arc::from(&b"px"[..]), true);
-        s.put_file("/Pulso Auto-Save/a auto-save 1.pulso", Arc::from(&b"auto"[..]), true);
+        s.put_file("/Pulso Auto-Save/a auto-save 1.pul", Arc::from(&b"auto"[..]), true);
         s.put_file("/render.gif", Arc::from(&b"out"[..]), false);
         let u = s.usage();
         assert_eq!(u["projects"], serde_json::json!({"count": 1, "bytes": 4}));
         assert_eq!(u["media"], serde_json::json!({"count": 2, "bytes": 12}), "render outputs are not stored");
         assert_eq!(u["autoSaves"], serde_json::json!({"count": 1, "bytes": 4}));
         assert_eq!(FileKind::from_name("autoSaves"), Some(FileKind::AutoSave));
-        assert_eq!(FileKind::of("/x/My auto-save 3.pulso"), FileKind::AutoSave);
+        assert_eq!(FileKind::of("/x/My auto-save 3.pul"), FileKind::AutoSave);
         s.lock().take_pending();
         assert_eq!(s.clear_kind(FileKind::Media), (2, 12));
-        assert!(s.file("/clip.mp4").is_none() && s.file("/a.pulso").is_some() && s.file("/render.gif").is_some());
+        assert!(s.file("/clip.mp4").is_none() && s.file("/a.pul").is_some() && s.file("/render.gif").is_some());
         let deleted: Vec<String> = s.lock().take_pending().into_iter().filter(|p| p.data.is_none()).map(|p| p.key).collect();
         assert_eq!(deleted.len(), 2, "the deletions are flushed to browser storage");
         assert_eq!(s.usage()["media"]["count"], 0);
@@ -604,16 +604,16 @@ mod tests {
         c.write("session.lock", "{}").unwrap();
         assert!(s.files().is_empty());
         let fs = c.files();
-        fs.write(Path::new("/Pulso Auto-Save/P auto-save 1.pulso"), b"{}").unwrap();
-        fs.write(Path::new("/Pulso Auto-Save/P auto-save 2.pulso"), b"{}").unwrap();
-        fs.write(Path::new("/other.pulso"), b"{}").unwrap();
+        fs.write(Path::new("/Pulso Auto-Save/P auto-save 1.pul"), b"{}").unwrap();
+        fs.write(Path::new("/Pulso Auto-Save/P auto-save 2.pul"), b"{}").unwrap();
+        fs.write(Path::new("/other.pul"), b"{}").unwrap();
         let mut names: Vec<String> = fs.list(Path::new("/Pulso Auto-Save")).into_iter().map(|e| e.0).collect();
         names.sort();
-        assert_eq!(names, ["P auto-save 1.pulso", "P auto-save 2.pulso"]);
-        assert!(fs.is_file(Path::new("/other.pulso")));
-        fs.remove(Path::new("/other.pulso")).unwrap();
-        assert!(!fs.is_file(Path::new("/other.pulso")));
-        assert!(fs.remove(Path::new("/other.pulso")).is_err());
+        assert_eq!(names, ["P auto-save 1.pul", "P auto-save 2.pul"]);
+        assert!(fs.is_file(Path::new("/other.pul")));
+        fs.remove(Path::new("/other.pul")).unwrap();
+        assert!(!fs.is_file(Path::new("/other.pul")));
+        assert!(fs.remove(Path::new("/other.pul")).is_err());
         let pending = s.lock().take_pending();
         let keys: Vec<&str> = pending.iter().map(|p| p.key.as_str()).collect();
         assert_eq!(
@@ -621,9 +621,9 @@ mod tests {
             [
                 "config/prefs.json",
                 "config/session.lock",
-                "files/Pulso Auto-Save/P auto-save 1.pulso",
-                "files/Pulso Auto-Save/P auto-save 2.pulso",
-                "files/other.pulso"
+                "files/Pulso Auto-Save/P auto-save 1.pul",
+                "files/Pulso Auto-Save/P auto-save 2.pul",
+                "files/other.pul"
             ]
         );
         assert_eq!(pending[0].data, None, "removed");
@@ -642,7 +642,7 @@ mod tests {
         a.execute("comp.new", json!({"name": "C"})).unwrap();
         // Untitled: the auto-save lands in the store's file table.
         let p = a.autosave_now().unwrap();
-        assert_eq!(Path::new(&p), Path::new("/Pulso Auto-Save/Untitled Project auto-save 1.pulso"));
+        assert_eq!(Path::new(&p), Path::new("/Pulso Auto-Save/Untitled Project auto-save 1.pul"));
         assert!(s.file(&path_str(Path::new(&p))).is_some());
         // The tab closes without a clean exit: the next visit offers the auto-save.
         let mut b = Session { config: Some(Arc::new(WebConfig::new(s.clone()))), ..Default::default() };
@@ -651,14 +651,14 @@ mod tests {
         assert!(r.autosave.is_some());
         // Increment and Save sees the store's files.
         let fs = WebConfig::new(s.clone());
-        fs.files().write(Path::new("/A.pulso"), b"{}").unwrap();
-        let next = pulso_engine::autosave::increment_path("/A.pulso", |p| fs.files().is_file(Path::new(p)));
-        assert_eq!(next, "/A 2.pulso");
+        fs.files().write(Path::new("/A.pul"), b"{}").unwrap();
+        let next = pulso_engine::autosave::increment_path("/A.pul", |p| fs.files().is_file(Path::new(p)));
+        assert_eq!(next, "/A 2.pul");
     }
 
     #[test]
     fn snapshot_meta_round_trips() {
-        let m = SnapshotMeta { path: Some("/p.pulso".into()), dirty: true, state: Some(serde_json::json!({"activeComp": 3})), saved: 12.5 };
+        let m = SnapshotMeta { path: Some("/p.pul".into()), dirty: true, state: Some(serde_json::json!({"activeComp": 3})), saved: 12.5 };
         let t = serde_json::to_string(&m).unwrap();
         assert_eq!(serde_json::from_str::<SnapshotMeta>(&t).unwrap(), m);
         assert_eq!(serde_json::from_str::<SnapshotMeta>("{}").unwrap(), SnapshotMeta::default());

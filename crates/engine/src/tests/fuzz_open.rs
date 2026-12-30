@@ -2,7 +2,7 @@
 //! error, never a panic, an abort or a hang (AGENTS.md "Never crash").
 //!
 //! Dependency-free, deterministic and seeded: seed projects (empty, and the demo cut down to one
-//! layer at a time, each as `.pulso` JSON and as `.pulsox` XML) are mutated byte-wise (flips,
+//! layer at a time, each as `.pul` JSON and as `.pulx` XML) are mutated byte-wise (flips,
 //! deletions, splices, truncation, interesting tokens, deep nesting) and structurally (a JSON
 //! node replaced by an extreme number, another type or another subtree; members dropped,
 //! elements duplicated), then opened through the real `file.open` path, followed by the queries
@@ -23,7 +23,7 @@ use serde_json::{Value, json};
 
 use crate::{Services, Session};
 
-const PATH: &str = "/fuzz/input.pulso";
+const PATH: &str = "/fuzz/input.pul";
 
 /// splitmix64: tiny, good enough for picking mutations.
 struct Rng(u64);

@@ -33,7 +33,7 @@ trips and renders, checked by tests, not against After Effects), **partial** (na
 | Binary scripts `.jsxbin` | R (run) | none | — | No public specification: out of scope | — |
 | Motion graphics JSON `.mgjson` | R (data) | none | none | Media Browser lists it; import accepts only `.json` / `.csv` / `.tsv` data | — |
 | Captions `.aecap`, graphics `.aegraphic` | R/W | none | none | — | — |
-| Native `.pulso` | — | yes | yes | Versioned JSON; schema migrations tested; absolute footage paths; moved footage found on open or relinked (gap 18) | engine project tests |
+| Native `.pul` | — | yes | yes | Versioned JSON; schema migrations tested; absolute footage paths; moved footage found on open or relinked (gap 18) | engine project tests |
 
 ## Footage: stills
 

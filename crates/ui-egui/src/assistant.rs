@@ -476,7 +476,7 @@ mod tests {
     fn files_scripts_settings_and_the_window_are_refused() {
         let (mut app, ctx) = app();
         app.with_assistant(&ctx, |_, hands| {
-            let path = "/nonexistent/pulso-assistant.pulso";
+            let path = "/nonexistent/pulso-assistant.pul";
             for command in ["file.save", "file.newProject", "file.import", "script.run", "prefs.set", "app.quit", "edit.undo", "comp.saveFrameAs"] {
                 let got = Host::call(hands, "execute_command", &json!({"command": command, "params": {"path": path}}));
                 assert!(got.as_ref().is_err_and(|e| e.contains("not available")), "{command}: {got:?}");

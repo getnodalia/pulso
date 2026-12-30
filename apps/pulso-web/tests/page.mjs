@@ -132,7 +132,7 @@ assert.deepEqual(
 await buttons()[0].onclick();
 assert.deepEqual(calls.splice(0), [
   ["file.save", {}],
-  ["file.saveAs", { path: "/Untitled Project.pulso" }],
+  ["file.saveAs", { path: "/Untitled Project.pul" }],
 ]);
 // Reload writes pending changes first.
 await buttons()[1].onclick();

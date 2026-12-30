@@ -113,7 +113,7 @@ fn missing_items(s: &Session) -> Vec<(ItemId, Footage)> {
 /// trying the longest tail of its old path first (`/old/proj/shots/a.mov` with the project now in
 /// `/new/proj` → `/new/proj/old/proj/shots/a.mov`, …, `/new/proj/shots/a.mov`, `/new/proj/a.mov`),
 /// then the same place beside that folder, for a job that keeps its projects and its media in
-/// folders of their own (`/new/job/edit/p.pulso` → `/new/job/media/a.mov`). A file name alone is
+/// folders of their own (`/new/job/edit/p.pul` → `/new/job/media/a.mov`). A file name alone is
 /// not looked for there: that folder can hold other jobs.
 pub(crate) fn moved_candidates(project_dir: &str, path: &str) -> Vec<String> {
     let p = parts(path);
@@ -282,11 +282,11 @@ mod tests {
         );
         assert_eq!(moved_candidates("/new", "/shots/a.mov"), ["/new/shots/a.mov", "/new/a.mov"], "nothing beside a folder at the root");
         assert_eq!(moved_candidates("\\\\server\\share", "/shots/a.mov").len(), 2, "nor beside a share");
-        assert_eq!(project_dir("/x/y/p.pulso").as_deref(), Some("/x/y"));
-        assert_eq!(project_dir("p.pulso"), None);
+        assert_eq!(project_dir("/x/y/p.pul").as_deref(), Some("/x/y"));
+        assert_eq!(project_dir("p.pul"), None);
         // Windows paths keep their separator, and a UNC share its `\\`.
-        assert_eq!(project_dir("C:\\Work\\Job\\p.pulso").as_deref(), Some("C:\\Work\\Job"));
-        assert_eq!(project_dir("\\\\server\\share\\Job\\p.pulso").as_deref(), Some("\\\\server\\share\\Job"));
+        assert_eq!(project_dir("C:\\Work\\Job\\p.pul").as_deref(), Some("C:\\Work\\Job"));
+        assert_eq!(project_dir("\\\\server\\share\\Job\\p.pul").as_deref(), Some("\\\\server\\share\\Job"));
         assert_eq!(moved_candidates("\\\\server\\share\\Job", "D:\\Old\\Job\\shots\\a.png")[2], "\\\\server\\share\\Job\\shots\\a.png");
         // Hostile input doesn't panic.
         for (a, b) in [("", ""), ("/", "/"), ("x", ""), ("\\\\", "//"), ("/a", "/a/b/c")] {

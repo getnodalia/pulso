@@ -1,4 +1,4 @@
-//! File ▸ Import ▸ Pulso Project: merge another `.pulso` (or its XML copy) into the
+//! File ▸ Import ▸ Pulso Project: merge another `.pul` (or its XML copy) into the
 //! current project, as After Effects imports an `.aep` into the open project. The imported
 //! items land in a folder named after the file; every id is shifted past the current project's
 //! so nothing collides, and the whole import is one undo step.
@@ -58,7 +58,7 @@ fn root_comps(project: &Project) -> Vec<ItemId> {
 }
 
 fn import_project(s: &mut Session, p: &Value) -> Result<Value> {
-    let path = str_p(p, "path").ok_or_else(|| bad(C, "missing `path` (.pulso)"))?.to_string();
+    let path = str_p(p, "path").ok_or_else(|| bad(C, "missing `path` (.pul)"))?.to_string();
     let (mut sub, saved_by) = read_project(s, &path)?;
     crate::upgrade_effects(&mut sub);
     let file = std::path::Path::new(&path);
@@ -119,7 +119,7 @@ pub fn specs() -> Vec<CommandSpec> {
         "Pulso Project...",
         ["File", "Import"],
         None,
-        "{path (.pulso or .pulsox)} — merges the project into a folder named after the file; returns {folder, items, comps, rootComps, primaryComp (the only root comp, else null), missingMedia, warnings}",
+        "{path (.pul or .pulx)} — merges the project into a folder named after the file; returns {folder, items, comps, rootComps, primaryComp (the only root comp, else null), missingMedia, warnings}",
         always,
         import_project
     )]

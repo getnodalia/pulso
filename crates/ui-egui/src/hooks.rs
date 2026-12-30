@@ -75,7 +75,7 @@ impl Hooks {
     /// The host's save dialog for `default` (a file name or path), offering its extension: the
     /// project dialog for project files, else [`Hooks::pick_save_file`]. The project dialog is
     /// the fallback for hosts without that (the web, whose dialog only names the file): on macOS
-    /// a dialog filtered to projects appends `.pulso` to any other name (#293). `None` when the
+    /// a dialog filtered to projects appends `.pul` to any other name (#293). `None` when the
     /// host has no save dialog; `Some(None)` when it was cancelled.
     pub fn save_dialog(&self, default: &str) -> Option<Option<String>> {
         let path = std::path::Path::new(default);

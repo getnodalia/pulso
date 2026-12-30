@@ -7,6 +7,7 @@
     <comment>Pulso project</comment>
     <sub-class-of type="application/json"/>
     <icon name="dev.danielmiguelt.Pulso"/>
+    <glob pattern="*.pul"/>
     <glob pattern="*.pulso"/>
     <!-- projects saved before the rename -->
     <glob pattern="*.ecproj"/>
@@ -15,6 +16,7 @@
     <comment>Pulso project (XML copy)</comment>
     <sub-class-of type="application/xml"/>
     <icon name="dev.danielmiguelt.Pulso"/>
+    <glob pattern="*.pulx"/>
     <glob pattern="*.pulsox"/>
     <glob pattern="*.ecprojx"/>
   </mime-type>
