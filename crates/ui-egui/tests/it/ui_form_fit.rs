@@ -22,7 +22,8 @@ fn project_settings_fits_the_form_width() {
     assert_eq!(h.state().dialog, Some(Dialog::Form));
     // The renderer's choice names the GPU (or its absence): longer than the 240 px column.
     let (ok, cancel, depth, renderer) = (rect(&h, "form.ok"), rect(&h, "form.cancel"), rect(&h, "form.field.bitDepth"), rect(&h, "form.field.renderer"));
-    assert!((renderer.width() - depth.width()).abs() < 1.0, "a long choice does not widen its popup: {renderer:?} vs {depth:?}");
+    // (a text cut short takes whole points, so it may be one wider)
+    assert!((renderer.width() - depth.width()).abs() <= 1.0, "a long choice does not widen its popup: {renderer:?} vs {depth:?}");
     // The dialog is 480 px wide and centred; nothing reaches past its 18 px margin.
     let dialog = Rect::from_center_size(ctx.content_rect().center(), vec2(480.0 - 36.0, f32::INFINITY));
     for (id, r) in [("form.ok", ok), ("form.cancel", cancel), ("form.field.renderer", renderer)] {

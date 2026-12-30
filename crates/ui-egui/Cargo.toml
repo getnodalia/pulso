@@ -12,6 +12,7 @@ workspace = true
 [dependencies]
 nodalia-caption = { workspace = true }
 nodalia-app-icon = { workspace = true }
+nodalia-arco = { workspace = true }
 nodalia-theme = { workspace = true, features = ["creator"] }
 nodalia-ui = { workspace = true }
 nodalia-quit = { workspace = true, features = ["egui"] }

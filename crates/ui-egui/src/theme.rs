@@ -490,15 +490,13 @@ fn default_labels() -> [Color32; 17] {
 }
 
 static INTER_REGULAR: &[u8] = include_bytes!("../../../assets/fonts/Inter-Regular.ttf");
-static INTER_MEDIUM: &[u8] = include_bytes!("../../../assets/fonts/Inter-Medium.ttf");
-static INTER_SEMIBOLD: &[u8] = include_bytes!("../../../assets/fonts/Inter-SemiBold.ttf");
 static JETBRAINS_MONO: &[u8] = include_bytes!("../../../assets/fonts/JetBrainsMono-Regular.ttf");
-/// Chrome symbols (`✔` U+2714, `▣` U+25A3, …) that Inter, Inter Medium/SemiBold and
+/// Chrome symbols (`✔` U+2714, `▣` U+25A3, …) that Nodalia Arco, Inter and
 /// JetBrains Mono do not cover. 0.37's default font set no longer includes the old emoji
 /// fonts, and named families (`medium`, `semibold`) never received egui's default fallbacks.
 static NOTO_SYMBOLS2: &[u8] = include_bytes!("../../../assets/fonts/NotoSansSymbols2-Regular.ttf");
 
-/// Install fonts (Inter, Inter Medium/SemiBold, JetBrains Mono) and egui visuals. `language` is the
+/// Install fonts (Nodalia Arco and Arco Mono, with Inter and JetBrains Mono behind them) and egui visuals. `language` is the
 /// resolved interface language from `crate::i18n::language` (`en`, `ja`, `zh-hans` or `zh-hant`),
 /// not the stored `general.language` preference: `system` is already resolved there, so a Chinese
 /// system draws Chinese with the default setting. The CJK fallback that draws the interface's own
@@ -509,20 +507,22 @@ pub fn install(ctx: &egui::Context, t: &Tokens, language: &str) {
     let mut fonts = FontDefinitions::default();
     let proportional_fallbacks = fonts.families.get(&FontFamily::Proportional).cloned().unwrap_or_default();
     fonts.font_data.insert("inter".into(), Arc::new(FontData::from_static(INTER_REGULAR)));
-    fonts.font_data.insert("inter-medium".into(), Arc::new(FontData::from_static(INTER_MEDIUM)));
-    fonts.font_data.insert("inter-semibold".into(), Arc::new(FontData::from_static(INTER_SEMIBOLD)));
+    let [regular, medium, semibold, _] = nodalia_arco::UI;
+    for (name, face) in [("arco", regular), ("arco-medium", medium), ("arco-semibold", semibold), ("arco-mono", nodalia_arco::MONO)] {
+        fonts.font_data.insert(name.into(), Arc::new(FontData::from_static(face)));
+    }
     fonts.font_data.insert("jbmono".into(), Arc::new(FontData::from_static(JETBRAINS_MONO)));
     fonts.font_data.insert("noto-symbols2".into(), Arc::new(FontData::from_static(NOTO_SYMBOLS2)));
-    fonts.families.entry(FontFamily::Proportional).or_default().insert(0, "inter".into());
-    fonts.families.entry(FontFamily::Monospace).or_default().insert(0, "jbmono".into());
+    fonts.families.entry(FontFamily::Proportional).or_default().splice(0..0, ["arco".into(), "inter".into()]);
+    fonts.families.entry(FontFamily::Monospace).or_default().splice(0..0, ["arco-mono".into(), "jbmono".into()]);
     // Named weights need the same symbol fallback chain as ordinary labels.
-    // The bundled Inter subset and JetBrains Mono do not cover every UI symbol.
-    for (family, face) in [("semibold", "inter-semibold"), ("medium", "inter-medium")] {
-        let mut stack = vec![face.into(), "inter".into()];
+    // The bundled faces do not cover every UI symbol.
+    for (family, face) in [("semibold", "arco-semibold"), ("medium", "arco-medium")] {
+        let mut stack = vec![face.into(), "arco".into(), "inter".into()];
         stack.extend(proportional_fallbacks.iter().cloned());
         fonts.families.insert(FontFamily::Name(family.into()), stack);
     }
-    // Inter and egui's own fallbacks have no small triangles (the `▸` of "File ▸ Import"), which
+    // Not every face has the small triangles (the `▸` of "File ▸ Import"), which
     // would draw as missing-glyph boxes: JetBrains Mono fills in the symbols the others lack.
     // Noto Sans Symbols 2 follows it for the check/box glyphs (`✔`, `▣`) that JetBrains Mono
     // lacks; without it, named families such as `medium` fall straight through to tofu.
@@ -533,6 +533,8 @@ pub fn install(ctx: &egui::Context, t: &Tokens, language: &str) {
         stack.push("noto-symbols2".into());
     }
     install_script_fallbacks(&mut fonts, language);
+    // Korean, Arabic and Armenian in Arco's own drawing, right behind it.
+    nodalia_arco::scripts!(egui, fonts);
     ctx.set_fonts(fonts);
     apply_visuals(ctx, t);
 }
