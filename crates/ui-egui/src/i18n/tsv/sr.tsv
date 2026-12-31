@@ -730,6 +730,14 @@ EXR Compression: {}	EXR компресија: {}
 EXR Compression: {} (lossy)	EXR компресија: {} (са губицима)
 EXR Compression: {} (uncompressed at float)	EXR компресија: {} (некомпресовано у float-у)
 Empty folder	Празна фасцикла
+Waveform ({})	Таласни облик ({})
+Parade ({})	Парада ({})
+Vectorscope {}	Векторскоп {}
+Clamp Signal	Ограничи сигнал
+Float	Покретни
+Folder	Фасцикла
+Move time to preview time	Помери време на време прегледа
+{} / {} frames cached	Кеширани кадрови: {} / {}
 Enable Depth of Field	Омогући дубину поља
 Enable Expression	Омогући израз
 Enhance	Побољшај
@@ -1583,7 +1591,6 @@ Label {} name	Назив ознаке {}
 Output file name template	Шаблон назива излазне датотеке
 Output file: {}	Излазна датотека: {}
 Stroke width presets	Унапред подешавања ширине ивице
-Select an item to see its details	Изабери ставку да видиш њене детаље
 A/V Features	Функције звука и видеа
 Keys	Кључеви
 Layer Name	Назив слоја

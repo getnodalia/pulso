@@ -285,8 +285,8 @@ fn panels_taller_than_their_space_have_a_scroll_bar_to_drag() {
         (PanelKind::Properties, "properties.scroll", 240.0),
         (PanelKind::EffectsPresets, "effects.scroll", 240.0),
         (PanelKind::Project, "project.vscroll", 330.0),
-        (PanelKind::Timeline, "timeline.scroll", 240.0),
-        (PanelKind::RenderQueue, "renderQueue.scroll", 240.0),
+        (PanelKind::Timeline, "timeline.scroll", 290.0),
+        (PanelKind::RenderQueue, "renderQueue.scroll", 290.0),
         (PanelKind::History, "history.scroll", 240.0),
         (PanelKind::Preview, "preview.scroll", 240.0),
         (PanelKind::Character, "character.scroll", 240.0),
@@ -390,7 +390,7 @@ const SCROLLED_PANELS: [(pulso_ui_egui::dock::PanelKind, &str, &str, Option<f32>
         (P::Preview, "preview.", "preview.scroll", None),
         (P::History, "history.state.", "history.scroll", Some(0.0)),
         (P::Markers, "markers.", "markers.scroll", None),
-        (P::Properties, "properties.", "properties.scroll", Some(12.0)),
+        (P::Properties, "properties.", "properties.scroll", Some(16.0)),
         (P::RenderQueue, "renderQueue.item.", "renderQueue.scroll", Some(0.0)),
         (P::Character, "character.", "character.scroll", Some(10.0)),
         (P::Paragraph, "paragraph.", "paragraph.scroll", Some(10.0)),
@@ -405,7 +405,7 @@ fn panel_rows_stop_before_their_scroll_bar() {
     let folder = folder_of_files("short");
     for (panel, prefix, bar, _) in SCROLLED_PANELS {
         // (The Project panel's list starts below its item preview and search: a taller window.)
-        let h = panel_with_rows(panel, if bar == "project.vscroll" { 330.0 } else { 240.0 }, &folder);
+        let h = panel_with_rows(panel, if matches!(bar, "project.vscroll" | "renderQueue.scroll") { 330.0 } else { 240.0 }, &folder);
         assert!(scrolled(&h, bar).1 > 0.0, "{bar}: the rows overflow");
         let track = rect(&h, bar);
         if let Some(right) = rightmost(&h, prefix, bar, Some(track)) {
@@ -441,7 +441,7 @@ fn panels_with_room_keep_their_full_width() {
 #[test]
 fn render_queue_header_lines_up_with_narrowed_rows() {
     use pulso_ui_egui::dock::PanelKind;
-    let h = panel_with_rows(PanelKind::RenderQueue, 240.0, &std::env::temp_dir());
+    let h = panel_with_rows(PanelKind::RenderQueue, 290.0, &std::env::temp_dir());
     assert!(scrolled(&h, "renderQueue.scroll").1 > 0.0, "the rows overflow");
     let status = rect(&h, "renderQueue.item.1.status");
     let header = painted_text(&h).into_iter().find(|(text, _)| text == "Status").expect("the Status header");

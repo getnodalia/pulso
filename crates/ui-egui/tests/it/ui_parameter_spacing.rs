@@ -38,7 +38,7 @@ fn fixed_compact_rows_preserve_checkbox_and_point_hit_targets() {
     let fx = h.state().auto.find(&format!("effectControls.row.{checkbox}")).unwrap().rect;
     let tl = h.state().auto.find(&format!("timeline.prop.{checkbox}.row")).unwrap().rect;
     assert_eq!(fx[3], 20.0);
-    assert_eq!(tl[3], 19.0);
+    assert_eq!(tl[3], 24.0);
     let value = |h: &Harness<'_, PulsoApp>| h.state().session.active_comp().unwrap().layers[0].props.find(checkbox).unwrap().value.clone();
     let before = value(&h);
     click(&mut h, &format!("effectControls.prop.{checkbox}.value"));

@@ -1,7 +1,6 @@
 use super::*;
 use crate::dock::{Floating, Layout, Node, StackEntry, WorkspaceExt as _};
-use nodalia_ui::docking::Action;
-use nodalia_ui::layout::{SplitAxis, SplitSize};
+use nodalia_ui::layout::SplitAxis;
 use pulso_engine::config::MemoryConfig;
 
 fn minimal() -> Workspace {
@@ -257,7 +256,7 @@ fn floating_groups_and_named_snapshots_roundtrip_without_document_state() {
     let mut ui = UiState::default();
     let mut store = WorkspaceStore::load(Some(&config), &mut ui);
     ui.workspace = "Floating".into();
-    ui.dock.apply(Action::Float { panel: PanelKind::Preview, rect: [50.0, 80.0, 200.0, 160.0] }, crate::dock::permissions).unwrap();
+    ui.dock.apply(Action::Float { panel: PanelKind::Audio, rect: [50.0, 80.0, 200.0, 160.0] }, crate::dock::permissions).unwrap();
     ui.dock.apply(Action::Close { panel: PanelKind::Align }, crate::dock::permissions).unwrap();
     ui.saved_workspaces.insert(ui.workspace.clone(), ui.dock.clone());
     ui.maximized = Some(PanelKind::Composition);
@@ -269,6 +268,40 @@ fn floating_groups_and_named_snapshots_roundtrip_without_document_state() {
     // The closed panel's place comes back with it.
     assert!(restored.dock.hidden.iter().any(|(p, _)| *p == PanelKind::Align));
     assert!(restored.project_search.is_empty());
+}
+
+/// The transport moved under the viewer: a Default layout saved before loses its Preview frame, once,
+/// and only that frame; one that was resized, or opened again since, stays.
+#[test]
+fn the_old_preview_frame_closes_once() {
+    let old = |height: f32| {
+        let mut ui = UiState::default();
+        let right = Node::Split {
+            axis: SplitAxis::Vertical,
+            size: SplitSize::FixedFirst(height),
+            first: Box::new(tabs(&[PanelKind::Preview])),
+            second: Box::new(tabs(&[PanelKind::Properties, PanelKind::Align])),
+        };
+        ui.dock = Workspace::new(Layout { root: Some(right), floating: vec![] });
+        ui.focused = PanelKind::Preview;
+        Snapshot::capture(&ui)
+    };
+    let shows_preview = |snapshot: &Snapshot, before: bool| {
+        let mut value = serde_json::to_value(snapshot).unwrap();
+        if before {
+            value.as_object_mut().unwrap().remove("transport_under_viewer");
+        }
+        let config = MemoryConfig::default();
+        config.write(FILE, &value.to_string()).unwrap();
+        let mut ui = UiState::default();
+        let store = WorkspaceStore::load(Some(&config), &mut ui);
+        assert!(store.error.is_none(), "{:?}", store.error);
+        assert!(ui.dock.is_visible(PanelKind::Properties) && ui.dock.is_open(PanelKind::Align));
+        assert_eq!(ui.focused == PanelKind::Preview, ui.dock.is_open(PanelKind::Preview));
+        ui.dock.is_open(PanelKind::Preview)
+    };
+    assert!(!shows_preview(&old(76.0), true), "the old frame closes");
+    assert!(shows_preview(&old(76.0), false), "a frame opened since stays");
 }
 
 #[test]

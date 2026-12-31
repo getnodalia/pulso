@@ -282,7 +282,7 @@ fn mesh_warp_vertices_drag_on_the_viewer() {
 }
 
 /// UI fixes of M13.10: the Composition / Timeline tabs' close button, swatch and lock; the
-/// Preview panel scrolls in the default workspace (where it shows just the transport).
+/// Preview panel scrolls where it is too short for its options.
 #[test]
 fn composition_tabs_and_scrolling_preview() {
     let mut s = Session::default();
@@ -290,7 +290,14 @@ fn composition_tabs_and_scrolling_preview() {
     let mut h = Harness::builder().with_size(egui::vec2(1600.0, 1000.0)).build_eframe(|_| PulsoApp::new(s));
     h.run_steps(4);
     rect(&h, "panel.tab.Timeline.close");
+    // A frame of its own, with room for the transport alone.
+    h.state_mut().show_panel(PanelKind::Preview);
+    let ctx = h.ctx.clone();
+    pulso_ui_egui::menus::invoke(h.state_mut(), &ctx, "window.floatPanel", json!({"panel": "Preview", "rect": [600.0, 400.0, 360.0, 120.0]})).unwrap();
+    h.run_steps(3);
     rect(&h, "preview.scroll");
+    h.state_mut().close_panel(PanelKind::Preview);
+    h.run_steps(3);
     click_id(&mut h, "panel.tab.Composition.lock");
     assert!(h.state().ui.locked_tabs.contains("Composition"));
     click_id(&mut h, "panel.tab.Composition.lock");

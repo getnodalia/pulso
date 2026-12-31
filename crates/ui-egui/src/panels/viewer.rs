@@ -254,7 +254,7 @@ fn phase_nav(app: &mut PulsoApp, ui: &mut egui::Ui, rect: Rect, v: &mut Vw<'_>) 
             r,
             9.0,
             if active {
-                t.row_selected
+                t.pressed
             } else if resp.hovered() {
                 t.hover
             } else {
@@ -279,7 +279,7 @@ fn phase_layout(app: &mut PulsoApp, ui: &mut egui::Ui, rect: Rect, v: &mut Vw<'_
     let p = v.p.clone();
     let comp = v.comp;
     // Bottom control bar.
-    let bar_h = 36.0;
+    let bar_h = 34.0 + vt::transport_h(rect.height());
     let bar = Rect::from_min_max(pos2(rect.min.x, rect.max.y - bar_h), rect.max);
     // The expression error bar sits above the control bar while expressions fail.
     let err_h = super::expr_bar::height(app, &ctx, cid);

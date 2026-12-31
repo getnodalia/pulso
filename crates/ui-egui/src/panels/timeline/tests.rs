@@ -538,11 +538,11 @@ fn the_property_context_menu_draws_in_the_interface_language() {
     assert!(actions.is_empty());
 }
 
-/// UI fidelity (M13.5): compact After Effects-like rows and muted label-coloured bars.
+/// Rows leave room around their round bars, and the bars are muted label colours.
 #[test]
-fn rows_and_bars_follow_after_effects_proportions() {
+fn rows_are_airy_and_bars_are_muted_label_colours() {
     let t = crate::theme::Tokens::for_kind(crate::theme::ThemeKind::Dark);
-    assert_eq!(t.row_h, 19.0);
+    assert_eq!(t.row_h, 24.0);
     let red = t.label(pulso_engine::color::Label::Red);
     let bar = bar_color(red, false);
     // Muted: darker and less saturated than the label, still reddish.

@@ -730,6 +730,14 @@ EXR Compression: {}	דחיסת EXR: {}
 EXR Compression: {} (lossy)	דחיסת EXR: {} (עם אובדן)
 EXR Compression: {} (uncompressed at float)	דחיסת EXR: {} (ללא דחיסה בנקודה צפה)
 Empty folder	תיקייה ריקה
+Waveform ({})	צורת גל ({})
+Parade ({})	מצעד ({})
+Vectorscope {}	וקטורסקופ {}
+Clamp Signal	הגבלת האות
+Float	צף
+Folder	תיקייה
+Move time to preview time	העברת הזמן לזמן התצוגה המקדימה
+{} / {} frames cached	פריימים במטמון: {} / {}
 Enable Depth of Field	אפשר עומק שדה
 Enable Expression	אפשר ביטוי
 Enhance	שפר
@@ -1583,7 +1591,6 @@ Label {} name	שם תווית {}
 Output file name template	תבנית שם קובץ הפלט
 Output file: {}	קובץ פלט: {}
 Stroke width presets	הגדרות קבועות של עובי קו מתאר
-Select an item to see its details	בחר פריט כדי לראות את הפרטים שלו
 A/V Features	תכונות A/V
 Keys	פריימי מפתח
 Layer Name	שם שכבה

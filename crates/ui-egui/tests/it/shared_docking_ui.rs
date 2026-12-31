@@ -199,7 +199,7 @@ fn floating_panel_dragged_towards_the_window_edge_keeps_moving() {
     });
     h.run_steps(3);
     let ctx = h.ctx.clone();
-    pulso_ui_egui::menus::invoke(h.state_mut(), &ctx, "window.floatPanel", json!({"panel": "Preview", "rect": [600.0, 400.0, 360.0, 300.0]})).unwrap();
+    pulso_ui_egui::menus::invoke(h.state_mut(), &ctx, "window.floatPanel", json!({"panel": "Audio", "rect": [600.0, 400.0, 360.0, 300.0]})).unwrap();
     h.run_steps(3);
     let bar = rect(&h, "panel.float.0.move");
     drag(&mut h, bar.center(), bar.center() + vec2(40.0, 420.0), Modifiers::NONE);

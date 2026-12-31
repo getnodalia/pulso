@@ -517,7 +517,7 @@ impl PulsoApp {
         header::show(self, ui, header);
         // Nodalia: the panels sit in the window colour as islands, a gap from every edge.
         let gap = crate::theme::ISLAND_GAP;
-        let body = egui::Rect::from_min_max(egui::pos2(full.min.x + gap, header.max.y), egui::pos2(full.max.x - gap, full.max.y - gap));
+        let body = egui::Rect::from_min_max(egui::pos2(full.min.x + gap, header.max.y + header::TOOLS_HEIGHT), egui::pos2(full.max.x - gap, full.max.y - gap));
         // The assistant's chat takes a column at the right; the panels keep the rest.
         #[cfg(not(target_arch = "wasm32"))]
         let body = if self.assistant_open() {

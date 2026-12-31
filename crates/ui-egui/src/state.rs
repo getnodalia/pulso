@@ -370,6 +370,9 @@ pub enum ScrollTo {
     Layer,
     /// A revealed property, at the top of the rows.
     Property(u64),
+    /// The row a layer's name, or that of one of its groups, is being written in: by the least
+    /// that shows it.
+    Rename { layer: u64, group: Option<u64> },
 }
 
 #[derive(Clone, Debug, Serialize, Deserialize)]
@@ -512,7 +515,8 @@ fn default_project_sort() -> String {
 }
 
 pub fn default_project_columns() -> Vec<String> {
-    ["type", "size", "duration", "fps"].map(String::from).to_vec()
+    // A row says what its item is under the name; the columns are for whoever asks for them.
+    vec![]
 }
 
 /// What an Effect Controls crosshair / eyedropper click in the viewer sets.

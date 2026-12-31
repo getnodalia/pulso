@@ -730,6 +730,14 @@ EXR Compression: {}	EXR-compressie: {}
 EXR Compression: {} (lossy)	EXR-compressie: {} (verliesgevend)
 EXR Compression: {} (uncompressed at float)	EXR-compressie: {} (ongecomprimeerd in float)
 Empty folder	Lege map
+Waveform ({})	Golfvorm ({})
+Parade ({})	Parade ({})
+Vectorscope {}	Vectorscoop {}
+Clamp Signal	Signaal begrenzen
+Float	Zwevend
+Folder	Map
+Move time to preview time	Tijd naar voorbeeldtijd verplaatsen
+{} / {} frames cached	{} / {} frames in cache
 Enable Depth of Field	Scherptediepte inschakelen
 Enable Expression	Expressie inschakelen
 Enhance	Verbeteren
@@ -1583,7 +1591,6 @@ Label {} name	Labelnaam {}
 Output file name template	Sjabloon voor uitvoerbestandsnaam
 Output file: {}	Uitvoerbestand: {}
 Stroke width presets	Voorinstellingen lijndikte
-Select an item to see its details	Selecteer een item om de details te zien
 A/V Features	A/V-functies
 Keys	Keyframes
 Layer Name	Laagnaam

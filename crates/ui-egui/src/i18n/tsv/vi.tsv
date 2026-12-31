@@ -730,6 +730,14 @@ EXR Compression: {}	Nén EXR: {}
 EXR Compression: {} (lossy)	Nén EXR: {} (có mất dữ liệu)
 EXR Compression: {} (uncompressed at float)	Nén EXR: {} (không nén ở float)
 Empty folder	Thư mục trống
+Waveform ({})	Dạng sóng ({})
+Parade ({})	Parade ({})
+Vectorscope {}	Vectorscope {}
+Clamp Signal	Giới hạn tín hiệu
+Float	Dấu phẩy động
+Folder	Thư mục
+Move time to preview time	Chuyển thời gian đến thời gian xem trước
+{} / {} frames cached	Đã lưu đệm {} / {} khung hình
 Enable Depth of Field	Bật độ sâu trường ảnh
 Enable Expression	Bật biểu thức
 Enhance	Tăng cường
@@ -1583,7 +1591,6 @@ Label {} name	Tên nhãn {}
 Output file name template	Mẫu tên tệp đầu ra
 Output file: {}	Tệp đầu ra: {}
 Stroke width presets	Cài đặt sẵn độ dày viền
-Select an item to see its details	Chọn một mục để xem chi tiết
 A/V Features	Tính năng A/V
 Keys	Khung chính
 Layer Name	Tên lớp

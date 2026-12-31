@@ -730,6 +730,14 @@ EXR Compression: {}	EXR-komprimering: {}
 EXR Compression: {} (lossy)	EXR-komprimering: {} (tapsbasert)
 EXR Compression: {} (uncompressed at float)	EXR-komprimering: {} (ukomprimert i flyttall)
 Empty folder	Tom mappe
+Waveform ({})	Bølgeform ({})
+Parade ({})	Parade ({})
+Vectorscope {}	Vektorskop {}
+Clamp Signal	Begrens signal
+Float	Flyttall
+Folder	Mappe
+Move time to preview time	Flytt tiden til forhåndsvisningens tid
+{} / {} frames cached	{} / {} bilder bufret
 Enable Depth of Field	Aktiver dybdeskarphet
 Enable Expression	Aktiver uttrykk
 Enhance	Forbedre
@@ -1583,7 +1591,6 @@ Label {} name	Navn på etikett {}
 Output file name template	Mal for navn på utdatafil
 Output file: {}	Utdatafil: {}
 Stroke width presets	Forhåndsinnstillinger for strekbredde
-Select an item to see its details	Velg et element for å se detaljene
 A/V Features	A/V-funksjoner
 Keys	Taster
 Layer Name	Lagnavn

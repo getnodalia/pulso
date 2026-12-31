@@ -730,6 +730,14 @@ EXR Compression: {}	ضغط EXR: {}
 EXR Compression: {} (lossy)	ضغط EXR: {} (مع فقدان)
 EXR Compression: {} (uncompressed at float)	ضغط EXR: {} (بدون ضغط بالفاصلة العائمة)
 Empty folder	مجلد فارغ
+Waveform ({})	شكل الموجة ({})
+Parade ({})	العرض المتوازي ({})
+Vectorscope {}	راسم المتجهات {}
+Clamp Signal	تقييد الإشارة
+Float	عائم
+Folder	مجلد
+Move time to preview time	نقل الوقت إلى وقت المعاينة
+{} / {} frames cached	الإطارات المخزنة مؤقتًا: {} / {}
 Enable Depth of Field	تفعيل عمق الميدان
 Enable Expression	تفعيل التعبير
 Enhance	تحسين
@@ -1583,7 +1591,6 @@ Label {} name	اسم التسمية {}
 Output file name template	قالب اسم ملف الإخراج
 Output file: {}	ملف الإخراج: {}
 Stroke width presets	الإعدادات المسبقة لعرض الحد
-Select an item to see its details	حدد عنصراً لعرض تفاصيله
 A/V Features	ميزات الصوت والفيديو
 Keys	الإطارات المفتاحية
 Layer Name	اسم الطبقة

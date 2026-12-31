@@ -22,8 +22,45 @@ use crate::{PulsoApp, widgets};
 
 type Actions = Vec<(String, serde_json::Value)>;
 
-const ROW_H: f32 = 22.0;
-const PAD: f32 = 12.0;
+const ROW_H: f32 = 28.0;
+const PAD: f32 = 16.0;
+/// A value's field.
+const FIELD_H: f32 = 22.0;
+const FIELD_W: f32 = 66.0;
+/// The keyframe controls at the end of a row.
+const KEYS_W: f32 = 40.0;
+/// The capsule slider under a row, and the room it takes.
+const SLIDER_H: f32 = 14.0;
+const SLIDER_ROW: f32 = 24.0;
+/// The room between two sections.
+const SECTION_GAP: f32 = 16.0;
+
+/// The slider a transform property gets under its value: the range it covers and where its bar
+/// starts. The values themselves are not held to it.
+fn slider_range(pr: &Property) -> Option<(f64, f64)> {
+    match pr.name.as_str() {
+        "Opacity" => Some((0.0, 100.0)),
+        "Scale" => Some((0.0, 200.0)),
+        "Rotation" => Some((-180.0, 180.0)),
+        _ => None,
+    }
+}
+
+/// What the layer is, under its name.
+fn kind_label(layer: &Layer) -> &'static str {
+    match &layer.source {
+        _ if layer.switches.adjustment => "Adjustment Layer",
+        LayerSource::Footage { .. } => "Footage",
+        LayerSource::Comp { .. } => "Composition",
+        LayerSource::Solid { .. } => "Solid",
+        LayerSource::Text => "Text",
+        LayerSource::Shape => "Shape Layer",
+        LayerSource::Null => "Null Object",
+        LayerSource::Camera => "Camera",
+        LayerSource::Light { .. } => "Light",
+        LayerSource::Model { .. } | LayerSource::Primitive { .. } => "Layer",
+    }
+}
 
 /// Text Animation › Add Animator entries: (menu label, `layer.addTextAnimator` property; `""`
 /// for separators). The engine's list (`build::TEXT_ANIMATOR_KINDS`) after Enable Per-character 3D.
@@ -56,22 +93,23 @@ fn decimals(v: f64) -> usize {
 fn empty_state(app: &PulsoApp, p: &egui::Painter, rect: Rect) {
     use crate::i18n::tr;
     let t = app.tokens;
-    let x0 = rect.min.x + 12.0;
-    let x1 = rect.max.x - 12.0;
+    let x0 = rect.min.x + PAD;
+    let x1 = rect.max.x - PAD;
     let mut y = rect.min.y + 18.0;
     if let (Some(cid), Some(comp)) = (app.session.active_comp_id(), app.session.active_comp_arc()) {
         let name = app.session.project.item(cid).map_or("", |i| i.name.as_str());
-        p.text(pos2(x0, y), Align2::LEFT_CENTER, tr("Composition"), Tokens::ui(11.5), t.text_dim);
-        p.text(pos2(x1, y), Align2::RIGHT_CENTER, name, Tokens::semibold(12.0), t.text);
+        widgets::text_fit(p, pos2(x0, y), Align2::LEFT_CENTER, name, Tokens::semibold(15.0), x1 - x0, t.text);
+        y += 18.0;
+        p.text(pos2(x0, y), Align2::LEFT_CENTER, tr("Composition"), Tokens::ui(12.0), t.text_dim);
+        y += 10.0;
         let length = crate::panels::duration(&app.session, &comp, comp.duration);
         let rows = [(tr("Size"), format!("{} × {} px", comp.width, comp.height)), (tr("Frame Rate"), comp.frame_rate.to_string()), (tr("Duration"), length)];
         for (label, value) in rows {
-            y += 22.0;
-            p.text(pos2(x0, y), Align2::LEFT_CENTER, label, Tokens::ui(11.5), t.text_dim);
-            p.text(pos2(x1, y), Align2::RIGHT_CENTER, value, Tokens::mono(11.5), t.text);
+            y += 26.0;
+            p.text(pos2(x0, y), Align2::LEFT_CENTER, label, Tokens::ui(12.0), t.text_dim);
+            p.text(pos2(x1, y), Align2::RIGHT_CENTER, value, Tokens::ui(12.0), t.text);
         }
-        y += 30.0;
-        p.line_segment([pos2(x0, y - 15.0), pos2(x1, y - 15.0)], egui::Stroke::new(1.0, t.separator));
+        y += 40.0;
     }
     p.text(pos2(rect.center().x, y), Align2::CENTER_CENTER, tr("Select a layer to see its properties"), Tokens::ui(12.0), t.text_faint);
 }
@@ -124,6 +162,12 @@ pub fn show(app: &mut PulsoApp, ui: &mut egui::Ui, rect: Rect) {
         p.text(pos2(x0, y + ROW_H / 2.0), Align2::LEFT_CENTER, &label, Tokens::semibold(12.0), t.text);
         app.auto.add("properties.selectedObjects", Rect::from_min_size(pos2(x0, y), vec2(w, ROW_H)), &label);
         y += ROW_H + 4.0;
+    } else {
+        let name = if layer.name.is_empty() { tr(kind_label(&layer)) } else { layer.name.as_str() };
+        let r = widgets::text_fit(&p, pos2(x0, y + 10.0), Align2::LEFT_CENTER, name, Tokens::semibold(15.0), w, t.text);
+        app.auto.add("properties.layer", r, name);
+        p.text(pos2(x0, y + 28.0), Align2::LEFT_CENTER, tr(kind_label(&layer)), Tokens::ui(12.0), t.text_dim);
+        y += 46.0;
     }
 
     // ---------------------------------------------------------------- Layer Transform
@@ -131,7 +175,7 @@ pub fn show(app: &mut PulsoApp, ui: &mut egui::Ui, rect: Rect) {
         section_header(app, &p, x0, w, y, "Layer Transform", "properties.transform");
         let rr = Rect::from_min_size(pos2(x0 + w - 40.0, y), vec2(40.0, ROW_H));
         let resp = ui.interact(rr, egui::Id::unique("props-reset"), Sense::click());
-        p.text(rr.right_center(), Align2::RIGHT_CENTER, crate::i18n::tr("Reset"), Tokens::ui(12.0), if resp.hovered() { t.accent_hover } else { t.accent });
+        p.text(rr.right_center(), Align2::RIGHT_CENTER, crate::i18n::tr("Reset"), Tokens::ui(12.0), if resp.hovered() { t.text } else { t.text_dim });
         app.auto.add("properties.transform.reset", rr, "Reset Transform");
         if resp.clicked() {
             for pr in tr.props() {
@@ -145,8 +189,12 @@ pub fn show(app: &mut PulsoApp, ui: &mut egui::Ui, rect: Rect) {
             }
             transform_row(app, ui, &p, &layer, pr, &ectx, Rect::from_min_size(pos2(x0, y), vec2(w, ROW_H)), &mut actions);
             y += ROW_H;
+            if let Some(range) = slider_range(pr) {
+                slider_row(app, ui, &p, &layer, pr, &ectx, range, Rect::from_min_size(pos2(x0, y), vec2(w, SLIDER_ROW)), &mut actions);
+                y += SLIDER_ROW;
+            }
         }
-        y += 10.0;
+        y += SECTION_GAP;
     }
 
     // ---------------------------------------------------------------- Text / Paragraph / Animation
@@ -156,18 +204,15 @@ pub fn show(app: &mut PulsoApp, ui: &mut egui::Ui, rect: Rect) {
     if matches!(layer.source, LayerSource::Text)
         && let Some(doc) = text_target.as_ref().map(|tt| tt.doc.clone()).or_else(|| pulso_engine::render::text::source_text(&ectx, &layer))
     {
-        divider(&p, x0, w, y - 4.0, &t);
-        y = text_section(app, ui, &p, &layer, &doc, x0, w, y + 4.0, &mut actions);
-        divider(&p, x0, w, y - 4.0, &t);
-        y = paragraph_section(app, ui, &p, &layer, &doc, x0, w, y + 4.0, &mut actions);
-        divider(&p, x0, w, y - 4.0, &t);
-        section_header(app, &p, x0, w, y + 4.0, "Text Animation", "properties.textAnimation");
-        y += ROW_H + 10.0;
+        y = text_section(app, ui, &p, &layer, &doc, x0, w, y, &mut actions);
+        y = paragraph_section(app, ui, &p, &layer, &doc, x0, w, y, &mut actions);
+        section_header(app, &p, x0, w, y, "Text Animation", "properties.textAnimation");
+        y += ROW_H + 4.0;
         // Both buttons grow with their (translated) labels; English keeps its 116 / 84 px.
         let text_w = |s: &str| p.layout_no_wrap(s.to_string(), Tokens::ui(12.0), t.text).size().x;
         let br = Rect::from_min_size(pos2(x0, y), vec2(116f32.max(text_w(crate::i18n::tr("Add Animator")) + 36.0), 24.0));
         let resp = ui.interact(br, egui::Id::unique("props-add-animator"), Sense::click());
-        p.rect_stroke(br, 4.0, Stroke::new(1.0, if resp.hovered() { t.text_dim } else { t.field_border }), egui::StrokeKind::Inside);
+        p.rect_filled(br, br.height() * 0.5, if resp.hovered() { t.hover } else { t.control() });
         icons::paint(&p, Rect::from_center_size(pos2(br.min.x + 14.0, br.center().y), vec2(10.0, 10.0)), Icon::Plus, t.text);
         p.text(pos2(br.min.x + 26.0, br.center().y), Align2::LEFT_CENTER, crate::i18n::tr("Add Animator"), Tokens::ui(12.0), t.text);
         app.auto.add("properties.addAnimator", br, "Add Animator");
@@ -189,7 +234,7 @@ pub fn show(app: &mut PulsoApp, ui: &mut egui::Ui, rect: Rect) {
         // Our own presets (original work, see presets/text_animators.json).
         let pr = Rect::from_min_size(pos2(br.max.x + 8.0, y), vec2(84f32.max(text_w(crate::i18n::tr("Presets")) + 16.0), 24.0));
         let presp = ui.interact(pr, egui::Id::unique("props-text-presets"), Sense::click());
-        p.rect_stroke(pr, 4.0, Stroke::new(1.0, if presp.hovered() { t.text_dim } else { t.field_border }), egui::StrokeKind::Inside);
+        p.rect_filled(pr, pr.height() * 0.5, if presp.hovered() { t.hover } else { t.control() });
         p.text(pr.center(), Align2::CENTER_CENTER, crate::i18n::tr("Presets"), Tokens::ui(12.0), t.text);
         app.auto.add("properties.textPresets", pr, "Text Animation Presets");
         let ppop = egui::Id::unique("props-text-presets-pop");
@@ -204,7 +249,7 @@ pub fn show(app: &mut PulsoApp, ui: &mut egui::Ui, rect: Rect) {
         y += 24.0;
     }
 
-    y += 40.0;
+    y += 16.0;
     scroll.end(ui, &mut app.auto, "properties.scroll", y - top, &t);
     for (id, params) in actions {
         let params = match &text_target {
@@ -219,13 +264,9 @@ pub fn show(app: &mut PulsoApp, ui: &mut egui::Ui, rect: Rect) {
 
 fn section_header(app: &mut PulsoApp, p: &egui::Painter, x0: f32, w: f32, y: f32, title: &str, auto: &str) {
     let t = app.tokens;
-    p.text(pos2(x0, y + ROW_H / 2.0), Align2::LEFT_CENTER, crate::i18n::tr(title), Tokens::semibold(12.0), t.text);
+    p.text(pos2(x0, y + ROW_H / 2.0), Align2::LEFT_CENTER, crate::i18n::tr(title), Tokens::semibold(12.5), t.text);
     let r = Rect::from_min_size(pos2(x0, y), vec2(w, ROW_H));
     app.auto.add(auto, r, title);
-}
-
-fn divider(p: &egui::Painter, x0: f32, w: f32, y: f32, t: &Tokens) {
-    p.line_segment([pos2(x0 - 4.0, y), pos2(x0 + w + 4.0, y)], Stroke::new(1.0, t.separator));
 }
 
 fn triangle(p: &egui::Painter, c: egui::Pos2, left: bool, col: Color32) {
@@ -233,7 +274,61 @@ fn triangle(p: &egui::Painter, c: egui::Pos2, left: bool, col: Color32) {
     p.add(egui::Shape::convex_polygon(vec![pos2(c.x + dx, c.y), pos2(c.x - dx, c.y - h), pos2(c.x - dx, c.y + h)], col, Stroke::NONE));
 }
 
-/// One transform row: keyframe navigator or stopwatch, name, value fields.
+/// The capsule slider under a transform value. It covers `range`; a value past it leaves the thumb
+/// at the end. Scale moves its linked values together.
+#[allow(clippy::too_many_arguments)]
+fn slider_row(
+    app: &mut PulsoApp,
+    ui: &mut egui::Ui,
+    p: &egui::Painter,
+    layer: &Layer,
+    pr: &Property,
+    ectx: &EvalCtx,
+    range: (f64, f64),
+    r: Rect,
+    actions: &mut Actions,
+) {
+    let value = ectx.value(layer, pr);
+    let c = value.components();
+    let Some(&v) = c.first() else { return };
+    let half = nodalia_theme::slider::Capsule::overhang(SLIDER_H);
+    let travel = Rect::from_min_max(pos2(r.min.x + half, r.min.y + 3.0), pos2(r.max.x - half, r.min.y + 3.0 + SLIDER_H));
+    let span = range.1 - range.0;
+    if travel.width() < 40.0 || span <= 0.0 {
+        return;
+    }
+    // The value's own field is what the keyboard reaches: the slider is the pointer's.
+    let resp = ui.interact(travel.expand2(vec2(half, 3.0)), egui::Id::unique(("props-slider", pr.uid)), Sense::CLICK | Sense::DRAG);
+    let mut capsule = nodalia_theme::slider::Capsule::new(travel, ((v - range.0) / span).clamp(0.0, 1.0) as f32).height(SLIDER_H);
+    if range.0 < 0.0 {
+        capsule = capsule.from((-range.0 / span) as f32);
+    }
+    capsule.paint_with(ui, p, &resp);
+    app.auto.add(&format!("properties.prop.{}.slider", pr.uid), travel, &pr.name);
+    if !(resp.dragged() || resp.clicked()) {
+        return;
+    }
+    let Some(at) = resp.interact_pointer_pos() else { return };
+    let f = f64::from(((at.x - travel.min.x) / travel.width()).clamp(0.0, 1.0));
+    let new = (range.0 + span * f).round();
+    let linked = pr.match_id == "scale" && !app.ui.timeline.unlinked.contains(&pr.uid);
+    let value = if c.len() < 2 {
+        json!(new)
+    } else if linked {
+        // Never down to nothing: linked values keep their proportion on the way back.
+        json!(widgets::constrained(&c, 0, new.max(1.0)))
+    } else {
+        let mut one = c.clone();
+        if let Some(x) = one.first_mut() {
+            *x = new;
+        }
+        json!(one)
+    };
+    actions.push(("prop.set".into(), json!({"layer": layer.id.0, "prop": pr.uid, "value": value, "merge": format!("props-{}", pr.uid), "selected": true})));
+}
+
+/// One transform row: the name, the value's fields, and the keyframe navigator or stopwatch at
+/// the end.
 #[allow(clippy::too_many_arguments)]
 fn transform_row(app: &mut PulsoApp, ui: &mut egui::Ui, p: &egui::Painter, layer: &Layer, pr: &Property, ectx: &EvalCtx, r: Rect, actions: &mut Actions) {
     let t = app.tokens;
@@ -248,7 +343,7 @@ fn transform_row(app: &mut PulsoApp, ui: &mut egui::Ui, p: &egui::Painter, layer
         let now = ectx.time;
         let half = ectx.comp.frame_duration().0 / 2;
         let on_key = pr.keys.iter().any(|k| (layer.comp_time(k.time).0 - now.0).abs() <= half);
-        let cells = [("prev", r.min.x + 4.0), ("key", r.min.x + 16.0), ("next", r.min.x + 28.0)];
+        let cells = [("prev", r.max.x - 28.0), ("key", r.max.x - 16.0), ("next", r.max.x - 4.0)];
         for (what, cx) in cells {
             let cr = Rect::from_center_size(pos2(cx, cy), vec2(12.0, 16.0));
             let resp = ui.interact(cr, egui::Id::unique(("props-nav", uid, what)), Sense::click());
@@ -280,17 +375,31 @@ fn transform_row(app: &mut PulsoApp, ui: &mut egui::Ui, p: &egui::Painter, layer
             }
         }
     } else {
-        let swr = Rect::from_center_size(pos2(r.min.x + 16.0, cy), vec2(14.0, 14.0));
+        let swr = Rect::from_center_size(pos2(r.max.x - 9.0, cy), vec2(14.0, 14.0));
         let resp = ui.interact(swr, egui::Id::unique(("props-sw", uid)), Sense::click());
-        icons::paint(p, swr, Icon::Stopwatch, if resp.hovered() { t.text } else { t.text_dim });
+        icons::paint(p, swr, Icon::Stopwatch, if resp.hovered() { t.text } else { t.text_faint });
         app.auto.add(&format!("{base}.stopwatch"), swr, &pr.name);
         if resp.clicked() {
             actions.push(("prop.toggleAnimation".into(), json!({"layer": lid, "prop": uid, "selected": true})));
         }
     }
-    p.text(pos2(r.min.x + 42.0, cy), Align2::LEFT_CENTER, crate::i18n::tr(&pr.name), Tokens::ui(12.0), t.text);
-    let vx = r.min.x + (r.width() * 0.5).max(130.0);
-    let label = Rect::from_min_max(pos2(r.min.x + 42.0, r.min.y), pos2(vx - 20.0, r.max.y));
+    // The fields end where the keyframe controls start, as many as the value has numbers.
+    let value = ectx.value(layer, pr);
+    let c = value.components();
+    let n = match &value {
+        Value::Vec2(_) | Value::Vec3(_) if pr.shown_dims > 0 && !(layer.is_3d() && c.len() == 3) => (pr.shown_dims as usize).min(c.len()),
+        Value::Vec2(_) | Value::Vec3(_) => c.len(),
+        _ => 1,
+    }
+    .max(1);
+    let end = r.max.x - KEYS_W;
+    let gap = 6.0;
+    let room = (end - r.min.x - 76.0) / n as f32 - gap;
+    let fw = FIELD_W.min(room).max(40.0);
+    let vx = end - (fw + gap) * n as f32 + gap;
+    let field = |d: usize| Rect::from_min_size(pos2(vx + (fw + gap) * d as f32, cy - FIELD_H * 0.5), vec2(fw, FIELD_H));
+    let label = Rect::from_min_max(r.min, pos2((vx - 24.0).max(r.min.x + 20.0), r.max.y));
+    widgets::text_fit(p, pos2(r.min.x, cy), Align2::LEFT_CENTER, crate::i18n::tr(&pr.name), Tokens::ui(12.0), label.width(), t.text_dim);
     let resp = ui.interact(label, egui::Id::unique(("props-label", uid)), Sense::click());
     crate::a11y::role_name(&resp, egui::accesskit::Role::Button, crate::i18n::tr(&pr.name));
     app.auto.add(&format!("{base}.label"), label, &pr.name);
@@ -310,14 +419,18 @@ fn transform_row(app: &mut PulsoApp, ui: &mut egui::Ui, p: &egui::Painter, layer
     let set = |actions: &mut Actions, v: serde_json::Value| {
         actions.push(("prop.set".into(), json!({"layer": lid, "prop": uid, "value": v, "merge": merge, "selected": true, "offset": scrub})))
     };
-    let value = ectx.value(layer, pr);
     let is_scale = pr.name == "Scale";
     let pct = is_scale || pr.name == "Opacity";
     let suffix = if pct { "%" } else { "" };
     match &value {
         Value::Scalar(v) if pr.name == "Rotation" || pr.name.ends_with(" Rotation") => {
             let (_, deg) = super::fx_widgets::split_angle(*v);
-            let (rr, dr, nv) = super::fx_widgets::angle_field(ui, pos2(vx, cy - 9.0), egui::Id::unique(("props-v", uid)), *v, decimals(deg), &vt);
+            // Revolutions and degrees share one field.
+            let shown = p.layout_no_wrap(super::fx_widgets::format_angle(*v, decimals(deg)), Tokens::ui(12.0), t.text).size().x;
+            let whole = Rect::from_min_max(pos2(end - (shown + 24.0).max(FIELD_W), cy - FIELD_H * 0.5), pos2(end, cy + FIELD_H * 0.5));
+            p.rect_filled(whole, FIELD_H * 0.5, t.control());
+            let at = pos2(whole.center().x - shown * 0.5 - 2.0, cy - 9.0);
+            let (rr, dr, nv) = super::fx_widgets::angle_field(ui, at, egui::Id::unique(("props-v", uid)), *v, decimals(deg), &vt);
             app.auto.add(&format!("{base}.value"), dr, &pr.name);
             app.auto.add(&format!("{base}.revolutions"), rr, &pr.name);
             if let Some(nv) = nv {
@@ -326,9 +439,9 @@ fn transform_row(app: &mut PulsoApp, ui: &mut egui::Ui, p: &egui::Painter, layer
         }
         Value::Scalar(v) => {
             let range = if pr.name == "Opacity" { (0.0, 100.0) } else { (-1e9, 1e9) };
-            let (vr, nv, _) = widgets::hot_number_at(
+            let (vr, nv, _) = widgets::hot_field(
                 ui,
-                pos2(vx, cy - 9.0),
+                field(0),
                 egui::Id::unique(("props-v", uid)),
                 *v,
                 &widgets::HotSpec { speed: 0.5, range, decimals: decimals(*v), suffix },
@@ -340,16 +453,13 @@ fn transform_row(app: &mut PulsoApp, ui: &mut egui::Ui, p: &egui::Painter, layer
             }
         }
         Value::Vec2(_) | Value::Vec3(_) => {
-            let c = value.components();
-            let n = if pr.shown_dims > 0 && !(layer.is_3d() && c.len() == 3) { pr.shown_dims as usize } else { c.len() };
-            let mut x = vx;
             // Scale: the chain link (Constrain Proportions, on by default), sharing the
             // Timeline's per-property state so both panels agree (#956).
             let linkable = pr.match_id == "scale";
             let linked = linkable && !app.ui.timeline.unlinked.contains(&uid);
             if linkable {
                 // Constrain Proportions toggle, left of the values.
-                let lr = Rect::from_center_size(pos2(x - 12.0, cy), vec2(12.0, 12.0));
+                let lr = Rect::from_center_size(pos2(vx - 13.0, cy), vec2(12.0, 12.0));
                 let resp = ui.interact(lr, egui::Id::unique(("props-link", uid)), Sense::click()).on_hover_text(tr("Constrain Proportions"));
                 icons::paint(p, lr, Icon::Link, if linked { t.accent } else { t.text_faint });
                 app.auto.add(&format!("{base}.constrain"), lr, "Constrain Proportions");
@@ -358,9 +468,9 @@ fn transform_row(app: &mut PulsoApp, ui: &mut egui::Ui, p: &egui::Painter, layer
                 }
             }
             for d in 0..n.min(c.len()) {
-                let (vr, nv, _) = widgets::hot_number_at(
+                let (vr, nv, _) = widgets::hot_field(
                     ui,
-                    pos2(x, cy - 9.0),
+                    field(d),
                     egui::Id::unique(("props-v", uid, d)),
                     c[d],
                     &widgets::HotSpec { speed: 1.0, range: (-1e9, 1e9), decimals: decimals(c[d]), suffix },
@@ -384,7 +494,6 @@ fn transform_row(app: &mut PulsoApp, ui: &mut egui::Ui, p: &egui::Painter, layer
                         a["dims"] = json!((from..from + shown).collect::<Vec<_>>());
                     }
                 }
-                x = vr.max.x + 10.0;
             }
         }
         _ => {}
@@ -414,13 +523,13 @@ fn text_section(
     section_header(app, p, x0, w, y, "Text", "properties.text");
     y += ROW_H + 4.0;
     // Font family and style.
-    let fr = Rect::from_min_size(pos2(x0, y), vec2(w, 22.0));
+    let fr = Rect::from_min_size(pos2(x0, y), vec2(w, 26.0));
     let pop = egui::Id::unique("props-font-pop");
     if let Some(f) = super::text_panels::font_picker(app, ui, pop, fr, &doc.font, "properties.text.font", true) {
         set(actions, json!({"font": f}));
     }
-    y += 28.0;
-    let sr = Rect::from_min_size(pos2(x0, y), vec2(w, 22.0));
+    y += 32.0;
+    let sr = Rect::from_min_size(pos2(x0, y), vec2(w, 26.0));
     let spop = egui::Id::unique("props-style-pop");
     if widgets::dropdown_names(ui, sr, &doc.style, &t, egui::Id::unique("props-style")).clicked() {
         widgets::open_popup(ui, spop);
@@ -431,14 +540,16 @@ fn text_section(
     if let Some(st) = widgets::popup_menu(ui, spop, sr.left_bottom(), &styles, styles.iter().position(|s| *s == doc.style)).and_then(|i| styles.get(i)) {
         set(actions, json!({"style": st}));
     }
-    y += 32.0;
+    y += 36.0;
     // Size / leading, tracking / stroke width.
-    let col2 = x0 + w / 2.0;
+    let col2 = x0 + w / 2.0 + 6.0;
+    let glyph_w = 28.0;
+    let slot = |x: f32, y: f32| Rect::from_min_size(pos2(x + glyph_w, y - 2.0), vec2(w / 2.0 - 6.0 - glyph_w, FIELD_H));
     let field = |app: &mut PulsoApp, ui: &mut egui::Ui, x: f32, y: f32, glyph: &str, key: &str, v: f64, range: (f64, f64), suffix: &str| {
         p.text(pos2(x, y + 9.0), Align2::LEFT_CENTER, glyph, Tokens::semibold(11.0), t.text_dim);
-        let (r, nv, _) = widgets::hot_number_at(
+        let (r, nv, _) = widgets::hot_field(
             ui,
-            pos2(x + 26.0, y),
+            slot(x, y),
             egui::Id::unique(("props-text", key)),
             v,
             &widgets::HotSpec { speed: 0.5, range, decimals: decimals(v), suffix },
@@ -459,31 +570,27 @@ fn text_section(
         None => {
             // Auto Leading: click to switch to an explicit value (120% of the size).
             p.text(pos2(col2, y + 9.0), Align2::LEFT_CENTER, "A", Tokens::semibold(11.0), t.text_dim);
-            let r = Rect::from_min_size(pos2(col2 + 26.0, y), vec2(40.0, 18.0));
+            let r = slot(col2, y);
             let resp = ui.interact(r, egui::Id::unique("props-leading-auto"), Sense::click());
-            p.text(
-                pos2(r.min.x + 2.0, r.center().y),
-                Align2::LEFT_CENTER,
-                crate::i18n::tr("Auto"),
-                Tokens::ui(12.0),
-                if resp.hovered() { t.accent_hover } else { t.hot_text },
-            );
+            p.rect_filled(r, FIELD_H * 0.5, if resp.hovered() { t.hover } else { t.control() });
+            p.text(r.center(), Align2::CENTER_CENTER, crate::i18n::tr("Auto"), Tokens::ui(12.0), t.text);
             app.auto.add("properties.text.leading", r, "leading");
             if resp.clicked() {
                 set(actions, json!({"leading": (doc.size * 1.2).round()}));
             }
         }
     }
-    y += 26.0;
+    y += 28.0;
     if let Some(v) = field(app, ui, x0, y, "VA", "tracking", doc.tracking, (-1000.0, 10000.0), "") {
         set(actions, json!({"tracking": v.round(), "merge": "props-text-tracking"}));
     }
     if let Some(v) = field(app, ui, col2, y, "W", "strokeWidth", doc.stroke_width, (0.0, 500.0), " px") {
         set(actions, json!({"strokeWidth": v, "merge": "props-text-strokeWidth"}));
     }
-    y += 28.0;
+    y += 34.0;
     // Fill and Stroke, each with an enable checkbox, swatch and label.
     for (i, (key, label, on, c)) in [("fill", "Fill", doc.apply_fill, doc.fill), ("stroke", "Stroke", doc.apply_stroke, doc.stroke)].into_iter().enumerate() {
+        let label = crate::i18n::tr(label);
         let ry = y + i as f32 * 24.0;
         let cr = Rect::from_min_size(pos2(x0, ry + 2.0), vec2(14.0, 14.0));
         if widgets::checkbox(ui, cr, on, &t, egui::Id::unique(("props-apply", key))).changed() {
@@ -505,7 +612,7 @@ fn text_section(
     }
     y += 52.0;
     y = more_button(app, ui, p, x0, y, "props-text-more", "properties.text.more", PanelKind::Character);
-    y + 10.0
+    y + SECTION_GAP
 }
 
 /// Paragraph section; returns the y below it.
@@ -525,12 +632,12 @@ fn paragraph_section(
     section_header(app, p, x0, w, y, "Paragraph", "properties.paragraph");
     y += ROW_H + 4.0;
     for (i, (j, key)) in ALIGNS.into_iter().enumerate() {
-        let r = Rect::from_min_size(pos2(x0 + i as f32 * 26.0, y), vec2(22.0, 22.0));
+        let r = Rect::from_min_size(pos2(x0 + i as f32 * 26.0, y), vec2(24.0, 24.0));
         let on = doc.justify == j;
         let resp = ui.interact(r, egui::Id::unique(("props-para", key)), Sense::click());
         p.rect_filled(
             r,
-            3.0,
+            7.0,
             if on {
                 t.pressed
             } else if resp.hovered() {
@@ -547,7 +654,7 @@ fn paragraph_section(
     }
     y += 30.0;
     y = more_button(app, ui, p, x0, y, "props-para-more", "properties.paragraph.more", PanelKind::Paragraph);
-    y + 10.0
+    y + SECTION_GAP
 }
 
 /// Four lines showing an alignment: last line short for the "justify last …" modes.
@@ -581,11 +688,12 @@ fn paint_align_glyph(p: &egui::Painter, r: Rect, j: Justify, c: Color32) {
 #[allow(clippy::too_many_arguments)]
 fn more_button(app: &mut PulsoApp, ui: &mut egui::Ui, p: &egui::Painter, x0: f32, y: f32, id: &str, auto: &str, panel: PanelKind) -> f32 {
     let t = app.tokens;
-    let r = Rect::from_min_size(pos2(x0, y), vec2(64.0, 22.0));
+    let text_w = p.layout_no_wrap(crate::i18n::tr("More").to_string(), Tokens::ui(12.0), t.text).size().x;
+    let r = Rect::from_min_size(pos2(x0, y), vec2((text_w + 40.0).max(64.0), 24.0));
     let resp = ui.interact(r, egui::Id::unique(id), Sense::click());
-    p.rect_filled(r, 4.0, if resp.hovered() { t.hover } else { t.field_bg });
-    p.text(pos2(r.min.x + 8.0, r.center().y), Align2::LEFT_CENTER, "···", Tokens::semibold(12.0), t.text);
-    p.text(pos2(r.min.x + 26.0, r.center().y), Align2::LEFT_CENTER, crate::i18n::tr("More"), Tokens::ui(12.0), t.text);
+    p.rect_filled(r, r.height() * 0.5, if resp.hovered() { t.hover } else { t.control() });
+    p.text(pos2(r.min.x + 10.0, r.center().y), Align2::LEFT_CENTER, "···", Tokens::semibold(12.0), t.text);
+    p.text(pos2(r.min.x + 28.0, r.center().y), Align2::LEFT_CENTER, crate::i18n::tr("More"), Tokens::ui(12.0), t.text);
     app.auto.add(auto, r, "More");
     if resp.clicked() {
         app.show_panel(panel);

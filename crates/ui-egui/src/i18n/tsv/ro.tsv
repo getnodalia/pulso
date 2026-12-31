@@ -730,6 +730,14 @@ EXR Compression: {}	Compresie EXR: {}
 EXR Compression: {} (lossy)	Compresie EXR: {} (cu pierderi)
 EXR Compression: {} (uncompressed at float)	Compresie EXR: {} (necomprimat în float)
 Empty folder	Dosar gol
+Waveform ({})	Formă de undă ({})
+Parade ({})	Paradă ({})
+Vectorscope {}	Vectorscop {}
+Clamp Signal	Limitează semnalul
+Float	Flotant
+Folder	Dosar
+Move time to preview time	Mută timpul la timpul previzualizării
+{} / {} frames cached	{} / {} cadre în cache
 Enable Depth of Field	Activează adâncimea de câmp
 Enable Expression	Activează expresia
 Enhance	Îmbunătățește
@@ -1583,7 +1591,6 @@ Label {} name	Numele etichetei {}
 Output file name template	Șablonul numelui fișierului de ieșire
 Output file: {}	Fișier de ieșire: {}
 Stroke width presets	Presetări de lățime a conturului
-Select an item to see its details	Selectează un element pentru a-i vedea detaliile
 A/V Features	Funcții A/V
 Keys	Taste
 Layer Name	Numele stratului

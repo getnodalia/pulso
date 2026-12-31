@@ -368,10 +368,12 @@ fn bottom_bar_in_after_effects_order() {
         "viewer.exposure",
         "viewer.snapshot",
         "viewer.showSnapshot",
-        "viewer.timecode",
     ];
     let xs: Vec<f32> = order.iter().map(|id| rect(&h, id).min.x).collect();
     assert!(xs.windows(2).all(|w| w[0] < w[1]), "{xs:?}");
+    // The transport row above has the time at its start.
+    let (time, play, options) = (rect(&h, "viewer.timecode"), rect(&h, "viewer.transport.PlayStop"), rect(&h, "viewer.magnification"));
+    assert!(time.max.x < play.min.x && time.max.y <= options.min.y && play.max.y <= options.min.y, "{time:?} {play:?} above {options:?}");
     let mag = &h.state().auto.find("viewer.magnification").unwrap().label;
     assert_eq!(mag, "Magnification");
 }
@@ -1670,6 +1672,9 @@ fn placed_pin(h: &Harness<'_, PulsoApp>) -> u64 {
 #[test]
 fn puppet_pin_keys_show_under_their_pins_in_the_timeline() {
     let (mut h, id, bend) = puppet_harness();
+    // Room in the Timeline for every pin's rows.
+    h.set_size(egui::vec2(1600.0, 1500.0));
+    h.run_steps(3);
     h.state_mut().ui.tool = Tool::Puppet;
     let pins: Vec<u64> = h.state().auto.previous.iter().filter_map(|e| e.id.strip_prefix("viewer.puppetPin.")?.parse().ok()).filter(|p| *p != bend).collect();
     let ctx = h.ctx.clone();
@@ -1715,6 +1720,8 @@ fn puppet_pin_keys_show_under_their_pins_in_the_timeline() {
 #[test]
 fn placing_a_pin_opens_its_groups_on_a_twirled_open_layer() {
     let mut h = harness();
+    h.set_size(egui::vec2(1600.0, 1500.0));
+    h.run_steps(3);
     let s = &mut h.state_mut().session;
     s.execute("edit.clear", json!({"layers": ["Plate"]})).unwrap();
     s.execute("layer.select", json!({"layers": ["Box"]})).unwrap();

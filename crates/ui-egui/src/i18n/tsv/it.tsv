@@ -730,6 +730,14 @@ EXR Compression: {}	Compressione EXR: {}
 EXR Compression: {} (lossy)	Compressione EXR: {} (con perdita)
 EXR Compression: {} (uncompressed at float)	Compressione EXR: {} (senza compressione in float)
 Empty folder	Cartella vuota
+Waveform ({})	Forma d’onda ({})
+Parade ({})	Parata ({})
+Vectorscope {}	Vettoroscopio {}
+Clamp Signal	Limita segnale
+Float	Virgola mobile
+Folder	Cartella
+Move time to preview time	Sposta il tempo su quello dell’anteprima
+{} / {} frames cached	{} / {} fotogrammi nella cache
 Enable Depth of Field	Abilita profondità di campo
 Enable Expression	Abilita espressione
 Enhance	Migliora
@@ -1583,7 +1591,6 @@ Label {} name	Nome dell'etichetta {}
 Output file name template	Modello del nome del file di uscita
 Output file: {}	File di uscita: {}
 Stroke width presets	Predefiniti dello spessore del tratto
-Select an item to see its details	Seleziona un elemento per vederne i dettagli
 A/V Features	Funzioni A/V
 Keys	Fotogrammi chiave
 Layer Name	Nome livello

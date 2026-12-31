@@ -358,6 +358,9 @@ fn project_name_column_edge_resizes_and_fits_again() {
     let mut h = harness(1400.0);
     h.state_mut().ui.start_screen = false;
     h.run_steps(3);
+    assert!(h.state().auto.find("project.nameColumn.edge").is_none(), "alone, the Name column has the whole panel");
+    pulso_ui_egui::panels::project::set_column(&mut h.state_mut().ui.project_columns, "type", true);
+    h.run_steps(3);
     let before = rect(&h, "project.nameColumn.edge").center();
     drag(&mut h, before, before + vec2(80.0, 0.0));
     assert!(h.state().ui.project_name_w.is_some());

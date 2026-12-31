@@ -730,6 +730,14 @@ EXR Compression: {}	EXR sıkıştırma: {}
 EXR Compression: {} (lossy)	EXR sıkıştırma: {} (kayıplı)
 EXR Compression: {} (uncompressed at float)	EXR sıkıştırma: {} (float'ta sıkıştırılmamış)
 Empty folder	Boş klasör
+Waveform ({})	Dalga biçimi ({})
+Parade ({})	Geçit ({})
+Vectorscope {}	Vektörskop {}
+Clamp Signal	Sinyali sınırla
+Float	Kayan
+Folder	Klasör
+Move time to preview time	Zamanı önizleme zamanına taşı
+{} / {} frames cached	{} / {} kare önbellekte
 Enable Depth of Field	Alan derinliğini etkinleştir
 Enable Expression	İfadeyi etkinleştir
 Enhance	Geliştir
@@ -1583,7 +1591,6 @@ Label {} name	{} etiket adı
 Output file name template	Çıktı dosya adı şablonu
 Output file: {}	Çıktı dosyası: {}
 Stroke width presets	Kontur genişliği ön ayarları
-Select an item to see its details	Ayrıntılarını görmek için bir öğe seç
 A/V Features	A/V özellikleri
 Keys	Anahtarlar
 Layer Name	Katman adı

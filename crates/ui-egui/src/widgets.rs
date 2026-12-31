@@ -65,6 +65,23 @@ pub struct HotSpec<'a> {
 /// while typing commits and types in the panel's next / previous one, as in After Effects.
 /// Returns (response, Some(new value) when changed, drag finished).
 pub fn hot_number_at(ui: &mut Ui, rect_min: egui::Pos2, id: egui::Id, value: f64, spec: &HotSpec, t: &Tokens) -> (Rect, Option<f64>, bool) {
+    hot_number(ui, HotPlace::At(rect_min), id, value, spec, t)
+}
+
+/// [`hot_number_at`] as a field: the value centred in the capsule `rect`, all of which scrubs and
+/// takes the click.
+pub fn hot_field(ui: &mut Ui, rect: Rect, id: egui::Id, value: f64, spec: &HotSpec, t: &Tokens) -> (Rect, Option<f64>, bool) {
+    hot_number(ui, HotPlace::Field(rect), id, value, spec, t)
+}
+
+/// Where a hot number goes: its text alone from a corner, or centred in a field of its own.
+#[derive(Clone, Copy)]
+enum HotPlace {
+    At(egui::Pos2),
+    Field(Rect),
+}
+
+fn hot_number(ui: &mut Ui, place: HotPlace, id: egui::Id, value: f64, spec: &HotSpec, t: &Tokens) -> (Rect, Option<f64>, bool) {
     let HotSpec { speed, range, decimals, suffix } = *spec;
     let editing_id = id.with("editing");
     let mut editing: Option<String> = ui.data(|d| d.get_temp(editing_id));
@@ -72,10 +89,16 @@ pub fn hot_number_at(ui: &mut Ui, rect_min: egui::Pos2, id: egui::Id, value: f64
         editing = Some(format!("{value:.decimals$}"));
     }
     let text = format!("{value:.decimals$}{suffix}");
-    let galley = ui.painter().layout_no_wrap(text, Tokens::ui(12.0), t.hot_text);
-    let rect = Rect::from_min_size(rect_min, galley.size() + vec2(4.0, 4.0));
+    let galley = ui.painter().layout_no_wrap(text, Tokens::ui(12.0), t.value_text());
+    let rect = match place {
+        HotPlace::At(min) => Rect::from_min_size(min, galley.size() + vec2(4.0, 4.0)),
+        HotPlace::Field(field) => field,
+    };
     if let Some(mut buf) = editing {
-        let er = Rect::from_min_size(rect_min - vec2(2.0, 1.0), vec2((galley.size().x + 24.0).max(54.0), 18.0));
+        let er = match place {
+            HotPlace::At(min) => Rect::from_min_size(min - vec2(2.0, 1.0), vec2((galley.size().x + 24.0).max(54.0), 18.0)),
+            HotPlace::Field(field) => Rect::from_center_size(field.center(), vec2(field.width(), 18.0)),
+        };
         let mut child = ui.new_child(egui::UiBuilder::new().max_rect(er));
         // (Tab stays with the field: it moves to the next hot-text field, not the next widget.)
         let r = child.add(
@@ -110,16 +133,25 @@ pub fn hot_number_at(ui: &mut Ui, rect_min: egui::Pos2, id: egui::Id, value: f64
     }
     let resp = ui.interact(rect, id, Sense::click_and_drag());
     crate::pointer_wrap::track(&resp);
-    let col = if resp.hovered() || resp.dragged() { t.accent_hover } else { t.hot_text };
-    ui.painter().galley_with_override_text_color(rect.min + vec2(2.0, 2.0), galley, col);
-    if resp.hovered() || resp.dragged() {
+    // At rest a value is plain text, or a quiet field; under the pointer it lights up as one.
+    let hot = resp.hovered() || resp.dragged();
+    match place {
+        HotPlace::At(_) if hot => {
+            ui.painter().rect_filled(rect, 5.0, t.hover);
+        }
+        HotPlace::Field(_) => {
+            ui.painter().rect_filled(rect, rect.height() * 0.5, if hot { t.hover } else { t.control() });
+        }
+        HotPlace::At(_) => {}
+    }
+    let at = match place {
+        HotPlace::At(_) => rect.min + vec2(2.0, 2.0),
+        HotPlace::Field(_) => rect.center() - galley.size() * 0.5,
+    };
+    ui.painter().galley_with_override_text_color(at, galley, t.value_text());
+    if hot {
         ui.ctx().set_cursor_icon(egui::CursorIcon::ResizeHorizontal);
     }
-    let y = rect.max.y - 2.0;
-    ui.painter().line_segment(
-        [pos2(rect.min.x + 2.0, y), pos2(rect.max.x - 2.0, y)],
-        egui::Stroke::new(1.0, col.gamma_multiply(if resp.hovered() { 0.8 } else { 0.35 })),
-    );
     let mut out = None;
     if resp.dragged() {
         let dx = resp.drag_delta().x as f64;
@@ -269,7 +301,7 @@ pub fn twirl(ui: &mut Ui, rect: Rect, open: bool, id: egui::Id, t: &Tokens) -> R
 pub fn icon_toggle(ui: &mut Ui, rect: Rect, icon: Icon, on: bool, t: &Tokens, id: egui::Id, sense: Sense) -> Response {
     let resp = ui.interact(rect, id, sense);
     if resp.hovered() {
-        ui.painter().rect_filled(rect, 2.0, t.hover);
+        ui.painter().rect_filled(rect, 5.0, t.hover);
     }
     if on || resp.hovered() {
         icons::paint(ui.painter(), rect.shrink(rect.width() * 0.18), icon, if on { t.icon } else { t.text_faint });
@@ -286,13 +318,15 @@ pub fn icon_toggle(ui: &mut Ui, rect: Rect, icon: Icon, on: bool, t: &Tokens, id
 pub fn icon_button(ui: &mut Ui, rect: Rect, icon: Icon, active: bool, t: &Tokens, id: egui::Id) -> Response {
     let resp = ui.interact(rect, id, Sense::click());
     resp.widget_info(|| egui::WidgetInfo::selected(egui::Role::Button, ui.is_enabled(), active, ""));
+    // On: the icon in the accent on a quiet capsule. A block of accent is for the tool in hand.
+    let round = rect.height().min(rect.width()) * 0.5;
     if active {
-        ui.painter().rect_filled(rect, 4.0, t.accent);
+        ui.painter().rect_filled(rect, round, t.pressed);
     } else if resp.hovered() {
-        ui.painter().rect_filled(rect, 4.0, t.hover);
+        ui.painter().rect_filled(rect, round, t.hover);
     }
     let col = if active {
-        Color32::WHITE
+        t.hot_text
     } else if resp.hovered() {
         t.icon_active
     } else {
@@ -300,6 +334,19 @@ pub fn icon_button(ui: &mut Ui, rect: Rect, icon: Icon, active: bool, t: &Tokens
     };
     icons::paint(ui.painter(), rect.shrink(rect.width() * 0.22), icon, col);
     // An icon has no text: the caller names the button.
+    crate::a11y::role(&resp, egui::accesskit::Role::Button);
+    focus_outline(ui, &resp, t);
+    resp
+}
+
+/// Play or pause: a solid disc, the one control that stands out in the transport.
+pub fn play_button(ui: &mut Ui, rect: Rect, icon: Icon, playing: bool, t: &Tokens, id: egui::Id) -> Response {
+    let resp = ui.interact(rect, id, Sense::click());
+    resp.widget_info(|| egui::WidgetInfo::selected(egui::Role::Button, ui.is_enabled(), playing, ""));
+    let radius = rect.width().max(rect.height()) * 0.5 + 1.0;
+    let disc = if resp.hovered() { t.text.gamma_multiply(0.85) } else { t.text };
+    ui.painter().circle_filled(rect.center(), radius, disc);
+    icons::paint(ui.painter(), rect.shrink(rect.width() * 0.24), icon, t.app_bg);
     crate::a11y::role(&resp, egui::accesskit::Role::Button);
     focus_outline(ui, &resp, t);
     resp
@@ -370,8 +417,22 @@ pub fn dropdown_names(ui: &mut Ui, rect: Rect, text: &str, t: &Tokens, id: egui:
     dropdown_tip(ui, rect, text, None, t, id)
 }
 
+/// A drop-down in a cell of a list: only its value and a faint arrow, with the capsule under the
+/// pointer, so a column of them reads as text. `set` is false while it shows its default.
+pub fn dropdown_cell(ui: &mut Ui, rect: Rect, text: &str, set: bool, tip: Option<&str>, t: &Tokens, id: egui::Id) -> Response {
+    let resting = Tokens { text: if set { t.text } else { t.text_faint }, text_dim: t.text_faint, ..*t };
+    let hovered = ui.rect_contains_pointer(rect);
+    dropdown_filled(ui, rect, text, tip, if hovered { t } else { &resting }, if hovered { t.pressed } else { Color32::TRANSPARENT }, id)
+}
+
 /// [`dropdown`] with a tooltip `tip` (shown always; it replaces the elided text's tooltip).
 pub fn dropdown_tip(ui: &mut Ui, rect: Rect, text: &str, tip: Option<&str>, t: &Tokens, id: egui::Id) -> Response {
+    let fill = if ui.rect_contains_pointer(rect) { t.pressed } else { t.control() };
+    dropdown_filled(ui, rect, text, tip, t, fill, id)
+}
+
+/// The body of every drop-down: its value and arrow over a capsule of `fill`.
+fn dropdown_filled(ui: &mut Ui, rect: Rect, text: &str, tip: Option<&str>, t: &Tokens, fill: Color32, id: egui::Id) -> Response {
     let resp = ui.interact(rect, id, Sense::click());
     // A combo box shows its current value; with no separate label widget that value is also the
     // name a screen reader announces. An empty value falls back to the tooltip (or a generic name)
@@ -382,9 +443,9 @@ pub fn dropdown_tip(ui: &mut Ui, rect: Rect, text: &str, tip: Option<&str>, t: &
         _ => crate::i18n::tr("Options").to_string(),
     };
     resp.widget_info(|| egui::WidgetInfo::labeled(egui::Role::ComboBox, ui.is_enabled(), &name));
-    ui.painter().rect_filled(rect, 3.0, if resp.hovered() { t.pressed } else { t.control() });
+    ui.painter().rect_filled(rect, rect.height() * 0.5, fill);
     // Text that doesn't fit before the arrow is elided (narrow panels).
-    let room = rect.width() - 7.0 - 18.0;
+    let room = rect.width() - 9.0 - 18.0;
     let fits = |s: &str| ui.painter().layout_no_wrap(s.to_string(), Tokens::ui(11.5), t.text).size().x <= room;
     let shown = if fits(text) {
         text.to_string()
@@ -399,8 +460,8 @@ pub fn dropdown_tip(ui: &mut Ui, rect: Rect, text: &str, tip: Option<&str>, t: &
             }
         }
     };
-    ui.painter().text(pos2(rect.min.x + 7.0, rect.center().y), Align2::LEFT_CENTER, shown, Tokens::ui(11.5), t.text);
-    icons::paint(ui.painter(), Rect::from_center_size(pos2(rect.max.x - 9.0, rect.center().y), vec2(8.0, 8.0)), Icon::ChevronDown, t.text_dim);
+    ui.painter().text(pos2(rect.min.x + 9.0, rect.center().y), Align2::LEFT_CENTER, shown, Tokens::ui(11.5), t.text);
+    icons::paint(ui.painter(), Rect::from_center_size(pos2(rect.max.x - 11.0, rect.center().y), vec2(8.0, 8.0)), Icon::ChevronDown, t.text_dim);
     // A drop-down showing `text`; the caller names what it sets.
     crate::a11y::role(&resp, egui::accesskit::Role::ComboBox);
     crate::a11y::value(&resp, text);

@@ -246,13 +246,10 @@ fn workspace_floating(name: &str) -> Vec<Floating<PanelKind>> {
 }
 
 /// The height of a frame's tab strip ([`Tokens::tab_h`]).
-pub const TAB_STRIP: f32 = 30.0;
+pub const TAB_STRIP: f32 = 42.0;
 /// Width of the Default workspace's right column: wide enough for the Properties, Align, Audio and
 /// Effects & Presets tabs to show their whole names.
 pub const DEFAULT_RIGHT_COLUMN: f32 = 404.0;
-/// The height of Default's Preview frame: its tab strip over a 46-point body that fits the
-/// playback controls.
-pub const PREVIEW_FRAME: f32 = TAB_STRIP + 46.0;
 
 /// The built-in layout of a named workspace (an unknown name gets Default's).
 pub fn workspace(name: &str) -> Layout {
@@ -396,16 +393,17 @@ fn workspace_root(name: &str) -> Node<PanelKind> {
             ),
             tabs(&[Timeline, RenderQueue], 0),
         ),
-        // Default (as in After Effects): Project/Effect Controls | Composition over the Timeline,
-        // and a full-height right column: a short Preview frame above the Properties frame.
+        // Default: Project/Effect Controls | Composition over the Timeline, and a full-height
+        // right column for the properties. The transport is under the viewer, so the Preview
+        // panel, with the options of playback, opens when it is asked for.
         _ => hsplit(
             FixedSecond(DEFAULT_RIGHT_COLUMN),
             vsplit(
-                Ratio(0.56),
+                Ratio(0.6),
                 hsplit(FixedFirst(300.0), tabs(&[Project, EffectControls], 0), tabs(&[Composition, Layer], 0)),
                 tabs(&[Timeline, RenderQueue], 0),
             ),
-            vsplit(FixedFirst(PREVIEW_FRAME), tabs(&[Preview], 0), tabs(&[Properties, Align, Audio, EffectsPresets], 0)),
+            tabs(&[Properties, Align, Audio, EffectsPresets], 0),
         ),
     }
 }
@@ -545,10 +543,20 @@ const DOC_OVERFLOW: f32 = 22.0;
 /// is shown or hovered.
 const DOC_CLOSE: f32 = 16.0;
 
+/// Comp tabs are written smaller than the panel titles beside them: they are what the Timeline
+/// shows, not panels of their own.
+fn doc_font() -> egui::FontId {
+    crate::theme::Tokens::ui(12.5)
+}
+
 /// A comp tab's text: the label swatch, then the name, as the panel tabs with a swatch show it.
 fn doc_job(doc: &DocTab, font: &egui::FontId, color: egui::Color32) -> egui::text::LayoutJob {
     let mut job = egui::text::LayoutJob::default();
-    job.append("\u{25a0} ", 0.0, egui::TextFormat::simple(font.clone(), doc.swatch));
+    job.append(
+        "\u{25cf} ",
+        0.0,
+        egui::TextFormat { valign: egui::Align::Center, ..egui::TextFormat::simple(egui::FontId::new(9.0, font.family.clone()), doc.swatch) },
+    );
     job.append(&doc.title, 0.0, egui::TextFormat::simple(font.clone(), color));
     job
 }
@@ -559,8 +567,8 @@ fn text_width(ctx: &egui::Context, job: egui::text::LayoutJob) -> f32 {
 }
 
 /// The width each comp tab asks for in the Timeline group's tab row.
-pub fn doc_widths(ctx: &egui::Context, docs: &[DocTab], font: &egui::FontId) -> Vec<f32> {
-    docs.iter().map(|d| text_width(ctx, doc_job(d, font, egui::Color32::WHITE)) + TAB_PADDING + DOC_CLOSE).collect()
+pub fn doc_widths(ctx: &egui::Context, docs: &[DocTab]) -> Vec<f32> {
+    docs.iter().map(|d| text_width(ctx, doc_job(d, &doc_font(), egui::Color32::WHITE)) + TAB_PADDING + DOC_CLOSE).collect()
 }
 
 /// The × of comp tab `doc` at `rect`, clipped to `clip`; true when clicked. `shown` is the comp
@@ -608,7 +616,7 @@ pub fn doc_tabs(
 ) -> Vec<DocAction> {
     let mut out = Vec::new();
     let timeline = PanelKind::Timeline.id();
-    let widths = doc_widths(ui.ctx(), docs, &style.font);
+    let widths = doc_widths(ui.ctx(), docs);
     let active = docs.iter().position(|d| d.active).unwrap_or(0);
     let fit = nodalia_ui::tabs::fit_whole(&widths, active, strip.width(), DOC_OVERFLOW);
     let clip = strip.intersect(ui.clip_rect());
@@ -620,7 +628,7 @@ pub fn doc_tabs(
         x += width;
         let on = selected && doc.active;
         let color = if on { style.text } else { style.inactive_text };
-        let mut job = doc_job(doc, &style.font, color);
+        let mut job = doc_job(doc, &doc_font(), color);
         job.wrap = egui::text::TextWrapping {
             max_width: (tab.width() - TAB_PADDING - DOC_CLOSE).max(0.0),
             max_rows: 1,
@@ -634,7 +642,11 @@ pub fn doc_tabs(
             tab,
             |ui, response| {
                 let painter = ui.painter().with_clip_rect(tab.intersect(clip));
-                painter.rect_filled(tab, 0.0, if on || response.hovered() { style.active_background } else { style.tab_background });
+                painter.rect_filled(tab, 0.0, style.tab_background);
+                if on || response.hovered() {
+                    let pill = tab.shrink2(vec2(2.0, 9.0));
+                    painter.rect_filled(pill, pill.height() * 0.5, if on { ui.visuals().widgets.active.bg_fill } else { ui.visuals().widgets.hovered.bg_fill });
+                }
                 painter.galley(pos2(tab.min.x + TAB_PADDING * 0.5, mid - galley.size().y * 0.5), galley.clone(), color);
             },
         );
@@ -665,7 +677,7 @@ pub fn doc_tabs(
             egui::ScrollArea::vertical().max_height(360.0).show(ui, |ui| {
                 for index in &fit.overflow {
                     let Some(doc) = docs.get(*index) else { continue };
-                    let item = ui.button(doc_job(doc, &style.font, style.text));
+                    let item = ui.button(doc_job(doc, &doc_font(), style.text));
                     item.widget_info(|| egui::WidgetInfo::labeled(egui::Role::Button, item.enabled(), &doc.title));
                     reg.add_response(&format!("panel.tab.{timeline}.more.{}", doc.id), &item, &doc.title);
                     if item.clicked() {
@@ -751,20 +763,14 @@ mod tests {
     }
 
     #[test]
-    fn default_right_column_is_a_short_preview_frame_over_the_properties_frame() {
+    fn default_right_column_is_the_properties_frame() {
         let default = workspace("Default");
         let Some(Node::Split { second, size: SplitSize::FixedSecond(DEFAULT_RIGHT_COLUMN), .. }) = &default.root else { panic!("{default:?}") };
-        let Node::Split { axis: SplitAxis::Vertical, size: SplitSize::FixedFirst(PREVIEW_FRAME), first, second } = second.as_ref() else {
-            panic!("{second:?}")
-        };
-        assert_eq!(**first, tabs(&[Preview], 0));
         assert_eq!(**second, tabs(&[Properties, Align, Audio, EffectsPresets], 0));
         let mut w = Workspace::new(default);
-        assert!(w.is_visible(Preview) && w.is_visible(Properties) && !w.is_visible(Align));
-        // The Properties frame takes tabs; the Preview frame stays a frame of its own.
+        assert!(w.is_visible(Properties) && !w.is_visible(Align) && !w.is_open(Preview));
         apply(&mut w, Action::Move { panel: Project, anchor: Properties, placement: Placement::Tab { before: None } });
         assert_eq!(w.group_of(Project), vec![Properties, Align, Audio, EffectsPresets, Project]);
-        assert_eq!(w.group_of(Preview), vec![Preview]);
     }
 
     #[test]

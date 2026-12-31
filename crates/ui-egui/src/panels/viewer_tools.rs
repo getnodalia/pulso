@@ -723,15 +723,56 @@ pub(crate) fn resolution_label(res: Resolution, scale: f64) -> String {
     }
 }
 
+/// How high the transport under the picture is in a viewer `height` points high: a viewer too low
+/// to spare it leaves it out.
+pub(crate) fn transport_h(height: f32) -> f32 {
+    if height < 260.0 { 0.0 } else { 46.0 }
+}
+
+/// The transport under the picture: the current time and the composition's length on the left, the
+/// playback controls in the middle.
+fn transport_bar(app: &mut PulsoApp, ui: &mut egui::Ui, bar: Rect, time: Tick, comp: &Comp) {
+    let t = app.tokens;
+    let p = ui.painter().with_clip_rect(bar);
+    let cy = bar.center().y + 2.0;
+    let tc = crate::panels::timecode(&app.session, comp, time);
+    let g = p.layout_no_wrap(tc, Tokens::semibold(15.0), t.text);
+    let tr = Rect::from_min_size(pos2(bar.min.x + 12.0, cy - g.size().y * 0.5 - 2.0), g.size() + vec2(8.0, 4.0));
+    let resp = ui.interact(tr, egui::Id::unique("vw-timecode"), Sense::click());
+    if resp.hovered() {
+        p.rect_filled(tr, 6.0, t.hover);
+    }
+    p.galley(tr.min + vec2(4.0, 2.0), g, t.text);
+    resp.widget_info(|| egui::WidgetInfo::labeled(egui::Role::Button, true, crate::i18n::tr("Current time")));
+    if resp.has_focus() {
+        p.rect_stroke(tr.shrink(1.0), 5.0, Stroke::new(1.0, t.focus), StrokeKind::Inside);
+    }
+    app.auto.add_response("viewer.timecode", &resp, "Current time");
+    crate::panels::toggle_time_display(app, &resp);
+    // The controls sit in the middle, or after the time where the viewer is narrow.
+    let half = super::misc::TRANSPORT_W * 0.5;
+    let x = bar.center().x.max(tr.max.x + 10.0 + half);
+    let length = p.layout_no_wrap(format!("/ {}", crate::panels::duration(&app.session, comp, comp.duration)), Tokens::ui(12.5), t.text_faint);
+    if tr.max.x + 4.0 + length.size().x < x - half - 8.0 {
+        p.galley(pos2(tr.max.x + 2.0, cy - length.size().y * 0.5), length, t.text_faint);
+    }
+    super::misc::transport(app, ui, pos2(x, cy), "viewer.transport");
+}
+
 /// The Composition panel's bottom bar, in After Effects 2026 order: magnification, resolution,
 /// Fast Previews, transparency grid, mask and shape path visibility, region of interest, grid and
-/// guide options, show channel, reset exposure, exposure, take / show snapshot, the 3D
-/// renderer and view, and the current time.
+/// guide options, show channel, reset exposure, exposure, take / show snapshot, and the 3D
+/// renderer and view. The transport is above it.
 pub(crate) fn bottom_bar(app: &mut PulsoApp, ui: &mut egui::Ui, bar: Rect, zoom: f32, time: Tick, comp: &Comp) {
     let t = app.tokens;
     let p = ui.painter().clone();
     p.rect_filled(bar, 0.0, t.panel_bg);
-    p.line_segment([bar.left_top(), bar.right_top()], Stroke::new(1.0, t.separator));
+    // The transport first, then the view's options.
+    let transport = Rect::from_min_max(bar.min, pos2(bar.max.x, bar.max.y - 34.0));
+    if transport.height() > 1.0 {
+        transport_bar(app, ui, transport, time, comp);
+    }
+    let bar = Rect::from_min_max(pos2(bar.min.x, transport.max.y), bar.max);
     app.auto.add("viewer.controls", bar, "Viewer controls");
     ui.scope_builder(egui::UiBuilder::new().max_rect(bar), |ui| {
         let scroll = &mut ui.style_mut().spacing.scroll;
@@ -741,9 +782,9 @@ pub(crate) fn bottom_bar(app: &mut PulsoApp, ui: &mut egui::Ui, bar: Rect, zoom:
         scroll.bar_inner_margin = 1.0;
         scroll.bar_outer_margin = 1.0;
         egui::ScrollArea::horizontal().id_salt("viewer-controls").auto_shrink([false, false]).show(ui, |ui| {
-            let row = Rect::from_min_size(ui.max_rect().min, vec2(bar.width(), 30.0));
+            let row = Rect::from_min_size(ui.max_rect().min, vec2(bar.width(), 28.0));
             let first_control = app.auto.elements.len();
-            let width = bottom_bar_contents(app, ui, row, zoom, time, comp);
+            let width = bottom_bar_contents(app, ui, row, zoom, comp);
             ui.allocate_rect(Rect::from_min_size(row.min, vec2(width, row.height())), Sense::hover());
             if let Some(focused) = ui.ctx().memory(|memory| memory.focused())
                 && app.auto.elements.get(first_control..).is_some_and(|controls| controls.iter().any(|control| control.response_id == Some(focused)))
@@ -778,10 +819,10 @@ fn exposure_field(app: &mut PulsoApp, ui: &mut egui::Ui, er: Rect, stops: f64) {
 
 /// Lay out the viewer's control row from `bar.min.x`: magnification, resolution, Fast Previews,
 /// transparency, mask, ROI, grid/guide, channel/colour management, exposure, snapshot, 3D
-/// renderer/view and Extended Viewer, timecode and render-time indicators, running commands or
+/// renderer/view and Extended Viewer, and the render-time indicator, running commands or
 /// toggling viewer UI state. Returns the width the row occupies, at least `bar.width()`, for the
 /// horizontal scroll area.
-fn bottom_bar_contents(app: &mut PulsoApp, ui: &mut egui::Ui, bar: Rect, zoom: f32, time: Tick, comp: &Comp) -> f32 {
+fn bottom_bar_contents(app: &mut PulsoApp, ui: &mut egui::Ui, bar: Rect, zoom: f32, comp: &Comp) -> f32 {
     let t = app.tokens;
     let p = ui.painter().clone();
     let cy = bar.center().y;
@@ -799,11 +840,13 @@ fn bottom_bar_contents(app: &mut PulsoApp, ui: &mut egui::Ui, bar: Rect, zoom: f
     x = r.max.x + 4.0;
 
     // Resolution / down-sample factor.
-    let r = Rect::from_min_size(pos2(x, cy - 10.0), vec2(84.0, 20.0));
     let scale = app.viewer_scale(zoom, ppp);
     let res = app.viewer_res();
-    let response = widgets::dropdown(ui, r, &resolution_label(res, scale), &t, egui::Id::unique("vw-res"))
-        .on_hover_text(crate::i18n::tr("Resolution/Down Sample Factor Popup"));
+    // as wide as the name needs: "(Completa)" is longer than "(Full)"
+    let label = resolution_label(res, scale);
+    let name_w = ui.painter().layout_no_wrap(label.clone(), Tokens::ui(12.0), t.text).size().x;
+    let r = Rect::from_min_size(pos2(x, cy - 10.0), vec2((name_w + 34.0).max(84.0), 20.0));
+    let response = widgets::dropdown(ui, r, &label, &t, egui::Id::unique("vw-res")).on_hover_text(crate::i18n::tr("Resolution/Down Sample Factor Popup"));
     if response.clicked() {
         toggle_popup(ui, "vw-res-pop");
     }
@@ -969,24 +1012,12 @@ fn bottom_bar_contents(app: &mut PulsoApp, ui: &mut egui::Ui, bar: Rect, zoom: f
         }
         x += 2.0;
     }
-    // Current time.
-    let tc = crate::panels::timecode(&app.session, comp, time);
-    let g = p.layout_no_wrap(tc, Tokens::mono(12.0), t.timecode);
-    let tr = Rect::from_min_size(pos2(x + 4.0, cy - 9.0), g.size() + vec2(8.0, 4.0));
-    p.galley(pos2(tr.min.x + 4.0, tr.min.y + 2.0), g, t.timecode);
-    let resp = ui.interact(tr, egui::Id::unique("vw-timecode"), Sense::click());
-    resp.widget_info(|| egui::WidgetInfo::labeled(egui::Role::Button, true, crate::i18n::tr("Current time")));
-    if resp.has_focus() {
-        p.rect_stroke(tr.shrink(1.0), 2.0, Stroke::new(1.0, t.focus), StrokeKind::Inside);
-    }
-    app.auto.add_response("viewer.timecode", &resp, "Current time");
-    crate::panels::toggle_time_display(app, &resp);
     // Right: render time.
     let ms = app.frames.last_ms.lock().map(|v| *v).unwrap_or(0.0);
-    if tr.max.x + 50.0 < bar.max.x {
+    if x + 50.0 < bar.max.x {
         p.text(pos2(bar.max.x - 10.0, cy), Align2::RIGHT_CENTER, format!("{ms:.0} ms"), Tokens::ui(11.0), t.text_faint);
     }
-    (tr.right() + 8.0 - bar.left()).max(bar.width())
+    (x + 8.0 - bar.left()).max(bar.width())
 }
 
 #[cfg(test)]

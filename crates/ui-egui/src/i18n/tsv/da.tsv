@@ -730,6 +730,14 @@ EXR Compression: {}	EXR-komprimering: {}
 EXR Compression: {} (lossy)	EXR-komprimering: {} (tabsbehæftet)
 EXR Compression: {} (uncompressed at float)	EXR-komprimering: {} (ukomprimeret i float)
 Empty folder	Tom mappe
+Waveform ({})	Bølgeform ({})
+Parade ({})	Parade ({})
+Vectorscope {}	Vektorskop {}
+Clamp Signal	Begræns signal
+Float	Flydende
+Folder	Mappe
+Move time to preview time	Flyt tiden til forhåndsvisningens tid
+{} / {} frames cached	{} / {} billeder cachelagret
 Enable Depth of Field	Aktivér dybdeskarphed
 Enable Expression	Aktivér udtryk
 Enhance	Forbedr
@@ -1583,7 +1591,6 @@ Label {} name	Navn på etiket {}
 Output file name template	Skabelon for outputfilnavn
 Output file: {}	Outputfil: {}
 Stroke width presets	Forudindstillinger for streg-bredde
-Select an item to see its details	Vælg et element for at se detaljer
 A/V Features	A/V-funktioner
 Keys	Taster
 Layer Name	Lagnavn
