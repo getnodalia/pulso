@@ -730,6 +730,14 @@ EXR Compression: {}	Kompresi EXR: {}
 EXR Compression: {} (lossy)	Kompresi EXR: {} (lossy)
 EXR Compression: {} (uncompressed at float)	Kompresi EXR: {} (tanpa kompresi pada float)
 Empty folder	Folder kosong
+Waveform ({})	Bentuk gelombang ({})
+Parade ({})	Parade ({})
+Vectorscope {}	Vektorskop {}
+Clamp Signal	Batasi sinyal
+Float	Mengambang
+Folder	Folder
+Move time to preview time	Pindahkan waktu ke waktu pratinjau
+{} / {} frames cached	{} / {} frame di cache
 Enable Depth of Field	Aktifkan Kedalaman Bidang
 Enable Expression	Aktifkan Ekspresi
 Enhance	Tingkatkan
@@ -1583,7 +1591,6 @@ Label {} name	Nama label {}
 Output file name template	Templat nama berkas output
 Output file: {}	Berkas output: {}
 Stroke width presets	Preset lebar goresan
-Select an item to see its details	Pilih item untuk melihat detailnya
 A/V Features	Fitur A/V
 Keys	Keyframe
 Layer Name	Nama Lapisan

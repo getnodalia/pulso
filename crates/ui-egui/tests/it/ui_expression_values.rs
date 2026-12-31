@@ -77,7 +77,7 @@ fn setup() -> (Harness<'static, PulsoApp>, Ids) {
     app.show_panel(PanelKind::EffectControls);
     app.ui.timeline.open_layers.insert(l);
     app.ui.timeline.open_groups.insert(transform);
-    let mut h = Harness::builder().with_size(vec2(1600.0, 1000.0)).build_eframe(|_| app);
+    let mut h = Harness::builder().with_size(vec2(1600.0, 1200.0)).build_eframe(|_| app);
     h.run_steps(4);
     (h, ids)
 }
@@ -161,7 +161,7 @@ fn assert_all(h: &Harness<'_, PulsoApp>, checked: &[Checked], want: Color32, wha
     }
 }
 
-/// Expression-driven values are red in every panel, in both themes; Scale (none) stays blue.
+/// Expression-driven values are red in every panel, in both themes; Scale (none) is plain text.
 #[test]
 fn expression_driven_values_are_red_in_every_panel() {
     let (mut h, ids) = setup();
@@ -171,9 +171,9 @@ fn expression_driven_values_are_red_in_every_panel() {
     for theme in [ThemeKind::Dark, ThemeKind::Light] {
         set_theme(&mut h, theme);
         let t = h.state().tokens;
-        assert_ne!(t.expr_text, t.hot_text);
+        assert_ne!(t.expr_text, t.text);
         assert_all(&h, &ids.driven, t.expr_text, &format!("{theme:?} expression"));
-        assert_all(&h, &[ids.scale], t.hot_text, &format!("{theme:?} no expression"));
+        assert_all(&h, &[ids.scale], t.text, &format!("{theme:?} no expression"));
     }
 }
 
@@ -198,9 +198,9 @@ fn expression_state_changes_switch_the_colour() {
                 set_expression(&mut h, &ids, c.uid, p);
             }
             h.run_steps(3);
-            let want = if *red { t.expr_text } else { t.hot_text };
+            let want = if *red { t.expr_text } else { t.text };
             assert_all(&h, &ids.driven, want, &format!("{theme:?} {what}"));
-            assert_all(&h, &[ids.scale], t.hot_text, &format!("{theme:?} {what}: Scale"));
+            assert_all(&h, &[ids.scale], t.text, &format!("{theme:?} {what}: Scale"));
         }
     }
 }
@@ -210,7 +210,7 @@ fn hover(h: &mut Harness<'_, PulsoApp>, at: Pos2) {
     h.run_steps(2);
 }
 
-/// Hovering a value (an ordinary one takes the hover accent) keeps an expression-driven one red,
+/// Hovering a value (a field lights up behind it) keeps an expression-driven one red,
 /// in every panel and both themes.
 #[test]
 fn a_hovered_expression_value_stays_red() {
@@ -232,12 +232,18 @@ fn a_hovered_expression_value_stays_red() {
                 assert_value(&h, panel, *c, t.expr_text, &format!("{theme:?} hovered"));
             }
         }
-        // An ordinary value does take the hover accent.
+        // The value under the pointer lights up as a field; its text stays as it was.
         let area = value_area(&h, TIMELINE, ids.scale);
         let x = rect_of(&h, &format!("{TIMELINE}.{}.value.0", ids.scale.uid)).center();
         hover(&mut h, x);
         let shown = texts(&h, area);
-        assert!(shown.iter().any(|(_, c)| *c == t.accent_hover), "{theme:?} an ordinary hovered value: {shown:?}");
+        assert!(shown.iter().all(|(_, c)| *c == t.text), "{theme:?} an ordinary hovered value: {shown:?}");
+        let lit = h
+            .output()
+            .shapes
+            .iter()
+            .any(|s| matches!(&s.shape, Shape::Rect(r) if r.fill == t.hover && r.rect.contains(x) && area.expand(2.0).contains_rect(r.rect)));
+        assert!(lit, "{theme:?} no field behind the hovered value");
         hover(&mut h, pos2(5.0, 5.0));
     }
 }
@@ -291,6 +297,6 @@ fn separated_position_colours_each_dimension_on_its_own() {
         set_theme(&mut h, theme);
         let t = h.state().tokens;
         assert_all(&h, &[x], t.expr_text, &format!("{theme:?} X Position (expression)"));
-        assert_all(&h, &[y], t.hot_text, &format!("{theme:?} Y Position (none)"));
+        assert_all(&h, &[y], t.text, &format!("{theme:?} Y Position (none)"));
     }
 }

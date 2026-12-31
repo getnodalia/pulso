@@ -16,12 +16,45 @@ pub fn placeholder(app: &mut PulsoApp, ui: &mut egui::Ui, rect: Rect, p: PanelKi
 }
 
 /// One transport button; play stands out as a solid disc.
-fn transport_button(app: &PulsoApp, ui: &mut egui::Ui, r: Rect, icon: Icon, cmd: &str) -> egui::Response {
-    let id = egui::Id::unique(("pv", cmd));
+fn transport_button(app: &PulsoApp, ui: &mut egui::Ui, r: Rect, icon: Icon, (prefix, cmd): (&str, &str)) -> egui::Response {
+    let id = egui::Id::unique((prefix, cmd));
     if cmd == "playback.toggle" {
         widgets::play_button(ui, r, icon, app.playback.playing, &app.tokens, id)
     } else {
         widgets::icon_button(ui, r, icon, false, &app.tokens, id)
+    }
+}
+
+const TRANSPORT_BUTTON: f32 = 30.0;
+const TRANSPORT_GAP: f32 = 4.0;
+/// How wide [`transport`] is.
+pub(super) const TRANSPORT_W: f32 = TRANSPORT_BUTTON * 5.0 + TRANSPORT_GAP * 4.0;
+
+/// The five transport buttons around `center`: under the viewer and in the Preview panel, each with
+/// automation ids of its own (`<prefix>.PlayStop`…).
+pub(super) fn transport(app: &mut PulsoApp, ui: &mut egui::Ui, center: egui::Pos2, prefix: &str) {
+    let buttons: [(Icon, &str, &str); 5] = [
+        (Icon::First, "time.start", "First Frame"),
+        (Icon::StepBack, "time.previousFrame", "Previous Frame"),
+        (Icon::Play, "playback.toggle", "Play/Stop"),
+        (Icon::StepFwd, "time.nextFrame", "Next Frame"),
+        (Icon::Last, "time.end", "Last Frame"),
+    ];
+    let current = app.session.prefs.preview.current;
+    let ctx = ui.ctx().clone();
+    let mut x = center.x - TRANSPORT_W / 2.0;
+    for (icon, cmd, tip) in buttons {
+        let r = Rect::from_min_size(pos2(x, center.y - 14.0), vec2(TRANSPORT_BUTTON, 28.0));
+        let icon = if cmd == "playback.toggle" && app.playback.playing { Icon::Pause } else { icon };
+        if transport_button(app, ui, r, icon, (prefix, cmd)).on_hover_text(tr(tip)).clicked() {
+            // The play button plays with the options of the Preview panel's shortcut.
+            let params = if cmd == "playback.toggle" { json!({"shortcut": current.id()}) } else { json!({}) };
+            if let Err(e) = crate::menus::invoke(app, &ctx, cmd, params) {
+                app.ui.status = e;
+            }
+        }
+        app.auto.add(&format!("{prefix}.{}", tip.replace([' ', '/'], "")), r, tip);
+        x += TRANSPORT_BUTTON + TRANSPORT_GAP;
     }
 }
 
@@ -31,35 +64,14 @@ fn transport_button(app: &PulsoApp, ui: &mut egui::Ui, r: Rect, icon: Icon, cmd:
 pub fn preview(app: &mut PulsoApp, ui: &mut egui::Ui, rect: Rect) {
     use pulso_engine::preview::{PlayFrom, PreviewRange, PreviewResolution, PreviewShortcut};
     let t = app.tokens;
-    let ctx = ui.ctx().clone();
     // The panel scrolls when it is shorter than its controls (the default workspace shows just
     // the transport row, as in After Effects).
     let scroll = widgets::PanelScroll::begin(ui, egui::Id::unique("preview-scroll"), rect);
     let rect = scroll.content;
     let p = ui.painter().with_clip_rect(rect);
     let y = rect.min.y + 12.0 - scroll.offset;
-    let bw = 30.0;
-    let total = bw * 5.0 + 16.0;
-    let mut x = rect.center().x - total / 2.0;
-    let buttons: [(Icon, &str, &str); 5] = [
-        (Icon::First, "time.start", "First Frame"),
-        (Icon::StepBack, "time.previousFrame", "Previous Frame"),
-        (Icon::Play, "playback.toggle", "Play/Stop"),
-        (Icon::StepFwd, "time.nextFrame", "Next Frame"),
-        (Icon::Last, "time.end", "Last Frame"),
-    ];
+    transport(app, ui, pos2(rect.center().x, y + 14.0), "preview");
     let current = app.session.prefs.preview.current;
-    for (icon, cmd, tip) in buttons {
-        let r = Rect::from_min_size(pos2(x, y), vec2(bw, 28.0));
-        let icon = if cmd == "playback.toggle" && app.playback.playing { Icon::Pause } else { icon };
-        if transport_button(app, ui, r, icon, cmd).on_hover_text(tr(tip)).clicked() {
-            // The play button plays with the options of the shortcut shown below.
-            let params = if cmd == "playback.toggle" { json!({"shortcut": current.id()}) } else { json!({}) };
-            let _ = crate::menus::invoke(app, &ctx, cmd, params);
-        }
-        app.auto.add(&format!("preview.{}", tip.replace([' ', '/'], "")), r, tip);
-        x += bw + 4.0;
-    }
     let o = app.session.prefs.preview.get(current).clone();
     let mut changes: Vec<serde_json::Value> = vec![];
     let x0 = rect.min.x + 12.0;
@@ -186,6 +198,11 @@ pub fn preview(app: &mut PulsoApp, ui: &mut egui::Ui, rect: Rect) {
         &t,
     );
     app.auto.add("preview.skip", r, "Skip");
+    ui.ctx().accesskit_node_builder(egui::Id::unique("pv-skip"), |node| {
+        node.set_role(egui::accesskit::Role::SpinButton);
+        node.set_label(tr("Skip"));
+        node.set_numeric_value(o.skip as f64);
+    });
     if let Some(nv) = nv {
         changes.push(json!({"shortcut": current.id(), "skip": nv.round() as u32}));
     }
@@ -231,7 +248,7 @@ pub fn preview(app: &mut PulsoApp, ui: &mut egui::Ui, rect: Rect) {
         changes.push(json!({"shortcut": current.id(), "playCachedFrames": !o.play_cached_frames}));
     }
     yy += 22.0;
-    if check_row(app, ui, &p, pos2(x0 - 2.0, yy), "moveTimeToPreviewTime", "Move time to preview time", o.move_time_to_preview_time) {
+    if check_row(app, ui, &p, pos2(x0 - 2.0, yy), "moveTimeToPreviewTime", tr("Move time to preview time"), o.move_time_to_preview_time) {
         changes.push(json!({"shortcut": current.id(), "moveTimeToPreviewTime": !o.move_time_to_preview_time}));
     }
     yy += 24.0;
@@ -254,8 +271,14 @@ pub fn preview(app: &mut PulsoApp, ui: &mut egui::Ui, rect: Rect) {
         p.rect_filled(bar, 3.0, t.field_bg);
         let f = (cached as f32 / total.max(1) as f32).min(1.0);
         p.rect_filled(Rect::from_min_size(bar.min, vec2(bar.width() * f, bar.height())), 3.0, t.cache_green);
-        let status = if app.playback.playing && app.playback.caching { " — caching before playback" } else { "" };
-        p.text(pos2(bar.min.x, bar.max.y + 12.0), Align2::LEFT_CENTER, format!("{cached} / {total} frames cached{status}"), Tokens::ui(11.0), t.text_faint);
+        let status = if app.playback.playing && app.playback.caching { "…" } else { "" };
+        p.text(
+            pos2(bar.min.x, bar.max.y + 12.0),
+            Align2::LEFT_CENTER,
+            format!("{}{status}", tr_args("{} / {} frames cached", &[&cached.to_string(), &total.to_string()])),
+            Tokens::ui(11.0),
+            t.text_faint,
+        );
     }
     let content = yy + 30.0 - (rect.min.y - scroll.offset);
     scroll.end(ui, &mut app.auto, "preview.scroll", content, &t);
@@ -269,7 +292,9 @@ fn fmt_rate(r: f64) -> String {
 fn check_row(app: &mut PulsoApp, ui: &mut egui::Ui, p: &egui::Painter, at: egui::Pos2, key: &str, text: &str, on: bool) -> bool {
     let t = app.tokens;
     let r = Rect::from_min_size(pos2(at.x, at.y - 8.0), vec2(16.0, 16.0));
-    let clicked = widgets::checkbox(ui, r, on, &t, egui::Id::unique(("pv-check", key))).changed();
+    let resp = widgets::checkbox(ui, r, on, &t, egui::Id::unique(("pv-check", key)));
+    resp.widget_info(|| egui::WidgetInfo::selected(egui::Role::CheckBox, ui.is_enabled(), on, text));
+    let clicked = resp.changed();
     p.text(pos2(r.max.x + 5.0, at.y), Align2::LEFT_CENTER, text, Tokens::ui(12.0), t.text);
     app.auto.add(&format!("preview.{key}"), r, text);
     clicked
@@ -379,7 +404,7 @@ pub fn audio(app: &mut PulsoApp, ui: &mut egui::Ui, rect: Rect) {
             for (i, (k, v)) in [("Left", a), ("Right", b)].into_iter().enumerate() {
                 let y = top + 12.0 + i as f32 * 20.0;
                 p.text(pos2(lx, y), Align2::LEFT_CENTER, k, Tokens::ui(12.0), t.text_dim);
-                p.text(pos2(lx + 44.0, y), Align2::LEFT_CENTER, format!("{v:+.1} dB"), Tokens::ui(12.0), t.hot_text);
+                p.text(pos2(lx + 44.0, y), Align2::LEFT_CENTER, format!("{v:+.1} dB"), Tokens::ui(12.0), t.text);
             }
         }
         None => {

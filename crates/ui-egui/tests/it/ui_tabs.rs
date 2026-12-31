@@ -205,6 +205,25 @@ fn panels_dock_beside_others_and_gutters_resize_them() {
     assert!((wider.width() - project.width() - 60.0).abs() < 2.0, "{} → {}", project.width(), wider.width());
 }
 
+/// The height of the Preview frame of [`with_preview_frame`]: a tab strip over a 46-point body.
+const PREVIEW_FRAME: f32 = pulso_ui_egui::dock::TAB_STRIP + 46.0;
+
+/// The harness with a short Preview frame opened above Default's Properties frame.
+fn with_preview_frame() -> Harness<'static, PulsoApp> {
+    let (mut h, _, _) = harness();
+    let Some(Node::Split { second, .. }) = h.state_mut().ui.dock.layout.root.as_mut() else { panic!("Default's columns") };
+    let properties = std::mem::replace(second.as_mut(), Node::Tabs { panels: vec![PanelKind::Preview], active: 0 });
+    let preview = std::mem::replace(second.as_mut(), properties.clone());
+    **second = Node::Split {
+        axis: pulso_ui_egui::dock::SplitAxis::Vertical,
+        size: SplitSize::FixedFirst(PREVIEW_FRAME),
+        first: Box::new(preview),
+        second: Box::new(properties),
+    };
+    h.run_steps(3);
+    h
+}
+
 /// The divider below the Preview frame: the horizontal gutter between it and the Properties
 /// frame.
 fn preview_divider(h: &Harness<'_, PulsoApp>) -> egui::Rect {
@@ -219,11 +238,22 @@ fn preview_divider(h: &Harness<'_, PulsoApp>) -> egui::Rect {
         .expect("a gutter between Preview and Properties")
 }
 
-/// Default's right column: a short Preview frame (46 points of body) and the Properties frame
-/// below it taking the rest of the column, at any window height.
+/// Default's right column is the Properties frame, top to bottom: the transport is under the viewer.
 #[test]
-fn the_default_preview_frame_is_short_and_properties_takes_the_rest() {
-    let (mut h, _, _) = harness();
+fn the_default_right_column_is_the_properties_frame() {
+    let (h, _, _) = harness();
+    assert!(!h.state().ui.dock.is_open(PanelKind::Preview));
+    let (props, viewer) = (rect(&h, "panel.Properties"), rect(&h, "panel.Composition"));
+    assert!((props.min.y - viewer.min.y).abs() < 1.0 && props.height() > viewer.height() + 200.0, "{props:?} beside {viewer:?}");
+    let play = rect(&h, "viewer.transport.PlayStop");
+    assert!(viewer.contains_rect(play) && (play.center().x - viewer.center().x).abs() < 1.0, "{play:?} in {viewer:?}");
+}
+
+/// A short Preview frame (46 points of body) keeps its height and the Properties frame below it
+/// takes the rest of the column, at any window height.
+#[test]
+fn a_short_preview_frame_stays_short_and_properties_takes_the_rest() {
+    let mut h = with_preview_frame();
     let body = |h: &Harness<'_, PulsoApp>| rect(h, "panel.Preview").height();
     assert!((body(&h) - 46.0).abs() < 1.5, "Preview {}", body(&h));
     let props = rect(&h, "panel.Properties");
@@ -240,7 +270,7 @@ fn the_default_preview_frame_is_short_and_properties_takes_the_rest() {
 /// default height), not below a minimum; the new height stays in the layout.
 #[test]
 fn the_preview_frame_divider_resizes_it() {
-    let (mut h, _, _) = harness();
+    let mut h = with_preview_frame();
     fn preview_size(w: &Workspace) -> Option<SplitSize> {
         fn rec(n: &Node<PanelKind>) -> Option<SplitSize> {
             match n {
@@ -262,7 +292,7 @@ fn the_preview_frame_divider_resizes_it() {
     assert!((q2.max.y - props.max.y).abs() < 1.0, "the column stays filled");
     // The frame keeps a fixed height, 150 points more.
     let Some(SplitSize::FixedFirst(size)) = preview_size(&h.state().ui.dock) else { panic!("{:?}", preview_size(&h.state().ui.dock)) };
-    assert!((size - pulso_ui_egui::dock::PREVIEW_FRAME - 150.0).abs() < 2.0, "{size}");
+    assert!((size - PREVIEW_FRAME - 150.0).abs() < 2.0, "{size}");
     // Dragged up to Preview's top, it stops at its minimum.
     let gap = preview_divider(&h);
     let top = rect(&h, "panel.Preview").min.y;
@@ -273,7 +303,7 @@ fn the_preview_frame_divider_resizes_it() {
 /// Maximize acts on one frame: the Preview frame fills the dock area, Properties hides.
 #[test]
 fn maximizing_preview_maximizes_its_frame_alone() {
-    let (mut h, _, _) = harness();
+    let mut h = with_preview_frame();
     let preview = rect(&h, "panel.Preview");
     h.state_mut().ui.maximized = Some(PanelKind::Preview);
     h.run_steps(3);
@@ -283,7 +313,7 @@ fn maximizing_preview_maximizes_its_frame_alone() {
 }
 
 /// Issue #45: the Project panel's details (name, size, duration) stay inside the panel with a
-/// margin, cut short with "…" when they don't fit; so does the hint shown with nothing selected.
+/// margin, cut short with "…" when they don't fit; with nothing selected there are none.
 #[test]
 fn project_details_stay_inside_the_panel() {
     let (mut h, pre, _) = harness();
@@ -298,8 +328,7 @@ fn project_details_stay_inside_the_panel() {
     }
     h.state_mut().session.state.project_selection.clear();
     h.run_steps(3);
-    let r = rect(&h, "project.details.hint");
-    assert!(r.min.x >= panel.min.x + 9.0 && r.max.x <= panel.max.x - 9.0, "{r:?} in {panel:?}");
+    assert!(h.state().auto.find("project.details.name").is_none(), "the list has the whole panel");
 }
 
 /// A file dropped on the window (what the windowing layer hands egui).
@@ -403,7 +432,7 @@ fn a_stacked_panels_whole_header_bar_toggles_it() {
 /// the frame's panel, and the Preview frame above keeps showing.
 #[test]
 fn a_tab_dropped_on_a_frame_joins_it() {
-    let (mut h, _, _) = harness();
+    let mut h = with_preview_frame();
     let dock = |h: &Harness<'_, PulsoApp>| h.state().ui.dock.clone();
     let fx = rect(&h, "panel.tab.EffectControls");
     let props = rect(&h, "panel.Properties");

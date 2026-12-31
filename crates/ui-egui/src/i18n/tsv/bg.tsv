@@ -730,6 +730,14 @@ EXR Compression: {}	Компресия на EXR: {}
 EXR Compression: {} (lossy)	Компресия на EXR: {} (със загуби)
 EXR Compression: {} (uncompressed at float)	Компресия на EXR: {} (без компресия при float)
 Empty folder	Празна папка
+Waveform ({})	Форма на сигнала ({})
+Parade ({})	Парад ({})
+Vectorscope {}	Вектороскоп {}
+Clamp Signal	Ограничаване на сигнала
+Float	Плаваща
+Folder	Папка
+Move time to preview time	Преместване на времето към времето на прегледа
+{} / {} frames cached	Кеширани кадри: {} / {}
 Enable Depth of Field	Включи дълбочината на полето
 Enable Expression	Включи израза
 Enhance	Подобри
@@ -1583,7 +1591,6 @@ Label {} name	Име на етикет {}
 Output file name template	Шаблон за име на изходния файл
 Output file: {}	Изходен файл: {}
 Stroke width presets	Предварителни настройки за ширина на контура
-Select an item to see its details	Избери елемент, за да видиш подробностите му
 A/V Features	Аудио/видео функции
 Keys	Ключови кадри
 Layer Name	Име на слой

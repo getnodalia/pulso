@@ -42,7 +42,7 @@ fn setup() -> (Session, Ids) {
 }
 
 fn harness(s: Session) -> Harness<'static, PulsoApp> {
-    let mut h = Harness::builder().with_size(vec2(1600.0, 1000.0)).build_eframe(|_| PulsoApp::new(s));
+    let mut h = Harness::builder().with_size(vec2(1600.0, 1500.0)).build_eframe(|_| PulsoApp::new(s));
     h.run_steps(4);
     h
 }

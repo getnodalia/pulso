@@ -19,8 +19,14 @@ use crate::panels::DragPayload;
 use crate::theme::Tokens;
 use crate::{PulsoApp, widgets};
 
-/// Item row height (After Effects' Project panel rows are compact, about 19 pt).
-const ROW_H: f32 = 19.0;
+/// Item row height: a small picture beside the name and what the item is.
+const ROW_H: f32 = 40.0;
+/// The picture at the start of a row.
+const THUMB: egui::Vec2 = vec2(40.0, 26.0);
+/// From a row's indent to its name: the folder twirl, then the picture.
+const NAME_X: f32 = 14.0 + THUMB.x + 10.0;
+/// The card with the selected item's details, at the foot of the panel.
+const DETAILS_H: f32 = 74.0;
 
 fn item_icon(it: &Item) -> Icon {
     match &it.kind {
@@ -181,6 +187,93 @@ fn thumbnail(app: &PulsoApp, ctx: &egui::Context, it: &Item) -> Option<egui::Tex
     }
     ctx.data_mut(|d| d.insert_temp::<PendingThumb>(pkey, (rev, slot)));
     ctx.request_repaint();
+    tex
+}
+
+/// What a row says under the name: a picture's size and how long it lasts, or the kind of item.
+fn summary(it: &Item) -> String {
+    let mut parts = vec![];
+    if let Some((w, h)) = it.dimensions().filter(|_| !matches!(it.kind, ItemKind::Solid(_))) {
+        parts.push(format!("{w} × {h}"));
+    }
+    if let Some(d) = it.duration() {
+        let s = d.seconds().max(0.0);
+        parts.push(if s < 60.0 {
+            let tenths = (s * 10.0).round() / 10.0;
+            format!("{tenths} s")
+        } else {
+            let whole = s.round() as u64;
+            format!("{}:{:02}", whole / 60, whole % 60)
+        });
+    }
+    if parts.is_empty() { crate::i18n::tr(it.type_name()).to_string() } else { parts.join(" · ") }
+}
+
+/// The picture at the start of a row: the last thumbnail rendered of a comp or footage (one is
+/// asked for only when there is none, one item at a time), a solid's colour, or the kind's icon.
+fn row_picture(app: &PulsoApp, ui: &egui::Ui, p: &egui::Painter, it: &Item, r: Rect) {
+    let t = app.tokens;
+    let ctx = ui.ctx();
+    if let ItemKind::Solid(s) = &it.kind {
+        let c = s.color.map(|v| (v.clamp(0.0, 1.0) * 255.0) as u8);
+        p.rect_filled(r, 6.0, Color32::from_rgb(c[0], c[1], c[2]));
+        p.rect_stroke(r, 6.0, Stroke::new(1.0, t.separator), egui::StrokeKind::Inside);
+        return;
+    }
+    let pictured = match &it.kind {
+        ItemKind::Comp(_) => true,
+        ItemKind::Footage(f) => !matches!(f.kind, pulso_engine::project::FootageKind::Audio),
+        _ => false,
+    };
+    let cached: Option<(u64, egui::TextureHandle)> = ctx.data(|d| d.get_temp(egui::Id::unique(("proj-thumb", it.id.0))));
+    let picture = match cached {
+        Some((_, tex)) => Some(tex),
+        None if pictured => first_thumbnail(app, ctx, it),
+        None => None,
+    };
+    let Some(tex) = picture else {
+        p.rect_filled(r, 6.0, t.control());
+        icons::paint(p, Rect::from_center_size(r.center(), vec2(15.0, 15.0)), item_icon(it), t.text_dim);
+        return;
+    };
+    // The picture fills its frame: what does not fit is cut from both sides.
+    let [w, h] = tex.size().map(|v| v.max(1) as f32);
+    let (sx, sy) = (r.width() / w, r.height() / h);
+    let k = sx.max(sy);
+    let half = vec2(sx / k, sy / k) * 0.5;
+    let uv = Rect::from_min_max(pos2(0.5 - half.x, 0.5 - half.y), pos2(0.5 + half.x, 0.5 + half.y));
+    let mut shape = egui::epaint::RectShape::filled(r, 6.0, Color32::WHITE);
+    shape.brush = Some(Arc::new(egui::epaint::Brush { fill_texture_id: tex.id(), uv }));
+    p.rect_filled(r, 6.0, Color32::from_gray(0x15));
+    p.add(shape);
+}
+
+/// The first thumbnail of an item that has none, waiting for the one being rendered for another
+/// row so that opening a big project never starts them all at once.
+fn first_thumbnail(app: &PulsoApp, ctx: &egui::Context, it: &Item) -> Option<egui::TextureHandle> {
+    let turn = egui::Id::unique("proj-thumb-turn");
+    let failed = egui::Id::unique(("proj-thumb-none", it.id.0));
+    if ctx.data(|d| d.get_temp::<u64>(failed)) == Some(app.session.revision) {
+        return None;
+    }
+    let holder = ctx.data(|d| d.get_temp::<u64>(turn));
+    if let Some(id) = holder
+        && id != it.id.0
+        && ctx.data(|d| d.get_temp::<PendingThumb>(egui::Id::unique(("proj-thumb-pending", id)))).is_some()
+    {
+        return None;
+    }
+    ctx.data_mut(|d| d.insert_temp(turn, it.id.0));
+    let tex = thumbnail(app, ctx, it);
+    let pending = ctx.data(|d| d.get_temp::<PendingThumb>(egui::Id::unique(("proj-thumb-pending", it.id.0)))).is_some();
+    if !pending {
+        // Nothing to show for it as it is now: the next edit asks again.
+        if tex.is_none() {
+            ctx.data_mut(|d| d.insert_temp(failed, app.session.revision));
+        }
+        ctx.data_mut(|d| d.remove::<u64>(turn));
+        ctx.request_repaint();
+    }
     tex
 }
 
@@ -403,13 +496,14 @@ pub(crate) fn reveal(app: &mut PulsoApp, ctx: &egui::Context, items: &[ItemId]) 
     app.show_panel(crate::dock::PanelKind::Project);
 }
 
-/// The selected item's thumbnail and details (with the comps that use it), or a hint.
+/// The selected item's thumbnail and details (with the comps that use it).
 fn details_header(app: &mut PulsoApp, ui: &mut egui::Ui, p: &egui::Painter, ctx: &egui::Context, head: Rect) {
     let t = app.tokens;
     let sel = app.session.state.project_selection.first().copied();
     if let Some(it) = sel.and_then(|i| app.session.project.item(i)).cloned() {
+        p.rect_filled(head, 12.0, t.control());
         let thumb = Rect::from_min_size(head.min + vec2(10.0, 10.0), vec2(96.0, 54.0));
-        p.rect_filled(thumb, 3.0, Color32::from_rgb(0x15, 0x15, 0x15));
+        p.rect_filled(thumb, 6.0, Color32::from_rgb(0x15, 0x15, 0x15));
         match &it.kind {
             ItemKind::Solid(s) => {
                 p.rect_filled(thumb.shrink(4.0), 2.0, Color32::from_rgb((s.color[0] * 255.0) as u8, (s.color[1] * 255.0) as u8, (s.color[2] * 255.0) as u8));
@@ -488,10 +582,6 @@ fn details_header(app: &mut PulsoApp, ui: &mut egui::Ui, p: &egui::Painter, ctx:
             let r = widgets::text_fit(p, pos2(tx, thumb.min.y + 22.0 + 13.0 * i as f32), Align2::LEFT_CENTER, l, Tokens::ui(11.0), max_w, t.text_dim);
             app.auto.add(&format!("project.details.{i}"), r, l);
         }
-    } else {
-        let hint = "Select an item to see its details";
-        let r = widgets::text_fit(p, head.center(), Align2::CENTER_CENTER, crate::i18n::tr(hint), Tokens::ui(11.0), head.width() - 20.0, t.text_faint);
-        app.auto.add("project.details.hint", r, hint);
     }
 }
 
@@ -524,8 +614,8 @@ fn name_fit(app: &PulsoApp, p: &egui::Painter, rows: &[(ItemId, usize)]) -> f32 
     rows.iter()
         .filter_map(|(id, depth)| {
             let it = app.session.project.item(*id)?;
-            let text = p.layout_no_wrap(it.name.clone(), Tokens::ui(12.0), Color32::WHITE).size().x;
-            Some(8.0 + 14.0 * *depth as f32 + 30.0 + text + 24.0)
+            let text = p.layout_no_wrap(it.name.clone(), Tokens::medium(12.5), Color32::WHITE).size().x;
+            Some(8.0 + 14.0 * *depth as f32 + NAME_X + text + 24.0)
         })
         .fold(0.0, f32::max)
 }
@@ -552,10 +642,11 @@ fn name_max_w(app: &PulsoApp, width: f32) -> f32 {
 /// optional columns scroll under it).
 fn layout_columns(app: &mut PulsoApp, rect: Rect, fit: f32) -> Columns {
     let max_w = name_max_w(app, rect.width());
-    let auto = (rect.width() * 0.40).clamp(MIN_NAME_W, 260.0).max(fit);
+    // With no other column to leave room for, the names take the panel.
+    let auto = if app.ui.project_columns.is_empty() { max_w } else { (rect.width() * 0.40).clamp(MIN_NAME_W, 260.0).max(fit) };
     let name_w = app.ui.project_name_w.filter(|w| w.is_finite()).unwrap_or(auto).clamp(MIN_NAME_W, max_w);
     let label_x = rect.min.x + name_w + 14.0;
-    let mut cols: Vec<(&'static str, &'static str, f32, f32)> = vec![("name", "Name", rect.min.x + 26.0, name_w - 26.0), ("label", "", label_x - 8.0, 18.0)];
+    let mut cols: Vec<(&'static str, &'static str, f32, f32)> = vec![("name", "Name", rect.min.x + 14.0, name_w - 14.0), ("label", "", label_x - 8.0, 18.0)];
     // Optional columns wider than the panel scroll horizontally under the frozen Name and Label
     // columns (Shift+wheel / trackpad over the list, or the scroll bar under it).
     let opt_x0 = label_x + 16.0;
@@ -591,9 +682,9 @@ fn draw_header(app: &mut PulsoApp, ui: &mut egui::Ui, p: &egui::Painter, hdr: Re
             Align2::LEFT_CENTER,
             crate::i18n::tr(label),
             Tokens::ui(11.0),
-            if resp.hovered() { t.text } else { t.text_dim },
+            if resp.hovered() { t.text } else { t.text_faint },
         );
-        if *key == "label" {
+        if *key == "label" && resp.hovered() {
             icons::paint(&hp, Rect::from_center_size(pos2(label_x, hdr.center().y), vec2(10.0, 10.0)), Icon::Keyframe, t.text_dim);
         }
         if app.ui.project_sort == *key {
@@ -601,7 +692,7 @@ fn draw_header(app: &mut PulsoApp, ui: &mut egui::Ui, p: &egui::Painter, hdr: Re
             let d = if app.ui.project_sort_desc { 1.0 } else { -1.0 };
             hp.add(egui::Shape::convex_polygon(
                 vec![pos2(c.x - 4.0, c.y - 2.0 * d), pos2(c.x + 4.0, c.y - 2.0 * d), pos2(c.x, c.y + 2.5 * d)],
-                t.text_dim,
+                t.text_faint,
                 Stroke::NONE,
             ));
         }
@@ -625,9 +716,13 @@ fn draw_header(app: &mut PulsoApp, ui: &mut egui::Ui, p: &egui::Painter, hdr: Re
         }
         column_menu(app, &resp);
     }
+    // The Name column's right edge: drag to resize it, double-click to fit the names again. With no
+    // other column beside it, it has the whole panel.
+    if app.ui.project_columns.is_empty() {
+        return;
+    }
     let hresp = ui.interact(Rect::from_min_max(pos2(end_x, hdr.min.y), hdr.max), egui::Id::unique("proj-hdr-rest"), Sense::CLICK);
     column_menu(app, &hresp);
-    // The Name column's right edge: drag to resize it, double-click to fit the names again.
     let edge = Rect::from_center_size(pos2(hdr.min.x + cl.name_w + 5.0, hdr.center().y), vec2(8.0, hdr.height()));
     let eresp = ui.interact(edge, egui::Id::unique("proj-name-edge"), Sense::click_and_drag());
     app.auto.add("project.nameColumn.edge", edge, "Drag to resize the Name column; double-click to fit the names");
@@ -883,7 +978,6 @@ fn drop_targets(app: &mut PulsoApp, ctx: &egui::Context, lp: &egui::Painter, lis
 fn footer(app: &mut PulsoApp, ui: &mut egui::Ui, p: &egui::Painter, foot: Rect, actions: &mut Vec<(String, serde_json::Value)>) {
     let t = app.tokens;
     let ctx = ui.ctx().clone();
-    p.line_segment([foot.left_top(), foot.right_top()], Stroke::new(1.0, t.separator));
     let mut x = foot.min.x + 8.0;
     for (icon, id, tip) in [
         (Icon::Gear, "interpret", "Interpret Footage"),
@@ -1189,7 +1283,7 @@ fn label_swatch(
     let t = app.tokens;
     let RowGeom { lp, list, r, .. } = *g;
     let sw = Rect::from_center_size(pos2(label_x, r.center().y), vec2(10.0, 10.0));
-    lp.rect_filled(sw, 2.0, t.label(it.label));
+    lp.circle_filled(sw.center(), 4.0, t.label(it.label));
     let sresp = ui.interact(sw.expand(3.0).intersect(list), egui::Id::unique(("plabel", it.id.0)), Sense::click());
     app.auto.add(&format!("project.item.{}.label", it.id.0), sw, it.label.name());
     sresp.widget_info(|| {
@@ -1205,20 +1299,10 @@ fn label_swatch(
     }
 }
 
-/// The Project panel: the selected item's thumbnail and details (with the comps that use it), the
-/// search field, sortable column headers, and the item rows (folders, comps, footage and solids)
-/// with selection, Shift/Cmd ranges, keyboard navigation, inline rename, drag-and-drop move,
-/// marquee selection and context menus. Only the rows in view are drawn. File commands are queued
-/// and run through [`crate::menus::invoke`] at the end, with failures shown in `app.ui.status`.
-pub fn show(app: &mut PulsoApp, ui: &mut egui::Ui, rect: Rect) {
+/// The search field and the footage status filter over the list; the search field's rect.
+fn search_row(app: &mut PulsoApp, ui: &mut egui::Ui, rect: Rect) -> Rect {
     let t = app.tokens;
-    let p = ui.painter().clone();
-    let ctx = ui.ctx().clone();
-    // Preview header.
-    let head = Rect::from_min_size(rect.min, vec2(rect.width(), 74.0));
-    details_header(app, ui, &p, &ctx, head);
-    // Search.
-    let sr = Rect::from_min_size(pos2(rect.min.x + 8.0, head.max.y + 2.0), vec2(rect.width() - 16.0, 22.0));
+    let sr = Rect::from_min_size(pos2(rect.min.x + 10.0, rect.min.y + 4.0), vec2(rect.width() - 20.0, 26.0));
     let filter_w = 88.0_f32.min(sr.width() * 0.45);
     let filter = Rect::from_min_max(pos2(sr.max.x - filter_w, sr.min.y), sr.max);
     let sr = Rect::from_min_max(sr.min, pos2((filter.min.x - 4.0).max(sr.min.x), sr.max.y));
@@ -1242,9 +1326,21 @@ pub fn show(app: &mut PulsoApp, ui: &mut egui::Ui, rect: Rect) {
     widgets::search_field(ui, sr, &mut q, crate::i18n::tr("Search project"), &t);
     app.ui.project_search = q;
     app.auto.add("project.search", sr, "Search");
+    sr
+}
+
+/// The Project panel: the search field, sortable column headers, the selected item's thumbnail and
+/// details (with the comps that use it) at the foot, and the item rows (folders, comps, footage and solids)
+/// with selection, Shift/Cmd ranges, keyboard navigation, inline rename, drag-and-drop move,
+/// marquee selection and context menus. Only the rows in view are drawn. File commands are queued
+/// and run through [`crate::menus::invoke`] at the end, with failures shown in `app.ui.status`.
+pub fn show(app: &mut PulsoApp, ui: &mut egui::Ui, rect: Rect) {
+    let t = app.tokens;
+    let p = ui.painter().clone();
+    let ctx = ui.ctx().clone();
+    let sr = search_row(app, ui, rect);
     // Column header: Name, Label, then the visible optional columns.
     let hdr = Rect::from_min_size(pos2(rect.min.x, sr.max.y + 6.0), vec2(rect.width(), 20.0));
-    p.line_segment([hdr.left_bottom(), hdr.right_bottom()], Stroke::new(1.0, t.separator));
     // Rows and columns stay clear of the scroll bar. (By last frame's overflow: the rows are
     // listed below, and how many there are does not depend on the width.)
     let gutter_id = egui::Id::unique("project-gutter");
@@ -1255,8 +1351,18 @@ pub fn show(app: &mut PulsoApp, ui: &mut egui::Ui, rect: Rect) {
     let (name_w, label_x, opt_x0, overflow, hscroll) = (cl.name_w, cl.label_x, cl.opt_x0, cl.overflow, cl.hscroll);
     draw_header(app, ui, &p, hdr, &cl);
     // Rows.
-    let footer_h = 28.0;
-    let list = Rect::from_min_max(pos2(rect.min.x, hdr.max.y), pos2(content.max.x, rect.max.y - footer_h));
+    let footer_h = 32.0;
+    // The selected item's details, under the list: selecting something never moves the rows. A
+    // panel with no room for them and a few rows leaves them out, and a folder has none.
+    let foot_top = rect.max.y - footer_h;
+    let detailed = app.session.state.project_selection.first().and_then(|i| app.session.project.item(*i)).is_some_and(|it| !it.is_folder())
+        && foot_top - DETAILS_H - hdr.max.y > ROW_H * 2.0;
+    let head = Rect::from_min_max(pos2(rect.min.x + 8.0, foot_top - DETAILS_H), pos2(rect.max.x - 8.0, foot_top));
+    let list_end = if detailed { head.min.y - 6.0 } else { foot_top };
+    if detailed {
+        details_header(app, ui, &p, &ctx, head);
+    }
+    let list = Rect::from_min_max(pos2(rect.min.x, hdr.max.y), pos2(content.max.x, list_end));
     let lp = p.with_clip_rect(list);
     // The list's empty area (under the rows and the scroll bar, which take their own clicks):
     // a click deselects, a drag draws a selection box, a double-click imports, as in After
@@ -1300,12 +1406,12 @@ pub fn show(app: &mut PulsoApp, ui: &mut egui::Ui, rect: Rect) {
             drop_row = Some(*id);
         }
         let selected = app.session.state.project_selection.contains(id);
-        lp.rect_filled(
-            r,
-            0.0,
-            // Flat rows like After Effects' Project panel (no stripes).
-            if selected { t.row_selected } else { t.row },
-        );
+        let band = r.shrink2(vec2(8.0, 1.0));
+        if selected {
+            lp.rect_filled(band, 10.0, t.pressed);
+        } else if hover_y.is_some_and(|hy| hy >= r.min.y && hy < r.max.y) {
+            lp.rect_filled(band, 10.0, t.hover);
+        }
         // The row's click / drag area goes first, so the twirl, proxy, label and comment widgets
         // on top of it take their own clicks.
         let mut resp = ui.interact(r.intersect(list), row_id(*id), Sense::click_and_drag());
@@ -1335,33 +1441,36 @@ pub fn show(app: &mut PulsoApp, ui: &mut egui::Ui, rect: Rect) {
         if it.is_folder() {
             folder_twirl(app, ui, &g, it);
         }
-        icons::paint(&lp, Rect::from_center_size(pos2(x0 + 18.0, r.center().y), vec2(14.0, 14.0)), item_icon(it), t.text_dim);
+        row_picture(app, ui, &lp, it, Rect::from_min_size(pos2(x0 + 14.0, r.center().y - THUMB.y * 0.5), THUMB));
         proxy_indicator(app, ui, &g, it, &mut actions);
         // Footage (or the proxy in use) that can't be decoded (no decoder for its codec /
         // profile): a warning marker at the end of the name cell, the reason on hover.
         let problem = app.session.footage.item_problem(it).or_else(|| pulso_engine::render::missing_item_problem(it));
         let name_clip =
-            Rect::from_min_max(pos2(x0 + 30.0, r.min.y), pos2(r.min.x + name_w + 4.0 - if problem.is_some() { 16.0 } else { 0.0 }, r.max.y)).intersect(list);
+            Rect::from_min_max(pos2(x0 + NAME_X, r.min.y), pos2(r.min.x + name_w + 4.0 - if problem.is_some() { 16.0 } else { 0.0 }, r.max.y)).intersect(list);
         if let Some(why) = &problem {
             problem_marker(app, ui, &g, name_w, it.id, why);
         }
-        let name_rect = Rect::from_min_max(pos2(x0 + 28.0, r.min.y + 2.0), pos2(r.min.x + name_w + 2.0, r.max.y - 2.0));
+        let name_rect = Rect::from_min_max(pos2(x0 + NAME_X - 2.0, r.center().y - 10.0), pos2(r.min.x + name_w + 2.0, r.center().y + 10.0));
         if !cell_edit(app, ui, &mut actions, &editing, id.0, "name", name_rect) {
-            // The selected item's name sits in a light cell with dark text.
-            if selected {
-                let g = lp.layout_no_wrap(it.name.clone(), Tokens::ui(12.0), Color32::BLACK);
-                let cell = Rect::from_min_max(pos2(x0 + 27.0, r.min.y + 1.0), pos2((x0 + 33.0 + g.size().x).min(name_clip.max.x), r.max.y - 1.0));
-                lp.with_clip_rect(name_clip.expand2(vec2(3.0, 0.0))).rect_filled(cell, 0.0, Color32::from_rgb(0xa6, 0xa6, 0xa6));
-            }
             // Long names end in "…" before the label column instead of being cut mid-glyph.
             widgets::text_fit(
                 &lp.with_clip_rect(name_clip),
-                pos2(x0 + 30.0, r.center().y),
+                pos2(x0 + NAME_X, r.center().y - 7.5),
                 Align2::LEFT_CENTER,
                 &it.name,
-                Tokens::ui(12.0),
-                name_clip.max.x - (x0 + 30.0) - 2.0,
-                if selected { Color32::from_gray(0x16) } else { t.text },
+                Tokens::medium(12.5),
+                name_clip.max.x - (x0 + NAME_X) - 2.0,
+                t.text,
+            );
+            widgets::text_fit(
+                &lp.with_clip_rect(name_clip),
+                pos2(x0 + NAME_X, r.center().y + 8.0),
+                Align2::LEFT_CENTER,
+                &summary(it),
+                Tokens::ui(11.0),
+                name_clip.max.x - (x0 + NAME_X) - 2.0,
+                t.text_dim,
             );
         }
         label_swatch(app, ui, &g, it, label_x, selected, &mut actions);
@@ -1369,11 +1478,11 @@ pub fn show(app: &mut PulsoApp, ui: &mut egui::Ui, rect: Rect) {
             resp = resp.union(extra);
         }
         if dragging.is_some_and(|d| d != id.0) && drop_row == Some(*id) && it.is_folder() {
-            lp.rect_stroke(r.shrink(1.0), 2.0, Stroke::new(1.5, t.accent), egui::StrokeKind::Inside);
+            lp.rect_stroke(band, 10.0, Stroke::new(1.5, t.accent), egui::StrokeKind::Inside);
         }
         // The row with keyboard focus (Tab, or the arrow keys after it) shows a focus ring.
         if ctx.memory(|m| m.has_focus(row_id(*id))) {
-            lp.rect_stroke(r.shrink(0.5), 0.0, Stroke::new(1.0, t.accent), egui::StrokeKind::Inside);
+            lp.rect_stroke(band, 10.0, Stroke::new(1.0, t.accent), egui::StrokeKind::Inside);
         }
         // Part of the row: not a second Tab stop.
         let nresp = ui.interact(name_clip, egui::Id::unique(("pname", id.0)), Sense::CLICK | Sense::DRAG);
@@ -1498,11 +1607,14 @@ mod tests {
 
     /// Long names show in full: the Name column fits them (it stopped at 260 points with "…")
     /// up to the panel's width less the Label column and, while optional columns show, room for
-    /// them; a width the user dragged wins.
+    /// them; a width the user dragged wins. With no optional column it takes all of that width.
     #[test]
     fn the_name_column_fits_the_names_up_to_the_panel_width() {
         let mut app = PulsoApp::new(pulso_engine::Session::default());
         let rect = Rect::from_min_size(pos2(0.0, 0.0), vec2(700.0, 400.0));
+        assert!(app.ui.project_columns.is_empty(), "the rows say it all by default");
+        assert_eq!(layout_columns(&mut app, rect, 0.0).name_w, 660.0);
+        app.ui.project_columns = vec!["type".into(), "size".into()];
         assert_eq!(layout_columns(&mut app, rect, 0.0).name_w, 260.0);
         assert_eq!(layout_columns(&mut app, rect, 400.0).name_w, 400.0);
         // The optional columns keep 40 points more: some content and a usable scroll bar track.
@@ -1534,8 +1646,8 @@ mod tests {
         let mut fit = (0.0, 0.0);
         ctx.run_ui(Default::default(), |ui| {
             let painter = ui.painter();
-            let text = painter.layout_no_wrap("A rather long composition name for the list".into(), Tokens::ui(12.0), Color32::WHITE).size().x;
-            fit = (name_fit(&app, painter, &[(folder, 0), (long, 1)]), 8.0 + 14.0 + 30.0 + text + 24.0);
+            let text = painter.layout_no_wrap("A rather long composition name for the list".into(), Tokens::medium(12.5), Color32::WHITE).size().x;
+            fit = (name_fit(&app, painter, &[(folder, 0), (long, 1)]), 8.0 + 14.0 + NAME_X + text + 24.0);
         })
         .textures_delta
         .clear();
@@ -1682,7 +1794,10 @@ mod tests {
         set_column(&mut cols, "comment", true);
         set_column(&mut cols, "path", true);
         set_column(&mut cols, "size", false);
-        assert_eq!(cols, ["type", "duration", "fps", "path", "comment"]);
+        assert_eq!(cols, ["path", "comment"]);
+        set_column(&mut cols, "path", false);
+        set_column(&mut cols, "type", true);
+        assert_eq!(cols, ["type", "comment"]);
     }
 }
 

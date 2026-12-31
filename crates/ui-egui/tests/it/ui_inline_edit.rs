@@ -14,7 +14,7 @@ fn harness() -> (Harness<'static, PulsoApp>, u64) {
     let comp = s.active_comp_id().unwrap().0;
     // Arabic, Hebrew, Devanagari and Thai names typed below need installed system faces: draw
     // tofu on a host without them rather than failing the missing-glyph gate.
-    let mut h = Harness::builder().with_size(egui::vec2(1600.0, 1000.0)).allow_missing_glyphs().build_eframe(|_| PulsoApp::new(s));
+    let mut h = Harness::builder().with_size(egui::vec2(1600.0, 1500.0)).allow_missing_glyphs().build_eframe(|_| PulsoApp::new(s));
     h.run_steps(4);
     (h, comp)
 }

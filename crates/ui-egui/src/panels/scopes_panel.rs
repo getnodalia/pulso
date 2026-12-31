@@ -13,6 +13,21 @@ use super::panel_kit as kit;
 use crate::PulsoApp;
 use crate::theme::Tokens;
 
+/// A scope's name in the interface language.
+fn scope_name(kind: ScopeKind) -> String {
+    let (name, signal) = match kind {
+        ScopeKind::WaveformRgb => ("Waveform ({})", "RGB"),
+        ScopeKind::WaveformLuma => ("Waveform ({})", "Luma"),
+        ScopeKind::WaveformYc => ("Waveform ({})", "YC"),
+        ScopeKind::VectorscopeYuv => ("Vectorscope {}", "YUV"),
+        ScopeKind::VectorscopeHls => ("Vectorscope {}", "HLS"),
+        ScopeKind::Histogram => ("Histogram", ""),
+        ScopeKind::ParadeRgb => ("Parade ({})", "RGB"),
+        ScopeKind::ParadeYuv => ("Parade ({})", "YUV"),
+    };
+    crate::i18n::tr(name).replace("{}", signal)
+}
+
 /// Panel options (serde in the UI state).
 #[derive(Clone, Debug, PartialEq, Serialize, Deserialize)]
 #[serde(default)]
@@ -52,7 +67,8 @@ pub fn show(app: &mut PulsoApp, ui: &mut egui::Ui, rect: Rect) {
     // Top bar: scope, standard, 8-bit / float, clamp.
     let mut x = rect.min.x + 8.0;
     let y = rect.min.y + 6.0;
-    let labels: Vec<&str> = ScopeKind::ALL.iter().map(|k| k.label()).collect();
+    let names: Vec<String> = ScopeKind::ALL.iter().map(|k| scope_name(*k)).collect();
+    let labels: Vec<&str> = names.iter().map(String::as_str).collect();
     let cur = ScopeKind::ALL.iter().position(|k| *k == kind).unwrap_or(0);
     if let Some(i) = kit::dropdown(app, ui, Rect::from_min_size(pos2(x, y), vec2(150.0, 20.0)), "scopes.kind", &labels, cur) {
         st.scope = ScopeKind::ALL[i].name().into();
@@ -63,13 +79,15 @@ pub fn show(app: &mut PulsoApp, ui: &mut egui::Ui, rect: Rect) {
         st.standard = ColorStandard::ALL[i].name().into();
     }
     x += 98.0;
-    if let Some(i) = kit::dropdown(app, ui, Rect::from_min_size(pos2(x, y), vec2(70.0, 20.0)), "scopes.scale", &["8 Bit", "Float"], usize::from(st.float)) {
+    if let Some(i) =
+        kit::dropdown(app, ui, Rect::from_min_size(pos2(x, y), vec2(70.0, 20.0)), "scopes.scale", &["8 Bit", crate::i18n::tr("Float")], usize::from(st.float))
+    {
         st.float = i == 1;
     }
     x += 78.0;
     // Narrow panels: Clamp Signal on a second row.
     let (cx, cy, top) = if x + 110.0 > rect.max.x { (rect.min.x + 8.0, y + 26.0, 60.0) } else { (x, y, 34.0) };
-    st.clamp = kit::checkbox(app, ui, pos2(cx, cy + 2.0), "scopes.clamp", "Clamp Signal", st.clamp);
+    st.clamp = kit::checkbox(app, ui, pos2(cx, cy + 2.0), "scopes.clamp", crate::i18n::tr("Clamp Signal"), st.clamp);
     if st != app.ui.scopes {
         app.ui.scopes = st.clone();
     }
@@ -199,6 +217,18 @@ fn histogram(p: &egui::Painter, plot: Rect, s: &Scope) {
             if i > 0 {
                 p.line_segment([pts[i - 1], *q], Stroke::new(1.0, cols[c]));
             }
+        }
+    }
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    #[test]
+    fn a_scope_is_named_as_the_engine_names_it_until_it_is_translated() {
+        for kind in ScopeKind::ALL {
+            assert_eq!(scope_name(kind), kind.label());
         }
     }
 }

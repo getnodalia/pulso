@@ -63,13 +63,10 @@ fn classic_geometry_row(comp: &Comp, l: &Layer) -> bool {
     comp.renderer == pulso_engine::project::Renderer::Classic3D && l.is_3d() && matches!(l.source, LayerSource::Text | LayerSource::Shape)
 }
 
-/// Background of the selected layer's name cell.
-const SELECTED_NAME_BG: Color32 = Color32::from_rgb(0xa6, 0xa6, 0xa6);
-
-/// A layer bar's fill: the label colour muted toward grey (a little brighter when selected).
+/// A layer bar's fill: the label colour muted toward grey (brighter when selected).
 pub(crate) fn bar_color(label: Color32, selected: bool) -> Color32 {
-    let k = if selected { 0.62 } else { 0.45 };
-    let g = 0x3a as f32;
+    let k = if selected { 0.86 } else { 0.58 };
+    let g = 0x4a as f32;
     let mix = |c: u8| (c as f32 * k + g * (1.0 - k)).round() as u8;
     Color32::from_rgb(mix(label.r()), mix(label.g()), mix(label.b()))
 }
@@ -786,6 +783,7 @@ pub fn begin_rename(app: &mut PulsoApp, ctx: &egui::Context) {
             open.retain(|u| *u != uid);
             app.ui.timeline.open_layers.insert(layer);
             app.ui.timeline.open_groups.extend(open);
+            app.ui.timeline.scroll_to = Some(crate::state::ScrollTo::Rename { layer, group: Some(uid) });
             ctx.data_mut(|d| {
                 d.insert_temp(group_rename_id(), (layer, uid, name));
                 d.insert_temp(rename_focus_id(), true);
@@ -795,6 +793,7 @@ pub fn begin_rename(app: &mut PulsoApp, ctx: &egui::Context) {
     }
     if let Some(l) = app.session.state.selected_layers.first().and_then(|id| app.session.active_comp().and_then(|c| c.layer(*id))) {
         start_rename(ctx, l.id.0, &l.name);
+        app.ui.timeline.scroll_to = Some(crate::state::ScrollTo::Rename { layer: l.id.0, group: None });
     }
 }
 
@@ -1563,6 +1562,8 @@ struct SwitchSpec {
     br: Rect,
     icon: Icon,
     on: bool,
+    /// The icon is painted without the pointer over it.
+    lit: bool,
     id: egui::Id,
     layer: u64,
     name: &'static str,
@@ -1580,8 +1581,8 @@ fn layer_switch(
     selected: &[LayerId],
     actions: &mut Vec<(String, serde_json::Value)>,
 ) {
-    let SwitchSpec { row, br, icon, on, id, layer, name, others } = *spec;
-    let resp = widgets::icon_toggle(ui, br, icon, on, t, id, Sense::click_and_drag());
+    let SwitchSpec { row, br, icon, on, lit, id, layer, name, others } = *spec;
+    let resp = widgets::icon_toggle(ui, br, icon, lit, t, id, Sense::click_and_drag());
     // What the switch does, as its column header says.
     let resp = match switch_tip(name) {
         Some(tip) => resp.on_hover_text(tr(tip)),
@@ -1740,7 +1741,8 @@ struct RowCtx<'a> {
     left: Rect,
     cy: f32,
     is_sel: bool,
-    ri: usize,
+    /// The pointer is over the row, and nothing is being dragged.
+    hovered: bool,
     indent: f32,
 }
 
@@ -1819,7 +1821,6 @@ fn layout(app: &mut PulsoApp, ui: &egui::Ui, rect: Rect, cid: ItemId, comp: &Arc
     let rows_top = top + header_h + colhdr_h;
     let rows_rect = Rect::from_min_max(pos2(rect.min.x, rows_top), pos2(rect.max.x, rect.max.y - footer_h));
     p.rect_filled(Rect::from_min_max(pos2(graph_x0, top), rect.max), 0.0, t.tl_bg);
-    p.line_segment([pos2(graph_x0 - 1.0, top), pos2(graph_x0 - 1.0, rect.max.y)], Stroke::new(1.0, t.app_bg));
 
     let ruler = Rect::from_min_max(pos2(graph_x0, top + header_h - ruler_h), pos2(rect.max.x, top + header_h));
     // The composition marker bin, at the right end of the ruler above the layers' scroll bar.
@@ -2096,17 +2097,7 @@ fn draw_rows(app: &mut PulsoApp, ui: &mut egui::Ui, g: &mut Rw, ectx: &EvalCtx<'
     let rows = g.tl.rows.clone();
     let (rect, rows_rect, rh, cw_name) = (g.tl.rect, g.tl.rows_rect, g.tl.rh, g.tl.cw.name);
     let mut y = rows_rect.min.y - app.ui.timeline.scroll_y;
-    // Rows stripe by their index among the rows that are not expression editors, so adding or
-    // removing an expression leaves every other row's stripe alone; an editor takes the index
-    // (and so the stripe) of its property's row, the one just above.
-    let mut striped = 0usize;
     for row in rows.iter() {
-        let ri = if matches!(row.kind, RowKind::Expr { .. }) {
-            striped.saturating_sub(1)
-        } else {
-            striped += 1;
-            striped - 1
-        };
         // Outline widgets never spill into the time graph (narrow timelines).
         ui.set_clip_rect(g.left_clip);
         let hh = row_height(row, rh);
@@ -2124,7 +2115,8 @@ fn draw_rows(app: &mut PulsoApp, ui: &mut egui::Ui, g: &mut Rw, ectx: &EvalCtx<'
             left: Rect::from_min_max(r.min, pos2(g.tl.graph_x0 - 1.0, r.max.y)),
             cy: r.min.y + rh / 2.0,
             is_sel: g.selected.contains(&layer.id),
-            ri,
+            hovered: ui.input(|i| !i.pointer.primary_down() && i.pointer.hover_pos().is_some_and(|p| r.intersect(rows_rect).contains(p)))
+                && ui.rect_contains_pointer(rect),
             indent: cw_name + 6.0 + 14.0 * row.depth as f32,
         };
         match &row.kind {
@@ -2265,7 +2257,7 @@ fn header_timecode(app: &mut PulsoApp, ui: &mut egui::Ui, g: &Tl) {
     let p = g.p.clone();
     let tc = crate::panels::timecode(&app.session, &comp, time);
     let tc_resp = ui.interact(tc_rect, egui::Id::unique("tl-timecode"), Sense::click_and_drag());
-    p.text(tc_rect.left_center(), Align2::LEFT_CENTER, &tc, Tokens::semibold(16.0), t.timecode);
+    p.text(tc_rect.left_center(), Align2::LEFT_CENTER, &tc, Tokens::semibold(17.0), t.text);
     // Under it the other style (frames under timecode, timecode under frames) and the rate.
     let settings = &app.session.project.settings;
     let other = if settings.time_display == pulso_engine::project::TimeDisplayStyle::Timecode {
@@ -2358,16 +2350,20 @@ fn time_navigator(app: &mut PulsoApp, ui: &mut egui::Ui, g: &Tl) {
     let comp = g.comp.clone();
     let p = g.p.clone();
     let nav = Rect::from_min_max(pos2(graph_x0 + 6.0, top + 6.0), pos2(graph_x1, top + 14.0));
-    // Time navigator: the visible span as a grey bar with blue end handles (as in After
-    // Effects), over a dark track.
-    p.rect_filled(nav, 1.0, t.field_bg);
+    // Time navigator: the visible span as a capsule over its track.
+    p.rect_filled(nav, nav.height() / 2.0, t.control());
     let vis0 = (tm.start / comp.duration.seconds()) as f32;
     let vis1 = (tm.t(graph_x1) / comp.duration.seconds()) as f32;
     let nav_vis =
         Rect::from_min_max(pos2(nav.min.x + nav.width() * vis0.clamp(0.0, 1.0), nav.min.y), pos2(nav.min.x + nav.width() * vis1.clamp(0.0, 1.0), nav.max.y));
-    p.rect_filled(nav_vis, 0.0, t.tl_nav_bar);
-    for x in [nav_vis.min.x, nav_vis.max.x] {
-        p.rect_filled(Rect::from_min_max(pos2(x - 3.0, nav.min.y - 1.0), pos2(x + 3.0, nav.max.y + 1.0)), 3.0, t.accent);
+    p.rect_filled(nav_vis, nav.height() / 2.0, t.pressed);
+    // The ends show as knobs once there is something out of sight, or under the pointer.
+    let zoomed = nav_vis.width() < nav.width() - 1.0;
+    if zoomed || ui.rect_contains_pointer(nav.expand(4.0)) {
+        let r = nav.height() / 2.0;
+        for x in [nav_vis.min.x + r, nav_vis.max.x - r] {
+            p.circle_filled(pos2(x, nav.center().y), r - 1.5, t.text_dim);
+        }
     }
     // The middle scrolls at the current zoom; each end is a handle that moves that side of the
     // visible span (pulled in: zoomed in; stretched to the whole track: the whole comp).
@@ -2423,8 +2419,8 @@ fn work_area_bar(app: &mut PulsoApp, ui: &mut egui::Ui, g: &mut Tl) {
     // blue begin / end handles; the cache bar runs under it. Dragging the bar moves the work
     // area, the handles move its ends; Shift snaps (#252).
     let (wa0, wa1) = (comp.work_area.0.seconds(), comp.work_area.1.seconds());
-    let wa = Rect::from_min_max(pos2(tm.x(wa0), wa_row.min.y + 3.0), pos2(tm.x(wa1), wa_row.max.y - 6.0));
-    p.with_clip_rect(wa_row).rect_filled(wa, 0.0, t.tl_work_area_bar);
+    let wa = Rect::from_min_max(pos2(tm.x(wa0), wa_row.min.y + 5.0), pos2(tm.x(wa1), wa_row.max.y - 9.0));
+    p.with_clip_rect(wa_row).rect_filled(wa, wa.height() / 2.0, t.pressed);
     let shift = ui.input(|i| i.modifiers.shift);
     let bar = wa.intersect(wa_row);
     let bresp = ui.interact(bar, egui::Id::unique("wa-bar"), Sense::click_and_drag());
@@ -2458,8 +2454,9 @@ fn work_area_bar(app: &mut PulsoApp, ui: &mut egui::Ui, g: &mut Tl) {
             Rect::from_min_max(pos2(hx - 1.0, wa.min.y), pos2(hx + 4.0, wa.max.y))
         } else {
             Rect::from_min_max(pos2(hx - 4.0, wa.min.y), pos2(hx + 1.0, wa.max.y))
-        };
-        p.rect_filled(handle, 2.0, t.accent);
+        }
+        .expand2(vec2(0.0, 1.0));
+        p.rect_filled(handle, 2.5, t.accent);
         let resp = ui.interact(hr, egui::Id::unique(("wa", set)), Sense::drag());
         app.auto.add(&format!("timeline.workArea.{set}"), hr, set);
         if resp.dragged() || resp.hovered() {
@@ -2665,12 +2662,11 @@ fn column_header_icons(app: &mut PulsoApp, g: &Tl) {
     let cw = &g.cw;
     let ch = Rect::from_min_max(pos2(rect.min.x, top + header_h), pos2(rect.max.x, top + header_h + colhdr_h));
     p.rect_filled(Rect::from_min_max(ch.min, pos2(graph_x0 - 1.0, ch.max.y)), 0.0, t.panel_bg);
-    p.line_segment([pos2(rect.min.x, ch.max.y), pos2(rect.max.x, ch.max.y)], Stroke::new(1.0, t.separator));
     let hy = ch.center().y;
     // Column headers scroll with the outline and never spill into the time ruler.
     let hp = p.with_clip_rect(Rect::from_min_max(ch.min, pos2(graph_x0 - 1.0, ch.max.y)));
-    let hic = |icon: Icon, x: f32| icons::paint(&hp, Rect::from_center_size(pos2(x, hy), vec2(12.0, 12.0)), icon, t.text_dim);
-    let htext = |x: f32, s: &str| hp.text(pos2(x, hy), Align2::LEFT_CENTER, crate::i18n::tr(s), Tokens::ui(11.0), t.text_dim);
+    let hic = |icon: Icon, x: f32| icons::paint(&hp, Rect::from_center_size(pos2(x, hy), vec2(12.0, 12.0)), icon, t.text_faint);
+    let htext = |x: f32, s: &str| hp.text(pos2(x, hy), Align2::LEFT_CENTER, crate::i18n::tr(s), Tokens::ui(11.0), t.text_faint);
     if vis.av {
         hic(Icon::Eye, cw.av + 10.0);
         hic(Icon::Speaker, cw.av + 28.0);
@@ -2681,7 +2677,7 @@ fn column_header_icons(app: &mut PulsoApp, g: &Tl) {
         htext(cw.keys + 6.0, "Keys");
     }
     if vis.label {
-        icons::paint(&hp, Rect::from_center_size(pos2(cw.label + 10.0, hy), vec2(10.0, 10.0)), Icon::Keyframe, t.text_dim);
+        icons::paint(&hp, Rect::from_center_size(pos2(cw.label + 10.0, hy), vec2(10.0, 10.0)), Icon::Keyframe, t.text_faint);
     }
     if vis.num {
         htext(cw.num + 6.0, "#");
@@ -2704,7 +2700,7 @@ fn column_header_icons(app: &mut PulsoApp, g: &Tl) {
         htext(cw.trkmat + 4.0, "Track Matte");
     }
     if vis.parent {
-        icons::paint(&hp, Rect::from_center_size(pos2(cw.parent + 10.0, hy), vec2(12.0, 12.0)), Icon::PickWhip, t.text_dim);
+        icons::paint(&hp, Rect::from_center_size(pos2(cw.parent + 10.0, hy), vec2(12.0, 12.0)), Icon::PickWhip, t.text_faint);
         htext(cw.parent + 20.0, "Parent & Link");
     }
     for (on, x, s) in [(vis.in_, cw.in_, "In"), (vis.out, cw.out, "Out"), (vis.duration, cw.duration, "Duration"), (vis.stretch, cw.stretch, "Stretch")] {
@@ -2831,6 +2827,15 @@ fn reveal_scroll(app: &mut PulsoApp, g: &Tl) {
         && let Some(i) = rows.iter().position(|r| matches!(r.kind, RowKind::Prop { uid: p } if p == uid))
     {
         app.ui.timeline.scroll_y = rows.iter().take(i).map(|r| row_height(r, rh)).sum();
+    } else if let Some(crate::state::ScrollTo::Rename { layer, group }) = scroll_to
+        && let Some(i) = rows.iter().position(|r| match r.kind {
+            RowKind::Layer => group.is_none() && r.layer.0 == layer,
+            RowKind::Group { uid, .. } => group == Some(uid),
+            _ => false,
+        })
+    {
+        let top: f32 = rows.iter().take(i).map(|r| row_height(r, rh)).sum();
+        app.ui.timeline.scroll_y = app.ui.timeline.scroll_y.min(top).max((top + rh - rows_rect.height()).max(0.0).min(top));
     }
 }
 
@@ -2901,10 +2906,18 @@ fn layer_row_background(g: &Rw, rc: &RowCtx<'_>) {
     let r = rc.r;
     let left = rc.left;
     let is_sel = rc.is_sel;
-    lp.rect_filled(left, 0.0, if is_sel { t.row_selected } else { t.row_alt });
-    gp.rect_filled(Rect::from_min_max(pos2(graph_x0, r.min.y), r.max), 0.0, if is_sel { t.tl_graph_selected } else { t.tl_bg });
-    lp.line_segment([pos2(rect.min.x, r.max.y - 0.5), pos2(graph_x0, r.max.y - 0.5)], Stroke::new(1.0, t.app_bg));
-    gp.line_segment([pos2(graph_x0, r.max.y - 0.5), pos2(r.max.x, r.max.y - 0.5)], Stroke::new(1.0, t.app_bg));
+    lp.rect_filled(left, 0.0, t.row);
+    gp.rect_filled(Rect::from_min_max(pos2(graph_x0, r.min.y), r.max), 0.0, t.tl_bg);
+    // The selected layer is one rounded band from its switches to the end of the time graph; the
+    // others have no edges, and the one under the pointer a hint of the same band.
+    if is_sel || rc.hovered {
+        let fill = if is_sel { t.tl_graph_selected } else { t.row.lerp_to_gamma(t.tl_graph_selected, 0.45) };
+        let band = Rect::from_min_max(pos2(rect.min.x + 6.0, r.min.y + 1.0), pos2(r.max.x + 20.0, r.max.y - 1.0));
+        for painter in [&lp, &gp] {
+            painter.rect_filled(band, 8.0, fill);
+        }
+        lp.rect_filled(Rect::from_min_max(pos2(left.max.x - 8.0, band.min.y), pos2(left.max.x + 1.0, band.max.y)), 0.0, fill);
+    }
 }
 
 /// The A/V feature switches (video, audio, solo, lock).
@@ -2914,7 +2927,6 @@ fn layer_av_switches(app: &mut PulsoApp, ui: &mut egui::Ui, g: &mut Rw, rc: &Row
     let comp = g.tl.comp.clone();
     let cw = &g.tl.cw;
     let actions = &mut g.tl.actions;
-    let lp = g.lp.clone();
     let selected = &g.selected;
     let layer = rc.layer;
     let r = rc.r;
@@ -2934,11 +2946,10 @@ fn layer_av_switches(app: &mut PulsoApp, ui: &mut egui::Ui, g: &mut Rw, rc: &Row
         if !applicable || !vis.av {
             continue;
         }
-        lp.rect_filled(br.shrink(0.5), 1.0, t.switch_well);
         layer_switch(
             ui,
             &t,
-            &SwitchSpec { row: r, br, icon, on, id: egui::Id::unique(("av", layer.id.0, i)), layer: layer.id.0, name, others: true },
+            &SwitchSpec { row: r, br, icon, on, lit: on, id: egui::Id::unique(("av", layer.id.0, i)), layer: layer.id.0, name, others: true },
             &comp,
             &app.session.project,
             selected,
@@ -2961,7 +2972,7 @@ fn layer_label_swatch(app: &mut PulsoApp, ui: &mut egui::Ui, g: &mut Rw, rc: &Ro
     // Label swatch.
     if vis.label {
         let lr = Rect::from_center_size(pos2(cw.label + 10.0, cy), vec2(12.0, 12.0));
-        lp.rect_filled(lr, 2.0, t.label(layer.label));
+        lp.circle_filled(lr.center(), 4.5, t.label(layer.label));
         let lresp = ui.interact(lr, egui::Id::unique(("label", layer.id.0)), Sense::click());
         app.auto.add(&format!("timeline.layer.{}.label", layer.id.0), lr, layer.label.name());
         // Click (or right-click) the swatch for the label menu (After Effects).
@@ -2985,7 +2996,7 @@ fn layer_number_and_cells(app: &mut PulsoApp, ui: &mut egui::Ui, g: &mut Rw, rc:
     let layer = rc.layer;
     let cy = rc.cy;
     if vis.num {
-        lp.text(pos2(cw.num + 13.0, cy), Align2::CENTER_CENTER, format!("{}", comp.index_of(layer.id).unwrap_or(0)), Tokens::ui(11.5), t.text_dim);
+        lp.text(pos2(cw.num + 13.0, cy), Align2::CENTER_CENTER, format!("{}", comp.index_of(layer.id).unwrap_or(0)), Tokens::ui(11.0), t.text_faint);
     }
     layer_cells(app, ui, &lp, cw, &comp, rc, &mut *actions);
 }
@@ -3073,18 +3084,14 @@ fn layer_name(app: &mut PulsoApp, ui: &mut egui::Ui, g: &mut Rw, rc: &RowCtx<'_>
             ctx.data_mut(|d| d.insert_temp(rename_id, (rl, buf)));
         }
     } else {
-        // The selected layer's name sits in a light cell with dark text.
-        let name_col = if is_sel { Color32::from_gray(0x16) } else { t.text };
-        if is_sel {
-            let g = lp.layout_no_wrap(display_name(app, layer), Tokens::ui(12.0), name_col);
-            let cell = Rect::from_min_max(
-                pos2(name_rect.min.x - 3.0, r.min.y + 1.0),
-                pos2((name_rect.min.x + g.size().x + 4.0).max(name_rect.max.x).min(name_rect.max.x + 2.0), r.max.y - 1.0),
-            );
-            lp.rect_filled(cell, 0.0, SELECTED_NAME_BG);
-        }
         let lpn = lp.with_clip_rect(name_rect.intersect(lp.clip_rect()));
-        lpn.text(pos2(name_rect.min.x, cy), Align2::LEFT_CENTER, display_name(app, layer), Tokens::ui(12.0), name_col);
+        lpn.text(
+            pos2(name_rect.min.x, cy),
+            Align2::LEFT_CENTER,
+            display_name(app, layer),
+            if is_sel { Tokens::medium(12.0) } else { Tokens::ui(12.0) },
+            t.text,
+        );
     }
 }
 
@@ -3132,7 +3139,6 @@ fn layer_switches(app: &mut PulsoApp, ui: &mut egui::Ui, g: &mut Rw, rc: &RowCtx
     let comp = g.tl.comp.clone();
     let cw = &g.tl.cw;
     let actions = &mut g.tl.actions;
-    let lp = g.lp.clone();
     let selected = &g.selected;
     let layer = rc.layer;
     let r = rc.r;
@@ -3153,11 +3159,13 @@ fn layer_switches(app: &mut PulsoApp, ui: &mut egui::Ui, g: &mut Rw, rc: &RowCtx
             continue;
         }
         let br = Rect::from_center_size(pos2(cw.switches + SW * i as f32 + SW / 2.0, cy), vec2(16.0, 16.0));
-        lp.rect_filled(br.shrink(1.0), 1.0, t.switch_well);
+        // Best quality is every layer's ordinary state: its mark shows on the row under the pointer,
+        // and Draft's always.
+        let lit = if name == "quality" { !on || rc.hovered } else { on };
         layer_switch(
             ui,
             &t,
-            &SwitchSpec { row: r, br, icon, on, id: egui::Id::unique(("sw", layer.id.0, i)), layer: layer.id.0, name, others: false },
+            &SwitchSpec { row: r, br, icon, on, lit, id: egui::Id::unique(("sw", layer.id.0, i)), layer: layer.id.0, name, others: false },
             &comp,
             &app.session.project,
             selected,
@@ -3177,7 +3185,8 @@ fn layer_mode_cell(app: &mut PulsoApp, ui: &mut egui::Ui, g: &mut Rw, rc: &RowCt
     let layer = rc.layer;
     let cy = rc.cy;
     let mr = Rect::from_min_size(pos2(cw.mode + 2.0, cy - 9.0), vec2(80.0, 18.0));
-    let mresp = widgets::dropdown(ui, mr, layer.blend_mode.label(), &t, egui::Id::unique(("mode", layer.id.0)));
+    let set = layer.blend_mode != BlendMode::Normal;
+    let mresp = widgets::dropdown_cell(ui, mr, crate::i18n::tr(layer.blend_mode.label()), set, None, &t, egui::Id::unique(("mode", layer.id.0)));
     app.auto.add(&format!("timeline.layer.{}.mode", layer.id.0), mr, "Mode");
     let pop = egui::Id::unique(("mode-pop", layer.id.0));
     if mresp.clicked() {
@@ -3240,7 +3249,7 @@ fn layer_matte_cell(app: &mut PulsoApp, ui: &mut egui::Ui, g: &mut Rw, rc: &RowC
     };
     // The cell is too narrow for the mode as well: it is in the tooltip and ticked in the menu.
     let tip = layer.track_matte.map(|m| format!("{label} · {}", crate::i18n::tr(m.kind.label())));
-    let tresp = widgets::dropdown_tip(ui, mr, &label, tip.as_deref(), &t, egui::Id::unique(("trkmat", layer.id.0)));
+    let tresp = widgets::dropdown_cell(ui, mr, &label, layer.track_matte.is_some(), tip.as_deref(), &t, egui::Id::unique(("trkmat", layer.id.0)));
     app.auto.add(&format!("timeline.layer.{}.trackMatte", layer.id.0), mr, "Track Matte");
     let pop = egui::Id::unique(("trk-pop", layer.id.0));
     if tresp.clicked() {
@@ -3301,7 +3310,7 @@ fn layer_parent_cell(app: &mut PulsoApp, ui: &mut egui::Ui, g: &mut Rw, rc: &Row
         .and_then(|p| comp.layer(p))
         .map(|l| format!("{}. {}", comp.index_of(l.id).unwrap_or(0), l.name))
         .unwrap_or_else(|| crate::i18n::tr("None").to_string());
-    let presp = widgets::dropdown_names(ui, pr_rect, &plabel, &t, egui::Id::unique(("parent", layer.id.0)));
+    let presp = widgets::dropdown_cell(ui, pr_rect, &plabel, layer.parent.is_some(), None, &t, egui::Id::unique(("parent", layer.id.0)));
     app.auto.add(&format!("timeline.layer.{}.parent", layer.id.0), pr_rect, "Parent");
     let pop = egui::Id::unique(("par-pop", layer.id.0));
     if presp.clicked() {
@@ -3333,13 +3342,10 @@ fn layer_bar_paint(g: &Rw, rc: &RowCtx<'_>) -> (Rect, Color32) {
     let is_sel = rc.is_sel;
     let x_in = tm.x(layer.in_point.seconds());
     let x_out = tm.x(layer.out_point.seconds());
-    let bar = Rect::from_min_max(pos2(x_in, r.min.y + 1.0), pos2(x_out, r.max.y - 1.0));
+    let bar = Rect::from_min_max(pos2(x_in, r.min.y + 3.0), pos2(x_out, r.max.y - 3.0));
     let lc = t.label(layer.label);
     let fill = bar_color(lc, is_sel);
-    gp.rect_filled(bar, 6.0, fill);
-    if is_sel {
-        gp.rect_stroke(bar, 6.0, Stroke::new(1.0, Color32::from_white_alpha(90)), StrokeKind::Inside);
-    }
+    gp.rect_filled(bar, bar.height() / 2.0, fill);
     (bar, lc)
 }
 
@@ -3580,7 +3586,6 @@ fn group_background(app: &mut PulsoApp, g: &Rw, rc: &RowCtx<'_>) -> String {
     let layer = rc.layer;
     let r = rc.r;
     let left = rc.left;
-    let ri = rc.ri;
     let RowKind::Group { uid, name, .. } = &rc.row.kind else { return String::new() };
     let group = layer.props.find_group(*uid);
     let shown = match group.and_then(|g| match &g.kind {
@@ -3593,17 +3598,7 @@ fn group_background(app: &mut PulsoApp, g: &Rw, rc: &RowCtx<'_>) -> String {
     // Selected groups (an effect, a mask, a shape group…) highlight like selected
     // property rows.
     let sel_group = app.session.state.selected_props.contains(&(layer.id, *uid));
-    lp.rect_filled(
-        left,
-        0.0,
-        if sel_group {
-            t.row_selected
-        } else if ri.is_multiple_of(2) {
-            t.row
-        } else {
-            t.row_alt
-        },
-    );
+    lp.rect_filled(left, 0.0, if sel_group { t.row_selected } else { t.row });
     gp.rect_filled(Rect::from_min_max(pos2(graph_x0, r.min.y), r.max), 0.0, t.tl_bg);
     // An effect's colour label (26.5): the same bar the Effect Controls header wears,
     // on the row's left edge.
@@ -3621,7 +3616,6 @@ fn group_switches(app: &mut PulsoApp, ui: &mut egui::Ui, g: &mut Rw, rc: &RowCtx
     let t = g.tl.t;
     let cw = &g.tl.cw;
     let actions = &mut g.tl.actions;
-    let lp = g.lp.clone();
     let ui_actions = &mut g.ui_actions;
     let layer = rc.layer;
     let cy = rc.cy;
@@ -3645,7 +3639,6 @@ fn group_switches(app: &mut PulsoApp, ui: &mut egui::Ui, g: &mut Rw, rc: &RowCtx
     if let Some(en) = eye {
         // A layer style's or shape item's eye switch in the A/V column, like AE.
         let er = Rect::from_center_size(pos2(cw.av + 10.0, cy), vec2(15.0, 15.0));
-        lp.rect_stroke(er.shrink(1.5), 2.0, Stroke::new(1.0, t.separator), StrokeKind::Inside);
         if widgets::icon_toggle(ui, er, Icon::Eye, *en, &t, egui::Id::unique(("geye", uid)), Sense::click()).clicked() {
             let style = layer.props.sub(pulso_engine::project::styles::GROUP).is_some_and(|s| s.find_group(*uid).is_some());
             actions.push(if style {
@@ -3806,9 +3799,8 @@ fn waveform_row(app: &mut PulsoApp, g: &Rw, rc: &RowCtx<'_>) {
     let r = rc.r;
     let left = rc.left;
     let cy = rc.cy;
-    let ri = rc.ri;
     let RowKind::Waveform { item, .. } = &rc.row.kind else { return };
-    lp.rect_filled(left, 0.0, if ri.is_multiple_of(2) { t.row } else { t.row_alt });
+    lp.rect_filled(left, 0.0, t.row);
     let indent = cw.name + 6.0 + 14.0 * row.depth as f32;
     lp.text(pos2(indent + 10.0, cy), Align2::LEFT_CENTER, crate::i18n::tr("Waveform"), Tokens::ui(12.0), t.text);
     let wr = Rect::from_min_max(pos2(graph_x0, r.min.y), r.max);
@@ -3840,20 +3832,9 @@ fn expr_controls(app: &mut PulsoApp, ui: &mut egui::Ui, g: &mut Rw, rc: &RowCtx<
     let layer = rc.layer;
     let left = rc.left;
     let cy = rc.cy;
-    let ri = rc.ri;
     let RowKind::Expr { uid, .. } = &rc.row.kind else { return };
     let sel_prop = app.session.state.selected_props.contains(&(layer.id, *uid));
-    lp.rect_filled(
-        left,
-        0.0,
-        if sel_prop {
-            t.row_selected
-        } else if ri.is_multiple_of(2) {
-            t.row
-        } else {
-            t.row_alt
-        },
-    );
+    lp.rect_filled(left, 0.0, if sel_prop { t.row_selected } else { t.row });
     let indent = cw.name + 6.0 + 14.0 * row.depth as f32;
     lp.text(pos2(indent + 12.0, cy), Align2::LEFT_CENTER, crate::i18n::tr("Expression:"), Tokens::ui(11.5), t.text_dim);
     lp.text(pos2(indent + 82.0, cy), Align2::LEFT_CENTER, crate::i18n::tr(&prop.name), Tokens::ui(11.5), t.text);
@@ -4031,22 +4012,11 @@ fn prop_background(app: &mut PulsoApp, g: &Rw, rc: &RowCtx<'_>, prop: &Property)
     let layer = rc.layer;
     let r = rc.r;
     let left = rc.left;
-    let ri = rc.ri;
     let uid = &prop.uid;
 
     app.auto.add(&format!("timeline.prop.{uid}.row"), r, &prop.name);
     let sel_prop = app.session.state.selected_props.contains(&(layer.id, *uid));
-    lp.rect_filled(
-        left,
-        0.0,
-        if sel_prop {
-            t.row_selected
-        } else if ri.is_multiple_of(2) {
-            t.row
-        } else {
-            t.row_alt
-        },
-    );
+    lp.rect_filled(left, 0.0, if sel_prop { t.row_selected } else { t.row });
     gp.rect_filled(Rect::from_min_max(pos2(graph_x0, r.min.y), r.max), 0.0, t.tl_bg);
 }
 
@@ -4849,15 +4819,10 @@ fn current_time_indicator(app: &mut PulsoApp, g: &Rw) {
     let p = g.tl.p.clone();
     let cx = tm.x(time.seconds());
     if cx >= graph_x0 && cx <= rect.max.x {
-        p.line_segment([pos2(cx, ruler.min.y + 12.0), pos2(cx, rows_rect.max.y)], Stroke::new(1.0, t.cti));
-        let head = vec![
-            pos2(cx - 6.0, ruler.min.y + 12.0),
-            pos2(cx + 6.0, ruler.min.y + 12.0),
-            pos2(cx + 6.0, ruler.max.y - 8.0),
-            pos2(cx, ruler.max.y - 2.0),
-            pos2(cx - 6.0, ruler.max.y - 8.0),
-        ];
-        p.add(egui::Shape::convex_polygon(head, t.cti, Stroke::NONE));
+        p.line_segment([pos2(cx, ruler.min.y + 12.0), pos2(cx, rows_rect.max.y)], Stroke::new(1.5, t.cti));
+        // A round-shouldered head over a line as thin as a frame.
+        let head = Rect::from_min_max(pos2(cx - 5.0, ruler.min.y + 10.0), pos2(cx + 5.0, ruler.max.y - 7.0));
+        p.rect_filled(head, 5.0, t.cti);
         app.auto.add("timeline.cti", Rect::from_center_size(pos2(cx, ruler.center().y), vec2(12.0, 20.0)), "Current time indicator");
     }
 }
@@ -4875,7 +4840,6 @@ fn footer_bar(app: &mut PulsoApp, ui: &mut egui::Ui, g: &Rw) -> Rect {
     let p = g.tl.p.clone();
     let footer = Rect::from_min_max(pos2(rect.min.x, rect.max.y - footer_h), rect.max);
     p.rect_filled(footer, 0.0, t.panel_bg);
-    p.line_segment([footer.left_top(), footer.right_top()], Stroke::new(1.0, t.separator));
     if overflow > 0.0 {
         // Outline scroll bar along the top of the footer, under the columns.
         let track = Rect::from_min_max(pos2(rect.min.x + 2.0, footer.min.y + 1.0), pos2(graph_x0 - 3.0, footer.min.y + 5.0));
@@ -5885,7 +5849,7 @@ fn vector_editor(app: &mut PulsoApp, ui: &mut egui::Ui, ve: &ValueEdit<'_>, acti
         }
         x = r.max.x + if d + 1 < n { 2.0 } else { 0.0 };
         if d + 1 < n {
-            p.text(pos2(x, at.y), Align2::LEFT_CENTER, ",", Tokens::ui(12.0), vt.hot_text);
+            p.text(pos2(x, at.y), Align2::LEFT_CENTER, ",", Tokens::ui(12.0), vt.value_text());
             x += 6.0;
         }
     }
@@ -5967,7 +5931,7 @@ fn enum_editor(app: &mut PulsoApp, ui: &mut egui::Ui, ve: &ValueEdit<'_>, action
             ve.set_step(actions, json!(value));
         }
     } else {
-        p.text(pos2(x, at.y), Align2::LEFT_CENTER, fmt_num(*i as f64, 0), Tokens::ui(12.0), t.for_value(prop.has_expression()).hot_text);
+        p.text(pos2(x, at.y), Align2::LEFT_CENTER, fmt_num(*i as f64, 0), Tokens::ui(12.0), t.for_value(prop.has_expression()).value_text());
     }
 }
 

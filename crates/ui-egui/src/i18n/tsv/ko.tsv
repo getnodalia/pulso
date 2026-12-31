@@ -730,6 +730,14 @@ EXR Compression: {}	EXR 압축: {}
 EXR Compression: {} (lossy)	EXR 압축: {} (손실)
 EXR Compression: {} (uncompressed at float)	EXR 압축: {} (float에서 무압축)
 Empty folder	빈 폴더
+Waveform ({})	파형 ({})
+Parade ({})	퍼레이드 ({})
+Vectorscope {}	벡터스코프 {}
+Clamp Signal	신호 제한
+Float	부동 소수점
+Folder	폴더
+Move time to preview time	시간을 미리보기 시간으로 이동
+{} / {} frames cached	{} / {} 프레임 캐시됨
 Enable Depth of Field	피사계 심도 사용
 Enable Expression	익스프레션 사용
 Enhance	향상
@@ -1583,7 +1591,6 @@ Label {} name	라벨 {} 이름
 Output file name template	출력 파일 이름 템플릿
 Output file: {}	출력 파일: {}
 Stroke width presets	스트로크 너비 프리셋
-Select an item to see its details	항목을 선택하면 세부 정보를 볼 수 있습니다
 A/V Features	A/V 기능
 Keys	키
 Layer Name	레이어 이름

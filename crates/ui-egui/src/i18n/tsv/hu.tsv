@@ -730,6 +730,14 @@ EXR Compression: {}	EXR-tömörítés: {}
 EXR Compression: {} (lossy)	EXR-tömörítés: {} (veszteséges)
 EXR Compression: {} (uncompressed at float)	EXR-tömörítés: {} (tömörítetlen, lebegőpontos)
 Empty folder	Üres mappa
+Waveform ({})	Hullámforma ({})
+Parade ({})	Parádé ({})
+Vectorscope {}	Vektorszkóp {}
+Clamp Signal	Jel korlátozása
+Float	Lebegő
+Folder	Mappa
+Move time to preview time	Idő áthelyezése az előnézet idejére
+{} / {} frames cached	{} / {} képkocka gyorsítótárazva
 Enable Depth of Field	Mélységélesség engedélyezése
 Enable Expression	Kifejezés engedélyezése
 Enhance	Javítás
@@ -1583,7 +1591,6 @@ Label {} name	{} címke neve
 Output file name template	Kimeneti fájlnév-sablon
 Output file: {}	Kimeneti fájl: {}
 Stroke width presets	Körvonal-vastagság előbeállításai
-Select an item to see its details	Válassz elemet a részletek megtekintéséhez
 A/V Features	A/V-funkciók
 Keys	Kulcskockák
 Layer Name	Rétegnév

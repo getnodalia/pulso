@@ -2,10 +2,11 @@
 
 use std::collections::BTreeMap;
 
+use nodalia_ui::docking::Action;
 use pulso_engine::config::ConfigStore;
 use serde::{Deserialize, Serialize};
 
-use crate::dock::{PanelKind, Workspace};
+use crate::dock::{Node, PanelKind, SplitSize, Workspace};
 use crate::state::UiState;
 
 mod legacy;
@@ -28,6 +29,30 @@ struct Snapshot {
     focused: PanelKind,
     maximized: Option<PanelKind>,
     saved_workspaces: BTreeMap<String, Workspace>,
+    /// Whether the layout was saved since the transport moved under the viewer; a file from
+    /// before has no such field, and its Default workspace loses the Preview frame once.
+    #[serde(default)]
+    transport_under_viewer: bool,
+}
+
+/// Default's Preview frame before the transport moved under the viewer: a tab strip of 30 points
+/// over 46 of controls.
+const OLD_PREVIEW_FRAME: f32 = 76.0;
+
+/// Close Default's old Preview frame, whose controls are now under the viewer. A layout the person
+/// made, or a frame they resized, stays as it is.
+fn close_old_preview_frame(dock: &mut Workspace) {
+    fn has_it(node: &Node<PanelKind>) -> bool {
+        let Node::Split { first, second, size, .. } = node else { return false };
+        let alone = |n: &Node<PanelKind>| matches!(n, Node::Tabs { panels, .. } if panels.as_slice() == [PanelKind::Preview]);
+        let properties = |n: &Node<PanelKind>| matches!(n, Node::Tabs { panels, .. } if panels.contains(&PanelKind::Properties));
+        (*size == SplitSize::FixedFirst(OLD_PREVIEW_FRAME) && alone(first) && properties(second)) || has_it(first) || has_it(second)
+    }
+    if dock.layout.root.as_ref().is_some_and(has_it)
+        && let Err(error) = dock.apply(Action::Close { panel: PanelKind::Preview }, crate::dock::permissions)
+    {
+        log::warn!("the old Preview frame stays: {error}");
+    }
 }
 
 impl Snapshot {
@@ -39,10 +64,18 @@ impl Snapshot {
             focused: ui.focused,
             maximized: ui.maximized,
             saved_workspaces: ui.saved_workspaces.clone(),
+            transport_under_viewer: true,
         }
     }
 
-    fn apply(self, ui: &mut UiState) {
+    fn apply(mut self, ui: &mut UiState) {
+        if !self.transport_under_viewer && self.workspace == "Default" {
+            close_old_preview_frame(&mut self.dock);
+            if self.focused == PanelKind::Preview {
+                self.focused = PanelKind::Composition;
+            }
+            self.maximized = self.maximized.filter(|p| *p != PanelKind::Preview);
+        }
         ui.workspace = self.workspace;
         ui.dock = self.dock;
         ui.focused = self.focused;

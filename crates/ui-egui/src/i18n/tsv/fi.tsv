@@ -730,6 +730,14 @@ EXR Compression: {}	EXR-pakkaus: {}
 EXR Compression: {} (lossy)	EXR-pakkaus: {} (häviöllinen)
 EXR Compression: {} (uncompressed at float)	EXR-pakkaus: {} (pakkaamaton float-muodossa)
 Empty folder	Tyhjä kansio
+Waveform ({})	Aaltomuoto ({})
+Parade ({})	Paraati ({})
+Vectorscope {}	Vektoriskooppi {}
+Clamp Signal	Rajaa signaali
+Float	Liukuluku
+Folder	Kansio
+Move time to preview time	Siirrä aika esikatselun aikaan
+{} / {} frames cached	{} / {} kuvaa välimuistissa
 Enable Depth of Field	Ota syväterävyysalue käyttöön
 Enable Expression	Ota lauseke käyttöön
 Enhance	Paranna
@@ -1583,7 +1591,6 @@ Label {} name	Tunnisteen {} nimi
 Output file name template	Tulostetiedoston nimimalli
 Output file: {}	Tulostetiedosto: {}
 Stroke width presets	Reunaviivan paksuuden esiasetukset
-Select an item to see its details	Valitse kohde nähdäksesi sen tiedot
 A/V Features	A/V-ominaisuudet
 Keys	Avainkehykset
 Layer Name	Kerroksen nimi

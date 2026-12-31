@@ -19,9 +19,15 @@ fn harness(width: f32, kind: ThemeKind) -> Harness<'static, PulsoApp> {
 fn harness_at_scale(width: f32, kind: ThemeKind, scale: f32) -> Harness<'static, PulsoApp> {
     let mut session = Session::default();
     session.execute("comp.new", json!({"name":"Geometry validation", "width":640, "height":360, "duration":4})).unwrap();
+    let mut has_fonts = false;
     let mut h = Harness::builder().with_size(vec2(width, 360.0)).with_pixels_per_point(scale).build_ui_state(
-        |ui, app: &mut PulsoApp| {
+        move |ui, app: &mut PulsoApp| {
             app.auto.begin_frame();
+            // The app's fonts reach the frame after the one that installs them.
+            if !std::mem::replace(&mut has_fonts, true) {
+                theme::install(ui.ctx(), &app.tokens, "en");
+                return;
+            }
             *app.frames.last_ms.lock().unwrap() = 0.0;
             viewer::show(app, ui, ui.max_rect());
         },
@@ -74,7 +80,7 @@ fn active_breadcrumb_text_contrasts_with_its_actual_painted_background() {
                 .iter()
                 .rev()
                 .find_map(|s| match &s.shape {
-                    Shape::Rect(r) if r.rect.height() == 18.0 && r.rect.contains(text.visual_bounding_rect().center()) => Some(r.fill),
+                    Shape::Rect(r) if r.rect.height() == 18.0 && r.fill.a() > 0 && r.rect.contains(text.visual_bounding_rect().center()) => Some(r.fill),
                     _ => None,
                 })
                 .unwrap();
@@ -94,7 +100,7 @@ fn active_breadcrumb_text_contrasts_with_its_actual_painted_background() {
 #[test]
 fn compact_control_row_scrolls_and_preserves_interactions() {
     let mut h = harness(300.0, ThemeKind::Light);
-    assert!(rect(&h, "viewer.timecode").right() > 300.0);
+    assert!(rect(&h, "viewer.showSnapshot").right() > 300.0);
     h.event(Event::PointerMoved(pos2(150.0, 345.0)));
     h.event(Event::MouseWheel {
         unit: egui::MouseWheelUnit::Point,
@@ -104,9 +110,9 @@ fn compact_control_row_scrolls_and_preserves_interactions() {
         source: egui::MouseWheelSource::Wheel,
     });
     h.run_steps(30);
-    let timecode = rect(&h, "viewer.timecode");
+    let last = rect(&h, "viewer.showSnapshot");
     let row = rect(&h, "viewer.controls");
-    assert!(timecode.left() >= row.left() && timecode.right() <= row.right(), "last viewer control must scroll into view: {timecode:?}");
+    assert!(last.left() >= row.left() && last.right() <= row.right(), "last viewer control must scroll into view: {last:?}");
     let exposure = rect(&h, "viewer.resetExposure");
     assert!(exposure.left() >= row.left() && exposure.right() <= row.right());
     h.state_mut().session.execute("view.exposure", json!({"stops":2.0})).unwrap();
@@ -143,7 +149,7 @@ fn compact_control_row_scrolls_and_preserves_interactions() {
     h.run_steps(3);
     assert!(!h.state().session.state.viewer.show_snapshot, "releasing the snapshot control must return to the current frame");
 
-    // Fast Previews sits beside the resolution control, so the row that scrolled to the timecode has
+    // Fast Previews sits beside the resolution control, so the row that scrolled to its end has
     // to scroll back before its menu is reachable.
     h.event(Event::MouseWheel {
         unit: egui::MouseWheelUnit::Point,
@@ -177,7 +183,7 @@ fn click_control(h: &mut Harness<'_, PulsoApp>, id: &str) {
 #[test]
 fn tab_traversal_reveals_the_last_control() {
     let mut h = harness(300.0, ThemeKind::Dark);
-    let last = egui::Id::unique("vw-timecode");
+    let last = egui::Id::unique(("vw-btn", "showSnapshot"));
     for _ in 0..80 {
         h.key_press(egui::Key::Tab);
         h.run_steps(3);
@@ -185,14 +191,14 @@ fn tab_traversal_reveals_the_last_control() {
             break;
         }
     }
-    assert_eq!(h.ctx.memory(|memory| memory.focused()), Some(last), "Tab must reach the actual timecode control");
+    assert_eq!(h.ctx.memory(|memory| memory.focused()), Some(last), "Tab must reach the actual last control");
     h.run_steps(12);
     let response = h.ctx.read_response(last).unwrap();
     let row = rect(&h, "viewer.controls");
     assert!(response.rect.left() >= row.left() && response.rect.right() <= row.right(), "focused control must be visible: {:?}", response.rect);
     assert!(
         h.output().shapes.iter().any(|shape| matches!(&shape.shape, Shape::Rect(rect)
-        if rect.rect == response.rect.shrink(1.0) && rect.stroke.color == h.state().tokens.focus)),
+        if rect.rect == response.rect.shrink(1.0) && rect.stroke.color == h.state().tokens.text)),
         "focused control must have a visible outline"
     );
 }

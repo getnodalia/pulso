@@ -199,13 +199,10 @@ pub fn show(app: &mut PulsoApp, ui: &mut egui::Ui, rect: Rect) {
     let bp = p.with_clip_rect(body);
     let fx: Vec<PropGroup> = layer.effects().map(|f| f.groups().cloned().collect()).unwrap_or_default();
     if fx.is_empty() {
-        bp.text(
-            pos2(body.center().x, body.min.y + 40.0),
-            Align2::CENTER_CENTER,
-            crate::i18n::tr("No effects. Drag one from Effects & Presets."),
-            Tokens::ui(12.0),
-            t.text_faint,
-        );
+        let hint = crate::i18n::tr("No effects. Drag one from Effects & Presets.").to_string();
+        let mut job = egui::text::LayoutJob::simple(hint, Tokens::ui(12.0), t.text_faint, (body.width() - 32.0).max(0.0));
+        job.halign = egui::Align::Center;
+        bp.galley(pos2(body.center().x, body.min.y + 32.0), bp.layout_job(job), t.text_faint);
     }
     // Clicking empty space deselects the effects.
     let bg = ui.interact(body, egui::Id::unique("ec-bg"), Sense::click());

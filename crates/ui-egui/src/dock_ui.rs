@@ -7,7 +7,7 @@
 //! share one route.
 
 use crate::state::UiState;
-use egui::{Rect, Sense, Stroke, StrokeKind, pos2, vec2};
+use egui::{Rect, Sense, pos2, vec2};
 use nodalia_ui::docking::{
     Action, Divider, DockArea, DockCommand, DockContent, DockError, DockEvent, DockStyle, FloatSpace, Floating, Hit, Node, ResizeEdge, UiDock,
 };
@@ -316,7 +316,7 @@ impl PulsoApp {
     }
 
     /// Tab labels that name what the panel shows, as After Effects does: "Composition Intro",
-    /// "Effect Controls Title", "Properties: Title" (the Timeline's tabs are its comps, see
+    /// "Effect Controls Title" (Properties says it in its heading; the Timeline's tabs are its comps, see
     /// [`Self::tab_docs`]).
     fn tab_titles(&self) -> Vec<(PanelKind, String)> {
         let mut out = Vec::new();
@@ -335,7 +335,6 @@ impl PulsoApp {
         let Some(comp) = self.session.active_comp() else { return out };
         if let Some(l) = self.session.state.selected_layers.first().and_then(|id| comp.layer(*id)) {
             out.push((PanelKind::EffectControls, format!("{} {}", crate::i18n::command_label("window.panel", "Effect Controls"), l.name)));
-            out.push((PanelKind::Properties, format!("{}: {}", crate::i18n::command_label("window.panel", "Properties"), l.name)));
         }
         out
     }
@@ -466,7 +465,17 @@ impl PulsoApp {
             ime,
         };
         let mut output = area.show_content(&mut child, &layout, &style, &mut content);
-        let EffectContent { doc_actions, locks, menu, bodies, ime, .. } = content;
+        let EffectContent { doc_actions, locks, menu, bodies, ime, titles, swatches, .. } = content;
+        // The islands are fills with no line around them.
+        let frames = child.painter().with_clip_rect(body);
+        for (panel, r) in &bodies {
+            let group = Rect::from_min_max(egui::pos2(r.min.x, r.min.y - t.tab_h), r.max);
+            if self.ui.dock.is_docked(*panel) {
+                frames.rect_stroke(group, 0.0, egui::Stroke::new(1.5, t.panel_bg), egui::StrokeKind::Inside);
+            }
+        }
+        // Before the corners are cut: a tab's square cover reaches its island's corner.
+        self.paint_tab_titles(&ctx, &child, body, &titles, &swatches);
         // Nodalia's islands: each docked group, its tab strip included, with rounded corners cut
         // into the window colour around it. Floating windows keep their own frames.
         let corners = ctx.layer_painter(child.layer_id()).with_clip_rect(body);
@@ -533,6 +542,50 @@ impl PulsoApp {
         let hits = DockArea::<PanelKind>::hit_rects(&ctx, area_id());
         self.register_dock_hits(&hits);
         panels::panel_menu_popup(self, ui);
+    }
+
+    /// The shown tab of each docked group as the island's title, the others quiet beside it with a
+    /// capsule under the pointer. The title of the panel that takes the keyboard is the brightest.
+    fn paint_tab_titles(&self, ctx: &egui::Context, ui: &egui::Ui, body: Rect, titles: &[(PanelKind, String)], swatches: &[(PanelKind, egui::Color32)]) {
+        let t = &self.tokens;
+        let hits = DockArea::<PanelKind>::hit_rects(ctx, area_id());
+        let pointer = ui.input(|i| i.pointer.hover_pos()).filter(|pos| ctx.layer_id_at(*pos).is_none_or(|layer| layer == ui.layer_id()));
+        let painter = ui.painter().with_clip_rect(body);
+        let tabs: Vec<(PanelKind, Rect)> = hits
+            .iter()
+            .filter_map(|(hit, rect)| match hit {
+                Hit::Tab(panel) if self.ui.dock.is_docked(*panel) && body.contains_rect(*rect) => Some((*panel, *rect)),
+                _ => None,
+            })
+            .collect();
+        // every cover first: a shifted name reaches into the next tab's rect
+        for (_, rect) in &tabs {
+            painter.rect_filled(*rect, 0.0, t.panel_bg);
+        }
+        for (panel, rect) in &tabs {
+            let shown = self.ui.dock.is_visible(*panel);
+            let at = rect.translate(vec2(TAB_INSET, 0.0));
+            if !shown && pointer.is_some_and(|pos| rect.contains(pos)) {
+                let pill = at.shrink2(vec2(2.0, 8.0));
+                painter.rect_filled(pill, pill.height() / 2.0, t.hover);
+            }
+            let title = titles.iter().find(|(p, _)| p == panel).map_or_else(|| panel_name(*panel), |(_, title)| title.clone());
+            let color = match (shown, self.ui.focused == *panel) {
+                (true, true) => t.tab_text_active,
+                (true, false) => t.tab_text_active.lerp_to_gamma(t.tab_text, 0.3),
+                _ => t.tab_text,
+            };
+            let font = title_font(shown);
+            let mut x = at.left() + TAB_PAD;
+            if let Some((_, swatch)) = swatches.iter().find(|(p, _)| p == panel) {
+                painter.circle_filled(egui::pos2(x + 4.0, rect.center().y), 4.0, *swatch);
+                x += DOT;
+            }
+            let mut job = egui::text::LayoutJob::simple_singleline(title, font, color);
+            job.wrap = egui::text::TextWrapping::truncate_at_width((at.right() - 4.0 - x).max(0.0));
+            let galley = painter.layout_job(job);
+            painter.galley(egui::pos2(x, rect.center().y - galley.size().y / 2.0), galley, color);
+        }
     }
 
     /// Keys and dropped files that reach a floating panel's own OS window go to the main
@@ -613,9 +666,23 @@ impl PulsoApp {
     }
 }
 
+/// How far the tab names sit from where the dock area lays them out: with the padding around a name,
+/// the title starts at the 16-point margin of what is under it.
+const TAB_INSET: f32 = 4.0;
+/// The room a name has at each side of its tab.
+const TAB_PAD: f32 = 12.0;
+
+/// The label dot before a tab's name, in points.
+const DOT: f32 = 14.0;
+
 /// A split path as `a`/`b` per level (first/second child).
 fn path_id(path: &[bool]) -> String {
     path.iter().map(|second| if *second { 'b' } else { 'a' }).collect()
+}
+
+/// The shown panel's name is its island's title; the names beside it are smaller.
+fn title_font(shown: bool) -> egui::FontId {
+    if shown { Tokens::semibold(14.0) } else { Tokens::ui(12.5) }
 }
 
 /// After Effects' window is all frames: drops on all four window edges, Ctrl/Cmd-drag undocks,
@@ -636,6 +703,8 @@ fn dock_style(ui: &egui::Ui, t: &Tokens) -> DockStyle {
     style.float_group_label = "Undock Frame".into();
     style.close_group_label = "Close Frame".into();
     style.tab_height = t.tab_h;
+    // names stay readable: the tabs with no room for that wait in the strip's menu
+    style.min_tab_width = 116.0;
     style.gap = t.gap;
     style.background = t.panel_bg;
     style.tab_background = t.panel_bg;
@@ -644,8 +713,18 @@ fn dock_style(ui: &egui::Ui, t: &Tokens) -> DockStyle {
     style.text = t.tab_text_active;
     style.inactive_text = t.tab_text;
     style.accent = t.focus;
-    style.font = Tokens::ui(12.0);
+    // the width of a tab is that of its name as the island's title
+    style.font = Tokens::semibold(14.0);
     style
+}
+
+/// A panel's name in the interface language. The Window menu names most panels; `Markers` is only in
+/// the panel catalog, and the two panels in neither (`History`, `ScriptUI Panel`) keep their English
+/// names.
+fn panel_name(panel: PanelKind) -> String {
+    let title = panel.title();
+    let listed = crate::i18n::command_label("window.panel", title);
+    if listed == title { crate::i18n::tr(title).to_string() } else { listed.to_string() }
 }
 
 /// Panels with a viewer lock: the Composition viewers and the Timeline keep their comp while
@@ -816,7 +895,6 @@ impl EffectContent<'_> {
 
 impl DockContent<PanelKind> for EffectContent<'_> {
     fn body(&mut self, ui: &mut egui::Ui, panel: &PanelKind) {
-        let t = self.tokens;
         let rect = ui.max_rect();
         self.bodies.push((*panel, rect));
         // A floating panel's OS window is a pass of its own: its text IME descriptor is set up
@@ -838,26 +916,22 @@ impl DockContent<PanelKind> for EffectContent<'_> {
         }
         // The body fills its frame; allocating it lets a floated panel keep its full size.
         ui.allocate_rect(rect, Sense::hover());
-        // Painted after the body so child backgrounds cannot hide the focus outline.
-        if self.app.ui.focused == *panel {
-            ui.painter().rect_stroke(rect, 0.0, Stroke::new(1.0, t.focus), StrokeKind::Inside);
-        }
     }
 
     fn logical_label(&self, panel: &PanelKind) -> String {
-        let title = panel.title();
-        // The Window menu names most panels; `Markers` is only in the panel catalog, and the two
-        // panels in neither (`History`, `ScriptUI Panel`) keep their English names.
-        let listed = crate::i18n::command_label("window.panel", title);
-        if listed == title { crate::i18n::tr(title).to_string() } else { listed.to_string() }
+        panel_name(*panel)
     }
 
     /// The tab names what the panel shows ("Composition Intro"), after the label swatch of its
     /// comp or layer. With comps open, the Timeline's own tab is just "Timeline"; each comp has a
     /// tab of its own after the group's panel tabs.
-    fn label(&mut self, _ui: &egui::Ui, panel: &PanelKind, logical: &str, font: &egui::FontId, color: egui::Color32) -> egui::WidgetText {
+    fn label(&mut self, _ui: &egui::Ui, panel: &PanelKind, logical: &str, _font: &egui::FontId, color: egui::Color32) -> egui::WidgetText {
+        // Measured as `paint_tab_titles` writes it.
+        let font = title_font(self.app.ui.dock.is_visible(*panel));
         let title = self.titles.iter().find(|(p, _)| p == panel).map_or(logical, |(_, s)| s.as_str());
-        let Some((_, swatch)) = self.swatches.iter().find(|(p, _)| p == panel) else { return title.into() };
+        let Some((_, swatch)) = self.swatches.iter().find(|(p, _)| p == panel) else {
+            return egui::text::LayoutJob::simple_singleline(title.to_owned(), font, color).into();
+        };
         let mut job = egui::text::LayoutJob::default();
         job.append("■ ", 0.0, egui::TextFormat::simple(font.clone(), *swatch));
         job.append(title, 0.0, egui::TextFormat::simple(font.clone(), color));
@@ -897,7 +971,7 @@ impl DockContent<PanelKind> for EffectContent<'_> {
         if !self.has_doc_tabs(panels) {
             return 0.0;
         }
-        dock::doc_widths(&self.ctx, &self.docs, &self.style.font).iter().sum()
+        dock::doc_widths(&self.ctx, &self.docs).iter().sum()
     }
 
     /// The Timeline's comp tabs, after its group's panel tabs whichever panel is shown.
