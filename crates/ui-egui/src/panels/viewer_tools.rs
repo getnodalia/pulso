@@ -840,11 +840,13 @@ fn bottom_bar_contents(app: &mut PulsoApp, ui: &mut egui::Ui, bar: Rect, zoom: f
     x = r.max.x + 4.0;
 
     // Resolution / down-sample factor.
-    let r = Rect::from_min_size(pos2(x, cy - 10.0), vec2(84.0, 20.0));
     let scale = app.viewer_scale(zoom, ppp);
     let res = app.viewer_res();
-    let response = widgets::dropdown(ui, r, &resolution_label(res, scale), &t, egui::Id::unique("vw-res"))
-        .on_hover_text(crate::i18n::tr("Resolution/Down Sample Factor Popup"));
+    // as wide as the name needs: "(Completa)" is longer than "(Full)"
+    let label = resolution_label(res, scale);
+    let name_w = ui.painter().layout_no_wrap(label.clone(), Tokens::ui(12.0), t.text).size().x;
+    let r = Rect::from_min_size(pos2(x, cy - 10.0), vec2((name_w + 34.0).max(84.0), 20.0));
+    let response = widgets::dropdown(ui, r, &label, &t, egui::Id::unique("vw-res")).on_hover_text(crate::i18n::tr("Resolution/Down Sample Factor Popup"));
     if response.clicked() {
         toggle_popup(ui, "vw-res-pop");
     }
