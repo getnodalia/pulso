@@ -9,6 +9,7 @@ use egui::{Align2, Color32, Rect, Sense, Stroke, StrokeKind, pos2, vec2};
 use serde_json::json;
 
 use crate::PulsoApp;
+use crate::dock::{PanelKind, WorkspaceExt as _};
 use crate::icons::Icon;
 use crate::state::Tool;
 use crate::theme::Tokens;
@@ -49,10 +50,74 @@ pub fn show(app: &mut PulsoApp, ui: &mut egui::Ui, rect: Rect) {
             crate::theme::ISLAND_GAP + 2.0
         };
     let x = menu_and_home(app, ui, &p, x, cy);
-    let x = tool_slots(app, ui, &p, x, cy);
-    let x = tool_options_bar(app, ui, &p, x + 10.0, cy);
-    let x = snapping_toggle(app, ui, &p, x, cy);
+    // The tools, in a row of their own under the bar. Laid out first, so Tab reaches them
+    // right after Home.
+    let tools = Rect::from_min_size(pos2(rect.min.x, rect.max.y), vec2(rect.width(), TOOLS_HEIGHT));
+    ui.painter().rect_filled(tools, 0.0, t.app_bg);
+    tools_row(app, ui, tools);
+    let x = screens(app, ui, &p, rect, x, cy);
     right_side(app, ui, &p, rect, x, cy);
+}
+
+/// The height of the tools row under the bar.
+pub const TOOLS_HEIGHT: f32 = 40.0;
+
+/// The tools, the active tool's options and Snapping, in a capsule centred in `rect`.
+fn tools_row(app: &mut PulsoApp, ui: &mut egui::Ui, rect: Rect) {
+    let t = app.tokens;
+    let mut child = ui.new_child(egui::UiBuilder::new().id_salt("tools-row").max_rect(rect));
+    child.set_clip_rect(rect.intersect(ui.clip_rect()));
+    let p = child.painter().clone();
+    let cy = rect.center().y;
+    // Centred on the tools and Snapping, which never change width, so a tool never moves when
+    // the active tool's options appear after it.
+    let slots: f32 = (0..Tool::SLOTS.len()).map(|i| if slot_ends_group(i) { 38.0 } else { 28.0 }).sum();
+    let fixed = slots + 10.0 + snapping_width(&p, &t);
+    let start = rect.min.x + ((rect.width() - fixed) * 0.5).max(6.0);
+    let behind = p.add(egui::Shape::Noop);
+    let x = tool_slots(app, &mut child, &p, start, cy);
+    let x = tool_options_bar(app, &mut child, &p, x + 10.0, cy);
+    let x = snapping_toggle(app, &mut child, &p, x, cy);
+    let capsule = Rect::from_min_max(pos2(start - 6.0, cy - 17.0), pos2(x + snapping_width(&p, &t) + 6.0, cy + 17.0));
+    p.set(behind, egui::Shape::rect_filled(capsule, 17.0, t.panel_bg));
+}
+
+/// The four screens, each a built-in workspace (the last with the Render Queue in front).
+const SCREENS: [(&str, &str); 4] = [("Default", "Composition"), ("Animation", "Animation"), ("Color", "Color"), ("Default", "Render Queue")];
+
+/// The screen switcher in the middle of the bar; returns the x where it ends.
+fn screens(app: &mut PulsoApp, ui: &mut egui::Ui, p: &egui::Painter, rect: Rect, left: f32, cy: f32) -> f32 {
+    let t = app.tokens;
+    let font = Tokens::ui(13.0);
+    let labels: Vec<String> = SCREENS.iter().map(|(_, l)| tr(l).to_string()).collect();
+    let widths: Vec<f32> = labels.iter().map(|l| p.layout_no_wrap(l.clone(), font.clone(), t.text).size().x + 26.0).collect();
+    let total = widths.iter().sum::<f32>() + 6.0;
+    let start = (rect.center().x - total * 0.5).max(left + 8.0);
+    p.rect_filled(Rect::from_min_size(pos2(start, cy - 16.0), vec2(total, 32.0)), 16.0, t.panel_bg);
+    let queue = app.ui.dock.is_visible(PanelKind::RenderQueue);
+    let mut x = start + 3.0;
+    for (i, ((workspace, _), (label, w))) in SCREENS.iter().zip(labels.iter().zip(&widths)).enumerate() {
+        let r = Rect::from_min_size(pos2(x, cy - 13.0), vec2(*w, 26.0));
+        x += w;
+        let on = app.ui.workspace == *workspace && (*workspace != "Default" || (i == 3) == queue);
+        let resp = ui.interact(r, egui::Id::unique(("screen", i)), egui::Sense::click());
+        app.auto.add(&format!("header.screen.{i}"), r, label);
+        resp.widget_info(|| egui::WidgetInfo::selected(egui::Role::Button, true, on, label.as_str()));
+        if on {
+            p.rect_filled(r, 13.0, t.text);
+        } else if resp.hovered() || resp.has_focus() {
+            p.rect_filled(r, 13.0, t.separator);
+        }
+        let colour = if on { t.app_bg } else { t.text };
+        p.text(r.center(), egui::Align2::CENTER_CENTER, label, font.clone(), colour);
+        if resp.clicked() {
+            app.set_workspace(workspace);
+            if *workspace == "Default" {
+                app.show_panel(if i == 3 { PanelKind::RenderQueue } else { PanelKind::Timeline });
+            }
+        }
+    }
+    x + 3.0
 }
 
 /// A 28 pt icon button of the bar: Nodalia's icon `icon`, a rounded fill under the pointer and
@@ -124,6 +189,11 @@ fn menu_and_home(app: &mut PulsoApp, ui: &mut egui::Ui, p: &egui::Painter, mut x
     x + 6.0
 }
 
+/// A separator follows these tool slots (after the camera tools, pan-behind and so on).
+fn slot_ends_group(slot: usize) -> bool {
+    matches!(slot, 2 | 5 | 7 | 10 | 13)
+}
+
 /// The tool slots (with group separators after camera tools and pan-behind); returns the x after them.
 fn tool_slots(app: &mut PulsoApp, ui: &mut egui::Ui, p: &egui::Painter, mut x: f32, cy: f32) -> f32 {
     let t = app.tokens;
@@ -135,7 +205,7 @@ fn tool_slots(app: &mut PulsoApp, ui: &mut egui::Ui, p: &egui::Painter, mut x: f
         let r = Rect::from_min_size(pos2(x, cy - 13.0), vec2(26.0, 26.0));
         tool_slot(app, ui, p, si, slot, r, held_id);
         x += 28.0;
-        if matches!(si, 2 | 5 | 7 | 10 | 13) {
+        if slot_ends_group(si) {
             x += 4.0;
             p.line_segment([pos2(x, cy - 10.0), pos2(x, cy + 10.0)], Stroke::new(1.0, t.separator));
             x += 6.0;
@@ -329,6 +399,11 @@ fn tool_options_bar(app: &mut PulsoApp, ui: &mut egui::Ui, p: &egui::Painter, mu
         x = roto_options(app, ui, p, x, cy);
     }
     x
+}
+
+/// The width of Snapping's checkbox, label and options arrow.
+fn snapping_width(p: &egui::Painter, t: &Tokens) -> f32 {
+    p.layout_no_wrap(tr("Snapping").to_string(), Tokens::ui(13.0), t.text).size().x + 48.0
 }
 
 /// The Snapping checkbox, its label and options menu; returns the x where it started.

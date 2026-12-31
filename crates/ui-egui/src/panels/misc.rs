@@ -15,6 +15,16 @@ pub fn placeholder(app: &mut PulsoApp, ui: &mut egui::Ui, rect: Rect, p: PanelKi
     ui.painter().text(rect.center(), Align2::CENTER_CENTER, tr_args("{} — coming soon", &[&name]), Tokens::ui(12.0), t.text_faint);
 }
 
+/// One transport button; play stands out as a solid disc.
+fn transport_button(app: &PulsoApp, ui: &mut egui::Ui, r: Rect, icon: Icon, cmd: &str) -> egui::Response {
+    let id = egui::Id::unique(("pv", cmd));
+    if cmd == "playback.toggle" {
+        widgets::play_button(ui, r, icon, app.playback.playing, &app.tokens, id)
+    } else {
+        widgets::icon_button(ui, r, icon, false, &app.tokens, id)
+    }
+}
+
 /// Preview panel: transport controls, the shortcut whose options are shown, and that
 /// shortcut's options (each Preview shortcut keeps its own; see `pulso_engine::preview`).
 /// Every change runs `playback.settings.set`.
@@ -42,10 +52,7 @@ pub fn preview(app: &mut PulsoApp, ui: &mut egui::Ui, rect: Rect) {
     for (icon, cmd, tip) in buttons {
         let r = Rect::from_min_size(pos2(x, y), vec2(bw, 28.0));
         let icon = if cmd == "playback.toggle" && app.playback.playing { Icon::Pause } else { icon };
-        if widgets::icon_button(ui, r, icon, cmd == "playback.toggle" && app.playback.playing, &t, egui::Id::unique(("pv", cmd)))
-            .on_hover_text(tr(tip))
-            .clicked()
-        {
+        if transport_button(app, ui, r, icon, cmd).on_hover_text(tr(tip)).clicked() {
             // The play button plays with the options of the shortcut shown below.
             let params = if cmd == "playback.toggle" { json!({"shortcut": current.id()}) } else { json!({}) };
             let _ = crate::menus::invoke(app, &ctx, cmd, params);

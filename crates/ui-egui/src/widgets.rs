@@ -305,6 +305,19 @@ pub fn icon_button(ui: &mut Ui, rect: Rect, icon: Icon, active: bool, t: &Tokens
     resp
 }
 
+/// Play or pause: a solid disc, the one control that stands out in the transport.
+pub fn play_button(ui: &mut Ui, rect: Rect, icon: Icon, playing: bool, t: &Tokens, id: egui::Id) -> Response {
+    let resp = ui.interact(rect, id, Sense::click());
+    resp.widget_info(|| egui::WidgetInfo::selected(egui::Role::Button, ui.is_enabled(), playing, ""));
+    let radius = rect.width().max(rect.height()) * 0.5 + 1.0;
+    let disc = if resp.hovered() { t.text.gamma_multiply(0.85) } else { t.text };
+    ui.painter().circle_filled(rect.center(), radius, disc);
+    icons::paint(ui.painter(), rect.shrink(rect.width() * 0.24), icon, t.app_bg);
+    crate::a11y::role(&resp, egui::accesskit::Role::Button);
+    focus_outline(ui, &resp, t);
+    resp
+}
+
 /// Keep keyboard focus visible on custom-painted controls, including their active state.
 pub fn focus_outline(ui: &Ui, response: &Response, t: &Tokens) {
     if response.has_focus() {

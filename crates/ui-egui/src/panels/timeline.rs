@@ -3336,9 +3336,9 @@ fn layer_bar_paint(g: &Rw, rc: &RowCtx<'_>) -> (Rect, Color32) {
     let bar = Rect::from_min_max(pos2(x_in, r.min.y + 1.0), pos2(x_out, r.max.y - 1.0));
     let lc = t.label(layer.label);
     let fill = bar_color(lc, is_sel);
-    gp.rect_filled(bar, 0.0, fill);
+    gp.rect_filled(bar, 6.0, fill);
     if is_sel {
-        gp.rect_stroke(bar, 0.0, Stroke::new(1.0, Color32::from_white_alpha(90)), StrokeKind::Inside);
+        gp.rect_stroke(bar, 6.0, Stroke::new(1.0, Color32::from_white_alpha(90)), StrokeKind::Inside);
     }
     (bar, lc)
 }
