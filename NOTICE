@@ -14,6 +14,9 @@ list (author, source, license) is in ATTRIBUTION.md.
 
 Bundled fonts
 
+The interface is drawn in Nodalia Arco and Nodalia Arco Mono, compiled in by nodalia-design's
+nodalia-arco crate.
+
 EffectCraft embeds Inter, Noto Serif, JetBrains Mono and Noto Sans Symbols 2 from
 assets/fonts/. The pinned egui dependency (epaint_default_fonts, revision
 6d518fc799681571963842f95b55a6b68431b15a) additionally embeds Ubuntu Light, Hack,
@@ -60,11 +63,12 @@ SOFTWARE.
 
 SIL Open Font License 1.1
 
-Applies to Inter (assets/fonts/Inter-*.ttf), Noto Serif (assets/fonts/NotoSerif-Regular.ttf),
+Applies to Nodalia Arco, Nodalia Arco Mono, Inter (assets/fonts/Inter-*.ttf), Noto Serif (assets/fonts/NotoSerif-Regular.ttf),
 JetBrains Mono (assets/fonts/JetBrainsMono-Regular.ttf), Noto Sans Symbols 2
 (assets/fonts/NotoSansSymbols2-Regular.ttf) and Noto Emoji (NotoEmoji-Regular.ttf).
 Copyright notices:
 
+Copyright 2026 The Nodalia Project Authors (https://github.com/getnodalia/foundation)
 Copyright (c) 2016 The Inter Project Authors (https://github.com/rsms/inter)
 Copyright 2022 The Noto Project Authors (https://github.com/notofonts/latin-greek-cyrillic)
 Copyright 2020 The JetBrains Mono Project Authors (https://github.com/JetBrains/JetBrainsMono)

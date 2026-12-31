@@ -1,7 +1,7 @@
 //! Auto-save and crash recovery (PRJ-7).
 //!
 //! - **Auto-save**: every *n* minutes a dirty project is written to an "Pulso Auto-Save"
-//!   folder next to it (or a custom folder) as `<name> auto-save N.pulso`, the After Effects
+//!   folder next to it (or a custom folder) as `<name> auto-save N.pul`, the After Effects
 //!   naming. Slots rotate through 1…max versions, overwriting the oldest. Writes are atomic
 //!   (temporary file + rename), so a crash mid-write never damages the previous auto-save.
 //! - **Crash recovery**: while the app runs, a sentinel (`session.lock` in the config store)
@@ -86,12 +86,12 @@ impl PendingWrite {
     }
 }
 
-/// File-name stem of a project (`/a/Intro.pulso` → `Intro`; untitled → `Untitled Project`).
+/// File-name stem of a project (`/a/Intro.pul` → `Intro`; untitled → `Untitled Project`).
 pub fn project_stem(path: Option<&str>) -> String {
     path.and_then(|p| Path::new(p).file_stem()).map(|s| s.to_string_lossy().to_string()).unwrap_or_else(|| "Untitled Project".into())
 }
 
-/// `<stem> auto-save N.pulso`.
+/// `<stem> auto-save N.pul`.
 pub fn file_name(stem: &str, n: u32) -> String {
     format!("{stem} auto-save {n}.{EXT}")
 }
@@ -257,8 +257,8 @@ pub fn end(store: &dyn ConfigStore) {
     let _ = store.remove(SENTINEL);
 }
 
-/// After Effects' Increment and Save name: `Intro.pulso` → `Intro 2.pulso`, `Intro 2.pulso`
-/// → `Intro 3.pulso` (skipping names that exist; the extension, `.pulsox` too, is kept).
+/// After Effects' Increment and Save name: `Intro.pul` → `Intro 2.pul`, `Intro 2.pul`
+/// → `Intro 3.pul` (skipping names that exist; the extension, `.pulx` too, is kept).
 pub fn increment_path(path: &str, exists: impl Fn(&str) -> bool) -> String {
     let p = Path::new(path);
     let stem = p.file_stem().map(|s| s.to_string_lossy().to_string()).unwrap_or_default();

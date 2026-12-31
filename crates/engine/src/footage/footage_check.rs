@@ -214,7 +214,7 @@ mod tests {
         let clip = dir.join("media").join("ec-relative-clip.png");
         std::fs::write(&clip, b"x").unwrap();
         let mut s = session_with(&["media/ec-relative-clip.png", "/nonexistent/ec/abs.png", "media/ec-relative-gone.png"]);
-        let path = dir.join("p.pulso");
+        let path = dir.join("p.pul");
         s.execute("file.saveAs", json!({"path": path.to_string_lossy()})).unwrap();
         let mut o = Session::default();
         o.execute("file.open", json!({"path": path.to_string_lossy()})).unwrap();
@@ -244,7 +244,7 @@ mod tests {
         std::fs::write(d.join("Job/shots/a.png"), b"x").unwrap();
         // Saved on another machine: the footage sat next to the project in /Users/x/Job.
         let mut s = session_with(&["/Users/x/Job/shots/a.png", "/Users/x/elsewhere/b.png"]);
-        let path = d.join("Job").join("p.pulso");
+        let path = d.join("Job").join("p.pul");
         s.execute("file.saveAs", json!({"path": path.to_string_lossy()})).unwrap();
         let mut o = Session::default();
         o.execute("file.open", json!({"path": path.to_string_lossy()})).unwrap();
@@ -264,7 +264,7 @@ mod tests {
         let _ = std::fs::remove_dir_all(d);
     }
 
-    /// Media beside the folder of the project, not inside it: `Job/edit/p.pulso` and `Job/media/a.png`.
+    /// Media beside the folder of the project, not inside it: `Job/edit/p.pul` and `Job/media/a.png`.
     #[test]
     fn footage_beside_the_moved_projects_folder_is_found_on_open() {
         let d = std::env::temp_dir().join(format!("ec-footage-beside-{}", std::process::id()));
@@ -277,7 +277,7 @@ mod tests {
         }
         // `b.png` was in another folder: its name alone doesn't make the one here the same file.
         let mut s = session_with(&["D:\\Work\\Job\\media\\a.png", "D:\\Other\\b.png"]);
-        let path = d.join("Job").join("edit").join("p.pulso").to_string_lossy().to_string();
+        let path = d.join("Job").join("edit").join("p.pul").to_string_lossy().to_string();
         s.execute("file.saveAs", json!({"path": path})).unwrap();
         let mut o = Session::default();
         o.execute("file.open", json!({"path": path})).unwrap();
@@ -307,7 +307,7 @@ mod tests {
     #[test]
     fn open_starts_the_check_when_asked() {
         let mut s = session_with(&["/nonexistent/ec/a.mov"]);
-        let path = std::env::temp_dir().join(format!("ec-footage-open-{}.pulso", std::process::id()));
+        let path = std::env::temp_dir().join(format!("ec-footage-open-{}.pul", std::process::id()));
         s.execute("file.saveAs", json!({"path": path.to_string_lossy()})).unwrap();
         let mut o = Session { check_footage_on_open: true, ..Default::default() };
         o.execute("file.open", json!({"path": path.to_string_lossy()})).unwrap();

@@ -19,6 +19,7 @@
 //! Not imported: FBX 6.x and older, animation stacks, skin deformers, blend shapes, cameras and
 //! lights, NURBS and patches. Units stay the file's own (like OBJ).
 
+use std::borrow::Cow;
 use std::collections::HashMap;
 use std::sync::Arc;
 
@@ -301,8 +302,8 @@ impl Bin<'_> {
                 sub.budget.take(len.checked_mul(8), "an array")?;
                 let data = sub.take(pos, clen)?;
                 let raw = match enc {
-                    0 => data.to_vec(),
-                    1 => miniz_oxide::inflate::decompress_to_vec_zlib_with_limit(data, want).map_err(|e| perr(format!("FBX: array zlib: {e:?}")))?,
+                    0 => Cow::Borrowed(data),
+                    1 => Cow::Owned(nodalia_inflate::read_zlib_member(data, want, want).map_err(|e| perr(format!("FBX: array zlib: {e}")))?),
                     e => return Err(perr(format!("FBX: unknown array encoding {e}"))),
                 };
                 let raw = raw.get(..want).ok_or_else(|| perr("FBX: array shorter than its length"))?;

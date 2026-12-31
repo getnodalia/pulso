@@ -1,6 +1,6 @@
-//! File ▸ Save a Copy As XML…: the project as an XML document (`.pulsox`), the counterpart of
-//! After Effects' `.aepx`. It is a lossless, element-per-value encoding of the `.pulso` JSON, so
-//! File ▸ Open reads it back (and saving to a `.pulsox` path writes XML again):
+//! File ▸ Save a Copy As XML…: the project as an XML document (`.pulx`), the counterpart of
+//! After Effects' `.aepx`. It is a lossless, element-per-value encoding of the `.pul` JSON, so
+//! File ▸ Open reads it back (and saving to a `.pulx` path writes XML again):
 //!
 //! ```xml
 //! <?xml version="1.0" encoding="UTF-8"?>

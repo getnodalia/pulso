@@ -1,6 +1,6 @@
 //! Pulso desktop app.
 //!
-//! Usage: `pulso [--control <port>] [--demo|--empty|--home] [--] [project.pulso | media files…]`
+//! Usage: `pulso [--control <port>] [--demo|--empty|--home] [--] [project.pul | media files…]`
 //!
 //! An unknown option or a bad port prints an error and exits with status 1 before anything starts.
 //!
@@ -448,7 +448,7 @@ fn run_desktop(reporter: &crash_report::Shutdown) -> eframe::Result {
                 }));
                 app.hooks.pick_save = Some(Box::new(|name: &str| {
                     rfd::FileDialog::new()
-                        .add_filter("Pulso Project", &["pulso", "ecproj"])
+                        .add_filter("Pulso Project", &["pul", "pulso", "ecproj"])
                         .set_file_name(name)
                         .save_file()
                         .map(|p| p.to_string_lossy().to_string())
@@ -471,7 +471,7 @@ fn run_desktop(reporter: &crash_report::Shutdown) -> eframe::Result {
                 }
                 app.hooks.pick_open_project = Some(Box::new(|| {
                     rfd::FileDialog::new()
-                        .add_filter("Pulso Project", &["pulso", "pulsox", "ecproj", "ecprojx"])
+                        .add_filter("Pulso Project", &["pul", "pulx", "pulso", "pulsox", "ecproj", "ecprojx"])
                         .pick_file()
                         .map(|p| p.to_string_lossy().to_string())
                 }));
@@ -787,17 +787,17 @@ mod tests {
         assert_eq!(d.label, Some("Pulso device"));
     }
 
-    /// A positional .pulsox is a project file, not an unsupported media import (#528).
+    /// A positional .pulx is a project file, not an unsupported media import (#528).
     #[test]
     fn launch_classifies_xml_and_json_projects_as_projects() {
-        for path in ["Copy.pulsox", "/tmp/Scene.pulso", "C:\\\\work\\\\Shot.PULSOX"] {
+        for path in ["Copy.pulx", "/tmp/Scene.pul", "C:\\\\work\\\\Shot.PULSOX"] {
             assert!(super::is_project_file(path), "{path}");
         }
         for path in ["scene.pulsox.png", "scene.mp4", "scene", "copy.pulsox.bak"] {
             assert!(!super::is_project_file(path), "{path}");
         }
-        let files = ["scene.pulsox".to_string(), "clip.mov".to_string()];
-        assert_eq!(files.iter().find(|f| super::is_project_file(f)).map(String::as_str), Some("scene.pulsox"));
+        let files = ["scene.pulx".to_string(), "clip.mov".to_string()];
+        assert_eq!(files.iter().find(|f| super::is_project_file(f)).map(String::as_str), Some("scene.pulx"));
         assert_eq!(files.iter().filter(|f| !super::is_project_file(f)).map(String::as_str).collect::<Vec<_>>(), vec!["clip.mov"],);
     }
 
@@ -807,8 +807,8 @@ mod tests {
         assert_eq!(parse(&[]), Some(Args::default()));
         assert!(parse(&["--demo"]).is_some_and(|a| a.demo));
         assert!(parse(&["--demo", "--empty"]).is_some_and(|a| !a.demo));
-        let a = parse(&["--control", "9877", "--home", "a.pulso"]).unwrap_or_default();
-        assert_eq!((a.control_port, a.home, a.files), (Some(9877), Some(true), vec!["a.pulso".to_string()]));
+        let a = parse(&["--control", "9877", "--home", "a.pul"]).unwrap_or_default();
+        assert_eq!((a.control_port, a.home, a.files), (Some(9877), Some(true), vec!["a.pul".to_string()]));
         assert_eq!(parse(&["--version"]), None);
         assert_eq!(parse_env(&[], Ok("9000".into())).unwrap().map(|a| a.control_port), Some(Some(9000)));
     }

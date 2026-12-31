@@ -631,11 +631,11 @@ pub(super) fn file_dialog(app: &mut PulsoApp, id: &str, params: &Value) -> Optio
     let (key, ask) = match id {
         // Projects too, as After Effects' File… takes an .aep: they import as projects
         // (`run_with_picked`, and `file.import` for Pulso projects).
-        "file.import" | "file.importMultiple" => ("paths", Ask::Import(&["aep", "aepx", "pulso", "pulsox", "ecproj", "ecprojx"])),
+        "file.import" | "file.importMultiple" => ("paths", Ask::Import(&["aep", "aepx", "pul", "pulx", "pulso", "pulsox", "ecproj", "ecprojx"])),
         "file.open" => ("path", Ask::OpenProject),
-        "file.save" if app.session.path.is_none() => ("path", Ask::Save(project_as("", "pulso"))),
-        "file.saveAs" => ("path", Ask::Save(project_as("", "pulso"))),
-        "file.saveCopy" => ("path", Ask::Save(project_as(" copy", "pulso"))),
+        "file.save" if app.session.path.is_none() => ("path", Ask::Save(project_as("", "pul"))),
+        "file.saveAs" => ("path", Ask::Save(project_as("", "pul"))),
+        "file.saveCopy" => ("path", Ask::Save(project_as(" copy", "pul"))),
         "comp.saveFrameAs" => ("path", Ask::Save("Frame.png".into())),
         "comp.saveFrameAsPsd" => ("path", Ask::Save("Frame.psd".into())),
         "comp.saveFrameAsExr" => ("path", Ask::Save("Frame.exr".into())),
@@ -649,7 +649,7 @@ pub(super) fn file_dialog(app: &mut PulsoApp, id: &str, params: &Value) -> Optio
         "file.exportAep" => ("path", Ask::Save("Project.aep".into())),
         "file.importLottie" => ("path", Ask::Open(&["json", "lottie"])),
         "file.importAep" => ("path", Ask::Open(&["aep", "aepx"])),
-        "file.importProject" => ("path", Ask::Open(&["pulso", "pulsox", "ecproj", "ecprojx"])),
+        "file.importProject" => ("path", Ask::Open(&["pul", "pulx", "pulso", "pulsox", "ecproj", "ecprojx"])),
         "file.importTimeline" => ("path", Ask::Open(&["xml", "fcpxml", "otio", "edl", "aaf", "omf"])),
         "render.saveCurrentPreview" => ("path", Ask::Save("Preview.mp4".into())),
         "file.runScript" if params.get("name").is_none() && params.get("recent").is_none() => ("path", Ask::Open(&["jsx", "js", "jsonl", "json", "txt"])),
@@ -670,7 +670,7 @@ pub(super) fn file_dialog(app: &mut PulsoApp, id: &str, params: &Value) -> Optio
                 .and_then(|p| std::path::Path::new(p).extension())
                 .and_then(|e| e.to_str())
                 .is_some_and(pulso_project::extensions::is_xml_extension);
-            ("path", Ask::Save(project_as(if xml { " copy" } else { "" }, "pulsox")))
+            ("path", Ask::Save(project_as(if xml { " copy" } else { "" }, "pulx")))
         }
         "keys.rpfCameraImport" => ("path", Ask::Open(&["json", "csv", "txt"])),
         "essential.exportTemplate" => ("path", Ask::Save("Template.ectemplate".into())),

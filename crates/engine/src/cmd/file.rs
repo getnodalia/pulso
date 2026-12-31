@@ -87,7 +87,7 @@ pub(crate) fn open(s: &mut Session, p: &Value) -> Result<Value> {
     Ok(json!({"path": path, "savedBy": saved_by, "repaired": repaired}))
 }
 
-/// The project file's text for `path`: `.pulso` JSON, or XML for `.pulsox` / `.xml` (a
+/// The project file's text for `path`: `.pul` JSON, or XML for `.pulx` / `.xml` (a
 /// project opened from an XML copy saves as XML again). Fails, writing nothing, when the project
 /// wouldn't read back.
 pub(crate) fn file_text(s: &Session, path: &str) -> Result<String> {

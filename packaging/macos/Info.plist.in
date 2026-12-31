@@ -78,7 +78,7 @@
       <array><string>dev.danielmiguelt.Pulso.document</string></array>
     </dict>
   </array>
-  <!-- Pulso's own format: the project (.pulso) and its XML copy (.pulsox). -->
+  <!-- Pulso's own format: the project (.pul) and its XML copy (.pulx). -->
   <key>UTExportedTypeDeclarations</key>
   <array>
     <dict>
@@ -97,6 +97,8 @@
       <dict>
         <key>public.filename-extension</key>
         <array>
+          <string>pul</string>
+          <string>pulx</string>
           <string>pulso</string>
           <string>pulsox</string>
           <string>ecproj</string>

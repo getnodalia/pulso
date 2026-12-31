@@ -1,6 +1,6 @@
 //! Documents the file manager asks the running Pulso to open, and the macOS quit event.
 //!
-//! Finder double-clicks, Open With, drops on the Dock icon and `open -a Pulso x.pulso` reach macOS
+//! Finder double-clicks, Open With, drops on the Dock icon and `open -a Pulso x.pul` reach macOS
 //! apps as a `kAEOpenDocuments` Apple event rather than as arguments, and on Linux and Windows a
 //! second launch that only names files should open them in the window already running. Both
 //! arrive through `nodalia-open` (nodalia-design), shared by every Nodalia app; its Objective-C

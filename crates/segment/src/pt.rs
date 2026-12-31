@@ -104,14 +104,19 @@ fn zip_entries(b: &[u8]) -> Result<HashMap<String, Entry>> {
 
 /// An entry's bytes (stored, or raw-deflated).
 fn read_entry<'a>(b: &'a [u8], e: &Entry) -> Result<std::borrow::Cow<'a, [u8]>> {
-    let raw = b.get(e.data..e.data + e.stored).ok_or("truncated zip entry")?;
+    if e.size > MAX_ENTRY_BYTES {
+        return Err("zip entry exceeds the size limit".into());
+    }
+    let raw = b.get(e.data..).and_then(|tail| tail.get(..e.stored)).ok_or("truncated zip entry")?;
     match e.method {
-        0 => Ok(std::borrow::Cow::Borrowed(raw)),
+        0 if raw.len() == e.size => Ok(std::borrow::Cow::Borrowed(raw)),
+        0 => Err("inconsistent stored entry size".into()),
         8 => {
-            if e.size > MAX_ENTRY_BYTES {
-                return Err("zip entry exceeds the size limit".into());
+            let bytes = nodalia_inflate::read_deflate(raw, e.size as u64).map_err(|e| format!("bad deflate data: {e}"))?;
+            if bytes.len() != e.size {
+                return Err("inconsistent deflated entry size".into());
             }
-            miniz_oxide::inflate::decompress_to_vec_with_limit(raw, e.size.max(1)).map(std::borrow::Cow::Owned).map_err(|e| format!("bad deflate data: {e:?}"))
+            Ok(std::borrow::Cow::Owned(bytes))
         }
         m => Err(format!("unsupported zip compression {m}")),
     }
@@ -512,6 +517,25 @@ pub fn read(bytes: &[u8]) -> Result<Weights> {
 #[cfg(test)]
 mod tests {
     use super::*;
+
+    #[test]
+    fn stored_and_deflated_entries_require_the_declared_size() {
+        let data = b"checkpoint";
+        let mut packed = miniz_oxide::deflate::compress_to_vec(data, 6);
+        for (method, bytes) in [(0, data.as_slice()), (8, packed.as_slice())] {
+            let mut entry = Entry { data: 0, size: data.len(), stored: bytes.len(), method };
+            assert_eq!(read_entry(bytes, &entry).unwrap().as_ref(), data);
+            for size in [0, data.len() - 1, data.len() + 1] {
+                entry.size = size;
+                assert!(read_entry(bytes, &entry).is_err());
+            }
+            entry.data = usize::MAX;
+            assert!(read_entry(bytes, &entry).is_err());
+        }
+        packed.push(0);
+        let entry = Entry { data: 0, size: data.len(), stored: packed.len(), method: 8 };
+        assert!(read_entry(&packed, &entry).is_err());
+    }
 
     /// A zip archive with stored entries (what `torch.save` writes).
     fn zip(files: &[(&str, &[u8])]) -> Vec<u8> {

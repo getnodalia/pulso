@@ -1,5 +1,5 @@
 //! File ▸ Watch Folder…: render farm without a farm. Pulso watches a folder for project
-//! files (`.pulso`, at the top level or one folder down, e.g. the folders File ▸ Dependencies ▸
+//! files (`.pul`, at the top level or one folder down, e.g. the folders File ▸ Dependencies ▸
 //! Collect Files writes) whose Render Queue has queued items, renders them, and writes a status
 //! file next to each project (`<project>.status.json`: `rendering`, then `done` or `failed`, with
 //! every item's status and output path). A project with a status file is not picked up again;
@@ -140,7 +140,7 @@ pub fn specs() -> Vec<CommandSpec> {
             "Watch Folder...",
             ["File"],
             None,
-            "{folder, stop?: bool} → watches the folder for .pulso files with queued renders, renders them and writes `<project>.status.json`",
+            "{folder, stop?: bool} → watches the folder for .pul files with queued renders, renders them and writes `<project>.status.json`",
             always,
             watch
         ),

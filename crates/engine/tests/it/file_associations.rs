@@ -8,8 +8,8 @@ use pulso_engine::Session;
 use serde_json::json;
 
 /// The project (JSON) and its XML copy, with the names they had before Pulso: all four open.
-const JSON_PROJECTS: &[&str] = &["pulso", "ecproj"];
-const XML_PROJECTS: &[&str] = &["pulsox", "ecprojx"];
+const JSON_PROJECTS: &[&str] = &["pul", "pulso", "ecproj"];
+const XML_PROJECTS: &[&str] = &["pulx", "pulsox", "ecprojx"];
 
 fn packaging(path: &str) -> String {
     let full = Path::new(env!("CARGO_MANIFEST_DIR")).join("../../packaging").join(path);
@@ -61,9 +61,9 @@ fn every_project_extension_opens_the_saved_project_in_any_case() {
     let dir = temp_dir("open");
     let mut s = Session::default();
     s.execute("file.openDemoProject", json!({})).unwrap();
-    let json_source = dir.join("source.pulso");
+    let json_source = dir.join("source.pul");
     s.execute("file.saveAs", json!({"path": json_source.to_string_lossy()})).unwrap();
-    let xml_source = dir.join("source.pulsox");
+    let xml_source = dir.join("source.pulx");
     s.execute("file.saveCopyAsXml", json!({"path": xml_source.to_string_lossy()})).unwrap();
     for (exts, source) in [(JSON_PROJECTS, &json_source), (XML_PROJECTS, &xml_source)] {
         for ext in exts {

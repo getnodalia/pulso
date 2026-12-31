@@ -107,7 +107,11 @@ impl Budget {
 
 /// Inflate a zlib stream to at most `limit` bytes.
 pub(crate) fn inflate(src: &[u8], limit: usize) -> Result<Vec<u8>> {
-    miniz_oxide::inflate::decompress_to_vec_zlib_with_limit(src, limit).map_err(|e| Error::Invalid(format!("zip: {e:?}")))
+    let (bytes, _) = nodalia_inflate::read_zlib_bounded_record(src, limit).map_err(|e| match e {
+        nodalia_inflate::Error::Input(io) if io.kind() == std::io::ErrorKind::UnexpectedEof => Error::Invalid("zip: truncated DEFLATE data".into()),
+        other => Error::Invalid(format!("zip: {other}")),
+    })?;
+    Ok(bytes)
 }
 
 /// Give back what a channel buffer from `Psd::channel_bytes` / `Psd::decode_plane` was charged:

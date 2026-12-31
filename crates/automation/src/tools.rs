@@ -431,7 +431,7 @@ fn open_project(b: &mut Backend, a: &Value) -> Result<Reply> {
     } else if get(a, "new").and_then(Value::as_bool) == Some(true) {
         b.exec("file.newProject", json!({}))?;
     } else {
-        return Err(Error::BadArgs("give `path` (.pulso), `demo: true` or `new: true`".into()));
+        return Err(Error::BadArgs("give `path` (.pul), `demo: true` or `new: true`".into()));
     }
     get_project(b, &json!({}))
 }
@@ -768,18 +768,18 @@ static TOOLS: &[ToolDef] = &[
     },
     ToolDef {
         name: "open_project",
-        description: "Open a project: `path` to an .pulso file, `demo: true` for the built-in demo project, or `new: true` for an empty project. Returns the project overview.",
+        description: "Open a project: `path` to an .pul file, `demo: true` for the built-in demo project, or `new: true` for an empty project. Returns the project overview.",
         bridge_only: false,
         schema: || {
-            schema(json!({"path": {"type": "string", "description": "Path of an .pulso file."}, "demo": {"type": "boolean"}, "new": {"type": "boolean"}}), &[])
+            schema(json!({"path": {"type": "string", "description": "Path of an .pul file."}, "demo": {"type": "boolean"}, "new": {"type": "boolean"}}), &[])
         },
         run: open_project,
     },
     ToolDef {
         name: "save_project",
-        description: "Save the project to its current file, or to `path` (Save As, .pulso).",
+        description: "Save the project to its current file, or to `path` (Save As, .pul).",
         bridge_only: false,
-        schema: || schema(json!({"path": {"type": "string", "description": "Destination .pulso path (Save As)."}}), &[]),
+        schema: || schema(json!({"path": {"type": "string", "description": "Destination .pul path (Save As)."}}), &[]),
         run: save_project,
     },
     ToolDef {

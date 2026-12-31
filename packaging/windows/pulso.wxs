@@ -64,20 +64,24 @@
         <RegistryValue Root="HKMU" Key="Software\Microsoft\Windows\CurrentVersion\App Paths\pulso.exe" Name="Path" Value="[INSTALLFOLDER]" Type="string" />
 
         <!-- ProgIds: how Explorer opens a file with Pulso. Nothing here sets HKCR\.<ext>'s default
-             value, so the user's current default app is left alone. `.ecproj` and `.ecprojx` are the
-             extensions projects had before Pulso had its own; they still open. -->
+             value, so the user's current default app is left alone. `.pulso`, `.pulsox`,
+             `.ecproj` and `.ecprojx` are older project extensions; they still open. -->
         <RegistryValue Root="HKMU" Key="Software\Classes\Pulso.Project" Value="Pulso Project" Type="string" />
         <RegistryValue Root="HKMU" Key="Software\Classes\Pulso.Project\DefaultIcon" Value="&quot;[#PulsoExe]&quot;,0" Type="string" />
         <RegistryValue Root="HKMU" Key="Software\Classes\Pulso.Project\shell\open\command" Value="&quot;[#PulsoExe]&quot; &quot;%1&quot;" Type="string" />
+        <RegistryValue Root="HKMU" Key="Software\Classes\.pul\OpenWithProgids" Name="Pulso.Project" Value="Pulso.Project" Type="string" />
         <RegistryValue Root="HKMU" Key="Software\Classes\.pulso\OpenWithProgids" Name="Pulso.Project" Value="Pulso.Project" Type="string" />
+        <RegistryValue Root="HKMU" Key="Software\Classes\.pulx\OpenWithProgids" Name="Pulso.Project" Value="Pulso.Project" Type="string" />
         <RegistryValue Root="HKMU" Key="Software\Classes\.pulsox\OpenWithProgids" Name="Pulso.Project" Value="Pulso.Project" Type="string" />
         <RegistryValue Root="HKMU" Key="Software\Classes\.ecproj\OpenWithProgids" Name="Pulso.Project" Value="Pulso.Project" Type="string" />
         <RegistryValue Root="HKMU" Key="Software\Classes\.ecprojx\OpenWithProgids" Name="Pulso.Project" Value="Pulso.Project" Type="string" />
 
         <!-- Settings > Default apps: lets the user pick Pulso for these types. -->
         <RegistryValue Root="HKMU" Key="Software\Pulso\Capabilities" Name="ApplicationName" Value="Pulso" Type="string" />
-        <RegistryValue Root="HKMU" Key="Software\Pulso\Capabilities" Name="ApplicationDescription" Value="Open-source motion graphics editor for .pulso projects" Type="string" />
+        <RegistryValue Root="HKMU" Key="Software\Pulso\Capabilities" Name="ApplicationDescription" Value="Open-source motion graphics editor for .pul projects" Type="string" />
+        <RegistryValue Root="HKMU" Key="Software\Pulso\Capabilities\FileAssociations" Name=".pul" Value="Pulso.Project" Type="string" />
         <RegistryValue Root="HKMU" Key="Software\Pulso\Capabilities\FileAssociations" Name=".pulso" Value="Pulso.Project" Type="string" />
+        <RegistryValue Root="HKMU" Key="Software\Pulso\Capabilities\FileAssociations" Name=".pulx" Value="Pulso.Project" Type="string" />
         <RegistryValue Root="HKMU" Key="Software\Pulso\Capabilities\FileAssociations" Name=".pulsox" Value="Pulso.Project" Type="string" />
         <RegistryValue Root="HKMU" Key="Software\Pulso\Capabilities\FileAssociations" Name=".ecproj" Value="Pulso.Project" Type="string" />
         <RegistryValue Root="HKMU" Key="Software\Pulso\Capabilities\FileAssociations" Name=".ecprojx" Value="Pulso.Project" Type="string" />
