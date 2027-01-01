@@ -120,6 +120,7 @@ impl PulsoApp {
             unpublished_viewports: vec![],
             pending_panel_raise: None,
             home_thumbs: Default::default(),
+            home_start: Default::default(),
             home_thumb_saved: None,
             window_title: String::new(),
             template_thumbs: Default::default(),

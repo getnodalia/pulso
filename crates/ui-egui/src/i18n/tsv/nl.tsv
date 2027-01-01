@@ -681,7 +681,6 @@ Color:	Kleur:
 Colour map	Kleurenkaart
 Columns	Kolommen
 Comment:	Opmerking:
-Community	Community
 Composition Name:	Naam van compositie:
 Composition Settings ▸ 3D Renderer	Compositie-instellingen ▸ 3D-renderer
 Composition Settings…	Compositie-instellingen…
@@ -815,7 +814,6 @@ Method Used: {}    Average Error: {} pixels	Gebruikte methode: {}    Gemiddelde 
 Models folder: {}	Modelmap: {}
 Modifiers:	Modificaties:
 More	Meer
-More Nodalia apps	Meer Nodalia-apps
 More tutorials	Meer zelfstudies
 Motion Blur: {}	Bewegingsonscherpte: {}
 Motion Sketch: drag to record	Bewegingsschets: sleep om op te nemen
@@ -895,7 +893,6 @@ Proxy Use: {}	Proxygebruik: {}
 Push All to Comp	Alles naar compositie pushen
 Radius	Straal
 Rate Control: {}	Snelheidsregeling: {}
-Recent	Recent
 Recording	Opnemen
 Remove	Verwijderen
 Rename	Hernoemen
@@ -1004,7 +1001,6 @@ Property: {}	Eigenschap: {}
 Variable Font Axes: {}	Variabele lettertype-assen: {}
 Video Codec: {}	Videocodec: {}
 View:	Weergave:
-Welcome to Pulso	Welkom bij Pulso
 Width:	Breedte:
 You can undo this.	Dit kun je ongedaan maken.
 You can't undo this.	Dit kun je niet ongedaan maken.
@@ -1058,31 +1054,13 @@ RGB Straight	RGB niet-voorvermenigvuldigd
 Tone map	Toonmapping
 Use In-Window Menu Bar on macOS	Menubalk in het venster gebruiken op macOS
 sRGB IEC61966-2.1 (default)	sRGB IEC61966-2.1 (standaard)
-Open Project…	Project openen…
 Pulso home page	Pulso-startpagina
-Motion graphics and visual effects · version {}	Bewegingsgrafiek en visuele effecten · versie {}
 New Composition	Nieuwe compositie
 Import Footage…	Beeldmateriaal importeren…
 Filter recent files	Recente bestanden filteren
-NAME	NAAM
-OPENED	GEOPEND
-SIZE	GROOTTE
-KIND	SOORT
 Your recent files will show here	Je recente bestanden verschijnen hier
-Create a new project, or open the demo project to look around.	Maak een nieuw project of open het demoproject om rond te kijken.
-No recent files match the filter	Geen recente bestanden komen overeen met het filter
-Try another name or folder.	Probeer een andere naam of map.
-Just now	Zojuist
-Yesterday	Gisteren
-{} minute ago	{} minuut geleden
 {} minutes ago	{} minuten geleden
-{} hour ago	{} uur geleden
 {} hours ago	{} uur geleden
-{} day ago	{} dag geleden
-{} days ago	{} dagen geleden
-Pulso project	Pulso-project
-After Effects project	After Effects-project
-Lottie animation	Lottie-animatie
 General	Algemeen
 Assistant	Assistent
 Language	Taal
@@ -1167,6 +1145,7 @@ Dashed Lines	Gestreepte lijnen
 Dots	Stippen
 Horizontal	Horizontaal
 Vertical	Verticaal
+Square	Vierkant
 Safe Margins	Veilige marges
 Action-safe	Actieveilig
 Title-safe	Titelveilig

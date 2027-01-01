@@ -681,7 +681,6 @@ Color:	Farve:
 Colour map	Farvekort
 Columns	Kolonner
 Comment:	Kommentar:
-Community	Fællesskab
 Composition Name:	Kompositionsnavn:
 Composition Settings ▸ 3D Renderer	Kompositionsindstillinger ▸ 3D-renderer
 Composition Settings…	Kompositionsindstillinger…
@@ -815,7 +814,6 @@ Method Used: {}    Average Error: {} pixels	Anvendt metode: {}    Gennemsnitlig 
 Models folder: {}	Modelmappe: {}
 Modifiers:	Modifikatorer:
 More	Mere
-More Nodalia apps	Flere Nodalia-apps
 More tutorials	Flere vejledninger
 Motion Blur: {}	Bevægelsessløring: {}
 Motion Sketch: drag to record	Bevægelsesskitse: træk for at optage
@@ -895,7 +893,6 @@ Proxy Use: {}	Proxy-brug: {}
 Push All to Comp	Send alt til komposition
 Radius	Radius
 Rate Control: {}	Hastighedskontrol: {}
-Recent	Seneste
 Recording	Optager
 Remove	Fjern
 Rename	Omdøb
@@ -1004,7 +1001,6 @@ Property: {}	Egenskab: {}
 Variable Font Axes: {}	Akser for variabel skrifttype: {}
 Video Codec: {}	Videokodek: {}
 View:	Visning:
-Welcome to Pulso	Velkommen til Pulso
 Width:	Bredde:
 You can undo this.	Du kan fortryde dette.
 You can't undo this.	Du kan ikke fortryde dette.
@@ -1058,31 +1054,13 @@ RGB Straight	RGB ikke-præmultipliceret
 Tone map	Tonemapping
 Use In-Window Menu Bar on macOS	Brug menulinje i vinduet på macOS
 sRGB IEC61966-2.1 (default)	sRGB IEC61966-2.1 (standard)
-Open Project…	Åbn projekt…
 Pulso home page	Pulso-startside
-Motion graphics and visual effects · version {}	Motion graphics og visuelle effekter · version {}
 New Composition	Ny komposition
 Import Footage…	Importér optagelser…
 Filter recent files	Filtrér seneste filer
-NAME	NAVN
-OPENED	ÅBNET
-SIZE	STØRRELSE
-KIND	TYPE
 Your recent files will show here	Dine seneste filer vises her
-Create a new project, or open the demo project to look around.	Opret et nyt projekt, eller åbn demoprojektet for at udforske.
-No recent files match the filter	Ingen seneste filer matcher filteret
-Try another name or folder.	Prøv et andet navn eller en anden mappe.
-Just now	Lige nu
-Yesterday	I går
-{} minute ago	For {} minut siden
 {} minutes ago	For {} minutter siden
-{} hour ago	For {} time siden
 {} hours ago	For {} timer siden
-{} day ago	For {} dag siden
-{} days ago	For {} dage siden
-Pulso project	Pulso-projekt
-After Effects project	After Effects-projekt
-Lottie animation	Lottie-animation
 General	Generelt
 Assistant	Assistent
 Language	Sprog
@@ -1167,6 +1145,7 @@ Dashed Lines	Stiplede linjer
 Dots	Prikker
 Horizontal	Vandret
 Vertical	Lodret
+Square	Kvadrat
 Safe Margins	Sikre marginer
 Action-safe	Handlingssikker
 Title-safe	Titelsikker

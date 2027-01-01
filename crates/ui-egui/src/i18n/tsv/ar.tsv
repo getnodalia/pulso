@@ -681,7 +681,6 @@ Color:	اللون:
 Colour map	خريطة الألوان
 Columns	الأعمدة
 Comment:	التعليق:
-Community	المجتمع
 Composition Name:	اسم التركيب:
 Composition Settings ▸ 3D Renderer	إعدادات التركيب ▸ محرك ثلاثي الأبعاد
 Composition Settings…	إعدادات التركيب…
@@ -815,7 +814,6 @@ Method Used: {}    Average Error: {} pixels	الطريقة المستخدمة: {
 Models folder: {}	مجلد النماذج: {}
 Modifiers:	المعدِّلات:
 More	المزيد
-More Nodalia apps	المزيد من تطبيقات Nodalia
 More tutorials	المزيد من الدروس
 Motion Blur: {}	طمس الحركة: {}
 Motion Sketch: drag to record	رسم الحركة: اسحب للتسجيل
@@ -895,7 +893,6 @@ Proxy Use: {}	استخدام البديل: {}
 Push All to Comp	دفع الكل إلى التركيب
 Radius	نصف القطر
 Rate Control: {}	التحكم في المعدل: {}
-Recent	الأخيرة
 Recording	جارٍ التسجيل
 Remove	إزالة
 Rename	إعادة تسمية
@@ -1004,7 +1001,6 @@ Property: {}	الخاصية: {}
 Variable Font Axes: {}	محاور الخط المتغير: {}
 Video Codec: {}	ترميز الفيديو: {}
 View:	العرض:
-Welcome to Pulso	مرحباً بك في Pulso
 Width:	العرض:
 You can undo this.	يمكنك التراجع عن هذا.
 You can't undo this.	لا يمكنك التراجع عن هذا.
@@ -1058,31 +1054,13 @@ RGB Straight	RGB غير مضروب بالألفا
 Tone map	ربط النغمات
 Use In-Window Menu Bar on macOS	استخدام شريط القوائم داخل النافذة في macOS
 sRGB IEC61966-2.1 (default)	sRGB IEC61966-2.1 (افتراضي)
-Open Project…	فتح مشروع…
 Pulso home page	الصفحة الرئيسية لـ Pulso
-Motion graphics and visual effects · version {}	الرسوم المتحركة والمؤثرات البصرية · الإصدار {}
 New Composition	تركيب جديد
 Import Footage…	استيراد مادة…
 Filter recent files	تصفية الملفات الأخيرة
-NAME	الاسم
-OPENED	فُتح
-SIZE	الحجم
-KIND	النوع
 Your recent files will show here	ستظهر ملفاتك الأخيرة هنا
-Create a new project, or open the demo project to look around.	أنشئ مشروعاً جديداً، أو افتح مشروع العرض التوضيحي لاستكشاف البرنامج.
-No recent files match the filter	لا يطابق أي ملف أخير المرشّح
-Try another name or folder.	جرّب اسماً أو مجلداً آخر.
-Just now	الآن
-Yesterday	أمس
-{} minute ago	قبل {} دقيقة
 {} minutes ago	قبل {} دقيقة
-{} hour ago	قبل {} ساعة
 {} hours ago	قبل {} ساعات
-{} day ago	قبل {} يوم
-{} days ago	قبل {} أيام
-Pulso project	مشروع Pulso
-After Effects project	مشروع After Effects
-Lottie animation	رسوم Lottie المتحركة
 General	عام
 Assistant	المساعد
 Language	اللغة
@@ -1167,6 +1145,7 @@ Dashed Lines	خطوط متقطعة
 Dots	نقاط
 Horizontal	أفقي
 Vertical	عمودي
+Square	مربع
 Safe Margins	الهوامش الآمنة
 Action-safe	منطقة الأمان للإجراءات
 Title-safe	منطقة الأمان للعناوين

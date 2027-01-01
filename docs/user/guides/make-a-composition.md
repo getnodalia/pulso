@@ -9,7 +9,7 @@ Choose **Composition ▸ New Composition...**, set the size, frame rate and dura
 
 ## Steps
 
-1. Choose **Composition ▸ New Composition...** (Ctrl+N). On the Home screen, click **New Composition** instead.
+1. Choose **Composition ▸ New Composition...** (Ctrl+N). On the Home screen, click one of the blank sheets instead, or **Custom size** to open the same dialog.
 2. In the dialog, type a **Composition Name**. The default is `Comp 1`.
 3. Pick a **Preset**, or set **Width**, **Height**, **Frame Rate** and **Duration**. The presets include `HDTV 1080 24`, `UHD 4K 25` and `Social Media Square · 1080x1080 · 30 fps`.
 4. Click **OK**. The composition opens in the Composition panel and the Timeline.

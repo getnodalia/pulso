@@ -681,7 +681,6 @@ Color:	Цвят:
 Colour map	Карта на цветовете
 Columns	Колони
 Comment:	Коментар:
-Community	Общност
 Composition Name:	Име на композицията:
 Composition Settings ▸ 3D Renderer	Настройки на композицията ▸ 3D рендиращ механизъм
 Composition Settings…	Настройки на композицията…
@@ -815,7 +814,6 @@ Method Used: {}    Average Error: {} pixels	Използван метод: {}   
 Models folder: {}	Папка с модели: {}
 Modifiers:	Модификатори:
 More	Още
-More Nodalia apps	Още приложения на Nodalia
 More tutorials	Още уроци
 Motion Blur: {}	Размазване при движение: {}
 Motion Sketch: drag to record	Скица на движението: провлачи, за да записваш
@@ -895,7 +893,6 @@ Proxy Use: {}	Използване на прокси: {}
 Push All to Comp	Изпрати всичко към композицията
 Radius	Радиус
 Rate Control: {}	Контрол на скоростта: {}
-Recent	Скорошни
 Recording	Записване
 Remove	Премахни
 Rename	Преименувай
@@ -1004,7 +1001,6 @@ Property: {}	Свойство: {}
 Variable Font Axes: {}	Оси на променливия шрифт: {}
 Video Codec: {}	Видео кодек: {}
 View:	Изглед:
-Welcome to Pulso	Добре дошъл в Pulso
 Width:	Ширина:
 You can undo this.	Можеш да отмениш това.
 You can't undo this.	Не можеш да отмениш това.
@@ -1058,31 +1054,13 @@ RGB Straight	RGB без премултипликация
 Tone map	Тонално картографиране
 Use In-Window Menu Bar on macOS	Използвай лентата с менюта в прозореца на macOS
 sRGB IEC61966-2.1 (default)	sRGB IEC61966-2.1 (по подразбиране)
-Open Project…	Отвори проект…
 Pulso home page	Начална страница на Pulso
-Motion graphics and visual effects · version {}	Графики в движение и визуални ефекти · версия {}
 New Composition	Нова композиция
 Import Footage…	Импортирай материал…
 Filter recent files	Филтрирай скорошните файлове
-NAME	ИМЕ
-OPENED	ОТВОРЕН
-SIZE	РАЗМЕР
-KIND	ВИД
 Your recent files will show here	Скорошните ти файлове ще се показват тук
-Create a new project, or open the demo project to look around.	Създай нов проект или отвори демонстрационния проект, за да разгледаш.
-No recent files match the filter	Няма скорошни файлове, които да съвпадат с филтъра
-Try another name or folder.	Опитай с друго име или папка.
-Just now	Току-що
-Yesterday	Вчера
-{} minute ago	Преди {} минута
 {} minutes ago	Преди {} минути
-{} hour ago	Преди {} час
 {} hours ago	Преди {} часа
-{} day ago	Преди {} ден
-{} days ago	Преди {} дни
-Pulso project	Проект на Pulso
-After Effects project	Проект на After Effects
-Lottie animation	Анимация на Lottie
 General	Общи
 Assistant	Асистент
 Language	Език
@@ -1167,6 +1145,7 @@ Dashed Lines	Прекъснати линии
 Dots	Точки
 Horizontal	Хоризонтален
 Vertical	Вертикален
+Square	Квадрат
 Safe Margins	Безопасни полета
 Action-safe	Безопасна зона за действия
 Title-safe	Безопасна зона за заглавия

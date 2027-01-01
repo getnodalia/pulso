@@ -408,6 +408,8 @@ pub struct PulsoApp {
     pub(crate) pending_panel_raise: Option<PanelKind>,
     /// Home screen: recent-project thumbnail textures by path (None = no thumbnail).
     pub(crate) home_thumbs: std::collections::HashMap<String, Option<egui::TextureHandle>>,
+    /// What Home remembers between frames (its "see all" and the ages of the recent files).
+    pub(crate) home_start: nodalia_theme::creator_start::State,
     /// The (project path, saved revision) whose thumbnail was stored last.
     pub(crate) home_thumb_saved: Option<(String, u64)>,
     /// The window title last sent (project name, `*` while modified).
