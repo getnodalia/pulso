@@ -1,5 +1,6 @@
 //! Small custom widgets in the motion-graphics app visual language.
 
+use crate::own::{Area, Button, Check, Controls as _, Field, Number};
 use egui::{Align2, Color32, Rect, Response, Sense, Stroke, StrokeKind, Ui, pos2, vec2};
 
 use pulso_project::ParamUi;
@@ -101,14 +102,8 @@ fn hot_number(ui: &mut Ui, place: HotPlace, id: egui::Id, value: f64, spec: &Hot
         };
         let mut child = ui.new_child(egui::UiBuilder::new().max_rect(er));
         // (Tab stays with the field: it moves to the next hot-text field, not the next widget.)
-        let r = child.add(
-            egui::TextEdit::singleline(&mut buf)
-                .id(id.with("text"))
-                .desired_width(er.width())
-                .font(Tokens::ui(12.0))
-                .margin(egui::Margin::symmetric(2, 1))
-                .lock_focus(true),
-        );
+        let r = child
+            .add(Field::line(&mut buf).id(id.with("text")).desired_width(er.width()).font(Tokens::ui(12.0)).margin(egui::Margin::symmetric(2, 1)).keeps_tab());
         let tab = r.has_focus().then(|| ui.input_mut(|i| i.consume_key(egui::Modifiers::NONE, egui::Key::Tab).then_some(i.modifiers.shift))).flatten();
         let mut out = None;
         if r.lost_focus() || tab.is_some() {
@@ -210,7 +205,7 @@ pub fn hot_int_at(ui: &mut Ui, rect_min: egui::Pos2, id: egui::Id, value: i64, s
 }
 
 /// Standard numeric editors use the same continuous native scrubbing as hot text.
-pub fn drag_value(value: egui::DragValue<'_>) -> impl egui::Widget {
+pub fn drag_value(value: Number<'_>) -> impl egui::Widget {
     move |ui: &mut Ui| {
         let response = ui.add(value);
         crate::pointer_wrap::track(&response);
@@ -392,14 +387,13 @@ fn field(ui: &mut Ui, rect: Rect, text: &mut String, hint: &str, t: &Tokens, sea
     let inner = Rect::from_min_max(pos2(rect.min.x + if search { 22.0 } else { 9.0 }, rect.min.y + 1.0), pos2(rect.max.x - 8.0, rect.max.y - 1.0));
     let mut child = ui.new_child(egui::UiBuilder::new().max_rect(inner));
     let resp = child.add(
-        egui::TextEdit::singleline(text)
+        Field::line(text)
             .hint_text(hint)
-            .frame(egui::Frame::NONE)
+            .bare()
             .desired_width(inner.width())
             // As tall as the field, so the text and the hint sit on its middle (they sat high, #581).
             .min_size(inner.size())
-            .font(Tokens::ui(12.0))
-            .align(egui::Align2::LEFT_CENTER),
+            .font(Tokens::ui(12.0)),
     );
     // The hint is the field's visible name (the caller can give it a better one).
     crate::a11y::name(&resp, hint);
@@ -655,7 +649,7 @@ impl<'a> DragCheckbox<'a> {
 impl egui::Widget for DragCheckbox<'_> {
     fn ui(self, ui: &mut Ui) -> Response {
         let before = *self.value;
-        let mut response = ui.add(egui::Checkbox::new(self.value, self.text));
+        let mut response = ui.add(Check::new(self.value, self.text));
         // egui changes on release; our shared gesture changes on press and entry.
         *self.value = before;
         response.flags.remove(egui::response::Flags::CHANGED);
@@ -850,35 +844,24 @@ pub fn check_label(on: bool, label: &str) -> String {
     if on { format!("✓ {label}") } else { format!("   {label}") }
 }
 
-/// The atom id of [`label_swatch`]'s slot inside a button, which [`paint_label_swatch`] looks
-/// up on the laid-out button.
-fn label_swatch_id() -> egui::IdSalt {
-    egui::IdSalt::new("label-swatch")
-}
+/// The place of a label's colour before its name: Label menus show each label's colour (After
+/// Effects), so a label is picked by it. [`paint_label_swatch`] draws there.
+pub const LABEL_SWATCH: egui::Vec2 = vec2(12.0, 12.0);
 
-/// The colour swatch of a Label menu row, as an atom for its button: Label menus show each
-/// label's colour before its name (After Effects), so a label is picked by its colour. Paint it
-/// with [`paint_label_swatch`] once the button is laid out.
-pub fn label_swatch() -> egui::Atom<'static> {
-    egui::Atom::custom(label_swatch_id(), vec2(12.0, 12.0))
-}
-
-/// Paint the [`label_swatch`] of a laid-out button: label `l`'s colour, an empty box for None.
-pub fn paint_label_swatch(ui: &Ui, out: &egui::WidgetAtomResponse, l: pulso_engine::color::Label, t: &Tokens) {
-    let Some(r) = out.rect(label_swatch_id()) else { return };
-    let r = Rect::from_center_size(r.center(), vec2(11.0, 11.0));
+/// Draws in `place` the swatch of label `l`: its colour, an empty box for None.
+pub fn paint_label_swatch(painter: &egui::Painter, place: Rect, l: pulso_engine::color::Label, t: &Tokens) {
+    let r = Rect::from_center_size(place.center(), vec2(11.0, 11.0));
     if l == pulso_engine::color::Label::None {
-        ui.painter().rect_stroke(r, 2.0, Stroke::new(1.0, t.text_dim), StrokeKind::Inside);
+        painter.rect_stroke(r, 2.0, Stroke::new(1.0, t.text_dim), StrokeKind::Inside);
     } else {
-        ui.painter().rect_filled(r, 2.0, t.label(l));
+        painter.rect_filled(r, 2.0, t.label(l));
     }
 }
 
 /// A Label menu row: label `l`'s swatch then `name`, highlighted when it is the `current` label.
 pub fn label_entry(ui: &mut Ui, l: pulso_engine::color::Label, name: &str, current: bool, t: &Tokens) -> Response {
-    let out = egui::Button::selectable(current, (label_swatch(), name)).atom_ui(ui);
-    paint_label_swatch(ui, &out, l, t);
-    out.response
+    let t = *t;
+    ui.add(Button::choice(current, name).before(LABEL_SWATCH, move |painter, place| paint_label_swatch(painter, place, l, &t)))
 }
 
 /// The open label menu `id` at `pos` (open it with [`open_popup`]): every label's swatch and its
@@ -945,7 +928,7 @@ pub fn popup_menu(ui: &mut Ui, id: egui::Id, pos: egui::Pos2, options: &[String]
             if o == "-" {
                 ui.separator();
             } else {
-                let r = ui.selectable_label(current == Some(i), o);
+                let r = ui.choice(current == Some(i), o);
                 // The keyboard starts on the current entry (the first one, with none current).
                 if current == Some(i) || (current.is_none() && first) {
                     focus_when_opened(ui, id, &r);
@@ -1007,7 +990,7 @@ pub fn popup_list<R>(ui: &mut Ui, id: egui::Id, pos: egui::Pos2, anchor: Rect, r
     let area = egui::Area::new(id.with("area")).order(egui::Order::Foreground).fixed_pos(pos).show(ui.ctx(), |ui| {
         egui::Frame::popup(ui.style()).show(ui, |ui| {
             // (An area's content is laid out in last frame's size: ask for the estimate.)
-            egui::ScrollArea::vertical().max_height(max_h).min_scrolled_height((est - 16.0).min(max_h)).show(ui, |ui| chosen = body(ui));
+            Area::vertical().max_height(max_h).min_scrolled_height((est - 16.0).min(max_h)).show(ui, |ui| chosen = body(ui));
         });
     });
     note_open_popup_list(ui.ctx());
@@ -1050,9 +1033,9 @@ pub fn menu_scroll<R>(ui: &mut Ui, browsing: bool, add: impl FnOnce(&mut Ui) -> 
     let max_h = ui.ctx().content_rect().height() - 40.0;
     let pending = ui.scope_id().with("menu-edge-scroll-offset");
     let target = ui.ctx().data_mut(|d| d.remove_temp::<f32>(pending));
-    let mut area = egui::ScrollArea::vertical().max_height(max_h).min_scrolled_height(max_h);
+    let mut area = Area::vertical().max_height(max_h).min_scrolled_height(max_h);
     if let Some(target) = target {
-        area = area.vertical_scroll_offset(target);
+        area = area.at(vec2(0.0, target));
     }
     let out = area.show(ui, add);
     if let Some(target) = edge_scroll(ui, &out, browsing) {
@@ -1070,7 +1053,7 @@ pub fn menu_scroll<R>(ui: &mut Ui, browsing: bool, add: impl FnOnce(&mut Ui) -> 
 /// That explicit vertical offset cancels prior momentum on that draw; later wheel and scroll-bar
 /// input still applies normally. A replay can consume the target but cannot queue another step
 /// at the same input time.
-fn edge_scroll<R>(ui: &Ui, out: &egui::containers::scroll_area::ScrollAreaOutput<R>, browsing: bool) -> Option<f32> {
+fn edge_scroll<R>(ui: &Ui, out: &crate::own::Scrolled<R>, browsing: bool) -> Option<f32> {
     /// How far from the top / bottom edge the pointer starts the crawl (points).
     const BAND: f32 = 18.0;
     /// The pause before the crawl starts: a pointer merely grazing the edge must not jump.
@@ -1097,7 +1080,7 @@ fn edge_scroll<R>(ui: &Ui, out: &egui::containers::scroll_area::ScrollAreaOutput
     // The clock the pause counts from, kept per menu: entering or leaving an edge band restarts
     // it, so a later stay there crawls off again instead of jumping straight to the run.
     let now = ctx.input(|i| i.time);
-    let key = out.id.with("menu-edge-scroll");
+    let key = ui.scope_id().with("menu-edge-scroll");
     let (since, prev) = ctx.data(|d| d.get_temp::<(f64, i32)>(key)).unwrap_or((now, 0));
     let since = if dir == prev {
         since
@@ -1115,14 +1098,14 @@ fn edge_scroll<R>(ui: &Ui, out: &egui::containers::scroll_area::ScrollAreaOutput
     }
     let speed = (CRAWL + RAMP * ((now - since) as f32 - DELAY)).min(RUN);
     let crawl = ctx.input(|i| i.unstable_dt).min(0.05) * speed * dir as f32;
-    let old = out.state.unclamped_offset().y;
+    let old = out.offset.y;
     let new = (old + crawl).clamp(0.0, over);
     if new == old {
         // At the end of the list the crawl stands still and asks for no more frames.
         return None;
     }
     ctx.request_repaint();
-    let stepped = out.id.with("menu-edge-scroll-step");
+    let stepped = ui.scope_id().with("menu-edge-scroll-step");
     if ctx.data(|d| d.get_temp::<f64>(stepped)) == Some(now) {
         return None;
     }
@@ -1482,7 +1465,7 @@ mod tests {
         let mut id = egui::Id::NULL;
         let frame = |ctx: &egui::Context, text: &mut String, id: &mut egui::Id| {
             let mut out = ctx.run_ui(egui::RawInput::default(), |ui| {
-                let r = ui.add(egui::TextEdit::singleline(text));
+                let r = ui.add(Field::line(text));
                 keep_focus(ui.ctx(), &r, text);
                 *id = r.id;
             });

@@ -17,6 +17,7 @@
 //! `shortcuts.resetPreset`, `shortcuts.close`.
 
 use crate::i18n::{tr, tr_args};
+use crate::own::{Area, Button, Combo, Controls as _, Field};
 use egui::{Align2, Color32, Rect, RichText, Sense, Stroke, StrokeKind, pos2, vec2};
 use pulso_engine::shortcuts::{APP_SCOPE, Bindable, DEFAULT_PRESET, normalize, scope_label};
 use serde_json::{Value, json};
@@ -266,53 +267,53 @@ pub fn show(app: &mut PulsoApp, ctx: &egui::Context, t: &Tokens) {
         // ---- preset bar
         ui.horizontal(|ui| {
             ui.label(tr("Preset:"));
-            let r = nodalia_ui::ComboBox::from_id_salt("sc-preset").selected_text(&active).width(220.0).show_ui(ui, |ui| {
+            let r = Combo::new("sc-preset").selected_text(&active).width(220.0).show_ui(ui, |ui| {
                 for n in &presets {
-                    if ui.selectable_label(*n == active, n).clicked() {
+                    if ui.choice(*n == active, n).clicked() {
                         run.push(("shortcuts.preset".into(), json!({"op": "select", "name": n})));
                     }
                 }
             });
             app.auto.add("shortcuts.preset", r.response.rect, "Preset");
             let custom = active != DEFAULT_PRESET;
-            let b = ui.button(tr("Duplicate"));
+            let b = ui.press(tr("Duplicate"));
             app.auto.add("shortcuts.duplicate", b.rect, "Duplicate");
             if b.clicked() {
                 run.push(("shortcuts.preset".into(), json!({"op": "duplicate", "from": active, "name": format!("{active} copy")})));
             }
             if let Some(name) = &mut st.rename {
-                let r = ui.add(egui::TextEdit::singleline(name).desired_width(140.0));
+                let r = ui.add(Field::line(name).desired_width(140.0));
                 app.auto.add("shortcuts.renameField", r.rect, "New name");
-                if ui.button(tr("Rename")).clicked() || (r.lost_focus() && ui.input(|i| i.key_pressed(egui::Key::Enter))) {
+                if ui.press(tr("Rename")).clicked() || (r.lost_focus() && ui.input(|i| i.key_pressed(egui::Key::Enter))) {
                     run.push(("shortcuts.preset".into(), json!({"op": "rename", "name": active, "newName": name})));
                     st.rename = None;
                 }
             } else {
-                let b = ui.add_enabled(custom, egui::Button::new(tr("Rename")));
+                let b = ui.add_enabled(custom, Button::new(tr("Rename")));
                 app.auto.add("shortcuts.rename", b.rect, "Rename");
                 if b.clicked() {
                     st.rename = Some(active.clone());
                 }
             }
             // A deleted preset can't be brought back: Delete asks first (the prompt below).
-            let b = ui.add_enabled(custom, egui::Button::new(tr("Delete")));
+            let b = ui.add_enabled(custom, Button::new(tr("Delete")));
             app.auto.add("shortcuts.delete", b.rect, "Delete");
             if b.clicked() {
                 st.confirm_delete = Some(active.clone());
             }
-            let b = ui.add_enabled(custom, egui::Button::new(tr("Reset Preset")));
+            let b = ui.add_enabled(custom, Button::new(tr("Reset Preset")));
             app.auto.add("shortcuts.resetPreset", b.rect, "Reset Preset");
             if b.clicked() {
                 run.push(("shortcuts.reset".into(), json!({})));
             }
-            let b = ui.button(tr("Import..."));
+            let b = ui.press(tr("Import..."));
             app.auto.add("shortcuts.import", b.rect, "Import");
             if b.clicked()
                 && let Some(p) = app.hooks.pick_files.as_ref().and_then(|f| f(&["json"]).into_iter().next())
             {
                 run.push(("shortcuts.import".into(), json!({"path": p})));
             }
-            let b = ui.button(tr("Export..."));
+            let b = ui.press(tr("Export..."));
             app.auto.add("shortcuts.export", b.rect, "Export");
             if b.clicked()
                 && let Some(p) = app.hooks.pick_save_file.as_ref().and_then(|f| f(&format!("{active}.json"), "json"))
@@ -329,7 +330,7 @@ pub fn show(app: &mut PulsoApp, ctx: &egui::Context, t: &Tokens) {
                 if n.is_empty() {
                     continue;
                 }
-                let r = ui.add(egui::Button::selectable(mods[i], *n));
+                let r = ui.add(Button::choice(mods[i], *n));
                 app.auto.add(&format!("shortcuts.mod.{id}"), r.rect, n);
                 if r.clicked() {
                     st.mods[i] = !st.mods[i];
@@ -453,7 +454,7 @@ pub fn show(app: &mut PulsoApp, ctx: &egui::Context, t: &Tokens) {
         ui.add_space(4.0);
         // ---- search + command list + editor
         ui.horizontal(|ui| {
-            let r = ui.add(egui::TextEdit::singleline(&mut st.query).hint_text(tr("Search commands or shortcuts")).desired_width(360.0));
+            let r = ui.add(Field::line(&mut st.query).hint_text(tr("Search commands or shortcuts")).desired_width(360.0));
             crate::widgets::focus_on_open(ui.ctx(), &r, &st.query);
             app.auto.add("shortcuts.search", r.rect, "Search");
         });
@@ -479,54 +480,49 @@ pub fn show(app: &mut PulsoApp, ctx: &egui::Context, t: &Tokens) {
             ui.vertical(|ui| {
                 ui.set_width(620.0);
                 let row_h = 20.0;
-                egui::ScrollArea::vertical().id_salt("sc-rows").max_height(list_h - 40.0).auto_shrink([false, false]).show_rows(
-                    ui,
-                    row_h,
-                    rows.len(),
-                    |ui, range| {
-                        for i in range {
-                            let b = rows[i];
-                            let keys = table.keys.get(&b.key).cloned().unwrap_or_default();
-                            let (r, resp) = ui.allocate_exact_size(vec2(ui.available_width(), row_h), Sense::click());
-                            let sel = st.selected.as_deref() == Some(b.key.as_str());
-                            if sel {
-                                ui.painter().rect_filled(r, 0.0, t.row_selected);
-                            } else if i % 2 == 1 {
-                                ui.painter().rect_filled(r, 0.0, t.row_alt);
-                            }
-                            let pp = ui.painter();
-                            pp.text(
-                                pos2(r.min.x + 6.0, r.center().y),
-                                Align2::LEFT_CENTER,
-                                crate::i18n::command_label(&b.command, &b.label),
-                                Tokens::ui(11.5),
-                                t.text,
-                            );
-                            pp.text(
-                                pos2(r.min.x + 230.0, r.center().y),
-                                Align2::LEFT_CENTER,
-                                b.path.iter().map(|s| tr(s)).collect::<Vec<_>>().join(" > "),
-                                Tokens::ui(10.5),
-                                t.text_faint,
-                            );
-                            let ks: Vec<String> = keys.iter().map(|k| crate::menus::shortcut_text(k)).collect();
-                            let col = if b.scope == APP_SCOPE { APP_COLOR } else { PANEL_COLOR };
-                            pp.text(
-                                pos2(r.max.x - 8.0, r.center().y),
-                                Align2::RIGHT_CENTER,
-                                ks.join(", "),
-                                Tokens::ui(11.5),
-                                if keys.is_empty() { t.text_faint } else { col },
-                            );
-                            app.auto.add(&format!("shortcuts.row.{i}"), r, &b.label);
-                            resp.widget_info(|| egui::WidgetInfo::labeled(egui::Role::Button, true, crate::i18n::command_label(&b.command, &b.label)));
-                            if resp.clicked() {
-                                st.selected = Some(b.key.clone());
-                                st.pending.clear();
-                            }
+                Area::vertical().id_salt("sc-rows").max_height(list_h - 40.0).auto_shrink([false, false]).rows(ui, row_h, rows.len(), |ui, range| {
+                    for i in range {
+                        let b = rows[i];
+                        let keys = table.keys.get(&b.key).cloned().unwrap_or_default();
+                        let (r, resp) = ui.allocate_exact_size(vec2(ui.available_width(), row_h), Sense::click());
+                        let sel = st.selected.as_deref() == Some(b.key.as_str());
+                        if sel {
+                            ui.painter().rect_filled(r, 0.0, t.row_selected);
+                        } else if i % 2 == 1 {
+                            ui.painter().rect_filled(r, 0.0, t.row_alt);
                         }
-                    },
-                );
+                        let pp = ui.painter();
+                        pp.text(
+                            pos2(r.min.x + 6.0, r.center().y),
+                            Align2::LEFT_CENTER,
+                            crate::i18n::command_label(&b.command, &b.label),
+                            Tokens::ui(11.5),
+                            t.text,
+                        );
+                        pp.text(
+                            pos2(r.min.x + 230.0, r.center().y),
+                            Align2::LEFT_CENTER,
+                            b.path.iter().map(|s| tr(s)).collect::<Vec<_>>().join(" > "),
+                            Tokens::ui(10.5),
+                            t.text_faint,
+                        );
+                        let ks: Vec<String> = keys.iter().map(|k| crate::menus::shortcut_text(k)).collect();
+                        let col = if b.scope == APP_SCOPE { APP_COLOR } else { PANEL_COLOR };
+                        pp.text(
+                            pos2(r.max.x - 8.0, r.center().y),
+                            Align2::RIGHT_CENTER,
+                            ks.join(", "),
+                            Tokens::ui(11.5),
+                            if keys.is_empty() { t.text_faint } else { col },
+                        );
+                        app.auto.add(&format!("shortcuts.row.{i}"), r, &b.label);
+                        resp.widget_info(|| egui::WidgetInfo::labeled(egui::Role::Button, true, crate::i18n::command_label(&b.command, &b.label)));
+                        if resp.clicked() {
+                            st.selected = Some(b.key.clone());
+                            st.pending.clear();
+                        }
+                    }
+                });
                 ui.label(RichText::new(tr_args("{} of {} commands", &[&rows.len(), &table.bindables.len()])).color(t.text_faint));
             });
             ui.separator();
@@ -547,7 +543,7 @@ pub fn show(app: &mut PulsoApp, ctx: &egui::Context, t: &Tokens) {
                 for (n, k) in keys.iter().enumerate() {
                     ui.horizontal(|ui| {
                         ui.label(RichText::new(crate::menus::shortcut_text(k)).monospace());
-                        let r = ui.small_button(crate::i18n::tr("Remove"));
+                        let r = ui.small_press(crate::i18n::tr("Remove"));
                         app.auto.add(&format!("shortcuts.removeKey.{n}"), r.rect, crate::i18n::tr("Remove"));
                         if r.clicked() {
                             let rest: Vec<&String> = keys.iter().filter(|x| *x != k).collect();
@@ -558,7 +554,7 @@ pub fn show(app: &mut PulsoApp, ctx: &egui::Context, t: &Tokens) {
                 ui.add_space(6.0);
                 ui.horizontal(|ui| {
                     let hint = if st.recording { "Press keys…" } else { "Click, then press keys" };
-                    let r = ui.add(egui::TextEdit::singleline(&mut st.pending).hint_text(hint).desired_width(170.0));
+                    let r = ui.add(Field::line(&mut st.pending).hint_text(hint).desired_width(170.0));
                     app.auto.add("shortcuts.record", r.rect, "Shortcut");
                     if r.gained_focus() || (r.clicked() && !st.recording) {
                         st.recording = true;
@@ -567,7 +563,7 @@ pub fn show(app: &mut PulsoApp, ctx: &egui::Context, t: &Tokens) {
                         st.recording = false;
                     }
                     let norm = normalize(&st.pending);
-                    let b2 = ui.add_enabled(norm.is_some(), egui::Button::new(tr("Assign")));
+                    let b2 = ui.add_enabled(norm.is_some(), Button::new(tr("Assign")));
                     app.auto.add("shortcuts.assign", b2.rect, "Assign");
                     if b2.clicked()
                         && let Some(k) = norm
@@ -591,7 +587,7 @@ pub fn show(app: &mut PulsoApp, ctx: &egui::Context, t: &Tokens) {
                     }
                 }
                 ui.add_space(6.0);
-                let r = ui.add_enabled(keys != b.defaults, egui::Button::new(tr("Reset to Default")));
+                let r = ui.add_enabled(keys != b.defaults, Button::new(tr("Reset to Default")));
                 app.auto.add("shortcuts.resetCommand", r.rect, "Reset to Default");
                 if r.clicked() {
                     run.push(("shortcuts.reset".into(), json!({"command": b.command, "params": b.params})));
@@ -608,7 +604,7 @@ pub fn show(app: &mut PulsoApp, ctx: &egui::Context, t: &Tokens) {
         });
         ui.add_space(6.0);
         ui.with_layout(egui::Layout::right_to_left(egui::Align::Center), |ui| {
-            let r = ui.add(egui::Button::new(RichText::new(tr("   OK   ")).color(t.on_accent())).fill(t.accent));
+            let r = ui.add(Button::new(RichText::new(tr("   OK   ")).color(t.on_accent())).fill(t.accent));
             app.auto.add("shortcuts.close", r.rect, "OK");
             close |= r.clicked();
         });
@@ -622,12 +618,12 @@ pub fn show(app: &mut PulsoApp, ctx: &egui::Context, t: &Tokens) {
             ui.label(RichText::new(tr("You can't undo this.")).color(t.text_dim).size(11.0));
             ui.add_space(18.0);
             ui.with_layout(egui::Layout::right_to_left(egui::Align::Center), |ui| {
-                let r = ui.add(egui::Button::new(RichText::new(tr("  Delete  ")).color(Color32::WHITE)).fill(t.danger));
+                let r = ui.add(Button::new(RichText::new(tr("  Delete  ")).color(Color32::WHITE)).fill(t.danger));
                 app.auto.add("dialog.deletePreset.delete", r.rect, "Delete");
                 if r.clicked() {
                     answer = Some(true);
                 }
-                let r = ui.button(tr("Cancel"));
+                let r = ui.press(tr("Cancel"));
                 app.auto.add("dialog.deletePreset.cancel", r.rect, "Cancel");
                 if r.clicked() {
                     answer = Some(false);

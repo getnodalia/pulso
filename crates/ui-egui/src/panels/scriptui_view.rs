@@ -9,6 +9,7 @@
 //! script through `scriptui.mouse` when a listener wants them (`Widget::mouse`).
 
 use crate::i18n::tr;
+use crate::own::{Area, Button, Check, Combo, Controls as _, Field, Radio};
 use egui::{Align2, Color32, Rect, Sense, Stroke, StrokeKind, UiBuilder, pos2, vec2};
 use pulso_engine::Services;
 use pulso_engine::scriptui::{DrawOp, ImageRef, PathSeg, ScriptWindow, Widget, WidgetKind, WindowKind, layout};
@@ -130,7 +131,7 @@ fn draw_widget(app: &mut PulsoApp, ui: &mut egui::Ui, origin: egui::Pos2, win: u
             draw_children(app, ui, origin, win, w, acts);
         }
         WidgetKind::Button | WidgetKind::IconButton => {
-            let r = ui.add_enabled_ui(w.enabled, |ui| ui.put(rect, egui::Button::new(&w.text))).inner;
+            let r = ui.add_enabled_ui(w.enabled, |ui| ui.put(rect, Button::new(&w.text))).inner;
             if let Some(img) = &w.image {
                 paint_image(ui, rect.shrink(3.0), img, &*services);
             }
@@ -149,8 +150,8 @@ fn draw_widget(app: &mut PulsoApp, ui: &mut egui::Ui, origin: egui::Pos2, win: u
             if !focused {
                 buf = w.text.clone();
             }
-            let te = if w.multiline { egui::TextEdit::multiline(&mut buf) } else { egui::TextEdit::singleline(&mut buf) };
-            let te = te.id(id).interactive(!w.read_only).font(Tokens::ui(12.0));
+            let te = if w.multiline { Field::lines(&mut buf, 3) } else { Field::line(&mut buf) };
+            let te = te.id(id).read_only(w.read_only).font(Tokens::ui(12.0));
             let r = ui.add_enabled_ui(w.enabled, |ui| ui.put(rect, te)).inner;
             let r = tip(r);
             // Live updates already sent the text: the commit still runs onChange.
@@ -168,13 +169,13 @@ fn draw_widget(app: &mut PulsoApp, ui: &mut egui::Ui, origin: egui::Pos2, win: u
         }
         WidgetKind::Checkbox => {
             let mut v = w.checked;
-            let r = ui.add_enabled_ui(w.enabled, |ui| ui.put(snug(rect, &w.text), egui::Checkbox::new(&mut v, &w.text))).inner;
+            let r = ui.add_enabled_ui(w.enabled, |ui| ui.put(snug(rect, &w.text), Check::new(&mut v, &w.text))).inner;
             if tip(r).clicked() {
                 acts.push(Act::Click(win, w.id));
             }
         }
         WidgetKind::RadioButton => {
-            let r = ui.add_enabled_ui(w.enabled, |ui| ui.put(snug(rect, &w.text), egui::RadioButton::new(w.checked, &w.text))).inner;
+            let r = ui.add_enabled_ui(w.enabled, |ui| ui.put(snug(rect, &w.text), Radio::new(w.checked, &w.text))).inner;
             if tip(r).clicked() && !w.checked {
                 acts.push(Act::Click(win, w.id));
             }
@@ -187,7 +188,7 @@ fn draw_widget(app: &mut PulsoApp, ui: &mut egui::Ui, origin: egui::Pos2, win: u
                 .add_enabled_ui(w.enabled, |ui| {
                     ui.scope_builder(UiBuilder::new().max_rect(rect), |ui| {
                         ui.spacing_mut().slider_width = rect.width() - 4.0;
-                        ui.add(nodalia_theme::slider::Slider::new(&mut v, lo..=hi).show_value(false))
+                        crate::own::bar(ui, &w.text, &mut v, (lo, hi), 9)
                     })
                     .inner
                 })
@@ -209,18 +210,18 @@ fn draw_widget(app: &mut PulsoApp, ui: &mut egui::Ui, origin: egui::Pos2, win: u
         WidgetKind::Progressbar => {
             let span = if w.max > w.min { w.max - w.min } else { 100.0 };
             let f = ((w.value - w.min) / span).clamp(0.0, 1.0) as f32;
-            ui.put(rect, egui::ProgressBar::new(f).desired_height(rect.height()));
+            crate::own::paint_progress(ui.painter(), rect, f, [t.hover, t.accent]);
         }
         WidgetKind::DropDownList => {
             let cur = w.selection.first().and_then(|i| w.items.get(*i)).cloned().unwrap_or_default();
             let mut pick: Option<usize> = None;
             ui.add_enabled_ui(w.enabled, |ui| {
                 ui.scope_builder(UiBuilder::new().max_rect(rect), |ui| {
-                    nodalia_ui::ComboBox::from_id_salt(id).selected_text(cur).width(rect.width() - 8.0).show_ui(ui, |ui| {
+                    Combo::new(id).selected_text(cur).width(rect.width() - 8.0).show_ui(ui, |ui| {
                         for (i, it) in w.items.iter().enumerate() {
                             if it == "-" {
                                 ui.separator();
-                            } else if ui.selectable_label(w.selection.contains(&i), it).clicked() {
+                            } else if ui.choice(w.selection.contains(&i), it).clicked() {
                                 pick = Some(i);
                             }
                         }
@@ -238,10 +239,10 @@ fn draw_widget(app: &mut PulsoApp, ui: &mut egui::Ui, origin: egui::Pos2, win: u
             ui.painter().rect_filled(rect, 2.0, t.field_bg);
             ui.add_enabled_ui(w.enabled, |ui| {
                 ui.scope_builder(UiBuilder::new().max_rect(rect.shrink(2.0)), |ui| {
-                    egui::ScrollArea::vertical().id_salt(id).max_height(rect.height() - 4.0).show(ui, |ui| {
+                    Area::vertical().id_salt(id).max_height(rect.height() - 4.0).show(ui, |ui| {
                         ui.set_width(rect.width() - 8.0);
                         for (i, it) in w.items.iter().enumerate() {
-                            if ui.selectable_label(w.selection.contains(&i), it).clicked() {
+                            if ui.choice(w.selection.contains(&i), it).clicked() {
                                 pick = Some(i);
                             }
                         }

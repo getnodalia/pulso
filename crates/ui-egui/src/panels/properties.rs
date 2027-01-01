@@ -17,6 +17,7 @@ use serde_json::json;
 use crate::dock::PanelKind;
 use crate::i18n::tr;
 use crate::icons::{self, Icon};
+use crate::own::Capsule;
 use crate::theme::Tokens;
 use crate::{PulsoApp, widgets};
 
@@ -190,7 +191,7 @@ pub fn show(app: &mut PulsoApp, ui: &mut egui::Ui, rect: Rect) {
             transform_row(app, ui, &p, &layer, pr, &ectx, Rect::from_min_size(pos2(x0, y), vec2(w, ROW_H)), &mut actions);
             y += ROW_H;
             if let Some(range) = slider_range(pr) {
-                slider_row(app, ui, &p, &layer, pr, &ectx, range, Rect::from_min_size(pos2(x0, y), vec2(w, SLIDER_ROW)), &mut actions);
+                slider_row(app, ui, &layer, pr, &ectx, range, Rect::from_min_size(pos2(x0, y), vec2(w, SLIDER_ROW)), &mut actions);
                 y += SLIDER_ROW;
             }
         }
@@ -277,40 +278,22 @@ fn triangle(p: &egui::Painter, c: egui::Pos2, left: bool, col: Color32) {
 /// The capsule slider under a transform value. It covers `range`; a value past it leaves the thumb
 /// at the end. Scale moves its linked values together.
 #[allow(clippy::too_many_arguments)]
-fn slider_row(
-    app: &mut PulsoApp,
-    ui: &mut egui::Ui,
-    p: &egui::Painter,
-    layer: &Layer,
-    pr: &Property,
-    ectx: &EvalCtx,
-    range: (f64, f64),
-    r: Rect,
-    actions: &mut Actions,
-) {
+fn slider_row(app: &mut PulsoApp, ui: &mut egui::Ui, layer: &Layer, pr: &Property, ectx: &EvalCtx, range: (f64, f64), r: Rect, actions: &mut Actions) {
     let value = ectx.value(layer, pr);
     let c = value.components();
     let Some(&v) = c.first() else { return };
-    let half = nodalia_theme::slider::Capsule::overhang(SLIDER_H);
-    let travel = Rect::from_min_max(pos2(r.min.x + half, r.min.y + 3.0), pos2(r.max.x - half, r.min.y + 3.0 + SLIDER_H));
-    let span = range.1 - range.0;
-    if travel.width() < 40.0 || span <= 0.0 {
+    let place = Rect::from_min_size(pos2(r.min.x, r.min.y + 3.0), vec2(r.width(), SLIDER_H));
+    if place.width() < 54.0 || range.1 <= range.0 {
         return;
     }
     // The value's own field is what the keyboard reaches: the slider is the pointer's.
-    let resp = ui.interact(travel.expand2(vec2(half, 3.0)), egui::Id::unique(("props-slider", pr.uid)), Sense::CLICK | Sense::DRAG);
-    let mut capsule = nodalia_theme::slider::Capsule::new(travel, ((v - range.0) / span).clamp(0.0, 1.0) as f32).height(SLIDER_H);
-    if range.0 < 0.0 {
-        capsule = capsule.from((-range.0 / span) as f32);
-    }
-    capsule.paint_with(ui, p, &resp);
-    app.auto.add(&format!("properties.prop.{}.slider", pr.uid), travel, &pr.name);
-    if !(resp.dragged() || resp.clicked()) {
+    let shown = Capsule::new(crate::i18n::tr(&pr.name), v, range).for_the_pointer().show(ui, egui::Id::unique(("props-slider", pr.uid)), place, &app.tokens);
+    app.auto.add(&format!("properties.prop.{}.slider", pr.uid), place, &pr.name);
+    let Some(change) = shown.change else { return };
+    let new = change.value.round();
+    if new == v {
         return;
     }
-    let Some(at) = resp.interact_pointer_pos() else { return };
-    let f = f64::from(((at.x - travel.min.x) / travel.width()).clamp(0.0, 1.0));
-    let new = (range.0 + span * f).round();
     let linked = pr.match_id == "scale" && !app.ui.timeline.unlinked.contains(&pr.uid);
     let value = if c.len() < 2 {
         json!(new)

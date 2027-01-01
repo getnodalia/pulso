@@ -9,6 +9,7 @@
 //! (`dialog.deleteTemplate.delete`, `dialog.deleteTemplate.cancel`); agents running
 //! `templates.delete` with `engine.execute` are never asked.
 
+use crate::own::{Area, Button, Controls as _};
 use egui::{Align2, Color32, Rect, Sense, Stroke, StrokeKind, pos2, vec2};
 use serde_json::json;
 
@@ -93,7 +94,7 @@ pub fn home_tab(app: &mut PulsoApp, ui: &mut egui::Ui, area: Rect) {
     let mut delete: Option<(String, String)> = None;
     let mut budget = true;
     let mut child = ui.new_child(egui::UiBuilder::new().max_rect(view).layout(egui::Layout::top_down(egui::Align::Min)));
-    egui::ScrollArea::vertical().id_salt("home-templates-scroll").auto_shrink([false, false]).show(&mut child, |ui| {
+    Area::vertical().id_salt("home-templates-scroll").auto_shrink([false, false]).show(&mut child, |ui| {
         let rows = list.len().div_ceil(cols);
         let (full, _) = ui.allocate_exact_size(vec2(view.width() - 8.0, rows as f32 * (card_h + gap)), Sense::hover());
         let p = ui.painter().with_clip_rect(ui.clip_rect());
@@ -186,12 +187,12 @@ pub fn show_delete(app: &mut PulsoApp, ctx: &egui::Context, t: &Tokens) {
         ui.label(egui::RichText::new(crate::i18n::tr("You can't undo this.")).color(t.text_dim).size(11.0));
         ui.add_space(18.0);
         ui.with_layout(egui::Layout::right_to_left(egui::Align::Center), |ui| {
-            let r = ui.add(egui::Button::new(egui::RichText::new(crate::i18n::tr("  Delete  ")).color(Color32::WHITE)).fill(t.danger));
+            let r = ui.add(Button::new(egui::RichText::new(crate::i18n::tr("  Delete  ")).color(Color32::WHITE)).fill(t.danger));
             app.auto.add("dialog.deleteTemplate.delete", r.rect, "Delete");
             if r.clicked() {
                 answer = Some(true);
             }
-            let r = ui.button(crate::i18n::tr("Cancel"));
+            let r = ui.press(crate::i18n::tr("Cancel"));
             app.auto.add("dialog.deleteTemplate.cancel", r.rect, "Cancel");
             if r.clicked() {
                 answer = Some(false);

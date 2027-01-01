@@ -6,6 +6,7 @@
 //! Colours are sRGB components (0–1), as the project stores them. Changes apply as they are made
 //! (After Effects' Preview); Cancel or Escape goes back to the colour the picker opened with.
 
+use crate::own::{Button, Controls as _, Field, Number};
 use egui::{Color32, Rect, Response, Sense, Stroke, StrokeKind, Ui, pos2, vec2};
 
 use crate::i18n::tr;
@@ -419,10 +420,10 @@ fn color_picker(ui: &mut Ui, id: egui::Id, c: &mut [f32; 3], original: [f32; 3])
             ui.add_space(8.0);
             ui.horizontal(|ui| {
                 ui.spacing_mut().item_spacing.x = 6.0;
-                if ui.add_sized(vec2(72.0, 20.0), egui::Button::new(tr("OK"))).clicked() {
+                if ui.add_sized(vec2(72.0, 20.0), Button::new(tr("OK"))).clicked() {
                     out.close = Some(true);
                 }
-                if ui.add_sized(vec2(72.0, 20.0), egui::Button::new(tr("Cancel"))).clicked() {
+                if ui.add_sized(vec2(72.0, 20.0), Button::new(tr("Cancel"))).clicked() {
                     out.close = Some(false);
                 }
             });
@@ -436,7 +437,7 @@ fn color_picker(ui: &mut Ui, id: egui::Id, c: &mut [f32; 3], original: [f32; 3])
             let mut field = |ui: &mut Ui, ch: Chan, name: &str, scale: f32, suffix: &str| {
                 ui.horizontal(|ui| {
                     ui.spacing_mut().item_spacing.x = 2.0;
-                    let radio = ui.radio(chan == ch, format!("{name}:"));
+                    let radio = ui.mark(chan == ch, format!("{name}:"));
                     // Line the fields up whatever each label's width.
                     ui.add_space((40.0 - radio.rect.width()).max(0.0));
                     if radio.clicked() {
@@ -447,7 +448,7 @@ fn color_picker(ui: &mut Ui, id: egui::Id, c: &mut [f32; 3], original: [f32; 3])
                     if ch == Chan::H && v >= 360.0 {
                         v = 0.0;
                     }
-                    let drag = egui::DragValue::new(&mut v).range(0.0..=scale).fixed_decimals(0).suffix(suffix).speed(scale / 255.0);
+                    let drag = Number::new(&mut v).range(0.0..=scale).fixed_decimals(0).suffix(suffix).speed(scale / 255.0);
                     if ui.add_sized(vec2(56.0, 18.0), drag).labelled_by(radio.id).changed() {
                         pick = pick.set(ch, v.round() / scale);
                     }
@@ -582,9 +583,7 @@ fn hex_field(ui: &mut Ui, id: egui::Id, c: &mut [f32; 3]) -> bool {
     let mut text = ui.data(|d| d.get_temp::<String>(id)).unwrap_or_else(|| srgb_hex(*c).trim_start_matches('#').to_string());
     let mut changed = false;
     let label = ui.label("#");
-    let resp = ui
-        .add(egui::TextEdit::singleline(&mut text).id(id.with("edit")).desired_width(62.0).char_limit(7).font(egui::TextStyle::Monospace))
-        .labelled_by(label.id);
+    let resp = ui.add(Field::line(&mut text).id(id.with("edit")).desired_width(62.0).char_limit(7).font(egui::TextStyle::Monospace)).labelled_by(label.id);
     if resp.gained_focus() {
         select_all(ui.ctx(), resp.id, &text);
     }

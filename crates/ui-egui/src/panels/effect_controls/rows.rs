@@ -614,25 +614,19 @@ fn slider_row(
     if tr.width() < 40.0 {
         return;
     }
-    let f = ((v - slider_min) / (slider_max - slider_min)).clamp(0.0, 1.0) as f32;
     let dec = decimals as usize;
     p.text(pos2(tr.min.x, tr.max.y + 6.0), Align2::LEFT_TOP, format!("{slider_min:.dec$}"), Tokens::ui(10.5), t.text_dim);
     p.text(pos2(tr.max.x, tr.max.y + 6.0), Align2::RIGHT_TOP, format!("{slider_max:.dec$}"), Tokens::ui(10.5), t.text_dim);
-    let sresp = ui.interact(tr.expand2(vec2(4.0, 6.0)), egui::Id::unique(("ec-slider", uid)), Sense::click_and_drag());
-    let mut capsule = nodalia_theme::slider::Capsule::new(tr, f).height(14.0);
-    if slider_min < 0.0 && slider_max > 0.0 {
-        capsule = capsule.from((-slider_min / (slider_max - slider_min)) as f32);
-    }
-    capsule.paint_with(ui, p, &sresp);
+    // The value's own field is what the keyboard reaches.
+    let shown = crate::own::Capsule::new(crate::i18n::tr(&prop.name), v, (slider_min, slider_max)).for_the_pointer().show(
+        ui,
+        egui::Id::unique(("ec-slider", uid)),
+        tr.expand2(vec2(7.0, 5.0)),
+        &t,
+    );
     app.auto.add(&format!("effectControls.prop.{uid}.slider"), tr, &prop.name);
-    if (sresp.dragged() || sresp.clicked())
-        && let Some(pt) = sresp.interact_pointer_pos()
-    {
-        let f = ((pt.x - tr.min.x) / tr.width()).clamp(0.0, 1.0) as f64;
-        actions.push((
-            "prop.set".into(),
-            json!({"layer": layer.id.0, "prop": uid, "value": slider_min + (slider_max - slider_min) * f, "merge": format!("ec-{uid}")}),
-        ));
+    if let Some(change) = shown.change {
+        actions.push(("prop.set".into(), json!({"layer": layer.id.0, "prop": uid, "value": change.value, "merge": format!("ec-{uid}")})));
     }
 }
 

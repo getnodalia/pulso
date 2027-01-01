@@ -2,6 +2,8 @@ use super::entries::{entry_checked, entry_enabled, entry_label, entry_shortcut, 
 use super::invoke::invoke;
 use super::shortcuts::shortcut_text;
 use super::{MenuEntry, MenuNode, PulsoApp, Value, json};
+use crate::own::{Button, Controls as _};
+use crate::widgets;
 
 /// The id under which [`menu_bar`] remembers which of its menus was open at the end of the last
 /// frame (its title's open look, and the hover that switches between the titles).
@@ -57,7 +59,7 @@ pub fn menu_bar(app: &mut PulsoApp, ui: &mut egui::Ui) {
                 if open_prev == Some(drawn) {
                     ui.style_mut().visuals.widgets.inactive = ui.style().visuals.widgets.open;
                 }
-                let mut response = ui.add(egui::Button::new(crate::i18n::label(app, "", label)));
+                let mut response = ui.add(Button::new(crate::i18n::label(app, "", label)));
                 ui.style_mut().visuals.widgets.inactive = inactive;
                 // A press on a title opens its menu at once (a second press on the open one closes
                 // it), and while it is held the menus below are browsable. The keyboard and the
@@ -158,7 +160,7 @@ fn menu_nodes(app: &mut PulsoApp, ui: &mut egui::Ui, nodes: &[MenuNode], clicked
                 if nodes.is_empty()
                     && let Some(e) = empty
                 {
-                    ui.add_enabled(false, egui::Button::new((gutter(false), e)));
+                    ui.add_enabled(false, Button::new(e).ticked(None));
                 }
                 for (i, n) in nodes.iter().enumerate() {
                     // A folder of scripts or panels: a submenu.
@@ -173,7 +175,7 @@ fn menu_nodes(app: &mut PulsoApp, ui: &mut egui::Ui, nodes: &[MenuNode], clicked
                         "recentScripts" => app.session.prefs.recent_scripts.get(i).map(|r| r.text().to_string()),
                         _ => None,
                     };
-                    let mut b = egui::Button::new((gutter(entry_checked(app, e) == Some(true)), e.label.as_str()));
+                    let mut b = Button::new(e.label.as_str()).ticked(entry_checked(app, e));
                     // File ▸ Scripts entries show the key a script was given.
                     if let Some(s) = entry_shortcut(app, e) {
                         b = b.shortcut_text(shortcut_text(&s));
@@ -199,7 +201,7 @@ fn menu_nodes(app: &mut PulsoApp, ui: &mut egui::Ui, nodes: &[MenuNode], clicked
                 let shown = crate::i18n::effect_category(children, label)
                     .unwrap_or_else(|| crate::i18n::submenu(app, label, pulso_engine::menus::submenu_label(&app.session, label, &dyn_ctx(&ws, &[]))));
                 let browsing = nav.browsing();
-                let egui::InnerResponse { inner, response } = ui.menu_button((gutter(false), shown.as_str()), |ui| {
+                let egui::InnerResponse { inner, response } = ui.menu_of(Button::new(shown.as_str()).ticked(None), |ui| {
                     ui.set_min_width(if children.len() > 30 { 200.0 } else { 240.0 });
                     crate::widgets::menu_scroll(ui, browsing, |ui| menu_nodes(app, ui, children, clicked, nav, depth + 1));
                 });
@@ -281,25 +283,18 @@ pub(crate) fn dyn_ctx<'a>(workspace: &'a str, saved_workspaces: &'a [String]) ->
     pulso_engine::menus::DynCtx { workspace: Some(workspace), saved_workspaces }
 }
 
-/// The check-mark column every menu row reserves (like macOS / After Effects menus).
-fn gutter(checked: bool) -> egui::Atom<'static> {
-    use egui::AtomExt;
-    (if checked { "✔" } else { "" }).atom_size(egui::vec2(14.0, 14.0))
-}
-
 fn menu_entry(app: &PulsoApp, ui: &mut egui::Ui, e: &MenuEntry) -> egui::Response {
-    let (label, check, enabled) = (entry_label(app, e), gutter(entry_checked(app, e) == Some(true)), entry_enabled(app, e));
+    // Every row has the column of the ticks (like macOS / After Effects menus).
+    let mut b = Button::new(entry_label(app, e)).ticked(entry_checked(app, e));
     // Edit ▸ Label's entries show the label's colour before its name.
     if e.command == "edit.label"
         && let Some(l) = e.params.get("label").and_then(Value::as_str).and_then(pulso_engine::color::Label::from_name)
     {
-        let out = ui.add_enabled_ui(enabled, |ui| egui::Button::new((check, crate::widgets::label_swatch(), label)).atom_ui(ui)).inner;
-        crate::widgets::paint_label_swatch(ui, &out, l, &app.tokens);
-        return out.response;
+        let t = app.tokens;
+        b = b.before(widgets::LABEL_SWATCH, move |painter, place| widgets::paint_label_swatch(painter, place, l, &t));
     }
-    let mut b = egui::Button::new((check, label));
     if let Some(s) = entry_shortcut(app, e) {
         b = b.shortcut_text(shortcut_text(&s));
     }
-    ui.add_enabled(enabled, b)
+    ui.add_enabled(entry_enabled(app, e), b)
 }

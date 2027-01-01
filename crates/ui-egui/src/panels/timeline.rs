@@ -6,6 +6,7 @@
 //! keyframe navigator, scrubbable values). Right: time navigator, ruler with work area and cache
 //! bar, layer duration bars, keyframes, the CTI, and the value graph editor.
 
+use crate::own::{Button, Capsule, Controls as _, Field};
 use egui::{Align2, Color32, Pos2, Rect, Sense, Stroke, StrokeKind, Vec2, pos2, vec2};
 use pulso_engine::color::BlendMode;
 use pulso_engine::keyframe::{Interp, Value};
@@ -2286,7 +2287,7 @@ fn header_timecode(app: &mut PulsoApp, ui: &mut egui::Ui, g: &Tl) {
     }
     if let Some(mut buf) = ctx.data(|d| d.get_temp::<String>(egui::Id::unique("tl-tc-edit"))) {
         let mut child = ui.new_child(egui::UiBuilder::new().max_rect(tc_rect));
-        let r = child.add(egui::TextEdit::singleline(&mut buf).font(Tokens::semibold(16.0)).desired_width(150.0));
+        let r = child.add(Field::line(&mut buf).font(Tokens::semibold(16.0)).desired_width(150.0));
         if r.lost_focus() {
             if !ui.input(|i| i.key_pressed(egui::Key::Escape)) {
                 let _ = app.session.execute("time.set", json!({"timecode": buf}));
@@ -2773,21 +2774,21 @@ fn column_header_interact(app: &mut PulsoApp, ui: &mut egui::Ui, g: &mut Tl) {
     }
     crate::widgets::context_menu(&hresp, |ui| {
         let under: &str = ctx.data(|d| d.get_temp(egui::Id::unique("tl-colhdr-under"))).unwrap_or("");
-        if !under.is_empty() && under != "name" && ui.button(crate::i18n::tr("Hide This")).clicked() {
+        if !under.is_empty() && under != "name" && ui.press(crate::i18n::tr("Hide This")).clicked() {
             actions.push(("timeline.column".into(), json!({"column": under, "visible": false})));
             ui.close();
         }
-        ui.menu_button(crate::i18n::tr("Columns"), |ui| {
+        ui.menu(crate::i18n::tr("Columns"), |ui| {
             for (id, label) in COLUMNS {
                 let label = if id == "name" { if app.ui.timeline.source_name { "Source Name" } else { "Layer Name" } } else { label };
                 let on = column_visible(&app.ui.timeline, id);
-                if ui.add_enabled(id != "name", egui::Button::new(crate::i18n::tr(label)).selected(on)).clicked() {
+                if ui.add_enabled(id != "name", Button::new(crate::i18n::tr(label)).selected(on)).clicked() {
                     actions.push(("timeline.column".into(), json!({"column": id, "visible": !on})));
                     ui.close();
                 }
             }
         });
-        if ui.button(if app.ui.timeline.source_name { crate::i18n::tr("Show Layer Name") } else { crate::i18n::tr("Show Source Name") }).clicked() {
+        if ui.press(if app.ui.timeline.source_name { crate::i18n::tr("Show Layer Name") } else { crate::i18n::tr("Show Source Name") }).clicked() {
             actions.push(("timeline.sourceName".into(), json!({})));
             ui.close();
         }
@@ -3068,7 +3069,7 @@ fn layer_name(app: &mut PulsoApp, ui: &mut egui::Ui, g: &mut Rw, rc: &RowCtx<'_>
     let renaming: Option<(u64, String)> = ctx.data(|d| d.get_temp(rename_id));
     if let Some((rl, mut buf)) = renaming.filter(|(rl, _)| *rl == layer.id.0) {
         let mut child = ui.new_child(egui::UiBuilder::new().max_rect(name_rect.shrink2(vec2(0.0, 2.0))));
-        let er = child.add(egui::TextEdit::singleline(&mut buf).font(Tokens::ui(12.0)).desired_width(name_rect.width()));
+        let er = child.add(Field::line(&mut buf).font(Tokens::ui(12.0)).desired_width(name_rect.width()));
         app.auto.add(&format!("timeline.layer.{rl}.nameEdit"), er.rect, &buf);
         if ctx.data_mut(|d| d.remove_temp::<bool>(rename_focus_id())).unwrap_or(false) {
             // Just started: focus the field with the whole name selected.
@@ -3667,7 +3668,7 @@ fn group_name(app: &mut PulsoApp, ui: &mut egui::Ui, g: &mut Rw, rc: &RowCtx<'_>
     if let Some((_, _, mut buf)) = group_edit.filter(|(rl, ru, _)| *rl == layer.id.0 && ru == uid) {
         let field = Rect::from_min_max(pos2(indent + 8.0, r.min.y + 2.0), pos2((cw.switches - 4.0).max(indent + 60.0), r.max.y - 2.0));
         let mut child = ui.new_child(egui::UiBuilder::new().max_rect(field));
-        let er = child.add(egui::TextEdit::singleline(&mut buf).font(Tokens::ui(12.0)).desired_width(field.width()));
+        let er = child.add(Field::line(&mut buf).font(Tokens::ui(12.0)).desired_width(field.width()));
         app.auto.add(&format!("timeline.group.{uid}.nameEdit"), er.rect, &buf);
         if ctx.data_mut(|d| d.remove_temp::<bool>(rename_focus_id())).unwrap_or(false) {
             er.request_focus();
@@ -3909,10 +3910,10 @@ fn expr_language_menu(app: &mut PulsoApp, ui: &mut egui::Ui, g: &mut Rw, rc: &Ro
     let mut picked: Option<&'static str> = None;
     egui::Popup::menu(&lang).style(crate::widgets::menu_style).show(|ui| {
         for (cat, items) in pulso_engine::commands::expr_tools::language_menu() {
-            ui.menu_button(cat, |ui| {
+            ui.menu(cat, |ui| {
                 widgets::menu_scroll(ui, false, |ui| {
                     for (label, text) in items {
-                        if ui.button(label).clicked() {
+                        if ui.press(label).clicked() {
                             picked = Some(text);
                             ui.close();
                         }
@@ -4303,7 +4304,7 @@ pub(crate) fn key_menu(
         if lbl == "Select All Keyframes" {
             // Keyframe colour labels.
             ui.add_enabled_ui(!locked, |ui| {
-                ui.menu_button(crate::i18n::tr("Label"), |ui| {
+                ui.menu(crate::i18n::tr("Label"), |ui| {
                     for (i, l) in pulso_engine::color::Label::ALL.into_iter().enumerate() {
                         if widgets::label_entry(ui, l, &app.session.prefs.label_name(l), k.label as usize == i, &t).clicked() {
                             if !selected {
@@ -4329,7 +4330,7 @@ pub(crate) fn key_menu(
         let edits = !matches!(cmd, "keys.copy" | "keys.selectEqual" | "keys.selectPrevious" | "keys.selectFollowing" | "keys.selectAll");
         // An unselected key is selected before the command runs, and locked keys cannot be selected.
         let unselectable = locked && !selected && cmd != "keys.selectAll";
-        if ui.add_enabled(!(unselectable || locked && edits), egui::Button::new(crate::i18n::context_item(cmd, &params, lbl))).clicked() {
+        if ui.add_enabled(!(unselectable || locked && edits), Button::new(crate::i18n::context_item(cmd, &params, lbl))).clicked() {
             if !selected {
                 actions.push(("keys.select".into(), json!({"keys": [this_key.clone()]})));
             }
@@ -4436,7 +4437,7 @@ fn background_menus(app: &mut PulsoApp, ui: &mut egui::Ui, g: &mut Rw) {
     }
     for (response, area) in [(&outline_empty, "outline"), (&empty, "graph")] {
         crate::widgets::context_menu(response, |ui| {
-            let menu = ui.menu_button(crate::i18n::tr("New"), |ui| {
+            let menu = ui.menu(crate::i18n::tr("New"), |ui| {
                 for (key, label, command, params) in [
                     ("text", "Text", "layer.newText", json!({})),
                     ("solid", "Solid…", "layer.newSolid", json!({})),
@@ -4446,7 +4447,7 @@ fn background_menus(app: &mut PulsoApp, ui: &mut egui::Ui, g: &mut Rw) {
                     ("shape", "Shape Layer", "layer.newShape", json!({"kind": "none"})),
                     ("adjustment", "Adjustment Layer", "layer.newAdjustment", json!({})),
                 ] {
-                    let response = ui.button(crate::i18n::context_item(command, &params, label));
+                    let response = ui.press(crate::i18n::context_item(command, &params, label));
                     app.auto.add(&format!("timeline.context.{area}.{key}"), response.rect, label);
                     if response.clicked() {
                         actions.push((command.into(), params));
@@ -4455,13 +4456,13 @@ fn background_menus(app: &mut PulsoApp, ui: &mut egui::Ui, g: &mut Rw) {
                 }
             });
             app.auto.add(&format!("timeline.context.{area}.new"), menu.response.rect, "New");
-            let response = ui.button(crate::i18n::tr("Composition Settings…"));
+            let response = ui.press(crate::i18n::tr("Composition Settings…"));
             app.auto.add(&format!("timeline.context.{area}.settings"), response.rect, "Composition Settings…");
             if response.clicked() {
                 actions.push(("comp.settings".into(), json!({})));
                 ui.close();
             }
-            let response = ui.button(crate::i18n::tr("Open in Essential Graphics"));
+            let response = ui.press(crate::i18n::tr("Open in Essential Graphics"));
             app.auto.add(&format!("timeline.context.{area}.essentialGraphics"), response.rect, "Open in Essential Graphics");
             if response.clicked() {
                 actions.push(("comp.openInEssentialGraphics".into(), json!({})));
@@ -4904,16 +4905,12 @@ fn footer_zoom(app: &mut PulsoApp, ui: &mut egui::Ui, g: &Rw, footer: Rect) {
         }
     }
     let maxpps = MAX_PPS.max(fit_pps * 1.001);
-    let frac = ((pps / fit_pps).ln() / (maxpps / fit_pps).ln()).clamp(0.0, 1.0) as f32;
+    let along = ((pps / fit_pps).ln() / (maxpps / fit_pps).ln()).clamp(0.0, 1.0);
     // Drag the thumb, or click the track to jump there.
-    let zresp = ui.interact(zs.expand2(vec2(6.0, 8.0)), egui::Id::unique("tl-zoom"), Sense::click_and_drag());
-    nodalia_theme::slider::Capsule::new(zs, frac).height(16.0).paint_with(ui, &p, &zresp);
+    let zoom = Capsule::new(crate::i18n::tr("Zoom"), along, (0.0, 1.0)).show(ui, egui::Id::unique("tl-zoom"), zs.expand2(vec2(8.0, 6.0)), &t);
     app.auto.add("timeline.zoomSlider", zs, "Zoom");
-    if (zresp.dragged() || zresp.clicked())
-        && let Some(pt) = zresp.interact_pointer_pos()
-    {
-        let f = ((pt.x - zs.min.x) / zs.width().max(1.0)).clamp(0.0, 1.0) as f64;
-        set_zoom(&mut app.ui.timeline, &comp, fit_pps * (maxpps / fit_pps).powf(f), fit_pps, cti, cti_px);
+    if let Some(change) = zoom.change {
+        set_zoom(&mut app.ui.timeline, &comp, fit_pps * (maxpps / fit_pps).powf(change.value), fit_pps, cti, cti_px);
     }
 }
 
@@ -5096,7 +5093,7 @@ fn layer_cells(
         app.auto.add(&format!("timeline.layer.{lid}.comment"), cr, &layer.comment);
         if let Some((el, mut buf)) = editing.filter(|(el, _)| *el == lid) {
             let mut child = ui.new_child(egui::UiBuilder::new().max_rect(cr));
-            let er = child.add(egui::TextEdit::singleline(&mut buf).font(Tokens::ui(11.5)).desired_width(cr.width()));
+            let er = child.add(Field::line(&mut buf).font(Tokens::ui(11.5)).desired_width(cr.width()));
             if er.lost_focus() {
                 if !ui.input(|i| i.key_pressed(egui::Key::Escape)) && buf != layer.comment {
                     actions.push(("layer.setComment".into(), json!({"layers": [el], "comment": buf})));
@@ -5429,7 +5426,7 @@ fn prop_menu(
 ) {
     let (l, uid) = (layer.id.0, prop.uid);
     let mut item = |ui: &mut egui::Ui, key: &str, label: &str, selected: bool, cmd: &str, params: serde_json::Value| {
-        let resp = ui.add(egui::Button::new(crate::i18n::context_item(cmd, &params, label)).selected(selected));
+        let resp = ui.add(Button::new(crate::i18n::context_item(cmd, &params, label)).selected(selected));
         auto.add(&format!("timeline.prop.{uid}.menu.{key}"), resp.rect, label);
         if resp.clicked() {
             actions.push((cmd.into(), params));
@@ -5534,13 +5531,13 @@ pub(crate) fn layer_menu(
     let Some(&id) = layers.first() else { return };
     let (auto, prefix) = auto;
     let mut item = |ui: &mut egui::Ui, label: &str, cmd: &str, params: serde_json::Value| {
-        if ui.button(crate::i18n::context_item(cmd, &params, label)).clicked() {
+        if ui.press(crate::i18n::context_item(cmd, &params, label)).clicked() {
             actions.push(("layer.select".into(), json!({"layers": layers})));
             actions.push((cmd.into(), params));
             ui.close();
         }
     };
-    ui.menu_button(crate::i18n::tr("New"), |ui| {
+    ui.menu(crate::i18n::tr("New"), |ui| {
         item(ui, "Text", "layer.newText", json!({}));
         item(ui, "Solid…", "layer.newSolid", json!({}));
         item(ui, "Light…", "layer.newLight", json!({}));
@@ -5561,31 +5558,31 @@ pub(crate) fn layer_menu(
         item(ui, "Create Masks from Text", "layer.create", json!({"op": "masksFromText", "layers": layers}));
     }
     ui.separator();
-    ui.menu_button(crate::i18n::tr("Masks"), |ui| {
+    ui.menu(crate::i18n::tr("Masks"), |ui| {
         item(ui, "New Mask", "layer.addMask", json!({"layer": id}));
     });
-    ui.menu_button(crate::i18n::tr("Transform"), |ui| {
+    ui.menu(crate::i18n::tr("Transform"), |ui| {
         item(ui, "Reset", "layer.transform", json!({"layers": layers, "op": "reset"}));
         item(ui, "Center In View", "layer.transform", json!({"layers": layers, "op": "center"}));
         item(ui, "Fit to Comp", "layer.transform", json!({"layers": layers, "op": "fit"}));
         item(ui, "Flip Horizontal", "layer.transform", json!({"layers": layers, "op": "flipH"}));
         item(ui, "Flip Vertical", "layer.transform", json!({"layers": layers, "op": "flipV"}));
     });
-    ui.menu_button(crate::i18n::tr("Time"), |ui| {
+    ui.menu(crate::i18n::tr("Time"), |ui| {
         item(ui, "Enable Time Remapping", "layer.enableTimeRemap", json!({"layers": layers}));
         item(ui, "Time-Reverse Layer", "layer.timeReverse", json!({"layers": layers}));
         item(ui, "Time Stretch…", "layer.timeStretch", json!({}));
         item(ui, "Freeze Frame", "layer.freezeFrame", json!({"layers": layers}));
         item(ui, "Freeze On Last Frame", "layer.freezeOnLastFrame", json!({"layers": layers}));
     });
-    ui.menu_button(crate::i18n::tr("Markers"), |ui| {
+    ui.menu(crate::i18n::tr("Markers"), |ui| {
         item(ui, "Add Marker", "layer.addMarker", json!({"layers": layers}));
     });
     // A click toggles the switch on the target layers, as Layer ▸ Guide Layer does.
     // (Pushed after the other items: `item` holds `actions` until its last use.)
     let mut switch_actions: Vec<(String, serde_json::Value)> = Vec::new();
     for (switch, label) in MENU_SWITCHES {
-        let response = ui.button(crate::i18n::tr(label));
+        let response = ui.press(crate::i18n::tr(label));
         auto.add(&format!("{prefix}.switch.{switch}"), response.rect, label);
         if response.clicked() {
             switch_actions.push(("layer.select".into(), json!({"layers": layers})));
@@ -5593,7 +5590,7 @@ pub(crate) fn layer_menu(
             ui.close();
         }
     }
-    ui.menu_button(crate::i18n::tr("Blending Mode"), |ui| {
+    ui.menu(crate::i18n::tr("Blending Mode"), |ui| {
         widgets::menu_scroll(ui, false, |ui| {
             for m in BlendMode::ALL {
                 item(ui, m.label(), "layer.setBlendMode", json!({"layers": layers, "mode": m.label()}));
@@ -5603,9 +5600,9 @@ pub(crate) fn layer_menu(
             }
         })
     });
-    ui.menu_button(crate::i18n::tr("Layer Styles"), |ui| layer_styles_submenu(ui, layers, &mut item));
-    ui.menu_button(crate::i18n::tr("Effects"), |ui| effects_submenu(ui, layers, &mut item));
-    ui.menu_button(crate::i18n::tr("Arrange"), |ui| {
+    ui.menu(crate::i18n::tr("Layer Styles"), |ui| layer_styles_submenu(ui, layers, &mut item));
+    ui.menu(crate::i18n::tr("Effects"), |ui| effects_submenu(ui, layers, &mut item));
+    ui.menu(crate::i18n::tr("Arrange"), |ui| {
         item(ui, "Bring Layer to Front", "layer.arrange", json!({"layers": layers, "to": "front"}));
         item(ui, "Bring Layer Forward", "layer.arrange", json!({"layers": layers, "to": "forward"}));
         item(ui, "Send Layer Backward", "layer.arrange", json!({"layers": layers, "to": "backward"}));
@@ -5658,7 +5655,7 @@ fn effects_submenu(ui: &mut egui::Ui, layers: &[u64], item: &mut dyn FnMut(&mut 
     widgets::menu_scroll(ui, false, |ui| {
         for (cat, mut fx) in cats {
             fx.sort_by_key(|e| e.name.to_ascii_lowercase());
-            ui.menu_button(crate::i18n::effects::category(cat), |ui| {
+            ui.menu(crate::i18n::effects::category(cat), |ui| {
                 widgets::menu_scroll(ui, false, |ui| {
                     for e in fx {
                         item(ui, e.name, "effect.apply", json!({"effect": e.id, "layers": layers}));

@@ -5,6 +5,7 @@
 //! edits made in the dialog back, OK keeps them (one undo step per control drag).
 
 use crate::i18n::tr;
+use crate::own::{Area, Button, Combo, Controls as _, Number};
 use egui::vec2;
 use pulso_engine::commands::text_edit::active_editor_snapshot;
 use pulso_engine::keyframe::Value as KV;
@@ -96,27 +97,23 @@ fn control(ui: &mut egui::Ui, p: &Property, v: &KV) -> Option<Value> {
         }
         (KV::Enum(i), ParamUi::Popup { options }) => {
             let mut sel = *i as usize;
-            nodalia_ui::ComboBox::from_id_salt(("ls-popup", p.uid))
-                .selected_text(crate::i18n::tr(options.get(sel).map(String::as_str).unwrap_or_default()))
-                .show_ui(ui, |ui| {
-                    for (k, o) in options.iter().enumerate() {
-                        ui.selectable_value(&mut sel, k, crate::i18n::tr(o));
-                    }
-                });
+            Combo::new(("ls-popup", p.uid)).selected_text(crate::i18n::tr(options.get(sel).map(String::as_str).unwrap_or_default())).show_ui(ui, |ui| {
+                for (k, o) in options.iter().enumerate() {
+                    ui.choose(&mut sel, k, crate::i18n::tr(o));
+                }
+            });
             (sel != *i as usize).then(|| json!(sel))
         }
         (KV::Scalar(x), ui_kind) => {
             let mut y = *x;
             let r = match ui_kind {
-                ParamUi::Slider { slider_min, slider_max, decimals, .. } => ui.add(
-                    nodalia_theme::slider::Slider::new(&mut y, *slider_min..=*slider_max)
-                        .clamping(egui::SliderClamping::Never)
-                        .max_decimals(*decimals as usize),
-                ),
-                ParamUi::Percent => ui.add(crate::widgets::drag_value(egui::DragValue::new(&mut y).speed(0.5).suffix("%"))),
-                ParamUi::Angle => ui.add(crate::widgets::drag_value(egui::DragValue::new(&mut y).speed(0.5).suffix("°"))),
-                ParamUi::Pixels => ui.add(crate::widgets::drag_value(egui::DragValue::new(&mut y).speed(0.25).suffix(" px"))),
-                _ => ui.add(crate::widgets::drag_value(egui::DragValue::new(&mut y).speed(0.1))),
+                ParamUi::Slider { slider_min, slider_max, decimals, .. } => {
+                    crate::own::slider(ui, crate::i18n::tr(&p.name), &mut y, (*slider_min, *slider_max), *decimals as usize, |n| n)
+                }
+                ParamUi::Percent => ui.add(crate::widgets::drag_value(Number::new(&mut y).speed(0.5).suffix("%"))),
+                ParamUi::Angle => ui.add(crate::widgets::drag_value(Number::new(&mut y).speed(0.5).suffix("°"))),
+                ParamUi::Pixels => ui.add(crate::widgets::drag_value(Number::new(&mut y).speed(0.25).suffix(" px"))),
+                _ => ui.add(crate::widgets::drag_value(Number::new(&mut y).speed(0.1))),
             };
             (r.changed() && y != *x).then(|| json!(y))
         }
@@ -154,12 +151,12 @@ pub fn show(app: &mut PulsoApp, ctx: &egui::Context, t: &Tokens) {
         let (mut body, body_h) = super::dialogs::above_footer(ui, height, |foot| {
             foot.horizontal(|ui| {
                 ui.with_layout(egui::Layout::right_to_left(egui::Align::Center), |ui| {
-                    let ok = ui.button(tr("OK"));
+                    let ok = ui.press(tr("OK"));
                     app.auto.add("dialog.layerStyle.ok", ok.rect, "OK");
                     if ok.clicked() {
                         close = Some(true);
                     }
-                    let cancel = ui.button(tr("Cancel"));
+                    let cancel = ui.press(tr("Cancel"));
                     app.auto.add("dialog.layerStyle.cancel", cancel.rect, "Cancel");
                     if cancel.clicked() {
                         close = Some(false);
@@ -172,7 +169,7 @@ pub fn show(app: &mut PulsoApp, ctx: &egui::Context, t: &Tokens) {
             // Style list.
             ui.vertical(|ui| {
                 ui.set_width(200.0);
-                egui::ScrollArea::vertical().id_salt("ls-list").max_height(body_h).min_scrolled_height(0.0).show(ui, |ui| {
+                Area::vertical().id_salt("ls-list").max_height(body_h).min_scrolled_height(0.0).show(ui, |ui| {
                     let mut entries = vec![(BLENDING, "Blending Options")];
                     entries.extend(STYLES.iter().copied());
                     for (id, name) in entries {
@@ -190,7 +187,7 @@ pub fn show(app: &mut PulsoApp, ctx: &egui::Context, t: &Tokens) {
                             } else {
                                 ui.add_space(24.0);
                             }
-                            let r = ui.selectable_label(sel == id, crate::i18n::tr(name));
+                            let r = ui.choice(sel == id, crate::i18n::tr(name));
                             if r.clicked() {
                                 app.dialog_state.layer_style.selected = id.to_string();
                             }
@@ -216,14 +213,9 @@ pub fn show(app: &mut PulsoApp, ctx: &egui::Context, t: &Tokens) {
                 };
                 // Both ways, in the room left under the heading: in a narrow window (or at a high UI
                 // Scale) the controls scroll sideways rather than being cut off.
-                egui::ScrollArea::both()
-                    .id_salt("ls-controls")
-                    .max_width(ui.available_width().max(0.0))
-                    .max_height(ui.available_height().max(0.0))
-                    .min_scrolled_width(0.0)
-                    .min_scrolled_height(0.0)
-                    .auto_shrink([false, false])
-                    .show(ui, |ui| {
+                Area::both().id_salt("ls-controls").max_height(ui.available_height().max(0.0)).min_scrolled_height(0.0).auto_shrink([false, false]).show(
+                    ui,
+                    |ui| {
                         egui::Grid::new("ls-grid").num_columns(2).spacing(vec2(12.0, 6.0)).show(ui, |ui| {
                             g.walk("", &mut |_, p| {
                                 if matches!(p.ui, ParamUi::Hidden) {
@@ -235,7 +227,7 @@ pub fn show(app: &mut PulsoApp, ctx: &egui::Context, t: &Tokens) {
                                     // The Gradient Editor, over this dialog (a style the dialog
                                     // only shows has no property to edit yet).
                                     let path = g.match_path_of(p.uid).unwrap_or_default();
-                                    let r = ui.add_enabled(missing.is_none(), egui::Button::new(tr("Edit Gradient…")));
+                                    let r = ui.add_enabled(missing.is_none(), Button::new(tr("Edit Gradient…")));
                                     if r.clicked() {
                                         actions.push(("prop.editGradient".into(), json!({"layer": lid, "prop": p.uid})));
                                         app.dialog_state.layer_style.gradient_open = true;
@@ -265,7 +257,8 @@ pub fn show(app: &mut PulsoApp, ctx: &egui::Context, t: &Tokens) {
                                 ui.end_row();
                             });
                         });
-                    });
+                    },
+                );
             });
         }
     });

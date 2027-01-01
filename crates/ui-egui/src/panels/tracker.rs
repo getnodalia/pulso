@@ -4,6 +4,7 @@
 //!
 //! Everything goes through `track.*` commands, so agents can do the same.
 
+use crate::own::{Button, Combo, Controls as _, Number};
 use egui::{Align2, Color32, Pos2, Rect, Sense, Stroke, StrokeKind, pos2, vec2};
 use pulso_engine::geom::{Mat3, vec2 as gv2};
 use pulso_engine::project::tracking::{LowConfidence, TrackChannel, TrackKind, TrackerOptions};
@@ -493,10 +494,10 @@ fn ok_cancel(ui: &mut egui::Ui, app: &mut PulsoApp, t: &Tokens, prefix: &str) ->
     let (mut ok, mut cancel) = (false, false);
     ui.add_space(14.0);
     ui.with_layout(egui::Layout::right_to_left(egui::Align::Center), |ui| {
-        let r = ui.add(egui::Button::new(egui::RichText::new(crate::i18n::tr("   OK   ")).color(t.on_accent())).fill(t.accent));
+        let r = ui.add(Button::new(egui::RichText::new(crate::i18n::tr("   OK   ")).color(t.on_accent())).fill(t.accent));
         app.auto.add(&format!("{prefix}.ok"), r.rect, "OK");
         ok = r.clicked();
-        let r = ui.button(crate::i18n::tr("Cancel"));
+        let r = ui.press(crate::i18n::tr("Cancel"));
         app.auto.add(&format!("{prefix}.cancel"), r.rect, "Cancel");
         cancel = r.clicked();
     });
@@ -516,7 +517,7 @@ pub fn options_dialog(app: &mut PulsoApp, ctx: &egui::Context, t: &Tokens) {
         ui.label(egui::RichText::new(crate::i18n::tr("Channel")).font(Tokens::medium(12.5)));
         ui.horizontal(|ui| {
             for (c, l) in [(TrackChannel::Rgb, "RGB"), (TrackChannel::Luminance, "Luminance"), (TrackChannel::Saturation, "Saturation")] {
-                let r = ui.radio_value(&mut d.opts.channel, c, l);
+                let r = ui.mark_value(&mut d.opts.channel, c, l);
                 app.auto.add(&format!("dialog.trackOptions.channel.{}", l.to_ascii_lowercase()), r.rect, l);
             }
         });
@@ -527,7 +528,7 @@ pub fn options_dialog(app: &mut PulsoApp, ctx: &egui::Context, t: &Tokens) {
             app.auto.add("dialog.trackOptions.blurOn", r.rect, "Blur");
             let r = ui.add_enabled(
                 d.blur_on,
-                crate::widgets::drag_value(egui::DragValue::new(&mut d.opts.blur).speed(0.1).range(0.5..=50.0).suffix(crate::i18n::tr(" pixels"))),
+                crate::widgets::drag_value(Number::new(&mut d.opts.blur).speed(0.1).range(0.5..=50.0).suffix(crate::i18n::tr(" pixels"))),
             );
             app.auto.add("dialog.trackOptions.blur", r.rect, crate::i18n::tr("Blur pixels"));
             let r = crate::widgets::labelled_checkbox(ui, &mut d.opts.enhance, crate::i18n::tr("Enhance"));
@@ -549,17 +550,17 @@ pub fn options_dialog(app: &mut PulsoApp, ctx: &egui::Context, t: &Tokens) {
                 (LowConfidence::Adapt, "Adapt Feature"),
             ];
             let cur = actions.iter().find(|(a, _)| *a == d.opts.action).map(|(_, l)| *l).unwrap_or("Adapt Feature");
-            let r = nodalia_ui::ComboBox::from_id_salt("track-action")
+            let r = Combo::new("track-action")
                 .selected_text(cur)
                 .show_ui(ui, |ui| {
                     for (a, l) in actions {
-                        ui.selectable_value(&mut d.opts.action, a, l);
+                        ui.choose(&mut d.opts.action, a, l);
                     }
                 })
                 .response;
             app.auto.add("dialog.trackOptions.action", r.rect, "If Confidence is Below action");
             ui.label(crate::i18n::tr("If Confidence is Below"));
-            let r = ui.add(crate::widgets::drag_value(egui::DragValue::new(&mut d.opts.threshold).speed(0.5).range(0.0..=100.0).suffix(" %")));
+            let r = ui.add(crate::widgets::drag_value(Number::new(&mut d.opts.threshold).speed(0.5).range(0.0..=100.0).suffix(" %")));
             app.auto.add("dialog.trackOptions.threshold", r.rect, "Confidence threshold");
         });
         (ok, cancel) = ok_cancel(ui, app, t, "dialog.trackOptions");
@@ -602,13 +603,13 @@ pub fn target_dialog(app: &mut PulsoApp, ctx: &egui::Context, t: &Tokens) {
         ui.horizontal(|ui| {
             ui.label(crate::i18n::tr("Layer:"));
             let cur = d.target.and_then(|id| layers.iter().find(|(l, _)| *l == id)).map(|(_, n)| n.clone()).unwrap_or_else(|| "None".into());
-            let r = nodalia_ui::ComboBox::from_id_salt("track-target")
+            let r = Combo::new("track-target")
                 .selected_text(cur)
                 .width(240.0)
                 .show_ui(ui, |ui| {
-                    ui.selectable_value(&mut d.target, None, crate::i18n::tr("None"));
+                    ui.choose(&mut d.target, None, crate::i18n::tr("None"));
                     for (id, n) in &layers {
-                        ui.selectable_value(&mut d.target, Some(*id), n);
+                        ui.choose(&mut d.target, Some(*id), n);
                     }
                 })
                 .response;
@@ -635,11 +636,11 @@ pub fn apply_dialog(app: &mut PulsoApp, ctx: &egui::Context, t: &Tokens) {
         ui.horizontal(|ui| {
             ui.label(crate::i18n::tr("Apply Dimensions:"));
             let labels = [crate::i18n::tr("X and Y"), crate::i18n::tr("X only"), crate::i18n::tr("Y only")];
-            let r = nodalia_ui::ComboBox::from_id_salt("track-apply-dims")
+            let r = Combo::new("track-apply-dims")
                 .selected_text(labels[d.dims.min(2)])
                 .show_ui(ui, |ui| {
                     for (i, l) in labels.iter().enumerate() {
-                        ui.selectable_value(&mut d.dims, i, *l);
+                        ui.choose(&mut d.dims, i, *l);
                     }
                 })
                 .response;

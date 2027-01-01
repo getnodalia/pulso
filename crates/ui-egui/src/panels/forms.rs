@@ -5,6 +5,7 @@
 //! dialog does an agent can do with one `engine.execute`.
 
 use crate::i18n::{tr, tr_args};
+use crate::own::{self, Area, Button, Combo, Controls as _, Number};
 use egui::vec2;
 use serde_json::{Map, Value, json};
 
@@ -848,7 +849,7 @@ fn form_grid(ui: &mut egui::Ui, f: &mut Form, regs: &mut Vec<(String, egui::Rect
             let r = match &mut fl.kind {
                 FieldKind::Number { value, speed } => {
                     let dec = if *speed < 0.01 { 5 } else { 3 };
-                    let r = ui.add(crate::widgets::drag_value(egui::DragValue::new(value).speed(*speed).max_decimals(dec)));
+                    let r = ui.add(crate::widgets::drag_value(Number::new(value).speed(*speed).max_decimals(dec)));
                     // The first field takes the keyboard when the form opens. (A number edits
                     // as text once focused; the selection is clamped to what it shows.)
                     if !std::mem::replace(focused, true) {
@@ -857,7 +858,7 @@ fn form_grid(ui: &mut egui::Ui, f: &mut Form, regs: &mut Vec<(String, egui::Rect
                     r.rect
                 }
                 FieldKind::Text(s) => {
-                    let r = ui.add(egui::TextEdit::singleline(s).desired_width(220.0));
+                    let r = ui.add(own::Field::line(s).desired_width(220.0));
                     if !std::mem::replace(focused, true) {
                         crate::widgets::focus_on_open(ui.ctx(), &r, s);
                     }
@@ -865,8 +866,8 @@ fn form_grid(ui: &mut egui::Ui, f: &mut Form, regs: &mut Vec<(String, egui::Rect
                 }
                 FieldKind::Path { value, .. } => {
                     ui.horizontal(|ui| {
-                        let r = ui.add(egui::TextEdit::singleline(value).desired_width(150.0)).rect;
-                        let b = ui.button(tr("Browse…"));
+                        let r = ui.add(own::Field::line(value).desired_width(150.0)).rect;
+                        let b = ui.press(tr("Browse…"));
                         regs.push((format!("form.field.{}.browse", fl.key), b.rect, "Browse…".into()));
                         if b.clicked() {
                             *browse = Some(i);
@@ -877,8 +878,8 @@ fn form_grid(ui: &mut egui::Ui, f: &mut Form, regs: &mut Vec<(String, egui::Rect
                 }
                 FieldKind::SavePath(value) => {
                     ui.horizontal(|ui| {
-                        let r = ui.add(egui::TextEdit::singleline(value).desired_width(150.0)).rect;
-                        let b = ui.button(tr("Browse…"));
+                        let r = ui.add(own::Field::line(value).desired_width(150.0)).rect;
+                        let b = ui.press(tr("Browse…"));
                         regs.push((format!("form.field.{}.browse", fl.key), b.rect, "Browse…".into()));
                         if b.clicked() {
                             *browse = Some(i);
@@ -902,13 +903,13 @@ fn form_grid(ui: &mut egui::Ui, f: &mut Form, regs: &mut Vec<(String, egui::Rect
                     let cur = options.get(*sel).map(|o| o.0.clone()).unwrap_or_default();
                     // The column keeps its width: a long choice (a GPU adapter's name) ends in an
                     // ellipsis instead of widening the form past the dialog (#978).
-                    nodalia_ui::ComboBox::from_id_salt(("form", fl.key.as_str()))
+                    Combo::new(("form", fl.key.as_str()))
                         .selected_text(tr(&cur))
                         .width(240.0)
                         .truncate()
                         .show_ui(ui, |ui| {
                             for (i, (l, _)) in options.iter().enumerate() {
-                                ui.selectable_value(sel, i, tr(l));
+                                ui.choose(sel, i, tr(l));
                             }
                         })
                         .response
@@ -942,17 +943,17 @@ pub fn show_form(app: &mut PulsoApp, ctx: &egui::Context, t: &Tokens) {
     super::dialogs::modal_fit(ctx, &f.title.clone(), vec2(480.0, h), t, |ui, _| {
         let footer = 14.0 + ui.spacing().interact_size.y + 2.0 * ui.spacing().item_spacing.y;
         let max_height = (super::dialogs::modal_space(ctx).y - 84.0 - footer).max(40.0);
-        egui::ScrollArea::vertical().max_height(max_height).auto_shrink([false, true]).show(ui, |ui| {
+        Area::vertical().max_height(max_height).auto_shrink([false, true]).show(ui, |ui| {
             form_grid(ui, &mut f, &mut regs, &mut browse, &mut focused);
         });
         ui.add_space(14.0);
         ui.with_layout(egui::Layout::right_to_left(egui::Align::Center), |ui| {
-            let b = ui.add(egui::Button::new(egui::RichText::new(tr("   OK   ")).color(t.on_accent())).fill(t.accent));
+            let b = ui.add(Button::new(egui::RichText::new(tr("   OK   ")).color(t.on_accent())).fill(t.accent));
             regs.push(("form.ok".into(), b.rect, "OK".into()));
             if b.clicked() {
                 ok = true;
             }
-            let c = ui.button(tr("Cancel"));
+            let c = ui.press(tr("Cancel"));
             regs.push(("form.cancel".into(), c.rect, "Cancel".into()));
             if c.clicked() {
                 close = true;
@@ -1013,7 +1014,7 @@ pub fn show_info(app: &mut PulsoApp, ctx: &egui::Context, t: &Tokens) {
         ui.label(tr(&body));
         ui.add_space(16.0);
         ui.with_layout(egui::Layout::right_to_left(egui::Align::Center), |ui| {
-            if ui.add(egui::Button::new(egui::RichText::new(tr("   OK   ")).color(t.on_accent())).fill(t.accent)).clicked() {
+            if ui.add(Button::new(egui::RichText::new(tr("   OK   ")).color(t.on_accent())).fill(t.accent)).clicked() {
                 close = true;
             }
         });
@@ -1036,7 +1037,7 @@ pub fn show_view_options(app: &mut PulsoApp, ctx: &egui::Context, t: &Tokens) {
         crate::widgets::labelled_checkbox(ui, &mut v.transparency_grid, tr("Transparency grid"));
         ui.add_space(12.0);
         ui.with_layout(egui::Layout::right_to_left(egui::Align::Center), |ui| {
-            if ui.add(egui::Button::new(egui::RichText::new(tr("   OK   ")).color(t.on_accent())).fill(t.accent)).clicked() {
+            if ui.add(Button::new(egui::RichText::new(tr("   OK   ")).color(t.on_accent())).fill(t.accent)).clicked() {
                 close = true;
             }
         });

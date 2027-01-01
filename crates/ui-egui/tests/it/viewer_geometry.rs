@@ -208,10 +208,10 @@ fn compact_scrollbar_thumb_is_distinct_and_tracks_the_scrolled_position() {
     for kind in [ThemeKind::Dark, ThemeKind::Darker, ThemeKind::Light] {
         for scale in [1.0, 2.0] {
             let mut h = harness_at_scale(300.0, kind, scale);
-            let (initial_track, initial_thumb) = painted_scrollbar(&h, kind, scale, "initial");
+            let (initial_bar, initial_thumb) = painted_scrollbar(&h, kind, scale, "initial");
             scroll_controls_to_end(&mut h);
-            let (scrolled_track, scrolled_thumb) = painted_scrollbar(&h, kind, scale, "scrolled");
-            assert_eq!(initial_track, scrolled_track, "scrolling must keep the track fixed");
+            let (scrolled_bar, scrolled_thumb) = painted_scrollbar(&h, kind, scale, "scrolled");
+            assert_eq!(initial_bar, scrolled_bar, "scrolling must keep the bar's place fixed");
             assert!(scrolled_thumb.left() > initial_thumb.left() + 1.0, "the painted thumb must move with horizontal scrolling");
         }
     }
@@ -221,7 +221,7 @@ fn painted_scrollbar(h: &Harness<'_, PulsoApp>, kind: ThemeKind, scale: f32, sta
     let scrollbar = h.get_by_role(egui::accesskit::Role::ScrollBar).rect();
     let row = rect(h, "viewer.controls");
     assert!(row.contains_rect(scrollbar), "scrollbar {scrollbar:?} must stay inside {row:?}");
-    let mut painted: Vec<_> = h
+    let painted: Vec<_> = h
         .output()
         .shapes
         .iter()
@@ -238,19 +238,17 @@ fn painted_scrollbar(h: &Harness<'_, PulsoApp>, kind: ThemeKind, scale: f32, sta
             _ => None,
         })
         .collect();
-    painted.sort_by(|a, b| a.rect.width().total_cmp(&b.rect.width()));
-    assert_eq!(painted.len(), 2, "the track and thumb must each be painted without clipping");
-    let (thumb, track) = (painted[0], painted[1]);
-    assert!(thumb.rect.width() < track.rect.width() - 1.0 && track.rect.contains_rect(thumb.rect), "the overflow thumb must be narrower than its track");
-    let foreground = luminance(thumb.fill);
-    let background = luminance(track.fill);
+    assert_eq!(painted.len(), 1, "the thumb must be painted without clipping");
+    let thumb = painted[0];
+    assert!(thumb.rect.width() < scrollbar.width() - 1.0, "the overflow thumb must be narrower than where it runs");
+    // It runs over the row itself: its colour is see-through.
+    let behind = h.state().tokens.panel_bg;
+    let foreground = luminance(behind.blend(thumb.fill));
+    let background = luminance(behind);
     let contrast = (foreground.max(background) + 0.05) / (foreground.min(background) + 0.05);
-    eprintln!(
-        "viewer scrollbar: {kind:?} {scale}x {state}, thumb {:?} {:?}, track {:?} {:?}, contrast {contrast:.2}",
-        thumb.rect, thumb.fill, track.rect, track.fill
-    );
-    assert!(contrast >= 3.0, "{kind:?} {scale}x {state}: actual thumb/track contrast {contrast:.2} is too low");
-    (track.rect, thumb.rect)
+    eprintln!("viewer scrollbar: {kind:?} {scale}x {state}, thumb {:?} {:?} over {behind:?}, contrast {contrast:.2}", thumb.rect, thumb.fill);
+    assert!(contrast >= 3.0, "{kind:?} {scale}x {state}: actual contrast of the thumb {contrast:.2} is too low");
+    (scrollbar, thumb.rect)
 }
 
 fn scroll_controls_to_end(h: &mut Harness<'_, PulsoApp>) {

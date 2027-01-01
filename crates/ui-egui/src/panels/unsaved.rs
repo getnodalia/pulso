@@ -9,6 +9,7 @@
 //! the Revert prompt, Cmd+R Revert.
 
 use crate::i18n::tr;
+use crate::own::{Button, Controls as _};
 use egui::{Color32, vec2};
 use serde_json::{Value, json};
 
@@ -127,7 +128,7 @@ pub fn show(app: &mut PulsoApp, ctx: &egui::Context, t: &Tokens) {
         ui.with_layout(egui::Layout::right_to_left(egui::Align::Center), |ui| {
             let (label, key) = if revert { ("  Revert  ", "dialog.unsaved.revert") } else { ("   Save   ", "dialog.unsaved.save") };
             // Revert discards work: red, like Delete.
-            let r = ui.add(egui::Button::new(egui::RichText::new(label).color(if revert { Color32::WHITE } else { t.on_accent() })).fill(if revert {
+            let r = ui.add(Button::new(egui::RichText::new(label).color(if revert { Color32::WHITE } else { t.on_accent() })).fill(if revert {
                 t.danger
             } else {
                 t.accent
@@ -136,7 +137,7 @@ pub fn show(app: &mut PulsoApp, ctx: &egui::Context, t: &Tokens) {
             if r.clicked() {
                 answer = Some(if revert { Answer::Discard } else { Answer::Save });
             }
-            let r = ui.button(tr("Cancel"));
+            let r = ui.press(tr("Cancel"));
             app.auto.add("dialog.unsaved.cancel", r.rect, "Cancel");
             if r.clicked() {
                 answer = Some(Answer::Cancel);
@@ -144,7 +145,7 @@ pub fn show(app: &mut PulsoApp, ctx: &egui::Context, t: &Tokens) {
             if !revert {
                 // Set apart from Save, as is customary.
                 ui.add_space(ui.available_width() - 90.0);
-                let r = ui.button(tr("Don't Save"));
+                let r = ui.press(tr("Don't Save"));
                 app.auto.add("dialog.unsaved.dontSave", r.rect, "Don't Save");
                 if r.clicked() {
                     answer = Some(Answer::Discard);

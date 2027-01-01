@@ -2,6 +2,7 @@
 //! Composition Settings, Solid Settings and the command palette (Camera/Light Settings live in `dialogs_3d`).
 
 use crate::i18n::{tr, tr_args};
+use crate::own::{self, Area, Button, Combo, Controls as _, Number};
 use egui::{Align2, Color32, Rect, Sense, pos2, vec2};
 use pulso_engine::project::{ItemId, ItemKind, LayerId, LayerSource};
 use serde_json::{Value, json};
@@ -225,14 +226,14 @@ impl Default for Placement {
 pub(crate) fn modal_placed(ctx: &egui::Context, title: &str, size: egui::Vec2, t: &Tokens, place: Placement, body: impl FnOnce(&mut egui::Ui)) {
     let max_height = (modal_space(ctx).y - 84.0).max(40.0);
     modal_fit_placed(ctx, title, size, t, place, |ui, _| {
-        egui::ScrollArea::both().max_height(max_height).auto_shrink([false, true]).show(ui, body);
+        Area::both().max_height(max_height).auto_shrink([false, true]).show(ui, body);
     });
 }
 
 fn modal_with_scroll(ctx: &egui::Context, title: &str, size: egui::Vec2, t: &Tokens, vertical_only: bool, body: impl FnOnce(&mut egui::Ui)) {
     let max_height = (modal_space(ctx).y - 84.0).max(40.0);
     modal_fit(ctx, title, size, t, |ui, _| {
-        let scroll = if vertical_only { egui::ScrollArea::vertical() } else { egui::ScrollArea::both() };
+        let scroll = if vertical_only { Area::vertical() } else { Area::both() };
         scroll.max_height(max_height).auto_shrink([false, true]).show(ui, body);
     });
 }
@@ -546,7 +547,7 @@ fn solid(app: &mut PulsoApp, ctx: &egui::Context, t: &Tokens) {
     modal_placed(ctx, "Solid Settings", vec2(480.0, if editing.is_some() { 430.0 } else { 390.0 }), t, place, |ui| {
         ui.horizontal(|ui| {
             ui.label(tr("Name:"));
-            let r = ui.add(egui::TextEdit::singleline(&mut name).desired_width(320.0));
+            let r = ui.add(own::Field::line(&mut name).desired_width(320.0));
             crate::widgets::focus_on_open(ui.ctx(), &r, &name);
             auto.add("dialog.solid.name", r.rect, "Name");
         });
@@ -556,7 +557,7 @@ fn solid(app: &mut PulsoApp, ctx: &egui::Context, t: &Tokens) {
             let (ow, oh) = (size[0], size[1]);
             ui.label(tr("Width:"));
             ui.horizontal(|ui| {
-                let r = ui.add(crate::widgets::drag_value(egui::DragValue::new(&mut size[0]).range(1..=30000).suffix(" px")));
+                let r = ui.add(crate::widgets::drag_value(Number::new(&mut size[0]).range(1..=30000).suffix(" px")));
                 auto.add("dialog.solid.width", r.rect, "Width");
                 let r = crate::widgets::labelled_checkbox(
                     ui,
@@ -567,7 +568,7 @@ fn solid(app: &mut PulsoApp, ctx: &egui::Context, t: &Tokens) {
             });
             ui.end_row();
             ui.label(tr("Height:"));
-            let r = ui.add(crate::widgets::drag_value(egui::DragValue::new(&mut size[1]).range(1..=30000).suffix(" px")));
+            let r = ui.add(crate::widgets::drag_value(Number::new(&mut size[1]).range(1..=30000).suffix(" px")));
             auto.add("dialog.solid.height", r.rect, "Height");
             ui.end_row();
             if lock && ow > 0 && oh > 0 {
@@ -583,9 +584,9 @@ fn solid(app: &mut PulsoApp, ctx: &egui::Context, t: &Tokens) {
                 .find(|(_, v)| (v - par).abs() < 1e-3)
                 .map(|p| tr(p.0).to_string())
                 .unwrap_or_else(|| format!("{par:.2}"));
-            let r = nodalia_ui::ComboBox::from_id_salt("solid-par").width(240.0).selected_text(cur).show_ui(ui, |ui| {
+            let r = Combo::new("solid-par").width(240.0).selected_text(cur).show_ui(ui, |ui| {
                 for (label, v) in super::comp_settings::PIXEL_ASPECTS {
-                    if ui.selectable_label((v - par).abs() < 1e-3, tr(label)).clicked() {
+                    if ui.choice((v - par).abs() < 1e-3, tr(label)).clicked() {
                         par = *v;
                     }
                 }
@@ -606,7 +607,7 @@ fn solid(app: &mut PulsoApp, ctx: &egui::Context, t: &Tokens) {
             .color(Color32::GRAY),
         );
         ui.add_space(4.0);
-        let r = ui.button(tr("Make Comp Size"));
+        let r = ui.press(tr("Make Comp Size"));
         auto.add("dialog.solid.makeCompSize", r.rect, "Make Comp Size");
         if r.clicked() {
             size = [comp_size.0, comp_size.1];
@@ -629,10 +630,10 @@ fn solid(app: &mut PulsoApp, ctx: &egui::Context, t: &Tokens) {
         }
         ui.add_space(14.0);
         ui.with_layout(egui::Layout::right_to_left(egui::Align::Center), |ui| {
-            let r = ui.add(egui::Button::new(egui::RichText::new(tr("   OK   ")).color(t.on_accent())).fill(t.accent));
+            let r = ui.add(Button::new(egui::RichText::new(tr("   OK   ")).color(t.on_accent())).fill(t.accent));
             auto.add("dialog.solid.ok", r.rect, "OK");
             ok = r.clicked();
-            let r = ui.button(tr("Cancel"));
+            let r = ui.press(tr("Cancel"));
             auto.add("dialog.solid.cancel", r.rect, "Cancel");
             close = r.clicked();
             if live {
@@ -708,7 +709,7 @@ fn palette(app: &mut PulsoApp, ctx: &egui::Context, t: &Tokens) {
         .take(14)
         .collect();
     modal(ctx, "Command Palette", vec2(560.0, 470.0), t, |ui| {
-        let r = ui.add(egui::TextEdit::singleline(&mut q).hint_text(tr("Type a command or effect…")).desired_width(f32::INFINITY).font(Tokens::ui(14.0)));
+        let r = ui.add(own::Field::line(&mut q).hint_text(tr("Type a command or effect…")).desired_width(f32::INFINITY).font(Tokens::ui(14.0)));
         // A placeholder disappears once typing starts; keep the field named for assistive input.
         ctx.accesskit_node_builder(r.id, |node| node.set_label(tr("Type a command or effect…")));
         // Take the keyboard when the palette opens (and if anything else takes it away), but not
@@ -848,8 +849,10 @@ mod tests {
             assert!(out.platform_output.ime.is_some(), "the field owns the IME");
             assert!(!cancels_composition(&out), "typing `{typed}` cancelled the composition");
         }
-        // The whole composition is in the field (and in the query the next frame filters with).
-        assert_eq!(app.dialog_state.palette_query, "nihao");
+        // The palette filters with what was chosen, not with the letters it is chosen by.
+        assert_eq!(app.dialog_state.palette_query, "");
+        frame_with(&mut app, &ctx, vec![egui::Event::Ime(egui::ImeEvent::Commit("你好".into()))]);
+        assert_eq!(app.dialog_state.palette_query, "你好");
         // Something else taking the keyboard takes it away for a frame; the field claims it back
         // (a request is what gets the keys back, and there is no composition to interrupt then).
         ctx.memory_mut(|m| m.request_focus(egui::Id::unique("elsewhere")));

@@ -3,6 +3,7 @@
 //! to, so the deletion and the insert must share one undo step.
 
 use super::*;
+use crate::own::Field;
 use pulso_engine::Session;
 use pulso_engine::commands::text_edit::TextEdit;
 use serde_json::json;
@@ -690,7 +691,7 @@ fn stock_pass(pass: &mut ImePass, app: &mut PulsoApp, events: Vec<egui::Event>, 
             // the second pass publishes the actual stock descriptor.
             ui.memory_mut(|m| m.request_focus(stock_id));
         }
-        let _ = ui.put(stock_rect, egui::TextEdit::singleline(stock).id(stock_id));
+        let _ = ui.put(stock_rect, Field::line(stock).id(stock_id));
         finish_ime(app, ui);
     });
     out.textures_delta.clear();
