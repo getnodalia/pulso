@@ -37,6 +37,8 @@ pub struct DialogState {
     pub palette_sel: usize,
     /// Settings dialog page id (`general`, `appearance`…).
     pub settings_page: String,
+    /// A filter for this visit to Settings. Separate from the plug-in catalog.
+    pub settings_query: String,
     /// Settings ▸ Plug-in Library: the search field.
     pub library_query: String,
     /// Settings ▸ Plug-in Library: the package whose preview is open.

@@ -24,6 +24,7 @@ pub fn open(app: &mut PulsoApp, page: &str) {
     if app.dialog != Some(Dialog::Settings) {
         app.dialog_state.prefs_snapshot = Some(app.session.prefs.clone());
     }
+    app.dialog_state.settings_query.clear();
     app.dialog_state.settings_page = page.to_string();
     app.dialog = Some(Dialog::Settings);
 }
@@ -49,6 +50,28 @@ fn srgb_bytes(c: [f32; 3]) -> [u8; 3] {
 
 fn reg(app: &mut PulsoApp, id: &str, r: &egui::Response, label: &str) {
     app.auto.add(id, r.rect, label);
+}
+
+/// Stay on the number's row. A separate preview below scrolled the input out of
+/// the viewport at 200%, losing keyboard focus before the edit was committed.
+fn scale_sample(ui: &mut egui::Ui, key: &str, value: i64, t: &Tokens, acts: &mut Vec<Act>) {
+    let drag = egui::Id::unique(("settings-drag", key));
+    let percent = ui.data(|d| d.get_temp::<i64>(drag)).unwrap_or(value).clamp(75, 200);
+    if ui.available_width() >= 78.0 {
+        let (sample, _) = ui.allocate_exact_size(vec2(76.0, 24.0), egui::Sense::hover());
+        let pen = ui.painter_at(sample);
+        pen.rect_filled(sample, 6.0, ui.visuals().faint_bg_color);
+        let font = Tokens::ui(10.0 * percent as f32 / 100.0);
+        pen.text(sample.center(), egui::Align2::CENTER_CENTER, format!("{percent}%"), font, t.text);
+    }
+    for preset in [100, 125, 150] {
+        if ui.available_width() < 60.0 {
+            break;
+        }
+        if ui.choice(percent == preset, format!("{preset}%")).clicked() {
+            acts.push(Act::Set(key.into(), json!(preset)));
+        }
+    }
 }
 
 /// One page's rows.
@@ -219,6 +242,9 @@ fn page_ui(app: &mut PulsoApp, ui: &mut egui::Ui, page: &Page, cur: &Value, t: &
                                 // Checkboxes are drawn above; nothing to edit here.
                                 Kind::Bool => ui.label(""),
                             };
+                            if key == "appearance.uiScale" {
+                                scale_sample(ui, key, v.as_i64().unwrap_or(100), t, acts);
+                            }
                             resp = Some(r);
                         });
                     }
@@ -1043,6 +1069,27 @@ fn preference_pages_have_system_icons() {
     }
 }
 
+fn matches_page(p: &Page, query: &str) -> bool {
+    let named = |s: &str| s.to_lowercase().contains(query) || tr(s).to_lowercase().contains(query);
+    query.is_empty()
+        || named(p.title)
+        || crate::i18n::settings_page_title(p.title).to_lowercase().contains(query)
+        || p.items.iter().any(|item| match *item {
+            Item::Section(label) | Item::Note(label) | Item::Button { label, .. } => named(label),
+            Item::Setting { key, label, .. } => named(label) || key.to_lowercase().contains(query),
+            Item::AudioDevices { key } => named("Default Output:") || key.to_lowercase().contains(query),
+            _ => false,
+        })
+}
+
+#[test]
+fn preference_search_includes_the_settings_in_each_section() {
+    let page = Page { id: "general", title: "General", items: vec![Item::Section("Memory")] };
+    assert!(matches_page(&page, "memo"));
+    assert!(matches_page(&page, "general"));
+    assert!(!matches_page(&page, "unrelated"));
+}
+
 /// Draw the Settings dialog, including its translated page list and the selected page's controls.
 pub fn show(app: &mut PulsoApp, ctx: &egui::Context, t: &Tokens) {
     #[allow(unused_mut)]
@@ -1057,11 +1104,20 @@ pub fn show(app: &mut PulsoApp, ctx: &egui::Context, t: &Tokens) {
     if !all.iter().any(|p| p.id == page) {
         page = "general".into();
     }
-    let idx = all.iter().position(|p| p.id == page).unwrap_or(0);
     let cur = serde_json::to_value(&app.session.prefs).unwrap_or_default();
     let mut acts: Vec<Act> = vec![];
     let (mut ok, mut cancel) = (false, false);
-    super::dialogs::modal_fit(ctx, "Settings", vec2(820.0, 600.0), t, |ui, height| {
+    super::dialogs::modal_fit(ctx, "Settings", vec2(896.0, 636.0), t, |ui, height| {
+        let widest_page = all
+            .iter()
+            .map(|p| ui.painter().layout_no_wrap(crate::i18n::settings_page_title(p.title).to_owned(), Tokens::ui(12.5), t.text).size().x)
+            .fold(0.0_f32, f32::max);
+        let query = app.dialog_state.settings_query.trim().to_lowercase();
+        all.retain(|p| matches_page(p, &query));
+        let idx = all.iter().position(|p| p.id == page).unwrap_or(0);
+        if let Some(selected) = all.get(idx) {
+            page = selected.id.to_string();
+        }
         // The buttons go first and the pages get the height they leave: at a high UI Scale the
         // pages scroll and the buttons stay in view.
         let (mut body, body_h) = super::dialogs::above_footer(ui, height, |foot| {
@@ -1089,15 +1145,18 @@ pub fn show(app: &mut PulsoApp, ctx: &egui::Context, t: &Tokens) {
         });
         {
             let ui = &mut body;
-            // Page list (left, like After Effects).
-            let widest_page = all
-                .iter()
-                .map(|p| ui.painter().layout_no_wrap(crate::i18n::settings_page_title(p.title).to_owned(), Tokens::ui(12.5), t.text).size().x)
-                .fold(0.0_f32, f32::max);
+            // Use the full list for width even when only one result remains.
             let page_width = (widest_page + 44.0).max(184.0).min((ui.available_width() * 0.42).min(300.0));
             ui.vertical(|ui| {
                 ui.set_width(page_width + 4.0);
-                Area::vertical().id_salt("settings-pages").max_height(body_h).auto_shrink([false, false]).show(ui, |ui| {
+                let search = nodalia_theme::creator::search_field(ui, &t.creator(), &mut app.dialog_state.settings_query, tr("Search"), page_width);
+                a11y::text_input(&search, tr("Search"), &app.dialog_state.settings_query);
+                app.auto.add("settings.search", search.rect, "Search");
+                if search.changed() {
+                    ui.ctx().request_repaint();
+                }
+                let list_h = ui.available_height().max(1.0);
+                Area::vertical().id_salt("settings-pages").max_height(list_h).auto_shrink([false, false]).show(ui, |ui| {
                     // One Tab stop for the list (the open page); Up / Down / Home / End move
                     // between the pages and the focus goes with them.
                     // The rows touch, so the pointer never falls between two of them.
@@ -1107,7 +1166,7 @@ pub fn show(app: &mut PulsoApp, ctx: &egui::Context, t: &Tokens) {
                     let on_list = all.iter().any(|q| ctx.memory(|m| m.has_focus(page_item(q.id))));
                     for (n, p) in all.iter().enumerate() {
                         let sel = page == p.id;
-                        let r = ui.allocate_space(vec2(page_width, 28.0)).1;
+                        let r = ui.allocate_space(vec2(page_width, 32.0)).1;
                         let resp = ui.interact(r, page_item(p.id), if sel { egui::Sense::click() } else { egui::Sense::CLICK });
                         a11y::list_item(&resp, crate::i18n::settings_page_title(p.title), sel, n + 1, all.len());
                         if a11y::take_pending_focus(&ctx, "settings", resp.id) {
@@ -1115,14 +1174,14 @@ pub fn show(app: &mut PulsoApp, ctx: &egui::Context, t: &Tokens) {
                             resp.scroll_to_me(None);
                         }
                         if sel {
-                            ui.painter().rect_filled(r, 8.0, t.accent);
+                            ui.painter().rect_filled(r, 8.0, t.accent.gamma_multiply(0.18));
                         } else if resp.hovered() {
                             ui.painter().rect_filled(r, 8.0, t.hover);
                         }
-                        let ink = if sel { t.on_accent() } else { t.text };
+                        let ink = if sel { t.tab_text_active } else { t.text };
                         if let Some(icon) = nodalia_theme::icons::get(preference_icon(p.id)) {
                             let rect = egui::Rect::from_center_size(r.left_center() + vec2(17.0, 0.0), vec2(16.0, 16.0));
-                            nodalia_theme::icons::paint(ui.painter(), rect, icon, nodalia_theme::icons::Style::bold(ink));
+                            nodalia_theme::icons::suite::paint_tool(ui.painter(), rect, icon, ink, t.accent);
                         }
                         crate::widgets::text_fit(
                             ui.painter(),
@@ -1178,11 +1237,23 @@ pub fn show(app: &mut PulsoApp, ctx: &egui::Context, t: &Tokens) {
                 // The rest of the dialog's width: a fixed width ran past it, so the whole
                 // dialog scrolled sideways a little (#284).
                 ui.set_width(ui.available_width());
-                let p = &all[idx];
-                ui.label(RichText::new(crate::i18n::settings_page_title(p.title)).font(Tokens::semibold(14.0)).color(t.tab_text_active));
+                let Some(p) = all.get(idx) else {
+                    ui.label(format!("{} · 0", tr("Search")));
+                    return;
+                };
+                let title = crate::i18n::settings_page_title(p.title);
+                let heading = RichText::new(title).font(Tokens::semibold(16.0)).color(t.tab_text_active);
+                ui.add(egui::Label::new(heading).truncate()).on_hover_text(title);
                 ui.add_space(6.0);
                 let height = (body_h - 30.0).max(1.0);
-                Area::vertical().id_salt(("settings-content", p.id)).max_height(height).auto_shrink([false, false]).show(ui, |ui| {
+                let width = ui.available_width();
+                // Keep the zoom field in the same vertical scrolling context while editing the scale.
+                let vertical = p.id == "appearance" && width >= 480.0;
+                let area = if vertical { Area::vertical() } else { Area::both() };
+                area.id_salt(("settings-content", p.id)).max_height(height).auto_shrink([false, false]).show(ui, |ui| {
+                    if !vertical {
+                        ui.set_width((width - 14.0).max(400.0));
+                    }
                     page_ui(app, ui, p, &cur, t, &mut acts);
                 });
             });
