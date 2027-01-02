@@ -59,6 +59,25 @@ const ROWS: &[(&str, &[(&str, &str)])] = &[
     ("ru", RUSSIAN),
 ];
 
+/// The square composition preset has a single label across the built-in panel catalogs.
+/// The other languages keep this entry alongside their other TSV labels.
+fn square_label(language: &str) -> Option<&'static str> {
+    Some(match language {
+        "ja" | "zh-hant" => "正方形",
+        "zh-hans" => "方形",
+        "sv" => "Kvadrat",
+        "uk" | "ru" => "Квадрат",
+        "pt-br" => "Quadrado",
+        "pl" => "Kwadrat",
+        "de" => "Quadrat",
+        "cs" => "Čtverec",
+        "es" => "Cuadrado",
+        "ka" => "კვადრატი",
+        "fr" => "Carré",
+        _ => return None,
+    })
+}
+
 /// The catalog for `language`, indexed by English source (built on first use: panels translate
 /// hundreds of strings a frame); `None` for English and any language that has no rows yet.
 fn catalog(language: &str) -> Option<&'static Index> {
@@ -87,13 +106,18 @@ fn catalog(language: &str) -> Option<&'static Index> {
         "fr" => (&FR, FRENCH),
         "de" => (&DE, GERMAN),
         "ru" => (&RU, RUSSIAN),
-        // Georgian also reads its own rows for text the other catalogs don't have yet.
-        "ka" => return Some(KA.get_or_init(|| GEORGIAN.iter().chain(GEORGIAN_PANELS).copied().collect())),
+        "ka" => (&KA, GEORGIAN),
         "sv" => (&SV, SWEDISH),
         _ => return super::tsv::map(language),
     };
     Some(index.get_or_init(|| {
         let mut index: Index = rows.iter().copied().collect();
+        if language == "ka" {
+            index.extend(GEORGIAN_PANELS.iter().copied());
+        }
+        if let Some(label) = square_label(language) {
+            index.insert("Square", label);
+        }
         if language == "es" {
             add_menu_rows(&mut index, super::menu_catalog(language).unwrap_or_default());
         }
@@ -133,7 +157,10 @@ pub(super) fn missing(language: &str) -> Vec<String> {
     let rows = ROWS.iter().flat_map(|(_, rows)| rows.iter().map(|(en, _)| en.to_string()));
     let literals = tests::CONVERTED.iter().flat_map(|(_, src)| tr_literals(src));
     let mut seen = std::collections::HashSet::new();
-    rows.chain(literals).filter(|en| !table.is_some_and(|c| c.contains_key(en.as_str())) && seen.insert(en.clone())).collect()
+    rows.chain(std::iter::once("Square".to_owned()))
+        .chain(literals)
+        .filter(|en| !table.is_some_and(|c| c.contains_key(en.as_str())) && seen.insert(en.clone()))
+        .collect()
 }
 
 /// The number of panel/dialog rows `language` translates, for the row-count report; 0 when it has
@@ -856,7 +883,6 @@ const JAPANESE: &[(&str, &str)] = &[
     ("Dots", "ドット"),
     ("Horizontal", "水平方向"),
     ("Vertical", "垂直方向"),
-    ("Square", "正方形"),
     ("Safe Margins", "セーフマージン"),
     ("Action-safe", "アクションセーフ"),
     ("Title-safe", "タイトルセーフ"),
@@ -2218,7 +2244,6 @@ const SIMPLIFIED_CHINESE: &[(&str, &str)] = &[
     ("Dots", "点"),
     ("Horizontal", "水平"),
     ("Vertical", "垂直"),
-    ("Square", "方形"),
     ("Safe Margins", "安全边距"),
     ("Action-safe", "动作安全"),
     ("Title-safe", "字幕安全"),
@@ -3558,7 +3583,6 @@ const SWEDISH: &[(&str, &str)] = &[
     ("Dots", "Punkter"),
     ("Horizontal", "Horisontell"),
     ("Vertical", "Vertikal"),
-    ("Square", "Kvadrat"),
     ("Safe Margins", "Säkra marginaler"),
     ("Action-safe", "Bildsäkert område"),
     ("Title-safe", "Titelsäker"),
@@ -4892,7 +4916,6 @@ const TRADITIONAL_CHINESE: &[(&str, &str)] = &[
     ("Dots", "點"),
     ("Horizontal", "水平"),
     ("Vertical", "垂直"),
-    ("Square", "正方形"),
     ("Safe Margins", "安全邊界"),
     ("Action-safe", "動作安全"),
     ("Title-safe", "字幕安全"),
@@ -6321,7 +6344,6 @@ const UKRAINIAN: &[(&str, &str)] = &[
     ("Dots", "Крапки"),
     ("Horizontal", "По горизонталі"),
     ("Vertical", "По вертикалі"),
-    ("Square", "Квадрат"),
     ("Safe Margins", "Безпечні поля"),
     ("Action-safe", "Безпечна зона дії"),
     ("Title-safe", "Безпечна зона титрів"),
@@ -7799,7 +7821,6 @@ const PORTUGUESE: &[(&str, &str)] = &[
     ("Use Label Color for Layer Handles and Paths", "Usar a cor do rótulo nas alças de camada e nos caminhos"),
     ("Use Label Color for Related Tabs", "Usar a cor do rótulo nas abas relacionadas"),
     ("Vertical", "Vertical"),
-    ("Square", "Quadrado"),
     ("Video", "Vídeo"),
     ("channel", "canal"),
     ("files", "arquivos"),
@@ -9071,7 +9092,6 @@ const POLISH: &[(&str, &str)] = &[
     ("Dots", "Kropki"),
     ("Horizontal", "Poziomo"),
     ("Vertical", "Pionowo"),
-    ("Square", "Kwadrat"),
     ("Safe Margins", "Marginesy bezpieczne"),
     ("Action-safe", "Bezpieczny dla akcji"),
     ("Title-safe", "Bezpieczny dla tytułów"),
@@ -10487,7 +10507,6 @@ oder verwenden Sie Animation > Eigenschaft zu Wesentliche Grafiken hinzufügen."
     ("Dots", "Punkte"),
     ("Horizontal", "Horizontal"),
     ("Vertical", "Vertikal"),
-    ("Square", "Quadrat"),
     ("Safe Margins", "Sichere Ränder"),
     ("Action-safe", "Aktionssicher"),
     ("Title-safe", "Titelsicher"),
@@ -11893,7 +11912,6 @@ or use Animation > Add Property to Essential Graphics.",
     ("Dots", "Точки"),
     ("Horizontal", "По горизонтали"),
     ("Vertical", "По вертикали"),
-    ("Square", "Квадрат"),
     ("Safe Margins", "Безопасные поля"),
     ("Action-safe", "Безопасная зона действия"),
     ("Title-safe", "Безопасная зона титров"),
@@ -13278,7 +13296,6 @@ const CZECH: &[(&str, &str)] = &[
     ("Dots", "Tečky"),
     ("Horizontal", "Vodorovně"),
     ("Vertical", "Svisle"),
-    ("Square", "Čtverec"),
     ("Safe Margins", "Bezpečné okraje"),
     ("Action-safe", "Bezpečná oblast akce"),
     ("Title-safe", "Bezpečná oblast titulků"),
@@ -14662,7 +14679,6 @@ const SPANISH: &[(&str, &str)] = &[
     ("Dots", "Puntos"),
     ("Horizontal", "Horizontal"),
     ("Vertical", "Vertical"),
-    ("Square", "Cuadrado"),
     ("Safe Margins", "Márgenes seguros"),
     ("Action-safe", "Zona segura de acción"),
     ("Title-safe", "Zona segura de títulos"),
@@ -16070,7 +16086,6 @@ const GEORGIAN: &[(&str, &str)] = &[
     ("Dots", "წერტილები"),
     ("Horizontal", "ჰორიზონტალური"),
     ("Vertical", "ვერტიკალური"),
-    ("Square", "კვადრატი"),
     ("Safe Margins", "უსაფრთხო ზღვრები"),
     ("Action-safe", "მოქმედების უსაფრთხო არე"),
     ("Title-safe", "ტიტრების უსაფრთხო არე"),
@@ -17480,7 +17495,6 @@ const FRENCH: &[(&str, &str)] = &[
     ("Dots", "Points"),
     ("Horizontal", "Horizontal"),
     ("Vertical", "Vertical"),
-    ("Square", "Carré"),
     ("Safe Margins", "Marges de sécurité"),
     ("Action-safe", "Sécurité action"),
     ("Title-safe", "Sécurité titres"),
@@ -18415,6 +18429,18 @@ mod tests {
         for table in ["\"Overlays\"", "\"Layer Controls\"", "\"Loop\"", "\"Cache Before Playback\"", "\"Pre-roll\"", "\"Post-roll\""] {
             assert!(source.contains(table), "{table} is not in the panel");
         }
+    }
+
+    #[test]
+    fn square_preset_is_translated_in_every_panel_catalog() {
+        for &(code, rows) in ROWS {
+            assert!(!rows.iter().any(|(key, _)| *key == "Square"), "{code} repeats the shared preset label");
+            let label = catalog(code).and_then(|c| c.get("Square")).copied();
+            assert!(label.is_some_and(|s| !s.is_empty() && s != "Square"), "missing square label for {code}");
+        }
+        assert_eq!(catalog("es").and_then(|c| c.get("Square")).copied(), Some("Cuadrado"));
+        assert_eq!(square_label("en"), None);
+        assert_eq!(square_label("unknown"), None);
     }
 
     /// A row that translates nothing, repeats a source string, or changes the number of values the
