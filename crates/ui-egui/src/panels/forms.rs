@@ -1009,10 +1009,14 @@ pub fn show_info(app: &mut PulsoApp, ctx: &egui::Context, t: &Tokens) {
     let (title, body) = app.dialog_state.info.clone();
     // Enter presses OK, the default (and only) button.
     let mut close = !ctx.egui_wants_keyboard_input() && ctx.input_mut(|i| i.consume_key(egui::Modifiers::NONE, egui::Key::Enter));
-    // The text wraps within this small dialog; avoid a horizontal scrollbar changing its height.
-    super::dialogs::modal_vertical(ctx, &title, vec2(440.0, 160.0), t, |ui| {
-        ui.label(tr(&body));
-        ui.add_space(16.0);
+    // A long GPU report scrolls independently of the button that returns to Settings.
+    super::dialogs::modal_fit(ctx, &title, vec2(440.0, 240.0), t, |ui, height| {
+        let room = (height - ui.spacing().interact_size.y - 2.0 * ui.spacing().item_spacing.y - 16.0).max(1.0);
+        let text = Area::vertical().id_salt("info-report").max_height(room).min_scrolled_height(room);
+        text.auto_shrink([false, false]).show(ui, |ui| {
+            ui.label(tr(&body));
+        });
+        ui.add_space(12.0);
         ui.with_layout(egui::Layout::right_to_left(egui::Align::Center), |ui| {
             if ui.add(Button::new(egui::RichText::new(tr("   OK   ")).color(t.on_accent())).fill(t.accent)).clicked() {
                 close = true;

@@ -224,17 +224,17 @@ impl Default for Placement {
 
 /// [`modal`] at `place`: a dialog that edits what is behind it keeps the canvas in view.
 pub(crate) fn modal_placed(ctx: &egui::Context, title: &str, size: egui::Vec2, t: &Tokens, place: Placement, body: impl FnOnce(&mut egui::Ui)) {
-    let max_height = (modal_space(ctx).y - 84.0).max(40.0);
-    modal_fit_placed(ctx, title, size, t, place, |ui, _| {
-        Area::both().max_height(max_height).auto_shrink([false, true]).show(ui, body);
+    modal_fit_placed(ctx, title, size, t, place, |ui, height| {
+        // Leave the same safety margin for the preview and the scroll bars on short displays.
+        let view = height.min((modal_space(ctx).y - 84.0).max(40.0));
+        Area::both().max_height(view).min_scrolled_height(view).auto_shrink([false, false]).show(ui, body);
     });
 }
 
 fn modal_with_scroll(ctx: &egui::Context, title: &str, size: egui::Vec2, t: &Tokens, vertical_only: bool, body: impl FnOnce(&mut egui::Ui)) {
-    let max_height = (modal_space(ctx).y - 84.0).max(40.0);
-    modal_fit(ctx, title, size, t, |ui, _| {
+    modal_fit(ctx, title, size, t, |ui, height| {
         let scroll = if vertical_only { Area::vertical() } else { Area::both() };
-        scroll.max_height(max_height).auto_shrink([false, true]).show(ui, body);
+        scroll.max_height(height).auto_shrink([false, false]).show(ui, body);
     });
 }
 

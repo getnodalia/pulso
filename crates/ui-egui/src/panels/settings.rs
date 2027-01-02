@@ -1006,6 +1006,43 @@ fn labels_ui(app: &mut PulsoApp, ui: &mut egui::Ui, cur: &Value, acts: &mut Vec<
     }
 }
 
+fn preference_icon(id: &str) -> &'static str {
+    match id {
+        "general" => "settings",
+        "startup" => "home",
+        "project" => "folder",
+        "composition" => "layers",
+        "previews" => "preview",
+        "appearance" => "palette",
+        "grids" => "grid",
+        "labels" => "tag",
+        "type" => "text",
+        "import" => "import",
+        "export" => "export",
+        "audio" => "volume",
+        "disk" => "drive",
+        "memory" => "database",
+        "video" => "film",
+        "3d" => "cube",
+        "scripting" => "code",
+        "roto" => "lasso",
+        "face" => "user",
+        "library" => "library",
+        "assistant" => "sparkle",
+        _ => "properties",
+    }
+}
+
+#[cfg(test)]
+#[test]
+fn preference_pages_have_system_icons() {
+    for id in pages().into_iter().map(|p| p.id).chain(["assistant"]) {
+        let name = preference_icon(id);
+        assert_ne!(name, "properties", "{id}");
+        assert!(nodalia_theme::icons::get(name).is_some(), "{name}");
+    }
+}
+
 /// Draw the Settings dialog, including its translated page list and the selected page's controls.
 pub fn show(app: &mut PulsoApp, ctx: &egui::Context, t: &Tokens) {
     #[allow(unused_mut)]
@@ -1057,7 +1094,7 @@ pub fn show(app: &mut PulsoApp, ctx: &egui::Context, t: &Tokens) {
                 .iter()
                 .map(|p| ui.painter().layout_no_wrap(crate::i18n::settings_page_title(p.title).to_owned(), Tokens::ui(12.5), t.text).size().x)
                 .fold(0.0_f32, f32::max);
-            let page_width = (widest_page + 20.0).max(176.0).min((ui.available_width() * 0.42).min(300.0));
+            let page_width = (widest_page + 44.0).max(184.0).min((ui.available_width() * 0.42).min(300.0));
             ui.vertical(|ui| {
                 ui.set_width(page_width + 4.0);
                 Area::vertical().id_salt("settings-pages").max_height(body_h).auto_shrink([false, false]).show(ui, |ui| {
@@ -1070,7 +1107,7 @@ pub fn show(app: &mut PulsoApp, ctx: &egui::Context, t: &Tokens) {
                     let on_list = all.iter().any(|q| ctx.memory(|m| m.has_focus(page_item(q.id))));
                     for (n, p) in all.iter().enumerate() {
                         let sel = page == p.id;
-                        let r = ui.allocate_space(vec2(page_width, 24.0)).1;
+                        let r = ui.allocate_space(vec2(page_width, 28.0)).1;
                         let resp = ui.interact(r, page_item(p.id), if sel { egui::Sense::click() } else { egui::Sense::CLICK });
                         a11y::list_item(&resp, crate::i18n::settings_page_title(p.title), sel, n + 1, all.len());
                         if a11y::take_pending_focus(&ctx, "settings", resp.id) {
@@ -1078,21 +1115,26 @@ pub fn show(app: &mut PulsoApp, ctx: &egui::Context, t: &Tokens) {
                             resp.scroll_to_me(None);
                         }
                         if sel {
-                            ui.painter().rect_filled(r, 3.0, t.accent);
+                            ui.painter().rect_filled(r, 8.0, t.accent);
                         } else if resp.hovered() {
-                            ui.painter().rect_filled(r, 3.0, t.hover);
+                            ui.painter().rect_filled(r, 8.0, t.hover);
+                        }
+                        let ink = if sel { t.on_accent() } else { t.text };
+                        if let Some(icon) = nodalia_theme::icons::get(preference_icon(p.id)) {
+                            let rect = egui::Rect::from_center_size(r.left_center() + vec2(17.0, 0.0), vec2(16.0, 16.0));
+                            nodalia_theme::icons::paint(ui.painter(), rect, icon, nodalia_theme::icons::Style::bold(ink));
                         }
                         crate::widgets::text_fit(
                             ui.painter(),
-                            r.left_center() + vec2(10.0, 0.0),
+                            r.left_center() + vec2(34.0, 0.0),
                             egui::Align2::LEFT_CENTER,
                             crate::i18n::settings_page_title(p.title),
                             Tokens::ui(12.5),
-                            (page_width - 20.0).max(0.0),
-                            if sel { Color32::WHITE } else { t.text },
+                            (page_width - 44.0).max(0.0),
+                            ink,
                         );
                         if resp.has_focus() {
-                            ui.painter().rect_stroke(r.shrink(1.0), 3.0, egui::Stroke::new(2.0, t.text), egui::StrokeKind::Inside);
+                            ui.painter().rect_stroke(r.shrink(1.0), 8.0, egui::Stroke::new(2.0, t.text), egui::StrokeKind::Inside);
                         }
                         app.auto.add(&format!("settings.page.{}", p.id), r, p.title);
                         if resp.on_hover_text(crate::i18n::settings_page_title(p.title)).clicked() {
@@ -1139,7 +1181,8 @@ pub fn show(app: &mut PulsoApp, ctx: &egui::Context, t: &Tokens) {
                 let p = &all[idx];
                 ui.label(RichText::new(crate::i18n::settings_page_title(p.title)).font(Tokens::semibold(14.0)).color(t.tab_text_active));
                 ui.add_space(6.0);
-                Area::vertical().max_height((body_h - 30.0).max(0.0)).auto_shrink([false, false]).show(ui, |ui| {
+                let height = (body_h - 30.0).max(1.0);
+                Area::vertical().id_salt(("settings-content", p.id)).max_height(height).auto_shrink([false, false]).show(ui, |ui| {
                     page_ui(app, ui, p, &cur, t, &mut acts);
                 });
             });
