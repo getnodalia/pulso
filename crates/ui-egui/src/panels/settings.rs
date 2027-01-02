@@ -24,6 +24,7 @@ pub fn open(app: &mut PulsoApp, page: &str) {
     if app.dialog != Some(Dialog::Settings) {
         app.dialog_state.prefs_snapshot = Some(app.session.prefs.clone());
     }
+    app.dialog_state.settings_query.clear();
     app.dialog_state.settings_page = page.to_string();
     app.dialog = Some(Dialog::Settings);
 }
@@ -1043,6 +1044,27 @@ fn preference_pages_have_system_icons() {
     }
 }
 
+fn matches_page(p: &Page, query: &str) -> bool {
+    let named = |s: &str| s.to_lowercase().contains(query) || tr(s).to_lowercase().contains(query);
+    query.is_empty()
+        || named(p.title)
+        || crate::i18n::settings_page_title(p.title).to_lowercase().contains(query)
+        || p.items.iter().any(|item| match *item {
+            Item::Section(label) | Item::Note(label) | Item::Button { label, .. } => named(label),
+            Item::Setting { key, label, .. } => named(label) || key.to_lowercase().contains(query),
+            Item::AudioDevices { key } => named("Default Output:") || key.to_lowercase().contains(query),
+            _ => false,
+        })
+}
+
+#[test]
+fn preference_search_includes_the_settings_in_each_section() {
+    let page = Page { id: "general", title: "General", items: vec![Item::Section("Memory")] };
+    assert!(matches_page(&page, "memo"));
+    assert!(matches_page(&page, "general"));
+    assert!(!matches_page(&page, "unrelated"));
+}
+
 /// Draw the Settings dialog, including its translated page list and the selected page's controls.
 pub fn show(app: &mut PulsoApp, ctx: &egui::Context, t: &Tokens) {
     #[allow(unused_mut)]
@@ -1057,11 +1079,25 @@ pub fn show(app: &mut PulsoApp, ctx: &egui::Context, t: &Tokens) {
     if !all.iter().any(|p| p.id == page) {
         page = "general".into();
     }
-    let idx = all.iter().position(|p| p.id == page).unwrap_or(0);
     let cur = serde_json::to_value(&app.session.prefs).unwrap_or_default();
     let mut acts: Vec<Act> = vec![];
     let (mut ok, mut cancel) = (false, false);
     super::dialogs::modal_fit(ctx, "Settings", vec2(896.0, 636.0), t, |ui, height| {
+        let top = ui.cursor().top();
+        let width = ui.available_width();
+        let search = nodalia_theme::creator::search_field(ui, &t.creator(), &mut app.dialog_state.settings_query, tr("Search"), width);
+        app.auto.add("settings.search", search.rect, "Search");
+        let height = (height - (ui.cursor().top() - top)).max(1.0);
+        let widest_page = all
+            .iter()
+            .map(|p| ui.painter().layout_no_wrap(crate::i18n::settings_page_title(p.title).to_owned(), Tokens::ui(12.5), t.text).size().x)
+            .fold(0.0_f32, f32::max);
+        let query = app.dialog_state.settings_query.trim().to_lowercase();
+        all.retain(|p| matches_page(p, &query));
+        let idx = all.iter().position(|p| p.id == page).unwrap_or(0);
+        if let Some(selected) = all.get(idx) {
+            page = selected.id.to_string();
+        }
         // The buttons go first and the pages get the height they leave: at a high UI Scale the
         // pages scroll and the buttons stay in view.
         let (mut body, body_h) = super::dialogs::above_footer(ui, height, |foot| {
@@ -1089,11 +1125,7 @@ pub fn show(app: &mut PulsoApp, ctx: &egui::Context, t: &Tokens) {
         });
         {
             let ui = &mut body;
-            // Page list (left, like After Effects).
-            let widest_page = all
-                .iter()
-                .map(|p| ui.painter().layout_no_wrap(crate::i18n::settings_page_title(p.title).to_owned(), Tokens::ui(12.5), t.text).size().x)
-                .fold(0.0_f32, f32::max);
+            // Use the full list for width even when only one result remains.
             let page_width = (widest_page + 44.0).max(184.0).min((ui.available_width() * 0.42).min(300.0));
             ui.vertical(|ui| {
                 ui.set_width(page_width + 4.0);
@@ -1178,7 +1210,10 @@ pub fn show(app: &mut PulsoApp, ctx: &egui::Context, t: &Tokens) {
                 // The rest of the dialog's width: a fixed width ran past it, so the whole
                 // dialog scrolled sideways a little (#284).
                 ui.set_width(ui.available_width());
-                let p = &all[idx];
+                let Some(p) = all.get(idx) else {
+                    ui.label(format!("{} · 0", tr("Search")));
+                    return;
+                };
                 let title = crate::i18n::settings_page_title(p.title);
                 let heading = RichText::new(title).font(Tokens::semibold(16.0)).color(t.tab_text_active);
                 ui.add(egui::Label::new(heading).truncate()).on_hover_text(title);
