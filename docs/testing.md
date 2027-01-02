@@ -33,6 +33,17 @@ Each crate with several integration-test files has one test binary, `tests/it/ma
 modules are the files in `tests/it/`. Run one file with `cargo test -p <crate> --test it <module>::`
 or `cargo nextest run -p <crate> -E 'binary(it) and test(/^<module>::/)'`.
 
+## Windows Direct3D dependencies
+
+Run `cargo test -p xtask --test it windows_dx12` after updating `Cargo.lock`.
+The test uses Cargo’s Windows x64 dependency graph on any host. The Direct3D backend
+in `wgpu-hal` and its `gpu-allocator` must resolve the same `windows` package because
+they exchange Direct3D types. Other crates may use different versions.
+
+For a native check, run **Release Windows** on the branch with the tag empty. This
+builds the portable ZIP and MSI, checks the CLI version and installs and removes
+the MSI without uploading files to a release.
+
 ## Affected-only CI
 
 Use `cargo xtask ci --affected` to run the gates for the crates a change can affect. The full
