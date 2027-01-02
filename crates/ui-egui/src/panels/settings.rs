@@ -52,6 +52,28 @@ fn reg(app: &mut PulsoApp, id: &str, r: &egui::Response, label: &str) {
     app.auto.add(id, r.rect, label);
 }
 
+/// Stay on the number's row. A separate preview below scrolled the input out of
+/// the viewport at 200%, losing keyboard focus before the edit was committed.
+fn scale_sample(ui: &mut egui::Ui, key: &str, value: i64, t: &Tokens, acts: &mut Vec<Act>) {
+    let drag = egui::Id::unique(("settings-drag", key));
+    let percent = ui.data(|d| d.get_temp::<i64>(drag)).unwrap_or(value).clamp(75, 200);
+    if ui.available_width() >= 78.0 {
+        let (sample, _) = ui.allocate_exact_size(vec2(76.0, 24.0), egui::Sense::hover());
+        let pen = ui.painter_at(sample);
+        pen.rect_filled(sample, 6.0, ui.visuals().faint_bg_color);
+        let font = Tokens::ui(10.0 * percent as f32 / 100.0);
+        pen.text(sample.center(), egui::Align2::CENTER_CENTER, format!("{percent}%"), font, t.text);
+    }
+    for preset in [100, 125, 150] {
+        if ui.available_width() < 60.0 {
+            break;
+        }
+        if ui.choice(percent == preset, format!("{preset}%")).clicked() {
+            acts.push(Act::Set(key.into(), json!(preset)));
+        }
+    }
+}
+
 /// One page's rows.
 fn page_ui(app: &mut PulsoApp, ui: &mut egui::Ui, page: &Page, cur: &Value, t: &Tokens, acts: &mut Vec<Act>) {
     let get = |key: &str| cur.pointer(&format!("/{}", key.replace('.', "/"))).cloned().unwrap_or(Value::Null);
@@ -220,6 +242,9 @@ fn page_ui(app: &mut PulsoApp, ui: &mut egui::Ui, page: &Page, cur: &Value, t: &
                                 // Checkboxes are drawn above; nothing to edit here.
                                 Kind::Bool => ui.label(""),
                             };
+                            if key == "appearance.uiScale" {
+                                scale_sample(ui, key, v.as_i64().unwrap_or(100), t, acts);
+                            }
                             resp = Some(r);
                         });
                     }
@@ -241,21 +266,6 @@ fn page_ui(app: &mut PulsoApp, ui: &mut egui::Ui, page: &Page, cur: &Value, t: &
                         None => r,
                     };
                     reg(app, &id, &r, label);
-                }
-                if key == "appearance.uiScale" {
-                    // Keep the sample frame fixed while the draft scale changes.
-                    let draft = ui.data(|d| d.get_temp::<i64>(egui::Id::unique(("settings-drag", key))));
-                    let zoom = (draft.or_else(|| v.as_i64()).unwrap_or(100) as f32 / 100.0).clamp(0.75, 2.0);
-                    let (sample, _) = ui.allocate_exact_size(egui::vec2(ui.available_width(), 64.0), egui::Sense::hover());
-                    let pen = ui.painter_at(sample);
-                    let ink = ui.visuals().text_color();
-                    let accent = ui.visuals().selection.bg_fill;
-                    pen.rect_filled(sample, 9.0, ui.visuals().faint_bg_color);
-                    let origin = sample.center() - egui::vec2(24.0, 0.0) * zoom;
-                    let button = egui::Rect::from_center_size(origin, egui::vec2(14.0, 14.0) * zoom);
-                    pen.rect_filled(button, 3.0, accent);
-                    let at = sample.center() + egui::vec2(10.0, 0.0) * zoom;
-                    pen.text(at, egui::Align2::CENTER_CENTER, "00:42", egui::FontId::proportional(14.0 * zoom), ink);
                 }
                 if key == "disk.diskCacheMaxGb" {
                     disk_cache_limit_ui(app, ui, t);

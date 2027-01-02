@@ -1177,4 +1177,4 @@ top of this page and in items 16–18 above.
 | 2026-10-04 | major | Checklist audit at `d39c0e8`: ≈ 99% weighted breadth, 89 / 3 / 0 of 92 |
 | 2026-10-02 | major | First audit: ≈ 64% weighted breadth |
 
-The UI Scale control previews the pending scale while dragging without changing the commit-on-release behavior.
+UI Scale previews the pending percentage next to the number field and offers preset buttons when they fit. Dragging still applies on release.
