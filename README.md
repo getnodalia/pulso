@@ -40,8 +40,10 @@ of its own.
 </p>
 
 > [!IMPORTANT]
-> **Pulso is at an early stage.** Version 0.4.2 is the latest published build: download it from
-> [Releases](https://github.com/getnodalia/pulso/releases). Expect rough edges.
+> **Pulso is at an early stage.** Get the latest build from
+> [Releases](https://github.com/getnodalia/pulso/releases/latest). Expect rough edges.
+
+[**Pulso 0.14.0**](docs/release-notes/v0.14.0.md) · Choose a composition format or open a recent project from Home. Preferences remembers the scroll position for each category.
 
 ## Build and run
 
