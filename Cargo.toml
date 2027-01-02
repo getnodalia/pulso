@@ -13,23 +13,23 @@ repository = "https://github.com/getnodalia/pulso"
 [workspace.dependencies]
 nodalia-inflate = { git = "https://github.com/getnodalia/foundation", rev = "5a4baa723f45a873002aa425bcb8f9ba7c1f7ad9", version = "=1.0.0" }
 nodalia-zlib = { git = "https://github.com/getnodalia/foundation", rev = "5a4baa723f45a873002aa425bcb8f9ba7c1f7ad9", version = "=1.0.0" }
-nodalia-region = { git = "https://github.com/getnodalia/nodalia-design", rev = "52cb30424ba9668129deaf54a210c6ba4ea83802" }
+nodalia-region = { git = "https://github.com/getnodalia/nodalia-design", rev = "8a73124fb071dad5104d72cfd7806f88438901b2" }
 nodalia-pdf = { git = "https://github.com/getnodalia/foundation", rev = "7e52986747f361f86799feaaacc5af8281bdcaa5", version = "=0.1.0", default-features = false, features = ["read"] }
 nodalia-docpath = { version = "=1.0.0", git = "https://github.com/getnodalia/foundation", rev = "98a42a44e8260daa522c950fb3f2a79a62761b12" }
 nodalia-quit = { version = "0.1.0", git = "https://github.com/getnodalia/foundation", rev = "7e52986747f361f86799feaaacc5af8281bdcaa5" }
 nodalia-ecproj-format = { version = "0.1.0", git = "https://github.com/getnodalia/foundation", rev = "d39185ad063a4aadec2cad783a5d143366ae9010" }
 # In-app updates from this app's GitHub releases, with the update windows for egui.
-nodalia-open = { git = "https://github.com/getnodalia/nodalia-design", rev = "9f6840e101ee411be1e8e2105f797dbe593b37fe" }
-nodalia-update = { git = "https://github.com/getnodalia/nodalia-design", rev = "ab812bf438e0b089d6bf0ef39e7925a4dc9f7b00", features = ["egui"] }
+nodalia-open = { git = "https://github.com/getnodalia/nodalia-design", rev = "8a73124fb071dad5104d72cfd7806f88438901b2" }
+nodalia-update = { git = "https://github.com/getnodalia/nodalia-design", rev = "8a73124fb071dad5104d72cfd7806f88438901b2", features = ["egui"] }
 # The loading banner. Its own pin: nodalia-design#181.
-nodalia-app-icon = { git = "https://github.com/getnodalia/nodalia-design", rev = "39bd314b7a2cb09b6634251e7f200e9ddbad7ec3", features = ["egui"] }
-nodalia-splash = { git = "https://github.com/getnodalia/nodalia-design", rev = "b015b4a21a26275705ae4d8d24bdbe20ecb3936d" }
-nodalia-caption = { git = "https://github.com/getnodalia/nodalia-design", rev = "e862fd8e6151bde3903a45d0f659fd0087652011" }
+nodalia-app-icon = { git = "https://github.com/getnodalia/nodalia-design", rev = "8a73124fb071dad5104d72cfd7806f88438901b2", features = ["egui"] }
+nodalia-splash = { git = "https://github.com/getnodalia/nodalia-design", rev = "8a73124fb071dad5104d72cfd7806f88438901b2" }
+nodalia-caption = { git = "https://github.com/getnodalia/nodalia-design", rev = "8a73124fb071dad5104d72cfd7806f88438901b2" }
 # Nodalia's own typefaces: the interface is drawn in Nodalia Arco.
-nodalia-arco = { git = "https://github.com/getnodalia/nodalia-design", rev = "9b0cbafc101ee15a931d1e24282c58ba44459e0b" }
-nodalia-theme = { git = "https://github.com/getnodalia/nodalia-design", rev = "971df10ef20e1161c16b194e5765f3e71b51b2c2" }
+nodalia-arco = { git = "https://github.com/getnodalia/nodalia-design", rev = "8a73124fb071dad5104d72cfd7806f88438901b2" }
+nodalia-theme = { git = "https://github.com/getnodalia/nodalia-design", rev = "8a73124fb071dad5104d72cfd7806f88438901b2" }
 # The suite's assistant; the same commit as the theme.
-nodalia-assistant = { git = "https://github.com/getnodalia/nodalia-design", rev = "971df10ef20e1161c16b194e5765f3e71b51b2c2" }
+nodalia-assistant = { git = "https://github.com/getnodalia/nodalia-design", rev = "8a73124fb071dad5104d72cfd7806f88438901b2" }
 # internal
 pulso-time = { path = "crates/time" }
 pulso-geom = { path = "crates/geom" }
@@ -88,8 +88,8 @@ wasmi = { version = "2", default-features = false, features = ["std", "validate"
 # geometry / fonts
 kurbo = { version = "0.13", features = ["serde"] }
 tiny-skia = { version = "0.12", default-features = false, features = ["std", "simd"] }
-skrifa = { version = "0.44", default-features = false, features = ["std"] }
-harfrust = { version = "0.12", default-features = false, features = ["std"] }
+skrifa = { version = "0.50", default-features = false, features = ["std"] }
+harfrust = { version = "0.16", default-features = false, features = ["std"] }
 exr = "1.74"
 image = { version = "0.25", default-features = false, features = ["png", "jpeg"] }
 same-file = "1.0"
@@ -97,29 +97,29 @@ tempfile = "3.27"
 
 # media codecs + containers: Toma's pure-Rust crates, pinned to a revision (plan/adr/0001).
 # Only `crates/media`, `crates/export` and `crates/interchange` may depend on these.
-toma-codecs = { git = "https://github.com/getnodalia/foundation", rev = "76d536d49eb5aa15ea637764e2294fddbae1f622" }
-toma-media = { git = "https://github.com/getnodalia/foundation", rev = "76d536d49eb5aa15ea637764e2294fddbae1f622" }
-toma-frame = { git = "https://github.com/getnodalia/foundation", rev = "76d536d49eb5aa15ea637764e2294fddbae1f622" }
-toma-color = { git = "https://github.com/getnodalia/foundation", rev = "76d536d49eb5aa15ea637764e2294fddbae1f622" }
-toma-time = { git = "https://github.com/getnodalia/foundation", rev = "76d536d49eb5aa15ea637764e2294fddbae1f622" }
+toma-codecs = { git = "https://github.com/getnodalia/foundation", rev = "e511df343e346e5fba29d2f6377e296996760975" }
+toma-media = { git = "https://github.com/getnodalia/foundation", rev = "e511df343e346e5fba29d2f6377e296996760975" }
+toma-frame = { git = "https://github.com/getnodalia/foundation", rev = "e511df343e346e5fba29d2f6377e296996760975" }
+toma-color = { git = "https://github.com/getnodalia/foundation", rev = "e511df343e346e5fba29d2f6377e296996760975" }
+toma-time = { git = "https://github.com/getnodalia/foundation", rev = "e511df343e346e5fba29d2f6377e296996760975" }
 # encoders + muxer (crates/export)
-toma-h264enc = { git = "https://github.com/getnodalia/foundation", rev = "76d536d49eb5aa15ea637764e2294fddbae1f622" }
-toma-prores = { git = "https://github.com/getnodalia/foundation", rev = "76d536d49eb5aa15ea637764e2294fddbae1f622" }
-toma-aac = { git = "https://github.com/getnodalia/foundation", rev = "76d536d49eb5aa15ea637764e2294fddbae1f622" }
-toma-isobmff = { git = "https://github.com/getnodalia/foundation", rev = "76d536d49eb5aa15ea637764e2294fddbae1f622" }
+toma-h264enc = { git = "https://github.com/getnodalia/foundation", rev = "e511df343e346e5fba29d2f6377e296996760975" }
+toma-prores = { git = "https://github.com/getnodalia/foundation", rev = "e511df343e346e5fba29d2f6377e296996760975" }
+toma-aac = { git = "https://github.com/getnodalia/foundation", rev = "e511df343e346e5fba29d2f6377e296996760975" }
+toma-isobmff = { git = "https://github.com/getnodalia/foundation", rev = "e511df343e346e5fba29d2f6377e296996760975" }
 # container headers read for AAC channel layouts (crates/media)
-toma-matroska = { git = "https://github.com/getnodalia/foundation", rev = "76d536d49eb5aa15ea637764e2294fddbae1f622" }
-toma-mpegts = { git = "https://github.com/getnodalia/foundation", rev = "76d536d49eb5aa15ea637764e2294fddbae1f622" }
+toma-matroska = { git = "https://github.com/getnodalia/foundation", rev = "e511df343e346e5fba29d2f6377e296996760975" }
+toma-mpegts = { git = "https://github.com/getnodalia/foundation", rev = "e511df343e346e5fba29d2f6377e296996760975" }
 # decoder used as the round-trip oracle of pulso-opusenc (crates/export dev-dependency)
-toma-opus = { git = "https://github.com/getnodalia/foundation", rev = "76d536d49eb5aa15ea637764e2294fddbae1f622" }
-toma-vp9 = { git = "https://github.com/getnodalia/foundation", rev = "76d536d49eb5aa15ea637764e2294fddbae1f622" }
+toma-opus = { git = "https://github.com/getnodalia/foundation", rev = "e511df343e346e5fba29d2f6377e296996760975" }
+toma-vp9 = { git = "https://github.com/getnodalia/foundation", rev = "e511df343e346e5fba29d2f6377e296996760975" }
 # decoders used as the round-trip oracles of pulso-hevcenc / pulso-av1enc (dev-dependencies only)
-toma-hevc = { git = "https://github.com/getnodalia/foundation", rev = "76d536d49eb5aa15ea637764e2294fddbae1f622" }
-toma-av1 = { git = "https://github.com/getnodalia/foundation", rev = "76d536d49eb5aa15ea637764e2294fddbae1f622" }
+toma-hevc = { git = "https://github.com/getnodalia/foundation", rev = "e511df343e346e5fba29d2f6377e296996760975" }
+toma-av1 = { git = "https://github.com/getnodalia/foundation", rev = "e511df343e346e5fba29d2f6377e296996760975" }
 # timeline interchange (EDL, FCP7 XML, FCPXML, OTIO) for Premiere Pro interop (crates/interchange only)
-toma-interchange = { git = "https://github.com/getnodalia/foundation", rev = "76d536d49eb5aa15ea637764e2294fddbae1f622" }
-toma-project = { git = "https://github.com/getnodalia/foundation", rev = "76d536d49eb5aa15ea637764e2294fddbae1f622" }
-toma-geom = { git = "https://github.com/getnodalia/foundation", rev = "76d536d49eb5aa15ea637764e2294fddbae1f622" }
+toma-interchange = { git = "https://github.com/getnodalia/foundation", rev = "e511df343e346e5fba29d2f6377e296996760975" }
+toma-project = { git = "https://github.com/getnodalia/foundation", rev = "e511df343e346e5fba29d2f6377e296996760975" }
+toma-geom = { git = "https://github.com/getnodalia/foundation", rev = "e511df343e346e5fba29d2f6377e296996760975" }
 
 # gpu (the same wgpu eframe / egui-wgpu use)
 wgpu = { version = "30.0.1", features = ["fragile-send-sync-non-atomic-wasm"] }
@@ -130,17 +130,17 @@ half = "2.7"
 # ui
 # Shared frontend components; keep this dependency above the engine boundary.
 # Shared UI and the complete egui family select reviewed immutable commits below.
-nodui-controls = { git = "https://github.com/getnodalia/nodui", rev = "b8cf7d6b2e92b1043f877ab0b28077d8cf7990ae" }
+nodui-controls = { git = "https://github.com/getnodalia/nodui", rev = "f9cd7bb8d6f46bb3f76a1aff75eb9dbf2adb7ae4" }
 nodalia-ui = { version = "0.1.0", git = "https://github.com/getnodalia/foundation", rev = "1311a18850d44dfac71c9e50d8f2f2007db6662f", features = ["serde"] }
 # `default_fonts` and `monochrome_emoji_fonts` are explicit: the app's `FontDefinitions::default()`
 # and its `✔`/`▣` chrome glyphs need both, and kittest's own dev-dependencies do not propagate.
-egui = { version = "0.37", default-features = false, features = ["default_fonts", "monochrome_emoji_fonts"] }
-eframe = { version = "0.37", default-features = false }
+egui = { version = "0.38", default-features = false, features = ["default_fonts", "monochrome_emoji_fonts"] }
+eframe = { version = "0.38", default-features = false }
 # Resizable table columns (About ▸ Contributors / Models); no image loaders.
-egui_extras = { version = "0.37", default-features = false }
-egui_kittest = "0.37"
-rfd = "0.17"
-cpal = "0.16"
+egui_extras = { version = "0.38", default-features = false }
+egui_kittest = "0.38"
+rfd = "0.18"
+cpal = "0.18"
 # The operating system's interface language (MIT/Apache-2.0, no dependencies on desktop).
 sys-locale = "0.3"
 
