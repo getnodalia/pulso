@@ -102,4 +102,4 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
           TAG: ${{ inputs.tag }}
-        run: gh release upload "$TAG" "$DIST"/pulso-*-macos-* --clobber --repo "$GITHUB_REPOSITORY"
+        run: gh release upload "$TAG" "$DIST"/pulso-*-macos-* "$DIST"/SHA256SUMS-macos --clobber --repo "$GITHUB_REPOSITORY"
