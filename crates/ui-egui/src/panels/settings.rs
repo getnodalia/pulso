@@ -242,6 +242,21 @@ fn page_ui(app: &mut PulsoApp, ui: &mut egui::Ui, page: &Page, cur: &Value, t: &
                     };
                     reg(app, &id, &r, label);
                 }
+                if key == "appearance.uiScale" {
+                    // Keep the sample frame fixed while the draft scale changes.
+                    let draft = ui.data(|d| d.get_temp::<i64>(egui::Id::unique(("settings-drag", key))));
+                    let zoom = (draft.or_else(|| v.as_i64()).unwrap_or(100) as f32 / 100.0).clamp(0.75, 2.0);
+                    let (sample, _) = ui.allocate_exact_size(egui::vec2(ui.available_width(), 64.0), egui::Sense::hover());
+                    let pen = ui.painter_at(sample);
+                    let ink = ui.visuals().text_color();
+                    let accent = ui.visuals().selection.bg_fill;
+                    pen.rect_filled(sample, 9.0, ui.visuals().faint_bg_color);
+                    let origin = sample.center() - egui::vec2(24.0, 0.0) * zoom;
+                    let button = egui::Rect::from_center_size(origin, egui::vec2(14.0, 14.0) * zoom);
+                    pen.rect_filled(button, 3.0, accent);
+                    let at = sample.center() + egui::vec2(10.0, 0.0) * zoom;
+                    pen.text(at, egui::Align2::CENTER_CENTER, "00:42", egui::FontId::proportional(14.0 * zoom), ink);
+                }
                 if key == "disk.diskCacheMaxGb" {
                     disk_cache_limit_ui(app, ui, t);
                 }
