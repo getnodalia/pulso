@@ -1061,7 +1061,7 @@ pub fn show(app: &mut PulsoApp, ctx: &egui::Context, t: &Tokens) {
     let cur = serde_json::to_value(&app.session.prefs).unwrap_or_default();
     let mut acts: Vec<Act> = vec![];
     let (mut ok, mut cancel) = (false, false);
-    super::dialogs::modal_fit(ctx, "Settings", vec2(820.0, 600.0), t, |ui, height| {
+    super::dialogs::modal_fit(ctx, "Settings", vec2(896.0, 636.0), t, |ui, height| {
         // The buttons go first and the pages get the height they leave: at a high UI Scale the
         // pages scroll and the buttons stay in view.
         let (mut body, body_h) = super::dialogs::above_footer(ui, height, |foot| {
@@ -1107,7 +1107,7 @@ pub fn show(app: &mut PulsoApp, ctx: &egui::Context, t: &Tokens) {
                     let on_list = all.iter().any(|q| ctx.memory(|m| m.has_focus(page_item(q.id))));
                     for (n, p) in all.iter().enumerate() {
                         let sel = page == p.id;
-                        let r = ui.allocate_space(vec2(page_width, 28.0)).1;
+                        let r = ui.allocate_space(vec2(page_width, 32.0)).1;
                         let resp = ui.interact(r, page_item(p.id), if sel { egui::Sense::click() } else { egui::Sense::CLICK });
                         a11y::list_item(&resp, crate::i18n::settings_page_title(p.title), sel, n + 1, all.len());
                         if a11y::take_pending_focus(&ctx, "settings", resp.id) {
@@ -1115,14 +1115,14 @@ pub fn show(app: &mut PulsoApp, ctx: &egui::Context, t: &Tokens) {
                             resp.scroll_to_me(None);
                         }
                         if sel {
-                            ui.painter().rect_filled(r, 8.0, t.accent);
+                            ui.painter().rect_filled(r, 8.0, t.accent.gamma_multiply(0.18));
                         } else if resp.hovered() {
                             ui.painter().rect_filled(r, 8.0, t.hover);
                         }
-                        let ink = if sel { t.on_accent() } else { t.text };
+                        let ink = if sel { t.tab_text_active } else { t.text };
                         if let Some(icon) = nodalia_theme::icons::get(preference_icon(p.id)) {
                             let rect = egui::Rect::from_center_size(r.left_center() + vec2(17.0, 0.0), vec2(16.0, 16.0));
-                            nodalia_theme::icons::paint(ui.painter(), rect, icon, nodalia_theme::icons::Style::bold(ink));
+                            nodalia_theme::icons::suite::paint_tool(ui.painter(), rect, icon, ink, t.accent);
                         }
                         crate::widgets::text_fit(
                             ui.painter(),
@@ -1179,10 +1179,14 @@ pub fn show(app: &mut PulsoApp, ctx: &egui::Context, t: &Tokens) {
                 // dialog scrolled sideways a little (#284).
                 ui.set_width(ui.available_width());
                 let p = &all[idx];
-                ui.label(RichText::new(crate::i18n::settings_page_title(p.title)).font(Tokens::semibold(14.0)).color(t.tab_text_active));
+                let title = crate::i18n::settings_page_title(p.title);
+                let heading = RichText::new(title).font(Tokens::semibold(16.0)).color(t.tab_text_active);
+                ui.add(egui::Label::new(heading).truncate()).on_hover_text(title);
                 ui.add_space(6.0);
-                let height = (body_h - 30.0).max(1.0);
-                Area::vertical().id_salt(("settings-content", p.id)).max_height(height).auto_shrink([false, false]).show(ui, |ui| {
+                let height = ui.available_height().max(1.0);
+                let width = (ui.available_width() - 14.0).max(400.0);
+                Area::both().id_salt(("settings-content", p.id)).max_height(height).auto_shrink([false, false]).show(ui, |ui| {
+                    ui.set_width(width);
                     page_ui(app, ui, p, &cur, t, &mut acts);
                 });
             });
