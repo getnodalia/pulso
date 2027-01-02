@@ -938,12 +938,11 @@ pub fn show_form(app: &mut PulsoApp, ctx: &egui::Context, t: &Tokens) {
     let mut regs: Vec<(String, egui::Rect, String)> = vec![];
     let mut browse: Option<usize> = None;
     let mut focused = false;
-    // Wide enough for a label column and a 240 px popup. Only the fields scroll, and only
-    // vertically: OK and Cancel sit under the scroll area, so they are always in view (#978).
-    super::dialogs::modal_fit(ctx, &f.title.clone(), vec2(480.0, h), t, |ui, _| {
+    // Fit the field grid into the space left by the measured title and the action row.
+    super::dialogs::modal_fit(ctx, &f.title.clone(), vec2(480.0, h), t, |ui, height| {
         let footer = 14.0 + ui.spacing().interact_size.y + 2.0 * ui.spacing().item_spacing.y;
-        let max_height = (super::dialogs::modal_space(ctx).y - 84.0 - footer).max(40.0);
-        Area::vertical().max_height(max_height).auto_shrink([false, true]).show(ui, |ui| {
+        let max_height = (height - footer).max(40.0);
+        Area::both().max_height(max_height).auto_shrink([false, false]).show(ui, |ui| {
             form_grid(ui, &mut f, &mut regs, &mut browse, &mut focused);
         });
         ui.add_space(14.0);
