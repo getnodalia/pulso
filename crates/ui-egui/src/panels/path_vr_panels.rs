@@ -13,6 +13,7 @@
 //! `vrEditor.tilt`, `vrEditor.roll`, `vrEditor.reset`, `vrEditor.open`.
 
 use crate::i18n::tr;
+use crate::own::{Button, Controls as _};
 use egui::{Rect, RichText};
 use serde_json::{Value, json};
 
@@ -47,7 +48,7 @@ pub fn create_nulls(app: &mut PulsoApp, ui: &mut egui::Ui, rect: Rect) {
         ("paths.nullsFollowPoints", "Nulls Follow Points", "A null on each vertex that follows the (animated) path"),
         ("paths.tracePath", "Trace Path", "A null moving along the path, driven by its Progress slider"),
     ] {
-        let r = ui.add_enabled(ready, egui::Button::new(label).min_size(egui::vec2(170.0, 24.0))).on_hover_text(tip);
+        let r = ui.add_enabled(ready, Button::new(label).min_size(egui::vec2(170.0, 24.0))).on_hover_text(tip);
         let auto = format!("createNulls.{}", id.trim_start_matches("paths."));
         app.auto.add(&auto, r.rect, label);
         if r.clicked() {
@@ -82,7 +83,7 @@ pub fn vr_editor(app: &mut PulsoApp, ui: &mut egui::Ui, rect: Rect) {
     ui.label(RichText::new(tr("VR Environments")).strong());
     for e in &envs {
         let out = e["output"].as_u64().unwrap_or(0);
-        let r = ui.selectable_label(out == sel, e["name"].as_str().unwrap_or(""));
+        let r = ui.choice(out == sel, e["name"].as_str().unwrap_or(""));
         app.auto.add(&format!("vrEditor.env.{out}"), r.rect, e["name"].as_str().unwrap_or(""));
         if r.clicked() {
             sel = out;
@@ -99,8 +100,8 @@ pub fn vr_editor(app: &mut PulsoApp, ui: &mut egui::Ui, rect: Rect) {
     let mut changed = false;
     for (label, auto, v) in [("Pan", "vrEditor.pan", &mut pan), ("Tilt", "vrEditor.tilt", &mut tilt), ("Roll", "vrEditor.roll", &mut roll)] {
         ui.horizontal(|ui| {
-            ui.label(label);
-            let r = ui.add(nodalia_theme::slider::Slider::new(v, -180.0..=180.0).suffix("°").max_decimals(1));
+            ui.label(tr(label));
+            let r = crate::own::slider(ui, tr(label), v, (-180.0, 180.0), 1, |n| n.range(-180.0..=180.0).suffix("°"));
             app.auto.add(auto, r.rect, label);
             changed |= r.changed();
         });
@@ -109,12 +110,12 @@ pub fn vr_editor(app: &mut PulsoApp, ui: &mut egui::Ui, rect: Rect) {
         acts.push(("comp.vr.setView", json!({"comp": sel, "pan": pan, "tilt": tilt, "roll": roll})));
     }
     ui.horizontal(|ui| {
-        let r = ui.button(tr("Reset"));
+        let r = ui.press(tr("Reset"));
         app.auto.add("vrEditor.reset", r.rect, "Reset");
         if r.clicked() {
             acts.push(("comp.vr.setView", json!({"comp": sel, "orientation": [0.0, 0.0, 0.0]})));
         }
-        let r = ui.button(tr("Open Output"));
+        let r = ui.press(tr("Open Output"));
         app.auto.add("vrEditor.open", r.rect, "Open Output");
         if r.clicked() {
             acts.push(("comp.open", json!({"comp": sel})));

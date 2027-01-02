@@ -681,7 +681,6 @@ Color:	Colore:
 Colour map	Mappa colori
 Columns	Colonne
 Comment:	Commento:
-Community	Comunità
 Composition Name:	Nome composizione:
 Composition Settings ▸ 3D Renderer	Impostazioni composizione ▸ Motore di rendering 3D
 Composition Settings…	Impostazioni composizione…
@@ -815,7 +814,6 @@ Method Used: {}    Average Error: {} pixels	Metodo usato: {}    Errore medio: {}
 Models folder: {}	Cartella dei modelli: {}
 Modifiers:	Modificatori:
 More	Altro
-More Nodalia apps	Altre app Nodalia
 More tutorials	Altre esercitazioni
 Motion Blur: {}	Sfocatura movimento: {}
 Motion Sketch: drag to record	Schizzo di movimento: trascina per registrare
@@ -895,7 +893,6 @@ Proxy Use: {}	Uso del proxy: {}
 Push All to Comp	Invia tutto alla composizione
 Radius	Raggio
 Rate Control: {}	Controllo della frequenza: {}
-Recent	Recenti
 Recording	Registrazione
 Remove	Rimuovi
 Rename	Rinomina
@@ -1004,7 +1001,6 @@ Property: {}	Proprietà: {}
 Variable Font Axes: {}	Assi del font variabile: {}
 Video Codec: {}	Codec video: {}
 View:	Vista:
-Welcome to Pulso	Benvenuto in Pulso
 Width:	Larghezza:
 You can undo this.	Puoi annullare questa operazione.
 You can't undo this.	Non puoi annullare questa operazione.
@@ -1058,31 +1054,13 @@ RGB Straight	RGB non associato
 Tone map	Mappatura toni
 Use In-Window Menu Bar on macOS	Usa la barra dei menu nella finestra su macOS
 sRGB IEC61966-2.1 (default)	sRGB IEC61966-2.1 (predefinito)
-Open Project…	Apri progetto…
 Pulso home page	Pagina iniziale di Pulso
-Motion graphics and visual effects · version {}	Grafica in movimento ed effetti visivi · versione {}
 New Composition	Nuova composizione
 Import Footage…	Importa filmato…
 Filter recent files	Filtra file recenti
-NAME	NOME
-OPENED	APERTO
-SIZE	DIMENSIONE
-KIND	TIPO
 Your recent files will show here	I file recenti appariranno qui
-Create a new project, or open the demo project to look around.	Crea un nuovo progetto oppure apri il progetto dimostrativo per esplorare.
-No recent files match the filter	Nessun file recente corrisponde al filtro
-Try another name or folder.	Prova un altro nome o un'altra cartella.
-Just now	Adesso
-Yesterday	Ieri
-{} minute ago	{} minuto fa
 {} minutes ago	{} minuti fa
-{} hour ago	{} ora fa
 {} hours ago	{} ore fa
-{} day ago	{} giorno fa
-{} days ago	{} giorni fa
-Pulso project	Progetto di Pulso
-After Effects project	Progetto di After Effects
-Lottie animation	Animazione Lottie
 General	Generali
 Assistant	Assistente
 Language	Lingua
@@ -1167,6 +1145,7 @@ Dashed Lines	Linee tratteggiate
 Dots	Punti
 Horizontal	Orizzontale
 Vertical	Verticale
+Square	Quadrato
 Safe Margins	Margini di sicurezza
 Action-safe	Sicurezza azione
 Title-safe	Sicurezza titolo

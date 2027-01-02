@@ -3,6 +3,7 @@
 //! otherwise they apply to the whole selected text layer.
 
 use crate::i18n::tr;
+use crate::own::{Button, Controls as _, Field};
 use egui::{Align2, Rect, Sense, pos2, vec2};
 use pulso_engine::keyframe::{BaselineOption, Composer, Direction, FigureStyle, FigureWidth, Justify, Kerning, LineJoin, TextDoc};
 use pulso_engine::render::EvalCtx;
@@ -495,7 +496,7 @@ fn opentype_popup(app: &mut PulsoApp, ui: &mut egui::Ui, id: egui::Id, pos: egui
                     (false, true) => format!("{label}  (synthesized)"),
                     (false, false) => format!("{label}  (not in font)"),
                 };
-                let r = ui.selectable_label(on, egui::RichText::new(text).color(if avail { t.text } else { t.text_faint }));
+                let r = ui.choice(on, egui::RichText::new(text).color(if avail { t.text } else { t.text_faint }));
                 rects.push((format!("character.opentype.{key}"), r.rect, label.to_string()));
                 if r.clicked() {
                     actions.push(json!({key: !on}));
@@ -512,7 +513,7 @@ fn opentype_popup(app: &mut PulsoApp, ui: &mut egui::Ui, id: egui::Id, pos: egui
             ];
             for (key, label, st, fw) in figs {
                 let on = o.figure_style == st && o.figure_width == fw;
-                let r = ui.selectable_label(on, label);
+                let r = ui.choice(on, label);
                 rects.push((format!("character.opentype.figures.{key}"), r.rect, label.to_string()));
                 if r.clicked() {
                     actions.push(json!({"figures": key}));
@@ -527,7 +528,7 @@ fn opentype_popup(app: &mut PulsoApp, ui: &mut egui::Ui, id: egui::Id, pos: egui
                     let avail = has(&key);
                     let r = ui.add_sized(
                         vec2(38.0, 20.0),
-                        egui::Button::selectable(on, egui::RichText::new(format!("{n}")).color(if avail || on { t.text } else { t.text_faint })),
+                        Button::choice(on, egui::RichText::new(format!("{n}")).color(if avail || on { t.text } else { t.text_faint })),
                     );
                     rects.push((format!("character.opentype.{key}"), r.rect, format!("Stylistic Set {n}")));
                     if r.clicked() {
@@ -763,7 +764,7 @@ pub(super) fn font_picker(app: &mut PulsoApp, ui: &mut egui::Ui, id: egui::Id, r
     // The font field itself becomes editable. The popup contains only results.
     let arrow = Rect::from_min_max(pos2(rect.max.x - 22.0, rect.min.y), rect.max);
     let edit_rect = Rect::from_min_max(rect.min, pos2(arrow.min.x, rect.max.y));
-    let search = ui.put(edit_rect, egui::TextEdit::singleline(&mut state.query).id(search_id).hint_text(current).font(Tokens::ui(12.0)));
+    let search = ui.put(edit_rect, Field::line(&mut state.query).id(search_id).hint_text(current).font(Tokens::ui(12.0)));
     app.auto.add(&format!("{auto}.search"), search.rect, "Search fonts");
     if fresh {
         search.request_focus();
@@ -861,7 +862,7 @@ pub(super) fn font_picker(app: &mut PulsoApp, ui: &mut egui::Ui, id: egui::Id, r
                 was_recent = r.recent;
                 let row_width = ui.available_width();
                 let label_width = if preview { (row_width - 100.0).max(40.0) } else { row_width };
-                let resp = ui.add_sized([row_width, 24.0], egui::Button::selectable(index == selected, ""));
+                let resp = ui.add_sized([row_width, 24.0], Button::choice(index == selected, ""));
                 resp.widget_info(|| egui::WidgetInfo::selected(egui::Role::Button, ui.is_enabled(), index == selected, &r.display));
                 let label_rect = Rect::from_min_size(resp.rect.min + vec2(5.0, 0.0), vec2(label_width - 5.0, resp.rect.height()));
                 let name = drawn_font_name(ui.ctx(), r);

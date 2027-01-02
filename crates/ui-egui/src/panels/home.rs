@@ -1,27 +1,35 @@
-//! The Home screen, laid out like After Effects' (shown over the whole workspace at launch, from
-//! the Tools bar's Home button and by the Learn workspace). A left rail holds New Project / Open
-//! Project, the Home / Templates / Learn pages and, at its foot, the Nodalia community links.
-//! The Home page welcomes you with quick-start tiles (New Composition, the demo project, Import,
-//! New from Template) over the recent projects (File ▸ Open Recent, from Settings): a filterable
-//! table with thumbnails and Name / Opened / Size / Kind columns. Templates is the New from
-//! Template gallery (`templates`), Learn the guided tutorials (`learn`).
+//! The Home screen (shown over the whole workspace at launch, from the Tools bar's Home button and
+//! by the Learn workspace): the Creator Home (`nodalia_theme::creator_start`), with blank sheets in
+//! the sizes a composition starts at and the recent projects (File ▸ Open Recent) on a tray under
+//! them. Templates is the New from Template gallery (`templates`), Learn the guided tutorials
+//! (`learn`); both have tabs back to Home.
 //!
-//! Thumbnails: when a project is opened or saved and the viewer has its frame, a 96×54 RGB
-//! thumbnail is stored in the config store (`thumb-<hash>.txt`, hex) and shown here.
+//! Thumbnails: when a project is opened or saved and the viewer has its frame, a PNG of it is
+//! stored in the config store (`thumb-<hash>.txt`) and shown here.
+//!
+//! Automation ids: `home.sheet.<n>` (a blank sheet), `home.app.newComp` (a size of one's own),
+//! `home.file.open`, `home.file.openDemoProject`, `home.file.import`, `home.file.newProject`,
+//! `home.templates`, `home.tab.templates`, `home.tab.learn`, `home.recent.<index>`, and on the
+//! Templates and Learn pages `home.tab.home`.
 
 use std::hash::{Hash, Hasher};
 
-use egui::{Align2, Color32, Rect, Sense, Stroke, StrokeKind, pos2, vec2};
+use egui::{Align2, FontFamily, Rect, Sense, pos2, vec2};
+use nodalia_theme::creator_start as start;
 use serde::Serialize;
 use serde_json::json;
 
-use crate::i18n::{tr, tr_args};
-use crate::icons::{self, Icon};
+use crate::PulsoApp;
+use crate::i18n::tr;
 use crate::theme::Tokens;
-use crate::{PulsoApp, widgets};
 
-pub const THUMB_W: usize = 96;
-pub const THUMB_H: usize = 54;
+/// The longest side of a stored thumbnail (smaller in the browser, whose storage is small).
+const THUMB_SIDE: usize = if cfg!(target_arch = "wasm32") { 320 } else { 640 };
+/// The longest stored text a thumbnail is read from.
+const THUMB_TEXT_MAX: usize = 4 * 1024 * 1024;
+/// The frame thumbnails saved before they were PNGs had: raw RGB, hex.
+const RAW_W: usize = 96;
+const RAW_H: usize = 54;
 
 /// One row of the recent projects list.
 #[derive(Clone, Debug, PartialEq, Serialize)]
@@ -95,46 +103,6 @@ pub fn format_utc(secs: i64) -> String {
     format!("{y:04}-{}", t.format("%m-%d %H:%M"))
 }
 
-/// How long ago `then` was, as the Home screen's Opened column shows it ("3 hours ago", then the
-/// date after a week).
-pub fn format_ago(now: i64, then: i64) -> String {
-    let d = now.saturating_sub(then);
-    let plural = |n: i64, one: &str, many: &str| tr_args(if n == 1 { one } else { many }, &[&n]);
-    match d {
-        i64::MIN..60 => tr("Just now").to_string(),
-        60..3_600 => plural(d / 60, "{} minute ago", "{} minutes ago"),
-        3_600..86_400 => plural(d / 3_600, "{} hour ago", "{} hours ago"),
-        86_400..172_800 => tr("Yesterday").to_string(),
-        172_800..604_800 => plural(d / 86_400, "{} day ago", "{} days ago"),
-        // The date part: up to the space, not a fixed 10 bytes, so a year past 9999 stays whole.
-        _ => format_utc(then).split(' ').next().unwrap_or_default().to_string(),
-    }
-}
-
-/// A file size as the Home screen shows it (`12 KB`, `3.4 MB`).
-pub fn format_size(bytes: u64) -> String {
-    let b = bytes as f64;
-    if b < 1024.0 {
-        format!("{bytes} B")
-    } else if b < 1024.0 * 1024.0 {
-        format!("{:.0} KB", b / 1024.0)
-    } else if b < 1024.0 * 1024.0 * 1024.0 {
-        format!("{:.1} MB", b / (1024.0 * 1024.0))
-    } else {
-        format!("{:.1} GB", b / (1024.0 * 1024.0 * 1024.0))
-    }
-}
-
-/// The Kind column: what a recent file is, by its extension, in the interface language.
-fn kind_of(path: &str) -> &'static str {
-    tr(match std::path::Path::new(path).extension().and_then(std::ffi::OsStr::to_str).map(str::to_ascii_lowercase).as_deref() {
-        Some(e) if pulso_project::extensions::is_json_extension(e) => "Pulso project",
-        Some("aep" | "aepx") => "After Effects project",
-        Some("json" | "lottie") => "Lottie animation",
-        _ => "Project",
-    })
-}
-
 /// The config-store name of a project's thumbnail.
 pub fn thumb_name(path: &str) -> String {
     let mut h = std::collections::hash_map::DefaultHasher::new();
@@ -142,39 +110,54 @@ pub fn thumb_name(path: &str) -> String {
     format!("thumb-{:016x}.txt", h.finish())
 }
 
-/// Downscale an image to a letterboxed THUMB_W×THUMB_H RGB thumbnail (hex text).
-pub fn encode_thumb(img: &egui::ColorImage) -> String {
+/// The picture as stored: a PNG no larger than [`THUMB_SIDE`], as `png:` and hex.
+pub fn encode_thumb(img: &egui::ColorImage) -> Option<String> {
     let [w, h] = img.size;
-    let mut out = String::with_capacity(THUMB_W * THUMB_H * 6);
-    let k = (THUMB_W as f32 / w.max(1) as f32).min(THUMB_H as f32 / h.max(1) as f32);
-    let (dw, dh) = (w as f32 * k, h as f32 * k);
-    let (ox, oy) = ((THUMB_W as f32 - dw) / 2.0, (THUMB_H as f32 - dh) / 2.0);
-    for y in 0..THUMB_H {
-        for x in 0..THUMB_W {
-            let (fx, fy) = ((x as f32 + 0.5 - ox) / k, (y as f32 + 0.5 - oy) / k);
-            let c = if fx >= 0.0 && fy >= 0.0 && (fx as usize) < w && (fy as usize) < h {
-                let p = img.pixels[fy as usize * w + fx as usize];
-                [p.r(), p.g(), p.b()]
-            } else {
-                [0x16, 0x17, 0x1c]
-            };
-            for v in c {
-                out.push_str(&format!("{v:02x}"));
-            }
-        }
-    }
-    out
-}
-
-/// Decode a stored hex thumbnail, rejecting malformed or non-ASCII text.
-pub fn decode_thumb(text: &str) -> Option<egui::ColorImage> {
-    let t = text.trim();
-    if t.len() != THUMB_W * THUMB_H * 6 || !t.is_ascii() {
+    if w == 0 || h == 0 {
         return None;
     }
-    let b: Vec<u8> = (0..t.len()).step_by(2).map(|i| u8::from_str_radix(t.get(i..i + 2)?, 16).ok()).collect::<Option<_>>()?;
-    let px = b.as_chunks::<3>().0.iter().map(|c| Color32::from_rgb(c[0], c[1], c[2])).collect();
-    Some(egui::ColorImage::new([THUMB_W, THUMB_H], px))
+    let rgb = img.pixels.iter().flat_map(|p| [p.r(), p.g(), p.b()]).collect();
+    let full = image::RgbImage::from_raw(u32::try_from(w).ok()?, u32::try_from(h).ok()?, rgb)?;
+    let scale = (THUMB_SIDE as f64 / w.max(h) as f64).min(1.0);
+    let side = |n: usize| ((n as f64 * scale) as u32).max(1);
+    let small = image::imageops::resize(&full, side(w), side(h), image::imageops::FilterType::Triangle);
+    let mut png = std::io::Cursor::new(Vec::new());
+    small.write_to(&mut png, image::ImageFormat::Png).ok()?;
+    let mut out = String::from("png:");
+    for byte in png.into_inner() {
+        use std::fmt::Write as _;
+        write!(out, "{byte:02x}").ok()?;
+    }
+    Some(out)
+}
+
+fn unhex(text: &str) -> Option<Vec<u8>> {
+    if !text.is_ascii() || !text.len().is_multiple_of(2) {
+        return None;
+    }
+    (0..text.len()).step_by(2).map(|i| u8::from_str_radix(text.get(i..i + 2)?, 16).ok()).collect()
+}
+
+/// Decode a stored thumbnail, rejecting malformed, oversized or non-ASCII text.
+pub fn decode_thumb(text: &str) -> Option<egui::ColorImage> {
+    let t = text.trim();
+    if t.len() > THUMB_TEXT_MAX {
+        return None;
+    }
+    if let Some(png) = t.strip_prefix("png:") {
+        let mut reader = image::ImageReader::with_format(std::io::Cursor::new(unhex(png)?), image::ImageFormat::Png);
+        let mut limits = image::Limits::default();
+        limits.max_image_width = Some(1280);
+        limits.max_image_height = Some(1280);
+        reader.limits(limits);
+        let img = reader.decode().ok()?.to_rgb8();
+        let size = [img.width() as usize, img.height() as usize];
+        return Some(egui::ColorImage::from_rgb(size, img.as_raw()));
+    }
+    if t.len() != RAW_W * RAW_H * 6 {
+        return None;
+    }
+    Some(egui::ColorImage::from_rgb([RAW_W, RAW_H], &unhex(t)?))
 }
 
 /// Store the viewer's frame as the open project's thumbnail after it is opened or saved (once per
@@ -193,7 +176,7 @@ pub fn capture_thumbnail(app: &mut PulsoApp) {
         return;
     }
     let Some(img) = app.viewer_pixels() else { return };
-    let text = encode_thumb(&img);
+    let Some(text) = encode_thumb(&img) else { return };
     if let Some(c) = &app.session.config
         && let Err(e) = c.write(&thumb_name(&path), &text)
     {
@@ -218,250 +201,157 @@ fn thumb_texture(app: &mut PulsoApp, ctx: &egui::Context, path: &str) -> Option<
     tex
 }
 
-/// Width of the Home screen's left rail.
-const RAIL_W: f32 = 236.0;
+/// The composition sizes the blank sheets start at.
+const SIZES: [(&str, u32, u32); 5] = [("HD", 1920, 1080), ("4K UHD", 3840, 2160), ("DCI 4K", 4096, 2160), ("Vertical", 1080, 1920), ("Square", 1080, 1080)];
+
+/// The tray's buttons beside Open: their label, and the command or page each one opens.
+const EXTRAS: [(&str, &str); 5] = [
+    ("Open Demo Project", "file.openDemoProject"),
+    ("Import Footage…", "file.import"),
+    ("New Project", "file.newProject"),
+    ("New from Template", "templates"),
+    ("Learn", "learn"),
+];
+
+/// Height of the tabs over the Templates and Learn pages.
+const TABS_H: f32 = 52.0;
 
 /// Draw the Home screen over `rect` (the whole workspace).
 pub fn show(app: &mut PulsoApp, ui: &mut egui::Ui, rect: Rect) {
-    let t = app.tokens;
     let ctx = ui.ctx().clone();
-    let p = ui.painter().with_clip_rect(rect);
-    p.rect_filled(rect, 0.0, t.app_bg);
     let mut actions: Vec<(&str, serde_json::Value)> = vec![];
-    let rail = Rect::from_min_size(rect.min, vec2(RAIL_W.min(rect.width() * 0.4), rect.height()));
-    p.rect_filled(rail, 0.0, t.panel_bg);
-    p.line_segment([rail.right_top(), rail.right_bottom()], Stroke::new(1.0, t.separator));
-    rail_ui(app, ui, &p, rail, &mut actions);
-    let main = Rect::from_min_max(pos2(rail.max.x + 40.0, rect.min.y + 32.0), pos2(rect.max.x - 40.0, rect.max.y - 16.0));
-    if app.ui.home_learn {
-        super::learn::home_tab(app, ui, main);
-    } else if app.ui.home_templates {
-        super::templates::home_tab(app, ui, main);
+    if app.ui.home_learn || app.ui.home_templates {
+        let t = app.tokens;
+        ui.painter().with_clip_rect(rect).rect_filled(rect, 0.0, t.app_bg);
+        tabs(app, ui, rect);
+        let main = Rect::from_min_max(pos2(rect.min.x + 40.0, rect.min.y + TABS_H + 24.0), pos2(rect.max.x - 40.0, rect.max.y - 16.0));
+        if app.ui.home_learn {
+            super::learn::home_tab(app, ui, main);
+        } else {
+            super::templates::home_tab(app, ui, main);
+        }
     } else {
-        home_page(app, ui, &p, main, &ctx, &mut actions);
+        home_page(app, ui, rect, &mut actions);
     }
     run_actions(app, &ctx, actions);
 }
 
-/// The left rail: New / Open Project, the pages, and the community links at its foot.
-fn rail_ui(app: &mut PulsoApp, ui: &mut egui::Ui, p: &egui::Painter, rail: Rect, actions: &mut Vec<(&'static str, serde_json::Value)>) {
+fn open_page(app: &mut PulsoApp, learn: bool, templates: bool) {
+    app.ui.home_learn = learn;
+    app.ui.home_templates = templates;
+}
+
+/// The tabs over the Templates and Learn pages: Home, Templates, Learn.
+fn tabs(app: &mut PulsoApp, ui: &mut egui::Ui, rect: Rect) {
     let t = app.tokens;
-    let x0 = rail.min.x + 16.0;
-    let w = rail.width() - 32.0;
-    let mut y = rail.min.y + 20.0;
-    for (label, id, primary) in [("New Project", "file.newProject", true), ("Open Project…", "file.open", false)] {
-        let r = Rect::from_min_size(pos2(x0, y), vec2(w, 34.0));
-        if widgets::text_button(ui, r, tr(label), primary, &t, egui::Id::unique(("home", id))).clicked() {
-            actions.push((id, json!({})));
-        }
-        app.auto.add(&format!("home.{id}"), r, label);
-        y += 42.0;
-    }
-    y += 10.0;
-    // Pages.
-    let page = if app.ui.home_learn {
-        2
-    } else if app.ui.home_templates {
-        1
-    } else {
-        0
-    };
-    for (k, (label, icon)) in [("Home", Icon::Home), ("Templates", Icon::Grid), ("Learn", Icon::Sparkle)].into_iter().enumerate() {
-        let r = Rect::from_min_size(pos2(rail.min.x + 8.0, y), vec2(rail.width() - 16.0, 34.0));
+    let width = 120.0;
+    let pages = [("Home", false, false), ("Templates", false, true), ("Learn", true, false)];
+    for (k, (label, learn, templates)) in pages.into_iter().enumerate() {
+        let r = Rect::from_min_size(pos2(rect.min.x + 40.0 + k as f32 * (width + 4.0), rect.min.y + 16.0), vec2(width, 32.0));
         let resp = ui.interact(r, egui::Id::unique(("home-tab", label)), Sense::click());
-        let on = page == k;
+        let on = (app.ui.home_learn, app.ui.home_templates) == (learn, templates);
         if on || resp.hovered() {
-            p.rect_filled(r, 6.0, if on { t.row_selected } else { t.hover });
+            ui.painter().rect_filled(r, 16.0, if on { t.row_selected } else { t.hover });
         }
-        let col = if on { t.tab_text_active } else { t.text_dim };
-        icons::paint(p, Rect::from_center_size(pos2(r.min.x + 20.0, r.center().y), vec2(16.0, 16.0)), icon, col);
-        p.text(pos2(r.min.x + 40.0, r.center().y), Align2::LEFT_CENTER, tr(label), Tokens::medium(13.0), col);
+        ui.painter().text(r.center(), Align2::CENTER_CENTER, tr(label), Tokens::medium(13.0), if on { t.tab_text_active } else { t.text_dim });
         app.auto.add(&format!("home.tab.{}", label.to_ascii_lowercase()), r, label);
         if resp.clicked() {
-            app.ui.home_learn = k == 2;
-            app.ui.home_templates = k == 1;
-        }
-        y += 38.0;
-    }
-    // Community links at the foot (below the pages when the window is short).
-    let links = [
-        (Icon::Globe, "getnodalia.com", "help.website"),
-        (Icon::Globe, "Pulso home page", "help.appPage"),
-        (Icon::Code, "Pulso on GitHub", "help.github"),
-        (Icon::Chat, "Report an Issue", "help.reportIssue"),
-    ];
-    let sib = pulso_engine::links::SIBLINGS;
-    let sib_rows = sib.len().div_ceil(2) as f32;
-    let foot_h = 22.0 + links.len() as f32 * 30.0 + 22.0 + sib_rows * 26.0;
-    let mut cy = (rail.max.y - 16.0 - foot_h).max(y + 16.0);
-    p.line_segment([pos2(x0, cy - 10.0), pos2(x0 + w, cy - 10.0)], Stroke::new(1.0, t.separator));
-    p.text(pos2(x0, cy + 6.0), Align2::LEFT_CENTER, tr("Community"), Tokens::semibold(12.0), t.text_dim);
-    cy += 22.0;
-    for (icon, label, cmd) in links {
-        let r = Rect::from_min_size(pos2(x0, cy), vec2(w, 26.0));
-        let resp = ui.interact(r, egui::Id::unique(("home-link", cmd)), Sense::click());
-        if resp.hovered() {
-            p.rect_filled(r, nodalia_theme::component::CONTROL_RADIUS, t.hover);
-        }
-        let col = t.text;
-        icons::paint(p, Rect::from_center_size(pos2(r.min.x + 16.0, r.center().y), vec2(13.0, 13.0)), icon, col);
-        p.text(pos2(r.min.x + 30.0, r.center().y), Align2::LEFT_CENTER, tr(label), Tokens::medium(12.0), col);
-        app.auto.add(&format!("home.{cmd}"), r, label);
-        if resp.clicked() {
-            let _ = app.session.execute(cmd, json!({}));
-        }
-        cy += 30.0;
-    }
-    p.text(pos2(x0, cy + 8.0), Align2::LEFT_CENTER, tr("More Nodalia apps"), Tokens::ui(11.0), t.text_faint);
-    cy += 20.0;
-    let sw = (w - 6.0) / 2.0;
-    for (i, (name, slug)) in sib.iter().enumerate() {
-        let r = Rect::from_min_size(pos2(x0 + (i % 2) as f32 * (sw + 6.0), cy + (i / 2) as f32 * 26.0), vec2(sw, 22.0));
-        let resp = ui.interact(r, egui::Id::unique(("sib", *slug)), Sense::click());
-        p.rect_filled(r, 11.0, if resp.hovered() { t.hover } else { t.field_bg });
-        p.text(r.center(), Align2::CENTER_CENTER, *name, Tokens::ui(11.0), t.text);
-        app.auto.add(&format!("home.sibling.{slug}"), r, name);
-        if resp.clicked() {
-            let _ = app.session.execute("help.sibling", json!({"app": slug}));
+            open_page(app, learn, templates);
         }
     }
 }
 
-/// The Home page: the welcome, quick-start tiles and the recent projects table.
-fn home_page(app: &mut PulsoApp, ui: &mut egui::Ui, p: &egui::Painter, area: Rect, ctx: &egui::Context, actions: &mut Vec<(&'static str, serde_json::Value)>) {
-    let t = app.tokens;
-    let (x0, w) = (area.min.x, area.width());
-    let mut y = area.min.y;
-    p.text(pos2(x0, y + 14.0), Align2::LEFT_CENTER, tr("Welcome to Pulso"), Tokens::semibold(26.0), t.tab_text_active);
-    y += 40.0;
-    p.text(
-        pos2(x0, y + 8.0),
-        Align2::LEFT_CENTER,
-        tr_args("Motion graphics and visual effects · version {}", &[&env!("CARGO_PKG_VERSION")]),
-        Tokens::ui(12.5),
-        t.text_dim,
-    );
-    y += 36.0;
-    // Quick start.
-    let tiles = [
-        ("New Composition", "app.newComp", Icon::NewComp),
-        ("Open Demo Project", "file.openDemoProject", Icon::Play),
-        ("Import Footage…", "file.import", Icon::Footage),
-        ("New from Template", "templates", Icon::Grid),
-    ];
-    let gap = 12.0;
-    let tw = ((w - gap * 3.0) / 4.0).clamp(120.0, 280.0);
-    for (k, (label, id, icon)) in tiles.into_iter().enumerate() {
-        let r = Rect::from_min_size(pos2(x0 + k as f32 * (tw + gap), y), vec2(tw, 64.0));
-        let resp = ui.interact(r, egui::Id::unique(("home-tile", id)), Sense::click());
-        p.rect_filled(r, 8.0, if resp.hovered() { t.hover } else { t.panel_bg });
-        p.rect_stroke(r, 8.0, Stroke::new(1.0, if resp.hovered() { t.accent } else { t.separator }), StrokeKind::Inside);
-        let ir = Rect::from_center_size(pos2(r.min.x + 30.0, r.center().y), vec2(32.0, 32.0));
-        p.rect_filled(ir, 7.0, t.accent.gamma_multiply(0.18));
-        icons::paint(p, ir.shrink(8.0), icon, t.accent);
-        p.with_clip_rect(r.shrink(2.0)).text(pos2(ir.max.x + 12.0, r.center().y), Align2::LEFT_CENTER, tr(label), Tokens::medium(12.5), t.text);
-        app.auto.add(&format!("home.{id}"), r, label);
-        if resp.clicked() {
-            if id == "templates" {
-                app.ui.home_templates = true;
-                app.ui.home_learn = false;
-            } else {
-                actions.push((id, json!({})));
-            }
-        }
-    }
-    y += 64.0 + 36.0;
+/// The Home's colours and fonts.
+fn style(t: &Tokens) -> nodalia_theme::shell::Style {
+    let mut colors = nodalia_theme::shell::Colors::new(t.dark(), crate::theme::PULSO);
+    colors.bg = nodalia_theme::Rgba::new(t.app_bg.r(), t.app_bg.g(), t.app_bg.b(), 255);
+    nodalia_theme::shell::Style::new(colors).strong_family(FontFamily::Name("semibold".into())).medium_family(FontFamily::Name("medium".into()))
+}
 
-    // Recent: heading, filter, clear.
-    p.text(pos2(x0, y + 12.0), Align2::LEFT_CENTER, tr("Recent"), Tokens::semibold(17.0), t.tab_text_active);
+/// The Creator Home: blank sheets and the recent projects.
+fn home_page(app: &mut PulsoApp, ui: &mut egui::Ui, area: Rect, actions: &mut Vec<(&'static str, serde_json::Value)>) {
     let entries = recent_entries(&app.session.prefs);
-    let fid = egui::Id::unique("home-filter");
-    let mut filter: String = ctx.data(|d| d.get_temp(fid)).unwrap_or_default();
-    let fr = Rect::from_min_size(pos2(x0 + w - 240.0, y), vec2(240.0, 26.0));
-    widgets::search_field(ui, fr, &mut filter, tr("Filter recent files"), &t);
-    app.auto.add("home.filter", fr, "Filter recent files");
-    ctx.data_mut(|d| d.insert_temp(fid, filter.clone()));
-    if !entries.is_empty() {
-        let cr = Rect::from_min_size(pos2(fr.min.x - 96.0, y + 3.0), vec2(84.0, 20.0));
-        let resp = ui.interact(cr, egui::Id::unique("home-clear-recent"), Sense::click());
-        p.text(cr.right_center(), Align2::RIGHT_CENTER, tr("Clear list"), Tokens::ui(11.5), if resp.hovered() { t.text } else { t.text_faint });
-        app.auto.add("home.clearRecent", cr, "Clear Recent Projects");
-        if resp.clicked() {
-            actions.push(("file.clearRecent", json!({})));
-        }
-    }
-    y += 42.0;
-    // Column headings (Name / Opened / Size / Kind, as in After Effects).
-    let (opened_x, size_x, kind_x) = (x0 + w * 0.52, x0 + w * 0.68, x0 + w * 0.80);
-    for (label, x) in [("NAME", x0 + 76.0), ("OPENED", opened_x), ("SIZE", size_x), ("KIND", kind_x)] {
-        p.text(pos2(x, y), Align2::LEFT_CENTER, tr(label), Tokens::medium(10.5), t.text_faint);
-    }
-    y += 12.0;
-    p.line_segment([pos2(x0, y), pos2(x0 + w, y)], Stroke::new(1.0, t.separator));
-    y += 4.0;
-    let q = filter.trim().to_lowercase();
-    let shown: Vec<&RecentEntry> =
-        entries.iter().filter(|e| q.is_empty() || e.name.to_lowercase().contains(&q) || e.folder.to_lowercase().contains(&q)).collect();
-    if shown.is_empty() {
-        let c = pos2(area.center().x, y + 90.0);
-        icons::paint(p, Rect::from_center_size(c, vec2(40.0, 40.0)), Icon::Folder, t.text_faint);
-        let (head, sub) = if entries.is_empty() {
-            ("Your recent files will show here", "Create a new project, or open the demo project to look around.")
-        } else {
-            ("No recent files match the filter", "Try another name or folder.")
-        };
-        p.text(c + vec2(0.0, 40.0), Align2::CENTER_CENTER, tr(head), Tokens::semibold(14.0), t.text);
-        p.text(c + vec2(0.0, 62.0), Align2::CENTER_CENTER, tr(sub), Tokens::ui(12.0), t.text_faint);
-    }
-    let now = web_time::SystemTime::now().duration_since(web_time::UNIX_EPOCH).map_or(0, |d| i64::try_from(d.as_secs()).unwrap_or(i64::MAX));
-    let row_h = 48.0;
-    for e in shown {
-        let r = Rect::from_min_size(pos2(x0, y), vec2(w, row_h - 2.0));
-        if r.min.y > area.max.y {
-            break;
-        }
-        let resp = ui.interact(r, egui::Id::unique(("home-recent", e.index)), Sense::click()).on_hover_text(&e.path);
-        if resp.hovered() {
-            p.rect_filled(r, 6.0, t.hover);
-        }
-        let tr = Rect::from_min_size(pos2(r.min.x + 6.0, r.center().y - 18.0), vec2(64.0, 36.0));
-        match thumb_texture(app, ctx, &e.path) {
-            Some(tex) => {
-                p.image(tex.id(), tr, Rect::from_min_max(pos2(0.0, 0.0), pos2(1.0, 1.0)), Color32::WHITE);
+    let ctx = ui.ctx().clone();
+    let menu = [tr("Clear list")];
+    let works: Vec<start::Work> = entries
+        .iter()
+        .map(|e| {
+            let thumb = thumb_texture(app, &ctx, &e.path).map(|t| (t.id(), t.size_vec2()));
+            start::Work {
+                title: &e.name,
+                path: &e.path,
+                thumb,
+                size: Some(thumb.map_or_else(|| vec2(16.0, 9.0), |(_, size)| size)),
+                menu: &menu,
+                missing: !e.exists,
+                ..start::Work::default()
             }
-            None => {
-                p.rect_filled(tr, 3.0, t.field_bg);
-                icons::paint(p, Rect::from_center_size(tr.center(), vec2(16.0, 16.0)), Icon::Comp, t.text_faint);
+        })
+        .collect();
+
+    let details = SIZES.map(|(_, w, h)| format!("{w} × {h}"));
+    let sheets: Vec<start::Sheet> = SIZES.iter().zip(&details).map(|(&(name, w, h), detail)| start::Sheet { name: tr(name), detail, size: (w, h) }).collect();
+
+    let words = start::words(crate::i18n::language(app));
+    let shelves = [start::Shelf { title: "", works: &works, empty: tr("Your recent files will show here") }];
+    let extras = EXTRAS.map(|(label, _)| tr(label));
+    let page = start::Home { words, kind: start::Kind::Motion, sheets: &sheets, custom: true, shelves: &shelves, extras: &extras };
+    let mut state = std::mem::take(&mut app.home_start);
+    let picked = start::view(ui, &style(&app.tokens), crate::theme::PULSO, area, &page, &mut state);
+
+    for &(spot, r) in state.spots() {
+        match spot {
+            start::Pick::Sheet(i) => {
+                if let Some(s) = sheets.get(i) {
+                    app.auto.add(&format!("home.sheet.{i}"), r, s.name);
+                }
+            }
+            start::Pick::Custom => app.auto.add("home.app.newComp", r, words.custom),
+            start::Pick::Open => app.auto.add("home.file.open", r, words.open),
+            start::Pick::Extra(i) => {
+                if let Some(((label, target), _)) = EXTRAS.get(i).zip(extras.get(i)) {
+                    match *target {
+                        "templates" => {
+                            app.auto.add("home.templates", r, label);
+                            app.auto.add("home.tab.templates", r, label);
+                        }
+                        "learn" => app.auto.add("home.tab.learn", r, label),
+                        command => app.auto.add(&format!("home.{command}"), r, label),
+                    }
+                }
+            }
+            start::Pick::Work { index, .. } => {
+                if let Some(e) = entries.get(index) {
+                    app.auto.add(&format!("home.recent.{}", e.index), r, &e.path);
+                }
+            }
+            start::Pick::Menu { .. } => {}
+        }
+    }
+    app.home_start = state;
+
+    match picked {
+        Some(start::Pick::Sheet(i)) => {
+            if let Some(&(_, width, height)) = SIZES.get(i) {
+                actions.push(("comp.new", json!({"width": width, "height": height})));
             }
         }
-        p.rect_stroke(tr, 3.0, Stroke::new(1.0, t.separator), StrokeKind::Inside);
-        let name_clip = p.with_clip_rect(Rect::from_min_max(pos2(tr.max.x + 6.0, r.min.y), pos2(opened_x - 12.0, r.max.y)));
-        name_clip.text(
-            pos2(tr.max.x + 6.0, r.center().y - 8.0),
-            Align2::LEFT_CENTER,
-            &e.name,
-            Tokens::medium(13.0),
-            if e.exists { t.tab_text_active } else { t.text_dim },
-        );
-        let sub = if e.exists { e.folder.clone() } else { format!("{} {}", e.folder, crate::i18n::tr("(missing)")) };
-        name_clip.text(pos2(tr.max.x + 6.0, r.center().y + 9.0), Align2::LEFT_CENTER, sub, Tokens::ui(11.0), t.text_faint);
-        let cell = |x: f32, x1: f32, text: String| {
-            p.with_clip_rect(Rect::from_min_max(pos2(x, r.min.y), pos2(x1 - 8.0, r.max.y))).text(
-                pos2(x, r.center().y),
-                Align2::LEFT_CENTER,
-                text,
-                Tokens::ui(12.0),
-                t.text_dim,
-            );
-        };
-        cell(opened_x, size_x, e.modified_secs.map(|m| format_ago(now, m)).unwrap_or_else(|| "—".into()));
-        cell(size_x, kind_x, e.size.map(format_size).unwrap_or_else(|| "—".into()));
-        cell(kind_x, r.max.x, kind_of(&e.path).to_string());
-        app.auto.add(&format!("home.recent.{}", e.index), r, &e.path);
-        if resp.clicked() {
-            actions.push(("file.openRecent", json!({"index": e.index})));
+        Some(start::Pick::Custom) => actions.push(("app.newComp", json!({}))),
+        Some(start::Pick::Open) => actions.push(("file.open", json!({}))),
+        Some(start::Pick::Extra(i)) => match EXTRAS.get(i).map(|(_, target)| *target) {
+            Some("templates") => open_page(app, false, true),
+            Some("learn") => open_page(app, true, false),
+            Some(command) => actions.push((command, json!({}))),
+            None => {}
+        },
+        Some(start::Pick::Work { index, .. }) => {
+            if let Some(e) = entries.get(index) {
+                actions.push(("file.openRecent", json!({"index": e.index})));
+            }
         }
-        y += row_h;
+        // The one row of a recent project's menu.
+        Some(start::Pick::Menu { .. }) => actions.push(("file.clearRecent", json!({}))),
+        None => {}
     }
 }
 
@@ -488,10 +378,11 @@ fn run_actions(app: &mut PulsoApp, ctx: &egui::Context, actions: Vec<(&str, serd
 #[cfg(test)]
 mod tests {
     use super::*;
+    use egui::Color32;
 
     #[test]
     fn non_ascii_thumbnail_is_rejected_without_panicking() {
-        let malformed = format!("aé{}", "0".repeat(THUMB_W * THUMB_H * 6 - 3));
+        let malformed = format!("aé{}", "0".repeat(RAW_W * RAW_H * 6 - 3));
         assert!(decode_thumb(&malformed).is_none());
     }
 
@@ -527,50 +418,29 @@ mod tests {
         assert_eq!(format_utc(-10_000_000_000_000), "-314918-08-13 06:13");
         assert_eq!(format_utc(i64::MAX), "292277026596-12-04 15:30");
         assert_eq!(format_utc(i64::MIN), "-292277022657-01-27 08:29");
-        let img = egui::ColorImage::new([200, 100], vec![Color32::from_rgb(10, 200, 30); 200 * 100]);
-        let text = encode_thumb(&img);
+        let img = egui::ColorImage::new([1280, 720], vec![Color32::from_rgb(10, 200, 30); 1280 * 720]);
+        let text = encode_thumb(&img).unwrap();
+        // A PNG of the frame's own shape, no larger than the stored side.
         let back = decode_thumb(&text).unwrap();
-        assert_eq!(back.size, [THUMB_W, THUMB_H]);
-        // Letterboxed: the middle is the image, the top row is the background (2:1 into 16:9).
-        assert_eq!(back.pixels[THUMB_H / 2 * THUMB_W + THUMB_W / 2], Color32::from_rgb(10, 200, 30));
-        assert_ne!(back.pixels[THUMB_W / 2], Color32::from_rgb(10, 200, 30));
-        assert!(decode_thumb("abc").is_none());
+        assert_eq!(back.size, [THUMB_SIDE, THUMB_SIDE * 9 / 16]);
+        assert_eq!(back.pixels[back.pixels.len() / 2], Color32::from_rgb(10, 200, 30));
+        // A thumbnail saved before they were PNGs still shows.
+        let raw = decode_thumb(&"0ac81e".repeat(RAW_W * RAW_H)).unwrap();
+        assert_eq!((raw.size, raw.pixels[0]), ([RAW_W, RAW_H], Color32::from_rgb(10, 200, 30)));
+        for junk in ["abc", "png:zz", "png:89504e47", ""] {
+            assert!(decode_thumb(junk).is_none(), "{junk}");
+        }
+        assert!(encode_thumb(&egui::ColorImage::new([0, 0], vec![])).is_none());
         assert_ne!(thumb_name("/a.pul"), thumb_name("/b.pul"));
     }
 
     #[test]
-    fn opened_and_size_columns() {
-        let now = 1_790_000_000;
-        assert_eq!(format_ago(now, now - 5), "Just now");
-        assert_eq!(format_ago(now, now - 60), "1 minute ago");
-        assert_eq!(format_ago(now, now - 3 * 3_600), "3 hours ago");
-        assert_eq!(format_ago(now, now - 90_000), "Yesterday");
-        assert_eq!(format_ago(now, now - 3 * 86_400), "3 days ago");
-        assert_eq!(format_ago(now, now - 30 * 86_400), "2026-08-22");
-        assert_eq!(format_ago(now, now + 100), "Just now");
-        assert_eq!((format_size(900), format_size(13_000), format_size(3_500_000)), ("900 B".into(), "13 KB".into(), "3.3 MB".into()));
-        assert_eq!((kind_of("/a/B.pul"), kind_of("c.AEP"), kind_of("x")), ("Pulso project", "After Effects project", "Project"));
-        // After a week it is the date, whole even for a five-digit year.
-        assert_eq!(format_ago(i64::MAX, 253_402_300_800), "10000-01-01");
-    }
-
-    /// The Home screen's own text goes through the interface catalog (#574): the Opened and Kind
-    /// columns read in the interface language, and English stays English.
-    #[test]
-    fn home_text_follows_the_interface_language() {
-        let now = 1_790_000_000;
-        crate::i18n::set_current("zh-hans");
-        let shown = (format_ago(now, now - 5), format_ago(now, now - 3 * 3_600), format_ago(now, now - 90_000), kind_of("/a/B.pul"));
-        let catalog = (tr("Just now").to_string(), tr_args("{} hours ago", &[&3]), tr("Yesterday").to_string(), tr("Pulso project"));
-        crate::i18n::set_current("en");
-        assert_eq!(shown, catalog);
-        assert_eq!(tr("Filter recent files"), "Filter recent files");
-    }
-
-    #[test]
     fn home_screen_registers_its_controls() {
+        // A recent project that is there: a missing one cannot be opened, so it is not offered.
+        let file = std::env::temp_dir().join(format!("pulso-home-{}.pul", std::process::id()));
+        std::fs::write(&file, "x").unwrap();
         let mut s = pulso_engine::Session::default();
-        s.prefs.push_recent("/projects/Alpha.pul");
+        s.prefs.push_recent(&file.to_string_lossy());
         let mut app = PulsoApp::new(s);
         let ctx = egui::Context::default();
         crate::theme::install(&ctx, &app.tokens, crate::i18n::language(&app));
@@ -582,22 +452,30 @@ mod tests {
         .textures_delta
         .clear();
         for id in [
-            "home.file.newProject",
-            "home.file.open",
+            "home.sheet.0",
+            "home.sheet.4",
             "home.app.newComp",
+            "home.file.open",
             "home.file.openDemoProject",
-            "home.help.reportIssue",
-            "home.help.github",
-            "home.recent.0",
-            "home.filter",
             "home.file.import",
+            "home.file.newProject",
             "home.templates",
-            "home.tab.home",
             "home.tab.templates",
             "home.tab.learn",
+            "home.recent.0",
         ] {
             assert!(app.auto.find(id).is_some(), "{id}");
         }
+        let _ = std::fs::remove_file(file);
+    }
+
+    #[test]
+    fn a_blank_sheet_starts_a_composition_of_its_size() {
+        let mut app = PulsoApp::new(pulso_engine::Session::default());
+        app.ui.start_screen = true;
+        run_actions(&mut app, &egui::Context::default(), vec![("comp.new", json!({"width": 1080, "height": 1920}))]);
+        let comp = app.session.active_comp().unwrap();
+        assert_eq!((comp.width, comp.height, app.ui.start_screen), (1080, 1920, false));
     }
 
     #[test]

@@ -4,6 +4,7 @@
 //! owns the panel ids, the built-in workspaces and the decorations of its tabs (the comp tabs of
 //! the Timeline, label swatches and viewer locks).
 
+use crate::own::{Area, Controls as _};
 use egui::{Align2, Rect, Sense, Stroke, pos2, vec2};
 use serde::{Deserialize, Serialize};
 
@@ -674,10 +675,10 @@ pub fn doc_tabs(
         let color = if resp.hovered() { style.text } else { style.inactive_text };
         ui.painter().with_clip_rect(more.intersect(clip)).text(more.center(), Align2::CENTER_CENTER, "\u{bb}", style.font.clone(), color);
         egui::Popup::menu(&resp).show(|ui| {
-            egui::ScrollArea::vertical().max_height(360.0).show(ui, |ui| {
+            Area::vertical().max_height(360.0).show(ui, |ui| {
                 for index in &fit.overflow {
                     let Some(doc) = docs.get(*index) else { continue };
-                    let item = ui.button(doc_job(doc, &doc_font(), style.text));
+                    let item = ui.press(doc_job(doc, &doc_font(), style.text));
                     item.widget_info(|| egui::WidgetInfo::labeled(egui::Role::Button, item.enabled(), &doc.title));
                     reg.add_response(&format!("panel.tab.{timeline}.more.{}", doc.id), &item, &doc.title);
                     if item.clicked() {

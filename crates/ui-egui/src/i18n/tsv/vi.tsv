@@ -681,7 +681,6 @@ Color:	Màu:
 Colour map	Bảng màu
 Columns	Cột
 Comment:	Chú thích:
-Community	Cộng đồng
 Composition Name:	Tên hợp thành:
 Composition Settings ▸ 3D Renderer	Cài đặt hợp thành ▸ Bộ kết xuất 3D
 Composition Settings…	Cài đặt hợp thành…
@@ -815,7 +814,6 @@ Method Used: {}    Average Error: {} pixels	Phương pháp dùng: {}    Sai số
 Models folder: {}	Thư mục mô hình: {}
 Modifiers:	Bộ điều chỉnh:
 More	Thêm
-More Nodalia apps	Thêm các ứng dụng Nodalia
 More tutorials	Thêm hướng dẫn
 Motion Blur: {}	Làm mờ chuyển động: {}
 Motion Sketch: drag to record	Phác thảo chuyển động: kéo để ghi
@@ -895,7 +893,6 @@ Proxy Use: {}	Sử dụng proxy: {}
 Push All to Comp	Đẩy tất cả vào hợp thành
 Radius	Bán kính
 Rate Control: {}	Kiểm soát tốc độ: {}
-Recent	Gần đây
 Recording	Đang ghi
 Remove	Xóa
 Rename	Đổi tên
@@ -1004,7 +1001,6 @@ Property: {}	Thuộc tính: {}
 Variable Font Axes: {}	Trục phông biến thiên: {}
 Video Codec: {}	Codec video: {}
 View:	Khung nhìn:
-Welcome to Pulso	Chào mừng đến với Pulso
 Width:	Chiều rộng:
 You can undo this.	Bạn có thể hoàn tác việc này.
 You can't undo this.	Bạn không thể hoàn tác việc này.
@@ -1058,31 +1054,13 @@ RGB Straight	RGB không liên kết alpha
 Tone map	Ánh xạ tông màu
 Use In-Window Menu Bar on macOS	Dùng thanh menu trong cửa sổ trên macOS
 sRGB IEC61966-2.1 (default)	sRGB IEC61966-2.1 (mặc định)
-Open Project…	Mở dự án…
 Pulso home page	Trang chủ Pulso
-Motion graphics and visual effects · version {}	Đồ họa chuyển động và hiệu ứng hình ảnh · phiên bản {}
 New Composition	Hợp thành mới
 Import Footage…	Nhập nguồn…
 Filter recent files	Lọc tệp gần đây
-NAME	TÊN
-OPENED	ĐÃ MỞ
-SIZE	KÍCH THƯỚC
-KIND	LOẠI
 Your recent files will show here	Các tệp gần đây của bạn sẽ hiện ở đây
-Create a new project, or open the demo project to look around.	Tạo dự án mới, hoặc mở dự án demo để khám phá.
-No recent files match the filter	Không có tệp gần đây nào khớp với bộ lọc
-Try another name or folder.	Thử tên hoặc thư mục khác.
-Just now	Vừa xong
-Yesterday	Hôm qua
-{} minute ago	{} phút trước
 {} minutes ago	{} phút trước
-{} hour ago	{} giờ trước
 {} hours ago	{} giờ trước
-{} day ago	{} ngày trước
-{} days ago	{} ngày trước
-Pulso project	Dự án Pulso
-After Effects project	Dự án After Effects
-Lottie animation	Hoạt ảnh Lottie
 General	Chung
 Assistant	Trợ lý
 Language	Ngôn ngữ
@@ -1167,6 +1145,7 @@ Dashed Lines	Đường nét đứt
 Dots	Chấm
 Horizontal	Ngang
 Vertical	Dọc
+Square	Vuông
 Safe Margins	Lề an toàn
 Action-safe	An toàn hành động
 Title-safe	An toàn tiêu đề

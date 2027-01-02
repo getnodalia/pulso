@@ -4,6 +4,7 @@
 
 use crate::i18n::{tr, tr_args};
 use crate::icons::Icon;
+use crate::own::{Button, Combo, Controls as _, Field, Number};
 use egui::{Color32, vec2};
 use pulso_engine::prefs::CompPreset;
 use pulso_engine::project::Resolution;
@@ -166,7 +167,7 @@ fn timecode_field(ui: &mut egui::Ui, buf: &mut Option<String>, secs: &mut f64, r
     // Durations are whole frames in AE: 10 s at 29.97 fps is 0;00;10;00, not 9;29.
     let shown = ae_timecode(&format_timecode_frames((*secs * rate.as_f64()).round() as i64, rate, df));
     let mut text = buf.clone().unwrap_or_else(|| shown.clone());
-    let r = ui.add(egui::TextEdit::singleline(&mut text).desired_width(96.0).font(Tokens::mono(12.0)));
+    let r = ui.add(Field::line(&mut text).desired_width(96.0).font(Tokens::mono(12.0)));
     if r.changed() {
         *buf = Some(text.clone());
     }
@@ -200,7 +201,7 @@ pub fn choose_name(
 ) {
     let Some(mut name) = d.preset_name.take() else { return };
     let mut keep = true;
-    let r = ui.add(egui::TextEdit::singleline(&mut name).desired_width(ui.available_width()));
+    let r = ui.add(Field::line(&mut name).desired_width(ui.available_width()));
     auto.add("dialog.comp.presetName", r.rect, "Preset Name");
     if ui.data_mut(|m| m.remove_temp::<bool>(name_focus_id())).unwrap_or(false) {
         r.request_focus();
@@ -222,10 +223,10 @@ pub fn choose_name(
     let mut save = r.lost_focus() && ui.input(|i| i.key_pressed(egui::Key::Enter));
     let mut cancel = ui.input(|i| i.key_pressed(egui::Key::Escape));
     ui.with_layout(egui::Layout::right_to_left(egui::Align::Center), |ui| {
-        let b = ui.add_enabled(ok, egui::Button::new(egui::RichText::new(tr("   OK   ")).color(t.on_accent())).fill(t.accent));
+        let b = ui.add_enabled(ok, Button::new(egui::RichText::new(tr("   OK   ")).color(t.on_accent())).fill(t.accent));
         auto.add("dialog.comp.presetNameSave", b.rect, "OK");
         save |= b.clicked();
-        let c = ui.button(tr("Cancel"));
+        let c = ui.press(tr("Cancel"));
         auto.add("dialog.comp.presetNameCancel", c.rect, "Cancel");
         cancel |= c.clicked();
     });
@@ -268,25 +269,22 @@ fn tab_body(
                     .or_else(|| PRESETS.iter().find(|(_, w, h, par, f)| matches(d, *w, *h, *par, *f)).map(|p| p.0))
                     .unwrap_or("Custom");
                 ui.horizontal(|ui| {
-                    let r = nodalia_ui::ComboBox::from_id_salt("comp-preset")
-                        .width(300.0)
-                        .selected_text(if own.is_some() { current } else { tr(current) })
-                        .show_ui(ui, |ui| {
-                            // Your own presets first, then the built-in ones.
-                            for q in custom {
-                                if ui.selectable_label(q.name == current, &q.name).clicked() {
-                                    (d.width, d.height, d.pixel_aspect, d.fps) = (q.width, q.height, q.pixel_aspect, q.frame_rate);
-                                }
+                    let r = Combo::new("comp-preset").width(300.0).selected_text(if own.is_some() { current } else { tr(current) }).show_ui(ui, |ui| {
+                        // Your own presets first, then the built-in ones.
+                        for q in custom {
+                            if ui.choice(q.name == current, &q.name).clicked() {
+                                (d.width, d.height, d.pixel_aspect, d.fps) = (q.width, q.height, q.pixel_aspect, q.frame_rate);
                             }
-                            if !custom.is_empty() {
-                                ui.separator();
+                        }
+                        if !custom.is_empty() {
+                            ui.separator();
+                        }
+                        for (name, w, h, par, f) in PRESETS {
+                            if ui.choice(*name == current, *name).clicked() {
+                                (d.width, d.height, d.pixel_aspect, d.fps) = (*w, *h, *par, *f);
                             }
-                            for (name, w, h, par, f) in PRESETS {
-                                if ui.selectable_label(*name == current, *name).clicked() {
-                                    (d.width, d.height, d.pixel_aspect, d.fps) = (*w, *h, *par, *f);
-                                }
-                            }
-                        });
+                        }
+                    });
                     auto.add("dialog.comp.preset", r.response.rect, "Preset");
                     let (save_r, _) = ui.allocate_exact_size(vec2(20.0, 20.0), egui::Sense::hover());
                     let save = crate::widgets::icon_button(ui, save_r, Icon::Plus, d.preset_name.is_some(), t, egui::Id::unique("comp-preset-save"))
@@ -310,7 +308,7 @@ fn tab_body(
                 ui.label(tr("Width:"));
                 ui.horizontal(|ui| {
                     let (ow, oh) = (d.width, d.height);
-                    let r = ui.add(crate::widgets::drag_value(egui::DragValue::new(&mut d.width).range(4..=30000).suffix(" px")));
+                    let r = ui.add(crate::widgets::drag_value(Number::new(&mut d.width).range(4..=30000).suffix(" px")));
                     auto.add("dialog.comp.width", r.rect, "Width");
                     let lbl = tr_args("Lock Aspect Ratio to {}", &[&(aspect_label(ow as f64, oh as f64))]);
                     let r = crate::widgets::labelled_checkbox(ui, &mut d.lock_aspect, lbl);
@@ -322,7 +320,7 @@ fn tab_body(
                 ui.end_row();
                 ui.label(tr("Height:"));
                 let (ow, oh) = (d.width, d.height);
-                let r = ui.add(crate::widgets::drag_value(egui::DragValue::new(&mut d.height).range(4..=30000).suffix(" px")));
+                let r = ui.add(crate::widgets::drag_value(Number::new(&mut d.height).range(4..=30000).suffix(" px")));
                 auto.add("dialog.comp.height", r.rect, "Height");
                 if d.lock_aspect && oh != d.height && oh > 0 {
                     d.width = ((d.height as f64) * ow as f64 / oh as f64).round().max(4.0) as u32;
@@ -335,9 +333,9 @@ fn tab_body(
                         .find(|(_, v)| (v - d.pixel_aspect).abs() < 1e-3)
                         .map(|p| tr(p.0).to_string())
                         .unwrap_or_else(|| format!("{:.2}", d.pixel_aspect));
-                    let r = nodalia_ui::ComboBox::from_id_salt("comp-par").width(220.0).selected_text(cur).show_ui(ui, |ui| {
+                    let r = Combo::new("comp-par").width(220.0).selected_text(cur).show_ui(ui, |ui| {
                         for (name, v) in PIXEL_ASPECTS {
-                            if ui.selectable_label((v - d.pixel_aspect).abs() < 1e-3, tr(name)).clicked() {
+                            if ui.choice((v - d.pixel_aspect).abs() < 1e-3, tr(name)).clicked() {
                                 d.pixel_aspect = *v;
                             }
                         }
@@ -352,11 +350,11 @@ fn tab_body(
                 ui.label(tr("Frame Rate:"));
                 ui.horizontal(|ui| {
                     // Any rate can be typed; the list holds the common ones.
-                    let r = ui.add(crate::widgets::drag_value(egui::DragValue::new(&mut d.fps).range(1.0..=999.0).speed(0.01).max_decimals(3)));
+                    let r = ui.add(crate::widgets::drag_value(Number::new(&mut d.fps).range(1.0..=999.0).speed(0.01).max_decimals(3)));
                     auto.add("dialog.comp.frameRate", r.rect, "Frame Rate");
-                    let r = nodalia_ui::ComboBox::from_id_salt("comp-fps").width(18.0).selected_text("").show_ui(ui, |ui| {
+                    let r = Combo::new("comp-fps").width(18.0).selected_text("").show_ui(ui, |ui| {
                         for f in FRAME_RATES {
-                            if ui.selectable_label((d.fps - f).abs() < 1e-3, format!("{f}")).clicked() {
+                            if ui.choice((d.fps - f).abs() < 1e-3, format!("{f}")).clicked() {
                                 d.fps = *f;
                             }
                         }
@@ -372,19 +370,19 @@ fn tab_body(
                 // the frame it renders beside it.
                 ui.label(tr("Resolution:"));
                 ui.horizontal(|ui| {
-                    let r = nodalia_ui::ComboBox::from_id_salt("comp-resolution").width(90.0).selected_text(tr(d.resolution.label())).show_ui(ui, |ui| {
+                    let r = Combo::new("comp-resolution").width(90.0).selected_text(tr(d.resolution.label())).show_ui(ui, |ui| {
                         for res in Resolution::ALL {
-                            ui.selectable_value(&mut d.resolution, res, tr(res.label()));
+                            ui.choose(&mut d.resolution, res, tr(res.label()));
                         }
                         let custom = matches!(d.resolution, Resolution::Custom(_));
-                        if ui.selectable_label(custom, tr("Custom")).clicked() && !custom {
+                        if ui.choice(custom, tr("Custom")).clicked() && !custom {
                             d.resolution = Resolution::Custom(5);
                         }
                     });
                     auto.add("dialog.comp.resolution", r.response.rect, "Resolution");
                     if let Resolution::Custom(n) = d.resolution {
                         let mut n = n;
-                        let r = ui.add(crate::widgets::drag_value(egui::DragValue::new(&mut n).range(2..=40)));
+                        let r = ui.add(crate::widgets::drag_value(Number::new(&mut n).range(2..=40)));
                         auto.add("dialog.comp.resolutionFactor", r.rect, "Custom Resolution");
                         d.resolution = Resolution::Custom(n);
                     }
@@ -416,7 +414,7 @@ fn tab_body(
                 egui::Grid::new("comp-anchor").spacing([2.0, 2.0]).show(ui, |ui| {
                     for i in 0..9u8 {
                         let on = d.anchor == i;
-                        let b = egui::Button::new(if on { "●" } else { "" }).min_size(vec2(22.0, 22.0)).fill(if on { t.accent } else { t.field_bg });
+                        let b = Button::new(if on { "●" } else { "" }).min_size(vec2(22.0, 22.0)).fill(if on { t.accent } else { t.field_bg });
                         let r = ui.add(b);
                         auto.add(&format!("dialog.comp.anchor.{i}"), r.rect, "Anchor");
                         if r.clicked() {
@@ -439,19 +437,19 @@ fn tab_body(
                 ui.label(egui::RichText::new(tr("Motion Blur")).strong());
                 ui.end_row();
                 ui.label(tr("Shutter Angle:"));
-                let r = ui.add(crate::widgets::drag_value(egui::DragValue::new(&mut d.shutter_angle).range(0.0..=720.0).suffix("°")));
+                let r = ui.add(crate::widgets::drag_value(Number::new(&mut d.shutter_angle).range(0.0..=720.0).suffix("°")));
                 auto.add("dialog.comp.shutterAngle", r.rect, "Shutter Angle");
                 ui.end_row();
                 ui.label(tr("Shutter Phase:"));
-                let r = ui.add(crate::widgets::drag_value(egui::DragValue::new(&mut d.shutter_phase).range(-360.0..=360.0).suffix("°")));
+                let r = ui.add(crate::widgets::drag_value(Number::new(&mut d.shutter_phase).range(-360.0..=360.0).suffix("°")));
                 auto.add("dialog.comp.shutterPhase", r.rect, "Shutter Phase");
                 ui.end_row();
                 ui.label(tr("Samples Per Frame:"));
-                let r = ui.add(crate::widgets::drag_value(egui::DragValue::new(&mut d.samples).range(2..=64)));
+                let r = ui.add(crate::widgets::drag_value(Number::new(&mut d.samples).range(2..=64)));
                 auto.add("dialog.comp.samples", r.rect, "Samples Per Frame");
                 ui.end_row();
                 ui.label(tr("Adaptive Sample Limit:"));
-                let r = ui.add(crate::widgets::drag_value(egui::DragValue::new(&mut d.adaptive_limit).range(16..=256)));
+                let r = ui.add(crate::widgets::drag_value(Number::new(&mut d.adaptive_limit).range(16..=256)));
                 auto.add("dialog.comp.adaptiveLimit", r.rect, "Adaptive Sample Limit");
                 ui.end_row();
             });
@@ -459,12 +457,10 @@ fn tab_body(
         Tab::Renderer => {
             ui.horizontal(|ui| {
                 ui.label(tr("Renderer:"));
-                let r = nodalia_ui::ComboBox::from_id_salt("comp-renderer")
-                    .selected_text(tr(if d.advanced_3d { "Advanced 3D" } else { "Classic 3D" }))
-                    .show_ui(ui, |ui| {
-                        ui.selectable_value(&mut d.advanced_3d, false, tr("Classic 3D"));
-                        ui.selectable_value(&mut d.advanced_3d, true, tr("Advanced 3D"));
-                    });
+                let r = Combo::new("comp-renderer").selected_text(tr(if d.advanced_3d { "Advanced 3D" } else { "Classic 3D" })).show_ui(ui, |ui| {
+                    ui.choose(&mut d.advanced_3d, false, tr("Classic 3D"));
+                    ui.choose(&mut d.advanced_3d, true, tr("Advanced 3D"));
+                });
                 auto.add("dialog.comp.renderer", r.response.rect, "Renderer");
             });
         }
@@ -510,14 +506,14 @@ pub fn show(
     auto.add("dialog.comp.view", ui.clip_rect(), "Composition Settings");
     let name_row = ui.horizontal(|ui| {
         ui.label(tr("Composition Name:"));
-        let r = ui.add(egui::TextEdit::singleline(&mut d.name).desired_width(300.0));
+        let r = ui.add(Field::line(&mut d.name).desired_width(300.0));
         crate::widgets::focus_on_open(ui.ctx(), &r, &d.name);
         auto.add("dialog.comp.name", r.rect, "Composition Name");
     });
     ui.add_space(8.0);
     let tab_row = ui.horizontal(|ui| {
         for (tab, label, key) in [(Tab::Basic, "Basic", "basic"), (Tab::Advanced, "Advanced", "advanced"), (Tab::Renderer, "3D Renderer", "renderer")] {
-            let r = ui.selectable_label(d.tab == tab, tr(label));
+            let r = ui.choice(d.tab == tab, tr(label));
             auto.add(&format!("dialog.comp.tab.{key}"), r.rect, label);
             if r.clicked() {
                 d.tab = tab;
@@ -550,12 +546,12 @@ pub fn show(
     ui.add_space(14.0);
     ui.horizontal(|ui| {
         ui.with_layout(egui::Layout::right_to_left(egui::Align::Center), |ui| {
-            let r = ui.add(egui::Button::new(egui::RichText::new(tr("   OK   ")).color(t.on_accent())).fill(t.accent));
+            let r = ui.add(Button::new(egui::RichText::new(tr("   OK   ")).color(t.on_accent())).fill(t.accent));
             auto.add("dialog.comp.ok", r.rect, "OK");
             if r.clicked() {
                 out = Some(params(d));
             }
-            let r = ui.button(tr("Cancel"));
+            let r = ui.press(tr("Cancel"));
             auto.add("dialog.comp.cancel", r.rect, "Cancel");
             if r.clicked() {
                 out = Some(serde_json::Value::Null);

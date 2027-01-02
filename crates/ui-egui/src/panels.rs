@@ -67,6 +67,7 @@ pub mod viewers;
 pub mod waveform;
 
 use crate::i18n::tr;
+use crate::own::Controls as _;
 use egui::Rect;
 use pulso_engine::Session;
 use pulso_engine::project::Comp;
@@ -342,12 +343,12 @@ pub(crate) fn panel_menu_area(app: &mut PulsoApp, ui: &mut egui::Ui) {
             ui.set_min_width(200.0_f32.min(width));
             // only ever narrows what the area measured: the separator fills whatever width it is given
             ui.set_max_width(ui.max_rect().width().min(width));
-            if ui.button(tr("Close Panel")).clicked() {
+            if ui.press(tr("Close Panel")).clicked() {
                 let _ = app.dock_command(ui.ctx(), nodalia_ui::docking::Action::Close { panel });
                 close = true;
             }
             let floating = crate::dock::WorkspaceExt::is_floating(&app.ui.dock, panel);
-            if !floating && ui.button(tr("Undock Panel")).clicked() {
+            if !floating && ui.press(tr("Undock Panel")).clicked() {
                 let r = crate::dock_ui::default_float_rect(ui.ctx().content_rect());
                 let _ = app.dock_command(ui.ctx(), nodalia_ui::docking::Action::Float { panel, rect: r });
                 close = true;
@@ -356,12 +357,12 @@ pub(crate) fn panel_menu_area(app: &mut PulsoApp, ui: &mut egui::Ui) {
             // egui embeds viewports (the web), floating windows stay in the page.
             if !ui.ctx().embed_viewports() {
                 let windowed = app.in_panel_window(panel);
-                if ui.button(if windowed { tr("Move Panel to Main Window") } else { tr("Move Panel to New Window") }).clicked() {
+                if ui.press(if windowed { tr("Move Panel to Main Window") } else { tr("Move Panel to New Window") }).clicked() {
                     let _ = crate::menus::invoke(app, &ui.ctx().clone(), "window.panelWindow", serde_json::json!({"panel": panel, "window": !windowed}));
                     close = true;
                 }
             }
-            if !floating && ui.button(if app.ui.maximized == Some(panel) { tr("Restore Panel Size") } else { tr("Maximize Panel") }).clicked() {
+            if !floating && ui.press(if app.ui.maximized == Some(panel) { tr("Restore Panel Size") } else { tr("Maximize Panel") }).clicked() {
                 app.toggle_maximize(panel);
                 close = true;
             }
@@ -374,12 +375,12 @@ pub(crate) fn panel_menu_area(app: &mut PulsoApp, ui: &mut egui::Ui) {
                         ("Enable Motion Blur", "motionBlur"),
                         ("Draft 3D", "draft3d"),
                     ] {
-                        if ui.button(tr(label)).clicked() {
+                        if ui.press(tr(label)).clicked() {
                             let _ = app.session.execute("comp.setSwitch", serde_json::json!({"switch": id}));
                             close = true;
                         }
                     }
-                    if ui.button(tr("Composition Settings…")).clicked() {
+                    if ui.press(tr("Composition Settings…")).clicked() {
                         let _ = dialogs::open_comp_settings(app);
                         close = true;
                     }
@@ -392,7 +393,7 @@ pub(crate) fn panel_menu_area(app: &mut PulsoApp, ui: &mut egui::Ui) {
                         ("Show Grid", "view.grid"),
                         ("Title/Action Safe", "view.safeMargins"),
                     ] {
-                        if ui.button(tr(label)).clicked() {
+                        if ui.press(tr(label)).clicked() {
                             let _ = crate::menus::invoke(app, &ui.ctx().clone(), cmd, serde_json::json!({}));
                             close = true;
                         }

@@ -2,6 +2,7 @@
 //! dimensions. OK runs `layer.newPrimitive`, which switches a Classic 3D comp to Advanced 3D;
 //! the layer's Geometry Options edit it afterwards.
 
+use crate::own::{Button, Combo, Controls as _, Field, Number};
 use std::collections::BTreeMap;
 
 use crate::i18n::tr;
@@ -58,9 +59,9 @@ pub fn dialog(app: &mut PulsoApp, ctx: &egui::Context, t: &Tokens) {
     super::dialogs::modal(ctx, "New 3D Primitive", vec2(420.0, 300.0), t, |ui| {
         egui::Grid::new("primitive-grid").num_columns(2).spacing([14.0, 9.0]).show(ui, |ui| {
             ui.label(tr("Type"));
-            let combo = nodalia_ui::ComboBox::from_id_salt("primitive-type").selected_text(tr(d.kind.label())).show_ui(ui, |ui| {
+            let combo = Combo::new("primitive-type").selected_text(tr(d.kind.label())).show_ui(ui, |ui| {
                 for (i, k) in PrimitiveKind::ALL.into_iter().enumerate() {
-                    let item = ui.selectable_value(&mut d.kind, k, tr(k.label()));
+                    let item = ui.choose(&mut d.kind, k, tr(k.label()));
                     app.auto.add(&format!("dialog.primitive.typeItem.{i}"), item.rect, k.label());
                 }
             });
@@ -70,7 +71,7 @@ pub fn dialog(app: &mut PulsoApp, ctx: &egui::Context, t: &Tokens) {
             }
             ui.end_row();
             ui.label(tr("Name"));
-            let r = ui.add(egui::TextEdit::singleline(&mut d.name).desired_width(220.0));
+            let r = ui.add(Field::line(&mut d.name).desired_width(220.0));
             d.named |= r.changed();
             app.auto.add_response("dialog.primitive.name", &r, "Name");
             ui.end_row();
@@ -80,7 +81,7 @@ pub fn dialog(app: &mut PulsoApp, ctx: &egui::Context, t: &Tokens) {
                 ui.label(tr(&p.name));
                 // Counts (segments, rings) are whole numbers; sizes are pixels.
                 let suffix = if decimals == 0 { "" } else { " px" };
-                let r = ui.add(crate::widgets::drag_value(egui::DragValue::new(&mut v).range(min..=max).max_decimals(decimals as usize).suffix(suffix)));
+                let r = ui.add(crate::widgets::drag_value(Number::new(&mut v).range(min..=max).max_decimals(decimals as usize).suffix(suffix)));
                 app.auto.add_response(&format!("dialog.primitive.{}", p.match_id), &r, &p.name);
                 if r.changed() {
                     d.dims.insert(p.match_id, v);
@@ -90,10 +91,10 @@ pub fn dialog(app: &mut PulsoApp, ctx: &egui::Context, t: &Tokens) {
         });
         ui.add_space(14.0);
         ui.with_layout(egui::Layout::right_to_left(egui::Align::Center), |ui| {
-            let b = ui.add(egui::Button::new(egui::RichText::new(tr("   OK   ")).color(t.on_accent())).fill(t.accent));
+            let b = ui.add(Button::new(egui::RichText::new(tr("   OK   ")).color(t.on_accent())).fill(t.accent));
             app.auto.add("dialog.primitive.ok", b.rect, "OK");
             ok |= b.clicked();
-            let c = ui.button(tr("Cancel"));
+            let c = ui.press(tr("Cancel"));
             app.auto.add("dialog.primitive.cancel", c.rect, "Cancel");
             close |= c.clicked();
         });

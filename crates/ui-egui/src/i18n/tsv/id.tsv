@@ -681,7 +681,6 @@ Color:	Warna:
 Colour map	Peta Warna
 Columns	Kolom
 Comment:	Komentar:
-Community	Komunitas
 Composition Name:	Nama Komposisi:
 Composition Settings ▸ 3D Renderer	Pengaturan Komposisi ▸ Renderer 3D
 Composition Settings…	Pengaturan Komposisi…
@@ -815,7 +814,6 @@ Method Used: {}    Average Error: {} pixels	Metode Digunakan: {}    Galat Rata-r
 Models folder: {}	Folder model: {}
 Modifiers:	Modifier:
 More	Lainnya
-More Nodalia apps	Aplikasi Nodalia lainnya
 More tutorials	Tutorial lainnya
 Motion Blur: {}	Buram Gerak: {}
 Motion Sketch: drag to record	Sketsa gerakan: seret untuk merekam
@@ -895,7 +893,6 @@ Proxy Use: {}	Penggunaan Proxy: {}
 Push All to Comp	Dorong Semua ke Komposisi
 Radius	Radius
 Rate Control: {}	Kontrol Laju: {}
-Recent	Terbaru
 Recording	Merekam
 Remove	Hapus
 Rename	Ganti Nama
@@ -1004,7 +1001,6 @@ Property: {}	Properti: {}
 Variable Font Axes: {}	Sumbu Font Variabel: {}
 Video Codec: {}	Codec Video: {}
 View:	Tampilan:
-Welcome to Pulso	Selamat datang di Pulso
 Width:	Lebar:
 You can undo this.	Anda dapat mengurungkan ini.
 You can't undo this.	Anda tidak dapat mengurungkan ini.
@@ -1058,31 +1054,13 @@ RGB Straight	RGB Lurus
 Tone map	Pemetaan nada
 Use In-Window Menu Bar on macOS	Gunakan Bilah Menu di Jendela pada macOS
 sRGB IEC61966-2.1 (default)	sRGB IEC61966-2.1 (default)
-Open Project…	Buka Proyek…
 Pulso home page	Beranda Pulso
-Motion graphics and visual effects · version {}	Motion graphics dan efek visual · versi {}
 New Composition	Komposisi Baru
 Import Footage…	Impor Materi…
 Filter recent files	Saring berkas terbaru
-NAME	NAMA
-OPENED	DIBUKA
-SIZE	UKURAN
-KIND	JENIS
 Your recent files will show here	Berkas terbaru Anda akan tampil di sini
-Create a new project, or open the demo project to look around.	Buat proyek baru, atau buka proyek demo untuk melihat-lihat.
-No recent files match the filter	Tidak ada berkas terbaru yang cocok dengan saringan
-Try another name or folder.	Coba nama atau folder lain.
-Just now	Baru saja
-Yesterday	Kemarin
-{} minute ago	{} menit lalu
 {} minutes ago	{} menit lalu
-{} hour ago	{} jam lalu
 {} hours ago	{} jam lalu
-{} day ago	{} hari lalu
-{} days ago	{} hari lalu
-Pulso project	Proyek Pulso
-After Effects project	Proyek After Effects
-Lottie animation	Animasi Lottie
 General	Umum
 Assistant	Asisten
 Language	Bahasa
@@ -1167,6 +1145,7 @@ Dashed Lines	Garis Putus-putus
 Dots	Titik
 Horizontal	Horizontal
 Vertical	Vertikal
+Square	Persegi
 Safe Margins	Margin Aman
 Action-safe	Aman Aksi
 Title-safe	Aman Judul

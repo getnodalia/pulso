@@ -681,7 +681,6 @@ Color:	צבע:
 Colour map	מפת צבעים
 Columns	עמודות
 Comment:	הערה:
-Community	קהילה
 Composition Name:	שם ההרכבה:
 Composition Settings ▸ 3D Renderer	הגדרות הרכבה ▸ מנוע תלת-ממד
 Composition Settings…	הגדרות הרכבה…
@@ -815,7 +814,6 @@ Method Used: {}    Average Error: {} pixels	שיטה בשימוש: {}    שגי�
 Models folder: {}	תיקיית מודלים: {}
 Modifiers:	משנים:
 More	עוד
-More Nodalia apps	עוד יישומים של Nodalia
 More tutorials	מדריכים נוספים
 Motion Blur: {}	טשטוש תנועה: {}
 Motion Sketch: drag to record	סקיצת תנועה: גרור כדי להקליט
@@ -895,7 +893,6 @@ Proxy Use: {}	שימוש בפרוקסי: {}
 Push All to Comp	דחוף הכול להרכבה
 Radius	רדיוס
 Rate Control: {}	בקרת קצב: {}
-Recent	אחרונים
 Recording	מקליט
 Remove	הסר
 Rename	שנה שם
@@ -1004,7 +1001,6 @@ Property: {}	מאפיין: {}
 Variable Font Axes: {}	צירי גופן משתנה: {}
 Video Codec: {}	קודק וידאו: {}
 View:	תצוגה:
-Welcome to Pulso	ברוך הבא ל-Pulso
 Width:	רוחב:
 You can undo this.	אפשר לבטל את זה.
 You can't undo this.	לא ניתן לבטל את זה.
@@ -1058,31 +1054,13 @@ RGB Straight	RGB ישר
 Tone map	מיפוי טונים
 Use In-Window Menu Bar on macOS	השתמש בשורת התפריטים בחלון ב-macOS
 sRGB IEC61966-2.1 (default)	sRGB IEC61966-2.1 (ברירת מחדל)
-Open Project…	פתח פרויקט…
 Pulso home page	דף הבית של Pulso
-Motion graphics and visual effects · version {}	אנימציה תנועתית ואפקטים חזותיים · גרסה {}
 New Composition	הרכבה חדשה
 Import Footage…	ייבוא חומר…
 Filter recent files	סנן קבצים אחרונים
-NAME	שם
-OPENED	נפתח
-SIZE	גודל
-KIND	סוג
 Your recent files will show here	הקבצים האחרונים שלך יופיעו כאן
-Create a new project, or open the demo project to look around.	צור פרויקט חדש, או פתח את פרויקט ההדגמה כדי להסתכל מסביב.
-No recent files match the filter	אין קבצים אחרונים שמתאימים למסנן
-Try another name or folder.	נסה שם או תיקייה אחרת.
-Just now	ממש עכשיו
-Yesterday	אתמול
-{} minute ago	לפני דקה {}
 {} minutes ago	לפני {} דקות
-{} hour ago	לפני שעה {}
 {} hours ago	לפני {} שעות
-{} day ago	לפני יום {}
-{} days ago	לפני {} ימים
-Pulso project	פרויקט Pulso
-After Effects project	פרויקט After Effects
-Lottie animation	אנימציה של Lottie
 General	כללי
 Assistant	העוזר
 Language	שפה
@@ -1167,6 +1145,7 @@ Dashed Lines	קווים מקווקווים
 Dots	נקודות
 Horizontal	אופקי
 Vertical	אנכי
+Square	ריבוע
 Safe Margins	שוליים בטוחים
 Action-safe	אזור בטוח לפעולה
 Title-safe	אזור בטוח לכותרת

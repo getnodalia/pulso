@@ -681,7 +681,6 @@ Color:	Szín:
 Colour map	Színtérkép
 Columns	Oszlopok
 Comment:	Megjegyzés:
-Community	Közösség
 Composition Name:	Kompozíció neve:
 Composition Settings ▸ 3D Renderer	Kompozíció beállításai ▸ 3D-renderelő
 Composition Settings…	Kompozíció beállításai…
@@ -815,7 +814,6 @@ Method Used: {}    Average Error: {} pixels	Használt módszer: {}    Átlagos h
 Models folder: {}	Modellek mappája: {}
 Modifiers:	Módosítók:
 More	Több
-More Nodalia apps	További Nodalia-alkalmazások
 More tutorials	További oktatóanyagok
 Motion Blur: {}	Mozgáselmosódás: {}
 Motion Sketch: drag to record	Mozgásvázlat: húzd a rögzítéshez
@@ -895,7 +893,6 @@ Proxy Use: {}	Proxy-használat: {}
 Push All to Comp	Összes küldése a kompozícióba
 Radius	Sugár
 Rate Control: {}	Sebességvezérlés: {}
-Recent	Legutóbbi
 Recording	Rögzítés
 Remove	Eltávolítás
 Rename	Átnevezés
@@ -1004,7 +1001,6 @@ Property: {}	Tulajdonság: {}
 Variable Font Axes: {}	Változó betűtípus tengelyei: {}
 Video Codec: {}	Videókodek: {}
 View:	Nézet:
-Welcome to Pulso	Üdvözlünk a Pulsóban
 Width:	Szélesség:
 You can undo this.	Ezt vissza lehet vonni.
 You can't undo this.	Ezt nem lehet visszavonni.
@@ -1058,31 +1054,13 @@ RGB Straight	RGB nem előszorzott
 Tone map	Tónusleképezés
 Use In-Window Menu Bar on macOS	Ablakon belüli menüsor használata macOS-en
 sRGB IEC61966-2.1 (default)	sRGB IEC61966-2.1 (alapértelmezett)
-Open Project…	Projekt megnyitása…
 Pulso home page	Pulso kezdőlap
-Motion graphics and visual effects · version {}	Mozgógrafika és vizuális effektek · {}. verzió
 New Composition	Új kompozíció
 Import Footage…	Felvétel importálása…
 Filter recent files	Legutóbbi fájlok szűrése
-NAME	NÉV
-OPENED	MEGNYITVA
-SIZE	MÉRET
-KIND	TÍPUS
 Your recent files will show here	A legutóbbi fájlok itt jelennek meg
-Create a new project, or open the demo project to look around.	Hozz létre új projektet, vagy nyisd meg a bemutatóprojektet a körülnézéshez.
-No recent files match the filter	Nincs a szűrőnek megfelelő legutóbbi fájl
-Try another name or folder.	Próbálj másik nevet vagy mappát.
-Just now	Az imént
-Yesterday	Tegnap
-{} minute ago	{} perccel ezelőtt
 {} minutes ago	{} perccel ezelőtt
-{} hour ago	{} órával ezelőtt
 {} hours ago	{} órával ezelőtt
-{} day ago	{} nappal ezelőtt
-{} days ago	{} nappal ezelőtt
-Pulso project	Pulso projekt
-After Effects project	After Effects projekt
-Lottie animation	Lottie-animáció
 General	Általános
 Assistant	Asszisztens
 Language	Nyelv
@@ -1167,6 +1145,7 @@ Dashed Lines	Szaggatott vonalak
 Dots	Pontok
 Horizontal	Vízszintes
 Vertical	Függőleges
+Square	Négyzet
 Safe Margins	Biztonsági margók
 Action-safe	Cím/művelet biztonsági terület
 Title-safe	Cím biztonsági terület

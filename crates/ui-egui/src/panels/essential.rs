@@ -21,6 +21,7 @@
 //! `essential.instance.<id>.value`, `essential.export`…).
 
 use crate::i18n::{tr, tr_args};
+use crate::own::{Area, Button, Combo, Controls as _, Field, Number};
 use egui::{Rect, RichText};
 use pulso_engine::keyframe::Value as KV;
 use pulso_engine::project::essential::{self, ControlType, EgControl, EgKind};
@@ -42,7 +43,7 @@ pub fn show(app: &mut PulsoApp, ui: &mut egui::Ui, rect: Rect) {
     let ctx = ui.ctx().clone();
     let mut child = ui.new_child(egui::UiBuilder::new().max_rect(rect.shrink(8.0)).layout(egui::Layout::top_down(egui::Align::Min)));
     let mut out = None;
-    egui::ScrollArea::vertical().id_salt("eg-panel").auto_shrink([false, false]).show(&mut child, |ui| out = Some(body(app, ui)));
+    Area::vertical().id_salt("eg-panel").auto_shrink([false, false]).show(&mut child, |ui| out = Some(body(app, ui)));
     let Some((actions, invoke)) = out else { return };
     for (id, p) in actions {
         if let Err(e) = app.session.execute(&id, p) {
@@ -76,10 +77,10 @@ fn body(app: &mut PulsoApp, ui: &mut egui::Ui) -> (Actions, Actions) {
     // ---- Primary + Solo.
     ui.horizontal(|ui| {
         ui.label(RichText::new(tr("Primary:")).color(t.text_dim));
-        let r = nodalia_ui::ComboBox::from_id_salt("eg-primary").selected_text(&comp_name).width(150.0).show_ui(ui, |ui| {
+        let r = Combo::new("eg-primary").selected_text(&comp_name).width(150.0).show_ui(ui, |ui| {
             for (id, _) in project.comps() {
                 let name = project.item(*id).map(|i| i.name.clone()).unwrap_or_default();
-                if ui.selectable_label(*id == cid, name).clicked() {
+                if ui.choice(*id == cid, name).clicked() {
                     actions.push(("essential.setPrimary".into(), json!({"comp": id.0})));
                 }
             }
@@ -91,7 +92,7 @@ fn body(app: &mut PulsoApp, ui: &mut egui::Ui) -> (Actions, Actions) {
         app.auto.add("essential.primary", r.response.rect, &comp_name);
     });
     let solo = app.session.state.essential_solo;
-    let r = ui.add(egui::Button::new(tr("Solo Supported Properties")).selected(solo));
+    let r = ui.add(Button::new(tr("Solo Supported Properties")).selected(solo));
     app.auto.add("essential.solo", r.rect, "Solo Supported Properties");
     if r.clicked() {
         actions.push(("essential.soloSupported".into(), json!({"on": !solo})));
@@ -101,7 +102,7 @@ fn body(app: &mut PulsoApp, ui: &mut egui::Ui) -> (Actions, Actions) {
     let shown_name = if eg.name.is_empty() { comp_name.clone() } else { eg.name.clone() };
     let name_id = egui::Id::unique("eg-name-buf");
     let mut name: String = ctx.data(|d| d.get_temp(name_id)).unwrap_or_else(|| shown_name.clone());
-    let r = ui.add(egui::TextEdit::singleline(&mut name).hint_text(tr("Template name")).desired_width(f32::INFINITY));
+    let r = ui.add(Field::line(&mut name).hint_text(tr("Template name")).desired_width(f32::INFINITY));
     app.auto.add("essential.name", r.rect, &shown_name);
     if r.has_focus() {
         ctx.data_mut(|d| d.insert_temp(name_id, name.clone()));
@@ -139,11 +140,11 @@ fn body(app: &mut PulsoApp, ui: &mut egui::Ui) -> (Actions, Actions) {
     // ---- Bottom buttons.
     ui.horizontal_wrapped(|ui| {
         let r = crate::widgets::menu_button(ui, tr("Add Formatting"), |ui| {
-            if ui.button(tr("Add Group")).clicked() {
+            if ui.press(tr("Add Group")).clicked() {
                 actions.push(("essential.addGroup".into(), json!({"comp": cid.0})));
                 ui.close();
             }
-            if ui.button(tr("Add Comment")).clicked() {
+            if ui.press(tr("Add Comment")).clicked() {
                 actions.push(("essential.addComment".into(), json!({"comp": cid.0})));
                 ui.close();
             }
@@ -154,7 +155,7 @@ fn body(app: &mut PulsoApp, ui: &mut egui::Ui) -> (Actions, Actions) {
         let r = ui.add_enabled_ui(has_sel, |ui| {
             crate::widgets::menu_button(ui, tr("Add Selected As"), |ui| {
                 for (label, as_type) in [("Font Control", "font"), ("Uniform Scale", "scale")] {
-                    if ui.button(label).clicked() {
+                    if ui.press(label).clicked() {
                         actions.push(("essential.addProperty".into(), json!({"as": as_type})));
                         ui.close();
                     }
@@ -165,14 +166,14 @@ fn body(app: &mut PulsoApp, ui: &mut egui::Ui) -> (Actions, Actions) {
         let footage_layer = app.session.active_comp().and_then(|c| {
             app.session.state.selected_layers.iter().filter_map(|l| c.layer(*l)).find(|l| matches!(l.source, LayerSource::Footage { .. })).map(|l| l.id.0)
         });
-        let r = ui.add_enabled(footage_layer.is_some(), egui::Button::new(tr("Media Replacement")));
+        let r = ui.add_enabled(footage_layer.is_some(), Button::new(tr("Media Replacement")));
         app.auto.add("essential.addMedia", r.rect, "Add Media Replacement");
         if r.clicked()
             && let Some(l) = footage_layer
         {
             actions.push(("essential.addMedia".into(), json!({"layer": l})));
         }
-        let r = ui.add_enabled(!eg.controls.is_empty(), egui::Button::new(tr("Export Template…")));
+        let r = ui.add_enabled(!eg.controls.is_empty(), Button::new(tr("Export Template…")));
         app.auto.add("essential.export", r.rect, "Export Template");
         if r.clicked() {
             invoke.push(("essential.exportTemplate".into(), json!({"comp": cid.0})));
@@ -192,7 +193,7 @@ fn controls(app: &mut PulsoApp, ui: &mut egui::Ui, cid: ItemId, list: &[EgContro
         let row = ui.horizontal(|ui| {
             // Reorder / remove.
             for (label, auto, enabled, to) in [("▲", "up", i > 0, i.saturating_sub(1)), ("▼", "down", i + 1 < n, i + 1)] {
-                let r = ui.add_enabled(enabled, egui::Button::new(RichText::new(label).size(9.0)).small().frame(false));
+                let r = ui.add_enabled(enabled, Button::new(RichText::new(label).size(9.0)).small().frame(false));
                 app.auto.add(&format!("essential.control.{}.{auto}", c.id), r.rect, label);
                 if r.clicked() {
                     actions.push(("essential.move".into(), json!({"comp": cid.0, "control": c.id, "group": group, "index": to})));
@@ -256,7 +257,7 @@ fn controls(app: &mut PulsoApp, ui: &mut egui::Ui, cid: ItemId, list: &[EgContro
                     ui.label(RichText::new(tr_args("▣ {}", &[&name])).color(t.text_dim));
                 }
             }
-            let r = ui.add(egui::Button::new(RichText::new("×").size(10.0)).small().frame(false)).on_hover_text(tr("Remove"));
+            let r = ui.add(Button::new(RichText::new("×").size(10.0)).small().frame(false)).on_hover_text(tr("Remove"));
             app.auto.add(&format!("essential.control.{}.remove", c.id), r.rect, "Remove");
             if r.clicked() {
                 actions.push(("essential.remove".into(), json!({"comp": cid.0, "control": c.id})));
@@ -280,16 +281,16 @@ fn link_menu(app: &mut PulsoApp, ui: &mut egui::Ui, cid: ItemId, c: &EgControl, 
     };
     let has_sel = !app.session.state.selected_props.is_empty();
     let r = crate::widgets::menu_button(ui, RichText::new("⋯").size(10.0), |ui| {
-        if ui.button(tr("Add Mirror")).clicked() {
+        if ui.press(tr("Add Mirror")).clicked() {
             actions.push(("essential.addMirror".into(), json!({"comp": cid.0, "control": c.id, "group": group})));
             ui.close();
         }
-        if ui.add_enabled(has_sel, egui::Button::new(tr("Link Selected Property"))).clicked() {
+        if ui.add_enabled(has_sel, Button::new(tr("Link Selected Property"))).clicked() {
             actions.push(("essential.linkProperty".into(), json!({"comp": cid.0, "control": c.id})));
             ui.close();
         }
         for (layer, prop, name) in &links {
-            if ui.button(tr_args("Unlink {}", &[&name])).clicked() {
+            if ui.press(tr_args("Unlink {}", &[&name])).clicked() {
                 actions.push(("essential.unlinkProperty".into(), json!({"comp": cid.0, "control": c.id, "layer": layer, "prop": prop})));
                 ui.close();
             }
@@ -304,7 +305,7 @@ fn name_label(app: &mut PulsoApp, ui: &mut egui::Ui, cid: ItemId, c: &EgControl,
     let editing: Option<String> = ui.ctx().data(|d| d.get_temp(edit_id));
     match editing {
         Some(mut buf) => {
-            let r = ui.add(egui::TextEdit::singleline(&mut buf).desired_width(120.0));
+            let r = ui.add(Field::line(&mut buf).desired_width(120.0));
             app.auto.add(&format!("essential.control.{}.rename", c.id), r.rect, &c.name);
             if r.lost_focus() {
                 if !ui.input(|i| i.key_pressed(egui::Key::Escape)) && !buf.trim().is_empty() && buf.trim() != c.name {
@@ -340,7 +341,7 @@ fn value_widget(app: &mut PulsoApp, ui: &mut egui::Ui, auto: &str, ty: Option<Co
             };
             let id = egui::Id::unique(("eg-text", auto));
             let mut buf: String = ui.ctx().data(|d| d.get_temp(id)).unwrap_or_else(|| cur.clone());
-            let r = ui.add(egui::TextEdit::singleline(&mut buf).desired_width(140.0));
+            let r = ui.add(Field::line(&mut buf).desired_width(140.0));
             if r.has_focus() {
                 ui.ctx().data_mut(|d| d.insert_temp(id, buf));
             } else {
@@ -374,9 +375,9 @@ fn value_widget(app: &mut PulsoApp, ui: &mut egui::Ui, auto: &str, ty: Option<Co
                 _ => vec![],
             };
             let cur = v.as_enum() as usize;
-            let r = nodalia_ui::ComboBox::from_id_salt(("eg-dd", auto)).selected_text(opts.get(cur).cloned().unwrap_or_default()).show_ui(ui, |ui| {
+            let r = Combo::new(("eg-dd", auto)).selected_text(opts.get(cur).cloned().unwrap_or_default()).show_ui(ui, |ui| {
                 for (i, o) in opts.iter().enumerate() {
-                    if ui.selectable_label(i == cur, o).clicked() {
+                    if ui.choice(i == cur, o).clicked() {
                         out = Some(json!(i));
                     }
                 }
@@ -399,7 +400,7 @@ fn value_widget(app: &mut PulsoApp, ui: &mut egui::Ui, auto: &str, ty: Option<Co
             let mut rect = lr;
             for (d, &old) in comps.iter().enumerate() {
                 let mut x = old;
-                let r = ui.add(egui::DragValue::new(&mut x).speed(0.5).suffix(if d + 1 == comps.len() { "%" } else { "" }).max_decimals(1));
+                let r = ui.add(Number::new(&mut x).speed(0.5).suffix(if d + 1 == comps.len() { "%" } else { "" }).max_decimals(1));
                 app.auto.add(&format!("{auto}.{d}"), r.rect, &p.name);
                 rect = rect.union(r.rect);
                 if r.changed() {
@@ -416,8 +417,8 @@ fn value_widget(app: &mut PulsoApp, ui: &mut egui::Ui, auto: &str, ty: Option<Co
         }
         ControlType::Point => {
             let mut a = v.as_vec2();
-            let r1 = ui.add(crate::widgets::drag_value(egui::DragValue::new(&mut a[0]).speed(1.0).max_decimals(1)));
-            let r2 = ui.add(crate::widgets::drag_value(egui::DragValue::new(&mut a[1]).speed(1.0).max_decimals(1)));
+            let r1 = ui.add(crate::widgets::drag_value(Number::new(&mut a[0]).speed(1.0).max_decimals(1)));
+            let r2 = ui.add(crate::widgets::drag_value(Number::new(&mut a[1]).speed(1.0).max_decimals(1)));
             if r1.changed() || r2.changed() {
                 out = Some(json!(a));
             }
@@ -425,7 +426,7 @@ fn value_widget(app: &mut PulsoApp, ui: &mut egui::Ui, auto: &str, ty: Option<Co
         }
         ControlType::Angle => {
             let mut a = v.as_f64();
-            let r = ui.add(crate::widgets::drag_value(egui::DragValue::new(&mut a).speed(1.0).suffix("°").max_decimals(1)));
+            let r = ui.add(crate::widgets::drag_value(Number::new(&mut a).speed(1.0).suffix("°").max_decimals(1)));
             if r.changed() {
                 out = Some(json!(a));
             }
@@ -437,24 +438,24 @@ fn value_widget(app: &mut PulsoApp, ui: &mut egui::Ui, auto: &str, ty: Option<Co
             let fams = pulso_engine::text::fonts::families();
             let mut d = (**doc).clone();
             let mut changed = false;
-            let r1 = nodalia_ui::ComboBox::from_id_salt(("eg-font", auto)).selected_text(&d.font).width(110.0).show_ui(ui, |ui| {
+            let r1 = Combo::new(("eg-font", auto)).selected_text(&d.font).width(110.0).show_ui(ui, |ui| {
                 for (f, _) in &fams {
-                    if ui.selectable_label(*f == d.font, f).clicked() {
+                    if ui.choice(*f == d.font, f).clicked() {
                         d.font = f.clone();
                         changed = true;
                     }
                 }
             });
             let styles: Vec<String> = fams.iter().find(|(f, _)| *f == d.font).map(|(_, st)| st.clone()).unwrap_or_default();
-            let r2 = nodalia_ui::ComboBox::from_id_salt(("eg-style", auto)).selected_text(&d.style).width(70.0).show_ui(ui, |ui| {
+            let r2 = Combo::new(("eg-style", auto)).selected_text(&d.style).width(70.0).show_ui(ui, |ui| {
                 for st in &styles {
-                    if ui.selectable_label(*st == d.style, st).clicked() {
+                    if ui.choice(*st == d.style, st).clicked() {
                         d.style = st.clone();
                         changed = true;
                     }
                 }
             });
-            let r3 = ui.add(crate::widgets::drag_value(egui::DragValue::new(&mut d.size).speed(0.5).range(1.0..=2000.0).suffix(" px").max_decimals(1)));
+            let r3 = ui.add(crate::widgets::drag_value(Number::new(&mut d.size).speed(0.5).range(1.0..=2000.0).suffix(" px").max_decimals(1)));
             app.auto.add(&format!("{auto}.font"), r1.response.rect, "Font");
             app.auto.add(&format!("{auto}.style"), r2.response.rect, "Style");
             app.auto.add(&format!("{auto}.size"), r3.rect, "Size");
@@ -467,7 +468,7 @@ fn value_widget(app: &mut PulsoApp, ui: &mut egui::Ui, auto: &str, ty: Option<Co
             // One percentage for every axis.
             let comps = v.components();
             let mut x = comps.first().copied().unwrap_or(100.0);
-            let r = ui.add(crate::widgets::drag_value(egui::DragValue::new(&mut x).speed(0.5).suffix("%").max_decimals(1)));
+            let r = ui.add(crate::widgets::drag_value(Number::new(&mut x).speed(0.5).suffix("%").max_decimals(1)));
             if r.changed() {
                 out = Some(json!(vec![x; comps.len().max(1)]));
             }
@@ -476,8 +477,10 @@ fn value_widget(app: &mut PulsoApp, ui: &mut egui::Ui, auto: &str, ty: Option<Co
         ControlType::Slider | ControlType::Media => {
             let mut x = v.as_f64();
             let r = match p.ui {
-                ParamUi::Slider { slider_min, slider_max, .. } => ui.add(nodalia_theme::slider::Slider::new(&mut x, slider_min..=slider_max).max_decimals(2)),
-                _ => ui.add(crate::widgets::drag_value(egui::DragValue::new(&mut x).speed(0.5).max_decimals(2))),
+                ParamUi::Slider { slider_min, slider_max, .. } => {
+                    crate::own::slider(ui, &p.name, &mut x, (slider_min, slider_max), 2, |n| n.range(slider_min..=slider_max).lenient())
+                }
+                _ => ui.add(crate::widgets::drag_value(Number::new(&mut x).speed(0.5).max_decimals(2))),
             };
             if r.changed() {
                 out = Some(json!(x));
@@ -532,9 +535,9 @@ fn instance(app: &mut PulsoApp, ui: &mut egui::Ui, actions: &mut Actions) {
                         .filter(|i| matches!(&i.kind, ItemKind::Footage(f) if f.has_video))
                         .map(|i| (i.id, i.name.clone()))
                         .collect();
-                    let r = nodalia_ui::ComboBox::from_id_salt(("eg-media", layer.id.0, c.id)).selected_text(cur_name).show_ui(ui, |ui| {
+                    let r = Combo::new(("eg-media", layer.id.0, c.id)).selected_text(cur_name).show_ui(ui, |ui| {
                         for (id, name) in &items {
-                            if ui.selectable_label(*id == cur, name).clicked() {
+                            if ui.choice(*id == cur, name).clicked() {
                                 actions.push(("essential.set".into(), json!({"layer": layer.id.0, "control": c.id, "item": id.0})));
                             }
                         }
@@ -552,12 +555,12 @@ fn instance(app: &mut PulsoApp, ui: &mut egui::Ui, actions: &mut Actions) {
                 }
             }
             if is_over {
-                let r = ui.small_button(crate::i18n::tr("Revert"));
+                let r = ui.small_press(crate::i18n::tr("Revert"));
                 app.auto.add(&format!("essential.instance.{}.revert", c.id), r.rect, "Revert");
                 if r.clicked() {
                     actions.push(("essential.revert".into(), json!({"layer": layer.id.0, "control": c.id})));
                 }
-                let r = ui.small_button(crate::i18n::tr("Push"));
+                let r = ui.small_press(crate::i18n::tr("Push"));
                 app.auto.add(&format!("essential.instance.{}.push", c.id), r.rect, crate::i18n::tr("Push to Comp"));
                 if r.clicked() {
                     actions.push(("essential.pushToComp".into(), json!({"layer": layer.id.0, "control": c.id})));
@@ -567,12 +570,12 @@ fn instance(app: &mut PulsoApp, ui: &mut egui::Ui, actions: &mut Actions) {
     }
     ui.horizontal(|ui| {
         let any = !over.is_empty();
-        let r = ui.add_enabled(any, egui::Button::new(tr("Push All to Comp")));
+        let r = ui.add_enabled(any, Button::new(tr("Push All to Comp")));
         app.auto.add("essential.instance.pushAll", r.rect, "Push Override Values to Source");
         if r.clicked() {
             actions.push(("essential.pushToComp".into(), json!({"layer": layer.id.0})));
         }
-        let r = ui.add_enabled(any, egui::Button::new(tr("Revert All")));
+        let r = ui.add_enabled(any, Button::new(tr("Revert All")));
         app.auto.add("essential.instance.revertAll", r.rect, "Revert All");
         if r.clicked() {
             actions.push(("essential.revert".into(), json!({"layer": layer.id.0})));

@@ -12,6 +12,7 @@
 //! key frame interval, Make Template) open a form that runs the same command.
 
 use crate::i18n::{tr, tr_args};
+use crate::own::{Controls as _, Field};
 use egui::{Align2, Color32, Rect, Sense, Stroke, StrokeKind, pos2, vec2};
 use pulso_engine::project::render_queue::{
     AlphaMode, AudioFormat, AudioOutput, Channels, ColorDepth, CurrentOrOff, EffectsMode, ExrBitDepth, ExrCompression, FieldRender, OpusApplication,
@@ -599,19 +600,19 @@ fn footer(p: &egui::Painter, rect: Rect, rq: &RqView, t: &Tokens) {
 
 /// An item row's context menu: Duplicate, Remove and Move Up / Down (row `k` of `len`).
 fn row_menu(ui: &mut egui::Ui, actions: &mut Vec<Action>, item_id: u64, k: usize, len: usize) {
-    if ui.button(tr("Duplicate")).clicked() {
+    if ui.press(tr("Duplicate")).clicked() {
         actions.push(("renderQueue.duplicate", json!({"item": item_id})));
         ui.close();
     }
-    if ui.button(tr("Remove")).clicked() {
+    if ui.press(tr("Remove")).clicked() {
         actions.push(("renderQueue.remove", json!({"item": item_id})));
         ui.close();
     }
-    if k > 0 && ui.button(tr("Move Up")).clicked() {
+    if k > 0 && ui.press(tr("Move Up")).clicked() {
         actions.push(("renderQueue.move", json!({"item": item_id, "to": k})));
         ui.close();
     }
-    if k + 1 < len && ui.button(tr("Move Down")).clicked() {
+    if k + 1 < len && ui.press(tr("Move Down")).clicked() {
         actions.push(("renderQueue.move", json!({"item": item_id, "to": k + 2})));
         ui.close();
     }
@@ -702,7 +703,7 @@ fn output_to(
     if editing.as_ref().is_some_and(|(id, _)| *id == it.id) {
         let mut buf = editing.as_ref().map(|(_, b)| b.clone()).unwrap_or_default();
         let mut child = ui.new_child(egui::UiBuilder::new().max_rect(path_rect));
-        let resp = child.add(egui::TextEdit::singleline(&mut buf).desired_width(path_rect.width()).font(Tokens::ui(11.5)));
+        let resp = child.add(Field::line(&mut buf).desired_width(path_rect.width()).font(Tokens::ui(11.5)));
         a11y::text_input(&resp, tr("Output file name template"), &buf);
         if resp.lost_focus() {
             if ui.input(|i| i.key_pressed(egui::Key::Enter)) && !buf.trim().is_empty() {

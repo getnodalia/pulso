@@ -5,6 +5,7 @@
 //! the window and the round controls take its right end.
 
 use crate::i18n::tr;
+use crate::own::{Button, Controls as _};
 use egui::{Align2, Color32, Rect, Sense, Stroke, StrokeKind, pos2, vec2};
 use serde_json::json;
 
@@ -164,7 +165,7 @@ fn menu_and_home(app: &mut PulsoApp, ui: &mut egui::Ui, p: &egui::Painter, mut x
             if i == 3 {
                 ui.separator();
             }
-            let row = ui.add(egui::Button::new(tr(label)).min_size(vec2(0.0, 26.0)));
+            let row = ui.add(Button::new(tr(label)).min_size(vec2(0.0, 26.0)));
             app.auto.add(&format!("header.mainMenu.{id}"), row.rect, label);
             if row.clicked() {
                 chosen = Some((*id, *page));
@@ -328,7 +329,7 @@ fn slot_flyout(app: &mut PulsoApp, ui: &mut egui::Ui, si: usize, slot: &[Tool], 
     let close_behavior = if held && resp.clicked() { egui::PopupCloseBehavior::IgnoreClicks } else { egui::PopupCloseBehavior::CloseOnClickOutside };
     egui::Popup::menu(resp).style(crate::widgets::menu_style).open_memory(command).close_behavior(close_behavior).show(|ui| {
         for tool in slot.iter() {
-            let row = ui.selectable_label(app.ui.tool == *tool, crate::i18n::tr(tool.label()));
+            let row = ui.choice(app.ui.tool == *tool, crate::i18n::tr(tool.label()));
             app.auto.add(&format!("tools.select.{tool:?}"), row.rect, tool.label());
             if row.clicked() {
                 app.ui.tool = *tool;

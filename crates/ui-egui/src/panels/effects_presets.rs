@@ -6,6 +6,7 @@
 //! Effect Controls) applies it there.
 
 use crate::i18n::tr;
+use crate::own::Controls as _;
 use egui::{Align2, Color32, Rect, Sense, Stroke, pos2, vec2};
 use serde_json::json;
 use std::sync::Arc;
@@ -566,7 +567,7 @@ fn contents_menu(app: &mut PulsoApp, ui: &mut egui::Ui, ctx: &egui::Context, rec
                 if label == "-" {
                     ui.separator();
                 } else {
-                    let resp = ui.selectable_label(false, label);
+                    let resp = ui.choice(false, label);
                     // The ✓ and the padding are the menu's drawing: say it as a state.
                     let checkable = matches!(i, 0 | 1 | 2 | 4 | 6 | 7);
                     a11y::menu_item(&resp, label.trim_start_matches('✓').trim(), checkable.then(|| label.starts_with('✓')));

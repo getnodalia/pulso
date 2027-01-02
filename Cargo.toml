@@ -4,7 +4,7 @@ members = ["crates/*", "apps/*", "xtask"]
 default-members = ["crates/*", "apps/*"]
 
 [workspace.package]
-version = "0.12.0"
+version = "0.13.0"
 edition = "2024"
 license = "MIT OR Apache-2.0"
 rust-version = "1.95"
@@ -27,9 +27,9 @@ nodalia-splash = { git = "https://github.com/getnodalia/nodalia-design", rev = "
 nodalia-caption = { git = "https://github.com/getnodalia/nodalia-design", rev = "e862fd8e6151bde3903a45d0f659fd0087652011" }
 # Nodalia's own typefaces: the interface is drawn in Nodalia Arco.
 nodalia-arco = { git = "https://github.com/getnodalia/nodalia-design", rev = "9b0cbafc101ee15a931d1e24282c58ba44459e0b" }
-nodalia-theme = { git = "https://github.com/getnodalia/nodalia-design", rev = "011120c7b1f10d776bd5383918013b0120861979" }
+nodalia-theme = { git = "https://github.com/getnodalia/nodalia-design", rev = "971df10ef20e1161c16b194e5765f3e71b51b2c2" }
 # The suite's assistant; the same commit as the theme.
-nodalia-assistant = { git = "https://github.com/getnodalia/nodalia-design", rev = "011120c7b1f10d776bd5383918013b0120861979" }
+nodalia-assistant = { git = "https://github.com/getnodalia/nodalia-design", rev = "971df10ef20e1161c16b194e5765f3e71b51b2c2" }
 # internal
 pulso-time = { path = "crates/time" }
 pulso-geom = { path = "crates/geom" }
@@ -130,6 +130,7 @@ half = "2.7"
 # ui
 # Shared frontend components; keep this dependency above the engine boundary.
 # Shared UI and the complete egui family select reviewed immutable commits below.
+nodui-controls = { git = "https://github.com/getnodalia/nodui", rev = "b8cf7d6b2e92b1043f877ab0b28077d8cf7990ae" }
 nodalia-ui = { version = "0.1.0", git = "https://github.com/getnodalia/foundation", rev = "1311a18850d44dfac71c9e50d8f2f2007db6662f", features = ["serde"] }
 # `default_fonts` and `monochrome_emoji_fonts` are explicit: the app's `FontDefinitions::default()`
 # and its `✔`/`▣` chrome glyphs need both, and kittest's own dev-dependencies do not propagate.
@@ -257,17 +258,17 @@ codegen-units = 1
 [patch.crates-io]
 hayro-syntax = { git = "https://github.com/getnodalia/foundation", rev = "7e52986747f361f86799feaaacc5af8281bdcaa5", version = "=0.7.2" }
 hayro-jbig2 = { git = "https://github.com/getnodalia/foundation", rev = "7e52986747f361f86799feaaacc5af8281bdcaa5", version = "=0.3.0" }
-ecolor = { git = "https://github.com/getnodalia/nodui", rev = "7977e172083c01a21dbc197ca9d4ef01fef43efb" }
-emath = { git = "https://github.com/getnodalia/nodui", rev = "7977e172083c01a21dbc197ca9d4ef01fef43efb" }
-epaint = { git = "https://github.com/getnodalia/nodui", rev = "7977e172083c01a21dbc197ca9d4ef01fef43efb" }
-epaint_default_fonts = { git = "https://github.com/getnodalia/nodui", rev = "7977e172083c01a21dbc197ca9d4ef01fef43efb" }
-egui = { git = "https://github.com/getnodalia/nodui", rev = "7977e172083c01a21dbc197ca9d4ef01fef43efb" }
-egui-winit = { git = "https://github.com/getnodalia/nodui", rev = "7977e172083c01a21dbc197ca9d4ef01fef43efb" }
-egui-wgpu = { git = "https://github.com/getnodalia/nodui", rev = "7977e172083c01a21dbc197ca9d4ef01fef43efb" }
-egui_glow = { git = "https://github.com/getnodalia/nodui", rev = "7977e172083c01a21dbc197ca9d4ef01fef43efb" }
-egui_extras = { git = "https://github.com/getnodalia/nodui", rev = "7977e172083c01a21dbc197ca9d4ef01fef43efb" }
-egui_kittest = { git = "https://github.com/getnodalia/nodui", rev = "7977e172083c01a21dbc197ca9d4ef01fef43efb" }
-eframe = { git = "https://github.com/getnodalia/nodui", rev = "7977e172083c01a21dbc197ca9d4ef01fef43efb" }
+ecolor = { git = "https://github.com/getnodalia/nodui", rev = "b8cf7d6b2e92b1043f877ab0b28077d8cf7990ae" }
+emath = { git = "https://github.com/getnodalia/nodui", rev = "b8cf7d6b2e92b1043f877ab0b28077d8cf7990ae" }
+epaint = { git = "https://github.com/getnodalia/nodui", rev = "b8cf7d6b2e92b1043f877ab0b28077d8cf7990ae" }
+epaint_default_fonts = { git = "https://github.com/getnodalia/nodui", rev = "b8cf7d6b2e92b1043f877ab0b28077d8cf7990ae" }
+egui = { git = "https://github.com/getnodalia/nodui", rev = "b8cf7d6b2e92b1043f877ab0b28077d8cf7990ae" }
+egui-winit = { git = "https://github.com/getnodalia/nodui", rev = "b8cf7d6b2e92b1043f877ab0b28077d8cf7990ae" }
+egui-wgpu = { git = "https://github.com/getnodalia/nodui", rev = "b8cf7d6b2e92b1043f877ab0b28077d8cf7990ae" }
+egui_glow = { git = "https://github.com/getnodalia/nodui", rev = "b8cf7d6b2e92b1043f877ab0b28077d8cf7990ae" }
+egui_extras = { git = "https://github.com/getnodalia/nodui", rev = "b8cf7d6b2e92b1043f877ab0b28077d8cf7990ae" }
+egui_kittest = { git = "https://github.com/getnodalia/nodui", rev = "b8cf7d6b2e92b1043f877ab0b28077d8cf7990ae" }
+eframe = { git = "https://github.com/getnodalia/nodui", rev = "b8cf7d6b2e92b1043f877ab0b28077d8cf7990ae" }
 # Patch a crate only together with the dependency that needs it: an unused patch makes the Nix
 # build, which uses vendored sources, fail (`cargo xtask lock-patches`).
-winit = { git = "https://github.com/getnodalia/nodui", rev = "7977e172083c01a21dbc197ca9d4ef01fef43efb" }
+winit = { git = "https://github.com/getnodalia/nodui", rev = "b8cf7d6b2e92b1043f877ab0b28077d8cf7990ae" }

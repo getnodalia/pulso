@@ -14,6 +14,7 @@
 //! Everything is dispatched to the `camera.*` commands.
 
 use crate::i18n::{tr, tr_args};
+use crate::own::Button;
 use std::sync::Arc;
 
 use egui::{Align2, Color32, Pos2, Rect, Sense, Stroke, pos2, vec2};
@@ -305,7 +306,7 @@ pub fn viewer_hook(app: &mut PulsoApp, ui: &mut egui::Ui, painter: &egui::Painte
         let some = !pts.is_empty();
         let many = pts.len() > 1;
         let mut pick: Option<(&str, serde_json::Value)> = None;
-        if ui.add_enabled(some, egui::Button::new(tr("Set Ground Plane and Origin"))).clicked() {
+        if ui.add_enabled(some, Button::new(tr("Set Ground Plane and Origin"))).clicked() {
             pick = Some(("camera.setGroundPlane", with(None, false)));
         }
         ui.separator();
@@ -315,7 +316,7 @@ pub fn viewer_hook(app: &mut PulsoApp, ui: &mut egui::Ui, painter: &egui::Painte
             ("Create Null and Camera", "null"),
             ("Create Shadow Catcher, Camera and Light", "shadowCatcher"),
         ] {
-            if ui.add_enabled(some, egui::Button::new(tr(label))).clicked() {
+            if ui.add_enabled(some, Button::new(tr(label))).clicked() {
                 pick = Some(("camera.createFromSolve", with(Some(kind), false)));
             }
         }
@@ -323,12 +324,12 @@ pub fn viewer_hook(app: &mut PulsoApp, ui: &mut egui::Ui, painter: &egui::Painte
         for (label, kind) in
             [("Create Multiple Text Layers and Camera", "text"), ("Create Multiple Solids and Camera", "solid"), ("Create Multiple Nulls and Camera", "null")]
         {
-            if ui.add_enabled(many, egui::Button::new(tr(label))).clicked() {
+            if ui.add_enabled(many, Button::new(tr(label))).clicked() {
                 pick = Some(("camera.createFromSolve", with(Some(kind), true)));
             }
         }
         ui.separator();
-        if ui.add_enabled(some, egui::Button::new(tr("Delete Selected Points"))).clicked() {
+        if ui.add_enabled(some, Button::new(tr("Delete Selected Points"))).clicked() {
             pick = Some(("camera.deletePoints", with(None, false)));
         }
         if let Some((cmd, q)) = pick {

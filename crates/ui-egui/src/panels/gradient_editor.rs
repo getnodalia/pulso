@@ -16,6 +16,7 @@
 //! `dialog.gradient.delete`, `dialog.gradient.preview`, `dialog.gradient.ok`,
 //! `dialog.gradient.cancel`.
 
+use crate::own::{Button, Controls as _, Number};
 use egui::{Color32, Rect, Sense, Stroke, StrokeKind, pos2, vec2};
 use pulso_engine::keyframe::{Gradient, Value};
 use pulso_engine::project::{ItemId, LayerId};
@@ -440,7 +441,7 @@ pub fn show(app: &mut PulsoApp, ctx: &egui::Context, t: &Tokens) {
             }
             .unwrap_or(0.0);
             let mut pct = pos * 100.0;
-            let r = ui.add(egui::DragValue::new(&mut pct).range(0.0..=100.0).speed(0.5).max_decimals(1).suffix("%"));
+            let r = ui.add(Number::new(&mut pct).range(0.0..=100.0).speed(0.5).max_decimals(1).suffix("%"));
             app.auto.add("dialog.gradient.location", r.rect, "Location");
             if r.changed() {
                 app.dialog_state.gradient.move_to(track, id, pct / 100.0);
@@ -452,7 +453,7 @@ pub fn show(app: &mut PulsoApp, ctx: &egui::Context, t: &Tokens) {
                 Track::Opacity => {
                     ui.label(tr("Opacity:"));
                     let mut a = app.dialog_state.gradient.opacities.get(i).map_or(1.0, |s| s.value) as f64 * 100.0;
-                    let r = ui.add(egui::DragValue::new(&mut a).range(0.0..=100.0).speed(0.5).max_decimals(1).suffix("%"));
+                    let r = ui.add(Number::new(&mut a).range(0.0..=100.0).speed(0.5).max_decimals(1).suffix("%"));
                     app.auto.add("dialog.gradient.opacity", r.rect, "Opacity");
                     if r.changed() {
                         app.dialog_state.gradient.set_opacity(id, (a / 100.0) as f32);
@@ -471,7 +472,7 @@ pub fn show(app: &mut PulsoApp, ctx: &egui::Context, t: &Tokens) {
                 }
             }
             let can_delete = app.dialog_state.gradient.len(track) > 1;
-            let r = ui.add_enabled(can_delete, egui::Button::new(tr("Delete")));
+            let r = ui.add_enabled(can_delete, Button::new(tr("Delete")));
             app.auto.add("dialog.gradient.delete", r.rect, "Delete");
             if r.clicked() {
                 app.dialog_state.gradient.remove(track, id);
@@ -483,18 +484,18 @@ pub fn show(app: &mut PulsoApp, ctx: &egui::Context, t: &Tokens) {
         }
         ui.add_space(14.0);
         ui.with_layout(egui::Layout::right_to_left(egui::Align::Center), |ui| {
-            let r = ui.button(tr("Cancel"));
+            let r = ui.press(tr("Cancel"));
             app.auto.add("dialog.gradient.cancel", r.rect, "Cancel");
             if r.clicked() {
                 answer = Some(false);
             }
-            let r = ui.button(tr("OK"));
+            let r = ui.press(tr("OK"));
             app.auto.add("dialog.gradient.ok", r.rect, "OK");
             if r.clicked() {
                 answer = Some(true);
             }
             let mut preview = app.dialog_state.gradient.preview;
-            let r = ui.checkbox(&mut preview, tr("Preview"));
+            let r = ui.check(&mut preview, tr("Preview"));
             app.auto.add("dialog.gradient.preview", r.rect, "Preview");
             app.dialog_state.gradient.preview = preview;
         });

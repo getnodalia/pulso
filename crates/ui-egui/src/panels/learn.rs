@@ -3,6 +3,7 @@
 //! (an automation id) and moves on when the user performs the step's command; "Show me" runs it.
 
 use crate::i18n::{tr, tr_args};
+use crate::own::Button;
 use egui::{Align2, Color32, Rect, Sense, Stroke, StrokeKind, pos2, vec2};
 use serde_json::json;
 
@@ -160,24 +161,24 @@ pub fn coach(app: &mut PulsoApp, ctx: &egui::Context) {
                     }
                     ui.add_space(8.0);
                     ui.horizontal(|ui| {
-                        let back = ui.add_enabled(i > 0, egui::Button::new(tr("Back")));
+                        let back = ui.add_enabled(i > 0, Button::new(tr("Back")));
                         app.auto.add("learn.back", back.rect, "Back");
                         if back.clicked() {
                             action = Some("back");
                         }
                         if step.is_some() {
-                            let show = ui.add(egui::Button::new(tr("Show me")));
+                            let show = ui.add(Button::new(tr("Show me")));
                             app.auto.add("learn.showMe", show.rect, "Show me");
                             if show.clicked() {
                                 action = Some("showMe");
                             }
-                            let next = ui.add(egui::Button::new(tr("Next")));
+                            let next = ui.add(Button::new(tr("Next")));
                             app.auto.add("learn.next", next.rect, "Next");
                             if next.clicked() {
                                 action = Some("next");
                             }
                         } else {
-                            let more = ui.add(egui::Button::new(tr("More tutorials")));
+                            let more = ui.add(Button::new(tr("More tutorials")));
                             app.auto.add("learn.more", more.rect, "More tutorials");
                             if more.clicked() {
                                 action = Some("more");

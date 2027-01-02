@@ -1,5 +1,6 @@
 use super::tools::draw_rigs;
 use super::{Align2, Color32, EvalCtx, PulsoApp, Rect, Sense, Stroke, StrokeKind, Tokens, View3D, ViewerMap, json, pos2, three_d, vec2, widgets};
+use crate::own::Controls as _;
 
 /// Draw the extra views of a 2- or 4-view layout and return the main view's rectangle.
 pub(super) fn aux_views(
@@ -134,7 +135,7 @@ fn pane_selector(app: &mut PulsoApp, ui: &mut egui::Ui, pane: usize, area: Rect,
         ui.set_min_width(124.0);
         let mut chosen = None;
         for (k, v) in View3D::ALL.iter().enumerate() {
-            let item = ui.selectable_label(*v == current, super::view3d_label(*v));
+            let item = ui.choice(*v == current, super::view3d_label(*v));
             app.auto.add(&format!("viewer.view.{pane}.typeItem.{k}"), item.rect, v.label());
             if item.clicked() {
                 chosen = Some(*v);
