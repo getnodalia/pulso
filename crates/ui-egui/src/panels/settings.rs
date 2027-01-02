@@ -1083,11 +1083,6 @@ pub fn show(app: &mut PulsoApp, ctx: &egui::Context, t: &Tokens) {
     let mut acts: Vec<Act> = vec![];
     let (mut ok, mut cancel) = (false, false);
     super::dialogs::modal_fit(ctx, "Settings", vec2(896.0, 636.0), t, |ui, height| {
-        let top = ui.cursor().top();
-        let width = ui.available_width();
-        let search = nodalia_theme::creator::search_field(ui, &t.creator(), &mut app.dialog_state.settings_query, tr("Search"), width);
-        app.auto.add("settings.search", search.rect, "Search");
-        let height = (height - (ui.cursor().top() - top)).max(1.0);
         let widest_page = all
             .iter()
             .map(|p| ui.painter().layout_no_wrap(crate::i18n::settings_page_title(p.title).to_owned(), Tokens::ui(12.5), t.text).size().x)
@@ -1129,7 +1124,14 @@ pub fn show(app: &mut PulsoApp, ctx: &egui::Context, t: &Tokens) {
             let page_width = (widest_page + 44.0).max(184.0).min((ui.available_width() * 0.42).min(300.0));
             ui.vertical(|ui| {
                 ui.set_width(page_width + 4.0);
-                Area::vertical().id_salt("settings-pages").max_height(body_h).auto_shrink([false, false]).show(ui, |ui| {
+                let search = nodalia_theme::creator::search_field(ui, &t.creator(), &mut app.dialog_state.settings_query, tr("Search"), page_width);
+                a11y::text_input(&search, tr("Search"), &app.dialog_state.settings_query);
+                app.auto.add("settings.search", search.rect, "Search");
+                if search.changed() {
+                    ui.ctx().request_repaint();
+                }
+                let list_h = ui.available_height().max(1.0);
+                Area::vertical().id_salt("settings-pages").max_height(list_h).auto_shrink([false, false]).show(ui, |ui| {
                     // One Tab stop for the list (the open page); Up / Down / Home / End move
                     // between the pages and the focus goes with them.
                     // The rows touch, so the pointer never falls between two of them.
@@ -1218,10 +1220,15 @@ pub fn show(app: &mut PulsoApp, ctx: &egui::Context, t: &Tokens) {
                 let heading = RichText::new(title).font(Tokens::semibold(16.0)).color(t.tab_text_active);
                 ui.add(egui::Label::new(heading).truncate()).on_hover_text(title);
                 ui.add_space(6.0);
-                let height = ui.available_height().max(1.0);
-                let width = (ui.available_width() - 14.0).max(400.0);
-                Area::both().id_salt(("settings-content", p.id)).max_height(height).auto_shrink([false, false]).show(ui, |ui| {
-                    ui.set_width(width);
+                let height = (body_h - 30.0).max(1.0);
+                let width = ui.available_width();
+                // Keep the zoom field in the same vertical scrolling context while editing the scale.
+                let vertical = p.id == "appearance" && width >= 480.0;
+                let area = if vertical { Area::vertical() } else { Area::both() };
+                area.id_salt(("settings-content", p.id)).max_height(height).auto_shrink([false, false]).show(ui, |ui| {
+                    if !vertical {
+                        ui.set_width((width - 14.0).max(400.0));
+                    }
                     page_ui(app, ui, p, &cur, t, &mut acts);
                 });
             });
