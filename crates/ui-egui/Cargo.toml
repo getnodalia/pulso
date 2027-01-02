@@ -15,6 +15,7 @@ nodalia-app-icon = { workspace = true }
 nodalia-arco = { workspace = true }
 nodalia-theme = { workspace = true, features = ["creator"] }
 nodalia-ui = { workspace = true }
+nodui-controls = { workspace = true }
 nodalia-quit = { workspace = true, features = ["egui"] }
 pulso-time = { workspace = true }
 pulso-geom = { workspace = true }

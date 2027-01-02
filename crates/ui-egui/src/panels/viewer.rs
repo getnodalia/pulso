@@ -4,6 +4,7 @@
 //! 3D views (Active Camera / Front / … / Custom View 3), camera tools (orbit, pan, dolly) and
 //! camera/light wireframes.
 
+use crate::own::Controls as _;
 use egui::{Align2, Color32, Pos2, Rect, Sense, Stroke, StrokeKind, pos2, vec2};
 use pulso_engine::commands::shape_tool::PaintKind;
 use pulso_engine::effects::puppet::PinKind;
@@ -857,10 +858,10 @@ fn phase_menu(app: &mut PulsoApp, ui: &mut egui::Ui, ectx: &EvalCtx, v: &mut Vw<
     if open.is_some() { menu.open_memory(open) } else { menu }.show(|ui| {
         let hits = ui.data(|d| d.get_temp::<Vec<(u64, String)>>(menu_hits_id)).unwrap_or_default();
         if !hits.is_empty() {
-            ui.menu_button(crate::i18n::tr("Select"), |ui| {
+            ui.menu(crate::i18n::tr("Select"), |ui| {
                 crate::widgets::menu_scroll(ui, false, |ui| {
                     for (id, name) in &hits {
-                        if ui.button(name).clicked() {
+                        if ui.press(name).clicked() {
                             context_actions.push(("layer.select".to_owned(), serde_json::json!({"layers":[id]})));
                             ui.close();
                         }
@@ -885,12 +886,12 @@ fn phase_menu(app: &mut PulsoApp, ui: &mut egui::Ui, ectx: &EvalCtx, v: &mut Vw<
             super::timeline::layer_menu(ui, &context_layers, caps, (&mut app.auto, "viewer.layerMenu"), &mut context_actions);
         }
         ui.separator();
-        if ui.button(copy_frame).clicked() {
+        if ui.press(copy_frame).clicked() {
             context_actions.push(("comp.copyFrame".to_owned(), serde_json::json!({"comp": cid.0})));
             ui.close();
         }
         // The comp this viewer shows, which is not always the active one.
-        let settings = ui.button(crate::i18n::tr("Composition Settings…"));
+        let settings = ui.press(crate::i18n::tr("Composition Settings…"));
         app.auto.add("viewer.context.settings", settings.rect, "Composition Settings…");
         if settings.clicked() {
             context_actions.push(("comp.settings".to_owned(), serde_json::json!({"comp": cid.0})));

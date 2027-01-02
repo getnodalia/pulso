@@ -9,6 +9,7 @@
 //! cache's limit in effect, a label).
 
 use crate::i18n::{tr, tr_args};
+use crate::own::{Area, Button, Combo, Controls as _, Field, Number};
 use egui::{Color32, RichText, vec2};
 use pulso_engine::prefs::{APPEARANCE_MODES, DARK_THEMES, Item, Kind, LIGHT_THEMES, Page, pages};
 use pulso_engine::segment::Task;
@@ -70,7 +71,7 @@ fn page_ui(app: &mut PulsoApp, ui: &mut egui::Ui, page: &Page, cur: &Value, t: &
                 ui.label(RichText::new(tr(text)).color(t.text_dim));
             }
             Item::Button { label, command, params } => {
-                let r = ui.button(tr(label));
+                let r = ui.press(tr(label));
                 reg(app, &format!("settings.button.{}", label.trim_end_matches('.')), &r, label);
                 if r.clicked() {
                     acts.push(Act::Run(command.into(), serde_json::from_str(params).unwrap_or(json!({}))));
@@ -87,12 +88,12 @@ fn page_ui(app: &mut PulsoApp, ui: &mut egui::Ui, page: &Page, cur: &Value, t: &
                     ui.add_sized(vec2(label_w, 18.0), egui::Label::new(tr("Default Output:")));
                     let shown = if sel.is_empty() { tr("System Default").to_string() } else { sel.clone() };
                     let shown_name = shown.clone();
-                    let r = nodalia_ui::ComboBox::from_id_salt(("settings", key)).selected_text(shown).width(260.0).show_ui(ui, |ui| {
-                        if ui.selectable_label(sel.is_empty(), tr("System Default")).clicked() {
+                    let r = Combo::new(("settings", key)).selected_text(shown).width(260.0).show_ui(ui, |ui| {
+                        if ui.choice(sel.is_empty(), tr("System Default")).clicked() {
                             acts.push(Act::Set(key.into(), json!("")));
                         }
                         for d in &devices {
-                            if ui.selectable_label(*d == sel, d).clicked() {
+                            if ui.choice(*d == sel, d).clicked() {
                                 acts.push(Act::Set(key.into(), json!(d)));
                             }
                         }
@@ -134,7 +135,7 @@ fn page_ui(app: &mut PulsoApp, ui: &mut egui::Ui, page: &Page, cur: &Value, t: &
                                     // pointer mid-drag (#2582) or at a typed number's first digit.
                                     let held = egui::Id::unique(("settings-drag", key));
                                     let mut x = ui.data(|d| d.get_temp::<i64>(held)).unwrap_or_else(|| v.as_i64().unwrap_or(0));
-                                    let drag = egui::DragValue::new(&mut x).range(lo..=hi).speed(0.25).update_while_editing(false);
+                                    let drag = Number::new(&mut x).range(lo..=hi).speed(0.25).at_the_end();
                                     let r = ui.add(crate::widgets::drag_value(drag));
                                     if !unit.is_empty() {
                                         ui.label(RichText::new(tr(unit)).color(t.text_dim));
@@ -149,7 +150,7 @@ fn page_ui(app: &mut PulsoApp, ui: &mut egui::Ui, page: &Page, cur: &Value, t: &
                                 }
                                 Kind::Float(lo, hi, unit) => {
                                     let mut x = v.as_f64().unwrap_or(0.0);
-                                    let r = ui.add(crate::widgets::drag_value(egui::DragValue::new(&mut x).range(lo..=hi).speed(0.1).max_decimals(3)));
+                                    let r = ui.add(crate::widgets::drag_value(Number::new(&mut x).range(lo..=hi).speed(0.1).max_decimals(3)));
                                     if !unit.is_empty() {
                                         ui.label(RichText::new(tr(unit)).color(t.text_dim));
                                     }
@@ -161,9 +162,9 @@ fn page_ui(app: &mut PulsoApp, ui: &mut egui::Ui, page: &Page, cur: &Value, t: &
                                 Kind::Slider(lo, hi) => {
                                     let mut x = v.as_f64().unwrap_or(0.0);
                                     ui.label(RichText::new(tr("Darker")).color(t.text_dim));
-                                    let r = ui.add(nodalia_theme::slider::Slider::new(&mut x, lo..=hi).show_value(false));
+                                    let r = crate::own::bar(ui, tr(label), &mut x, (lo, hi), 2);
                                     ui.label(RichText::new(tr("Lighter")).color(t.text_dim));
-                                    if ui.small_button(tr("Default")).clicked() {
+                                    if ui.small_press(tr("Default")).clicked() {
                                         acts.push(Act::Set(key.into(), json!(0.0)));
                                     }
                                     if r.changed() {
@@ -175,12 +176,12 @@ fn page_ui(app: &mut PulsoApp, ui: &mut egui::Ui, page: &Page, cur: &Value, t: &
                                     let curv = v.as_str().map_or_else(|| v.to_string(), str::to_string);
                                     let shown = opts.iter().find(|o| o.1 == curv).map(|o| o.0).unwrap_or(curv.as_str()).to_string();
                                     value_text = tr(&shown).to_string();
-                                    nodalia_ui::ComboBox::from_id_salt(("settings", key))
+                                    Combo::new(("settings", key))
                                         .selected_text(tr(&shown))
                                         .width(220.0)
                                         .show_ui(ui, |ui| {
                                             for (l, val) in opts {
-                                                if ui.selectable_label(*val == curv, tr(l)).clicked() {
+                                                if ui.choice(*val == curv, tr(l)).clicked() {
                                                     acts.push(Act::Set(key.into(), json!(val)));
                                                 }
                                             }
@@ -189,13 +190,13 @@ fn page_ui(app: &mut PulsoApp, ui: &mut egui::Ui, page: &Page, cur: &Value, t: &
                                 }
                                 Kind::Text | Kind::Path => {
                                     let mut s = v.as_str().unwrap_or("").to_string();
-                                    let r = ui.add(egui::TextEdit::singleline(&mut s).desired_width(if kind == Kind::Path { 230.0 } else { 260.0 }));
+                                    let r = ui.add(Field::line(&mut s).desired_width(if kind == Kind::Path { 230.0 } else { 260.0 }));
                                     value_text = s.clone();
                                     if r.changed() {
                                         acts.push(Act::Set(key.into(), json!(s)));
                                     }
                                     if kind == Kind::Path {
-                                        let b = ui.button(tr("Choose..."));
+                                        let b = ui.press(tr("Choose..."));
                                         reg(app, &format!("{id}.choose"), &b, "Choose...");
                                         if b.clicked() {
                                             acts.push(if key.ends_with("Path") { Act::PickProject(key.into()) } else { Act::PickFolder(key.into()) });
@@ -418,7 +419,7 @@ fn theme_card(app: &mut PulsoApp, ui: &mut egui::Ui, t: &Tokens, fam: ThemeFamil
                 let row = egui::Rect::from_min_size(ui.cursor().min, vec2(ui.available_width(), 24.0));
                 let hovered = ui.ctx().pointer_hover_pos().is_some_and(|p| row.contains(p));
                 ui.horizontal(|ui| {
-                    let r = ui.radio(cur == *value, tr(label));
+                    let r = ui.mark(cur == *value, tr(label));
                     reg(app, &format!("settings.{key}.{value}"), &r, label);
                     if r.clicked() && cur != *value {
                         acts.push(Act::Set(key.into(), json!(value)));
@@ -427,7 +428,7 @@ fn theme_card(app: &mut PulsoApp, ui: &mut egui::Ui, t: &Tokens, fam: ThemeFamil
                         let mut favorites = app.session.prefs.appearance.favorite_themes.clone();
                         let favorite = favorites.iter().any(|id| id == value);
                         let tip = tr(if favorite { "Remove from favorites" } else { "Add to favorites" });
-                        let r = ui.add_visible(favorite || hovered, egui::Button::new("").min_size(vec2(24.0, 24.0)).frame(false)).on_hover_text(tip);
+                        let r = ui.add_visible(favorite || hovered, Button::new("").min_size(vec2(24.0, 24.0)).frame(false)).on_hover_text(tip);
                         r.widget_info(|| egui::WidgetInfo::labeled(egui::Role::Button, true, format!("{}: {}", tip, tr(label))));
                         reg(app, &format!("settings.appearance.favoriteThemes.{value}"), &r, tip);
                         if favorite || hovered {
@@ -460,12 +461,12 @@ fn appearance_ui(app: &mut PulsoApp, ui: &mut egui::Ui, cur: &Value, t: &Tokens,
     ui.horizontal(|ui| {
         ui.add_sized(vec2(250.0, 18.0), egui::Label::new(format!("{}:", tr("Appearance Mode"))).truncate());
         let shown = APPEARANCE_MODES.iter().find(|(_, v)| *v == mode).map_or(mode.as_str(), |(l, _)| *l);
-        let r = nodalia_ui::ComboBox::from_id_salt(("settings", "appearance.appearanceMode"))
+        let r = Combo::new(("settings", "appearance.appearanceMode"))
             .selected_text(tr(shown))
             .width(220.0)
             .show_ui(ui, |ui| {
                 for (l, v) in APPEARANCE_MODES {
-                    if ui.selectable_label(*v == mode, tr(l)).clicked() {
+                    if ui.choice(*v == mode, tr(l)).clicked() {
                         acts.push(Act::Set("appearance.appearanceMode".into(), json!(v)));
                     }
                 }
@@ -539,7 +540,7 @@ fn models_ui(app: &mut PulsoApp, ui: &mut egui::Ui, t: &Tokens, acts: &mut Vec<A
         egui::Frame::new().fill(t.field_bg).corner_radius(6.0).inner_margin(egui::Margin::same(10)).show(ui, |ui| {
             ui.set_width(ui.available_width());
             ui.horizontal(|ui| {
-                let r = ui.radio(selected, RichText::new(name).font(Tokens::semibold(12.5)));
+                let r = ui.mark(selected, RichText::new(name).font(Tokens::semibold(12.5)));
                 reg(app, &format!("settings.{prefix}.model.{id}"), &r, name);
                 if r.clicked() && !selected {
                     acts.push(Act::Run(format!("{prefix}.model.select"), json!({"id": id})));
@@ -587,21 +588,21 @@ fn models_ui(app: &mut PulsoApp, ui: &mut egui::Ui, t: &Tokens, acts: &mut Vec<A
             }
             ui.horizontal(|ui| {
                 if !installed && !web && m["url"].as_str().is_some_and(|url| !url.is_empty()) {
-                    let r = ui.add_enabled(busy.is_none(), egui::Button::new(tr("Download")));
+                    let r = ui.add_enabled(busy.is_none(), Button::new(tr("Download")));
                     reg(app, &format!("settings.{prefix}.download.{id}"), &r, "Download");
                     if r.clicked() {
                         acts.push(Act::Run(format!("{prefix}.model.download"), json!({"id": id})));
                     }
                 }
                 if !web {
-                    let r = ui.add_enabled(busy.is_none(), egui::Button::new(tr("Install from File…")));
+                    let r = ui.add_enabled(busy.is_none(), Button::new(tr("Install from File…")));
                     reg(app, &format!("settings.{prefix}.install.{id}"), &r, "Install from File");
                     if r.clicked() {
                         acts.push(Act::PickModel(task));
                     }
                 }
                 if installed {
-                    let r = ui.add_enabled(busy.is_none(), egui::Button::new(tr("Remove")));
+                    let r = ui.add_enabled(busy.is_none(), Button::new(tr("Remove")));
                     reg(app, &format!("settings.{prefix}.remove.{id}"), &r, "Remove");
                     if r.clicked() {
                         acts.push(Act::Run(format!("{prefix}.model.remove"), json!({"id": id})));
@@ -680,20 +681,20 @@ fn library_ui(app: &mut PulsoApp, ui: &mut egui::Ui, t: &Tokens, acts: &mut Vec<
 fn library_toolbar_ui(app: &mut PulsoApp, ui: &mut egui::Ui, query: &str, packages: &[Value], has_catalog: bool, idle: bool, acts: &mut Vec<Act>) {
     ui.horizontal(|ui| {
         let mut q = query.to_string();
-        let r = ui.add(egui::TextEdit::singleline(&mut q).hint_text(tr("Search plug-ins and effects")).desired_width(260.0));
+        let r = ui.add(Field::line(&mut q).hint_text(tr("Search plug-ins and effects")).desired_width(260.0));
         reg(app, "settings.library.query", &r, "Search");
         if q != query {
             app.dialog_state.library_query = q;
         }
         let label = if has_catalog { tr("Refresh") } else { tr("Fetch Catalog") };
-        let r = ui.add_enabled(idle, egui::Button::new(label));
+        let r = ui.add_enabled(idle, Button::new(label));
         reg(app, "settings.library.refresh", &r, "Refresh");
         if r.clicked() {
             acts.push(Act::Run("library.refresh".into(), json!({})));
         }
         let updates = packages.iter().filter(|p| p["updateAvailable"].as_bool().unwrap_or(false)).count();
         if updates > 0 {
-            let r = ui.add_enabled(idle, egui::Button::new(tr_args("Update All ({})", &[&updates])));
+            let r = ui.add_enabled(idle, Button::new(tr_args("Update All ({})", &[&updates])));
             reg(app, "settings.library.updateAll", &r, "Update All");
             if r.clicked() {
                 acts.push(Act::Run("library.update".into(), json!({})));
@@ -781,7 +782,7 @@ fn library_actions_ui(app: &mut PulsoApp, ui: &mut egui::Ui, p: &Value, id: &str
     let showing = app.dialog_state.library_preview.as_deref() == Some(id);
     ui.horizontal(|ui| {
         if available {
-            let r = ui.add_enabled(idle || showing, egui::Button::new(if showing { tr("Hide Preview") } else { tr("Preview") }).selected(showing));
+            let r = ui.add_enabled(idle || showing, Button::new(if showing { tr("Hide Preview") } else { tr("Preview") }).selected(showing));
             reg(app, &format!("settings.library.preview.{id}"), &r, "Preview");
             if r.clicked() {
                 if showing {
@@ -802,7 +803,7 @@ fn library_actions_ui(app: &mut PulsoApp, ui: &mut egui::Ui, p: &Value, id: &str
             if !shown {
                 continue;
             }
-            let r = ui.add_enabled(idle, egui::Button::new(label));
+            let r = ui.add_enabled(idle, Button::new(label));
             reg(app, &format!("settings.library.{key}.{id}"), &r, name);
             if r.clicked() {
                 acts.push(Act::Run(command.into(), json!({"id": id})));
@@ -913,7 +914,10 @@ fn browser_storage_ui(app: &mut PulsoApp, ui: &mut egui::Ui, t: &Tokens, acts: &
     let text = if quota > 0 { format!("{} of {} used ({:.1} %)", human_bytes(usage), human_bytes(quota), frac * 100.0) } else { "Usage unknown".into() };
     let r = ui
         .horizontal(|ui| {
-            ui.add(egui::ProgressBar::new(frac.clamp(0.0, 1.0)).desired_width(220.0).desired_height(8.0));
+            ui.scope(|ui| {
+                ui.set_max_width(220.0);
+                crate::own::progress(ui, &app.tokens, frac)
+            });
             ui.label(&text);
         })
         .response;
@@ -944,7 +948,7 @@ fn browser_storage_ui(app: &mut PulsoApp, ui: &mut egui::Ui, t: &Tokens, acts: &
         let state = if persisted { "Persistent storage: granted" } else { "Persistent storage: not granted (the browser may clear it when space runs low)" };
         ui.label(state);
         if !persisted {
-            let r = ui.button(tr("Request Persistent Storage"));
+            let r = ui.press(tr("Request Persistent Storage"));
             reg(app, "settings.storage.persist", &r, "Request Persistent Storage");
             if r.clicked() {
                 acts.push(Act::Run("storage.persist".into(), json!({})));
@@ -955,7 +959,7 @@ fn browser_storage_ui(app: &mut PulsoApp, ui: &mut egui::Ui, t: &Tokens, acts: &
         for (what, label) in
             [("diskCache", "Clear Disk Cache"), ("media", "Clear Imported Media"), ("autoSaves", "Clear Auto-Saves"), ("projects", "Clear Saved Projects")]
         {
-            let r = ui.button(label);
+            let r = ui.press(label);
             reg(app, &format!("settings.storage.clear.{what}"), &r, label);
             if r.clicked() {
                 acts.push(Act::Run("storage.clear".into(), json!({"what": what})));
@@ -983,7 +987,7 @@ fn labels_ui(app: &mut PulsoApp, ui: &mut egui::Ui, cur: &Value, acts: &mut Vec<
                 acts.push(Act::Set(format!("labels.{i}.color"), json!(hex(rgb))));
             }
             let mut name = l["name"].as_str().unwrap_or("").to_string();
-            let r = ui.add_sized(vec2(160.0, 20.0), egui::TextEdit::singleline(&mut name));
+            let r = ui.add_sized(vec2(160.0, 20.0), Field::line(&mut name));
             a11y::text_input(&r, &tr_args("Label {} name", &[&(i + 1)]), &name);
             app.auto.add(&format!("settings.labels.{i}.name"), r.rect, "label name");
             if r.changed() {
@@ -995,7 +999,7 @@ fn labels_ui(app: &mut PulsoApp, ui: &mut egui::Ui, cur: &Value, acts: &mut Vec<
         }
     });
     ui.add_space(8.0);
-    let r = ui.button(tr("Reset Labels"));
+    let r = ui.press(tr("Reset Labels"));
     app.auto.add("settings.button.Reset Labels", r.rect, "Reset Labels");
     if r.clicked() {
         acts.push(Act::Run("prefs.reset".into(), json!({"page": "labels"})));
@@ -1025,21 +1029,21 @@ pub fn show(app: &mut PulsoApp, ctx: &egui::Context, t: &Tokens) {
         // pages scroll and the buttons stay in view.
         let (mut body, body_h) = super::dialogs::above_footer(ui, height, |foot| {
             foot.horizontal(|ui| {
-                let r = ui.add_enabled(idx > 0, egui::Button::new(tr("Previous")));
+                let r = ui.add_enabled(idx > 0, Button::new(tr("Previous")));
                 app.auto.add("settings.previous", r.rect, "Previous");
                 if r.clicked() {
                     page = all[idx - 1].id.to_string();
                 }
-                let r = ui.add_enabled(idx + 1 < all.len(), egui::Button::new(tr("Next")));
+                let r = ui.add_enabled(idx + 1 < all.len(), Button::new(tr("Next")));
                 app.auto.add("settings.next", r.rect, "Next");
                 if r.clicked() {
                     page = all[idx + 1].id.to_string();
                 }
                 ui.with_layout(egui::Layout::right_to_left(egui::Align::Center), |ui| {
-                    let r = ui.add(egui::Button::new(RichText::new(tr("   OK   ")).color(t.on_accent())).fill(t.accent));
+                    let r = ui.add(Button::new(RichText::new(tr("   OK   ")).color(t.on_accent())).fill(t.accent));
                     app.auto.add("settings.ok", r.rect, "OK");
                     ok |= r.clicked();
-                    let r = ui.button(tr("Cancel"));
+                    let r = ui.press(tr("Cancel"));
                     app.auto.add("settings.cancel", r.rect, "Cancel");
                     cancel |= r.clicked();
                 });
@@ -1056,7 +1060,7 @@ pub fn show(app: &mut PulsoApp, ctx: &egui::Context, t: &Tokens) {
             let page_width = (widest_page + 20.0).max(176.0).min((ui.available_width() * 0.42).min(300.0));
             ui.vertical(|ui| {
                 ui.set_width(page_width + 4.0);
-                egui::ScrollArea::vertical().id_salt("settings-pages").max_height(body_h).auto_shrink([false, false]).show(ui, |ui| {
+                Area::vertical().id_salt("settings-pages").max_height(body_h).auto_shrink([false, false]).show(ui, |ui| {
                     // One Tab stop for the list (the open page); Up / Down / Home / End move
                     // between the pages and the focus goes with them.
                     // The rows touch, so the pointer never falls between two of them.
@@ -1135,7 +1139,7 @@ pub fn show(app: &mut PulsoApp, ctx: &egui::Context, t: &Tokens) {
                 let p = &all[idx];
                 ui.label(RichText::new(crate::i18n::settings_page_title(p.title)).font(Tokens::semibold(14.0)).color(t.tab_text_active));
                 ui.add_space(6.0);
-                egui::ScrollArea::vertical().max_height((body_h - 30.0).max(0.0)).auto_shrink([false, false]).show(ui, |ui| {
+                Area::vertical().max_height((body_h - 30.0).max(0.0)).auto_shrink([false, false]).show(ui, |ui| {
                     page_ui(app, ui, p, &cur, t, &mut acts);
                 });
             });
@@ -1232,19 +1236,19 @@ pub fn recovery(app: &mut PulsoApp, ctx: &egui::Context, t: &Tokens) {
         }
         ui.add_space(14.0);
         ui.with_layout(egui::Layout::right_to_left(egui::Align::Center), |ui| {
-            let b = ui.add(egui::Button::new(RichText::new(tr(" Open Auto-Save ")).color(t.on_accent())).fill(t.accent));
+            let b = ui.add(Button::new(RichText::new(tr(" Open Auto-Save ")).color(t.on_accent())).fill(t.accent));
             app.auto.add("recovery.openAutoSave", b.rect, "Open Auto-Save");
             if b.clicked() {
                 choice = Some("autosave");
             }
             if r.project.is_some() {
-                let b = ui.button(tr("Open Last Saved Project"));
+                let b = ui.press(tr("Open Last Saved Project"));
                 app.auto.add("recovery.openProject", b.rect, "Open Last Saved Project");
                 if b.clicked() {
                     choice = Some("project");
                 }
             }
-            let b = ui.button(tr("Don't Recover"));
+            let b = ui.press(tr("Don't Recover"));
             app.auto.add("recovery.dismiss", b.rect, "Don't Recover");
             if b.clicked() {
                 choice = Some("none");

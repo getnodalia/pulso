@@ -6,9 +6,10 @@ use crate::gpu_test::RenderSerial;
 use pulso_ui_egui::dock::WorkspaceExt as _;
 use std::sync::Arc;
 
+use egui::accesskit::{Role, Toggled};
 use egui::{Event, Pos2, pos2};
 use egui_kittest::Harness;
-use egui_kittest::kittest::Queryable;
+use egui_kittest::kittest::{NodeT as _, Queryable};
 use pulso_engine::{Session, config::MemoryConfig};
 use pulso_ui_egui::PulsoApp;
 use pulso_ui_egui::dock::PanelKind;
@@ -64,6 +65,12 @@ fn window_menu_opens_the_new_panels() {
     }
 }
 
+/// The entry of an open menu. (A panel's tab can have the same name, and comes before it.)
+fn menu_entry<'h>(h: &'h Harness<'_, PulsoApp>, name: &'h str) -> egui_kittest::Node<'h> {
+    let entry = h.query_all_by_label(name).rfind(|n| n.accesskit_node().role() == Role::Button);
+    entry.unwrap_or_else(|| panic!("no {name} in the open menu"))
+}
+
 /// #1630: choosing a checked panel in the Window menu closes it, as in After Effects (it only
 /// brought the panel to the front, so the check mark never went away); choosing it again opens it.
 #[test]
@@ -73,11 +80,15 @@ fn window_menu_closes_a_checked_panel() {
     open(&mut h, "align");
     assert!(shown(&h));
     click(&mut h, "menu.Window");
-    let at = h.query_by_label("✔ Align").expect("Window ▸ Align, checked").rect().center();
+    let entry = menu_entry(&h, "Align");
+    assert_eq!(entry.accesskit_node().toggled(), Some(Toggled::True), "Window ▸ Align, checked");
+    let at = entry.rect().center();
     click_at(&mut h, at);
     assert!(!shown(&h), "Align closed");
     click(&mut h, "menu.Window");
-    let at = h.query_by_label(" Align").expect("Window ▸ Align, unchecked").rect().center();
+    let entry = menu_entry(&h, "Align");
+    assert_eq!(entry.accesskit_node().toggled(), Some(Toggled::False), "Window ▸ Align, unchecked");
+    let at = entry.rect().center();
     click_at(&mut h, at);
     assert!(shown(&h), "Align open again");
 }
@@ -213,11 +224,11 @@ fn saved_workspace_is_listed_in_the_workspace_menu() {
     h.run_steps(3);
     assert_ne!(h.state().ui.dock, saved);
     click(&mut h, "menu.Window");
-    let ws = h.query_by_label(" Workspace").expect("Window ▸ Workspace").rect();
+    let ws = menu_entry(&h, "Workspace").rect();
     hover(&mut h, ws.center());
     let entry = h.state().auto.find("menu.savedWorkspaces.0").expect("the saved workspace is listed").clone();
     assert_eq!(entry.label, "My Layout");
-    let at = h.query_by_label(" My Layout").expect("the saved workspace entry").rect().center();
+    let at = menu_entry(&h, "My Layout").rect().center();
     // Into the submenu, then down it (as a pointer moves).
     hover(&mut h, pos2(at.x, ws.center().y));
     for k in 1..=10 {
@@ -234,10 +245,10 @@ fn saved_workspace_is_listed_in_the_workspace_menu() {
 fn edit_label_menu_shows_the_label_colours() {
     let mut h = harness();
     click(&mut h, "menu.Edit");
-    let label = h.query_by_label(" Label").expect("Edit ▸ Label").rect();
+    let label = menu_entry(&h, "Label").rect();
     hover(&mut h, label.center());
-    // (Not Dark Green; the entry's label starts with its check-mark column.)
-    let green = h.query_by_label(" Green").expect("the Label submenu is open").rect();
+    // (Not Dark Green.)
+    let green = menu_entry(&h, "Green").rect();
     let col = h.state().tokens.label(pulso_engine::color::Label::Green);
     let swatch = |s: &egui::Shape| matches!(s, egui::Shape::Rect(r) if r.fill == col && r.rect.width() < 16.0 && green.contains(r.rect.center()));
     let shapes: Vec<egui::Shape> = h.output().shapes.iter().map(|c| c.shape.clone()).collect();

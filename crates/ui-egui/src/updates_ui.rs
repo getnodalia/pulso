@@ -120,7 +120,7 @@ pub(crate) fn show(app: &mut PulsoApp, ctx: &egui::Context) {
                 }
                 ui.add_space(8.0);
                 ui.with_layout(egui::Layout::right_to_left(egui::Align::Center), |ui| {
-                    if ui.button(crate::i18n::tr("Close")).clicked() {
+                    if ui.press(crate::i18n::tr("Close")).clicked() {
                         close = true;
                     }
                 });

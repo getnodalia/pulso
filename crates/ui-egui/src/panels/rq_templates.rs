@@ -7,6 +7,7 @@
 //! `templates.newName`, `templates.saveFromItem`, `templates.ok`.
 
 use crate::i18n::{tr, tr_args};
+use crate::own::{Area, Button, Combo, Controls as _, Field};
 use egui::vec2;
 use pulso_engine::project::render_templates::{RenderTemplates, TemplateKind, TemplateSlot};
 use serde_json::{Value, json};
@@ -61,9 +62,9 @@ pub fn show(app: &mut PulsoApp, ctx: &egui::Context, t: &Tokens) {
                 ui.label(slot.label());
                 let cur = templates.default_name(k, slot);
                 let mut pick = cur.clone();
-                let r = nodalia_ui::ComboBox::from_id_salt(("tpl-def", slot.label())).selected_text(&cur).width(300.0).show_ui(ui, |ui| {
+                let r = Combo::new(("tpl-def", slot.label())).selected_text(&cur).width(300.0).show_ui(ui, |ui| {
                     for n in &list {
-                        ui.selectable_value(&mut pick, n.clone(), n);
+                        ui.choose(&mut pick, n.clone(), n);
                     }
                 });
                 a11y::combo_box(&r.response, slot.label(), &cur, true);
@@ -79,9 +80,9 @@ pub fn show(app: &mut PulsoApp, ctx: &egui::Context, t: &Tokens) {
         ui.label(egui::RichText::new(tr("Settings")).font(Tokens::semibold(12.5)).color(t.text));
         ui.horizontal(|ui| {
             ui.label(tr("Settings Name:"));
-            let r = nodalia_ui::ComboBox::from_id_salt("tpl-select").selected_text(&st.selected).width(300.0).show_ui(ui, |ui| {
+            let r = Combo::new("tpl-select").selected_text(&st.selected).width(300.0).show_ui(ui, |ui| {
                 for n in &list {
-                    ui.selectable_value(&mut st.selected, n.clone(), n);
+                    ui.choose(&mut st.selected, n.clone(), n);
                 }
             });
             a11y::combo_box(&r.response, tr("Settings Name:").trim_end_matches(':'), &st.selected, true);
@@ -101,7 +102,7 @@ pub fn show(app: &mut PulsoApp, ctx: &egui::Context, t: &Tokens) {
         egui::Frame::new().fill(t.field_bg).inner_margin(egui::Margin::same(8)).show(ui, |ui| {
             ui.set_min_height(180.0);
             ui.set_width(ui.available_width());
-            egui::ScrollArea::vertical().max_height(200.0).show(ui, |ui| {
+            Area::vertical().max_height(200.0).show(ui, |ui| {
                 egui::Grid::new("tpl-lines").num_columns(2).spacing(vec2(12.0, 2.0)).show(ui, |ui| {
                     for (k, v) in &lines {
                         ui.label(egui::RichText::new(tr(k)).color(t.text_dim).size(11.5));
@@ -112,7 +113,7 @@ pub fn show(app: &mut PulsoApp, ctx: &egui::Context, t: &Tokens) {
             });
         });
         ui.horizontal(|ui| {
-            let r = ui.button(tr("Duplicate"));
+            let r = ui.press(tr("Duplicate"));
             app.auto.add("templates.duplicate", r.rect, "Duplicate");
             if r.clicked() {
                 let mut n = format!("{} copy", st.selected);
@@ -124,7 +125,7 @@ pub fn show(app: &mut PulsoApp, ctx: &egui::Context, t: &Tokens) {
                 actions.push(("renderQueue.saveTemplate", json!({"kind": kind, "name": n, "from": st.selected})));
                 st.selected = n;
             }
-            let r = ui.add_enabled(!builtin, egui::Button::new(tr("Delete")));
+            let r = ui.add_enabled(!builtin, Button::new(tr("Delete")));
             app.auto.add("templates.delete", r.rect, "Delete");
             if r.clicked() {
                 actions.push(("renderQueue.deleteTemplate", json!({"kind": kind, "name": st.selected})));
@@ -139,12 +140,12 @@ pub fn show(app: &mut PulsoApp, ctx: &egui::Context, t: &Tokens) {
         let queue = &app.session.project.render_queue;
         ui.horizontal(|ui| {
             ui.label(tr("New from Render Queue item:"));
-            let r = ui.add(egui::TextEdit::singleline(&mut st.new_name).hint_text(tr("template name")).desired_width(180.0));
+            let r = ui.add(Field::line(&mut st.new_name).hint_text(tr("template name")).desired_width(180.0));
             a11y::text_input(&r, tr("template name"), &st.new_name);
             app.auto.add("templates.newName", r.rect, &st.new_name);
             let item = queue.last().map(|i| i.id);
             let ok = item.is_some() && !st.new_name.trim().is_empty();
-            let r = ui.add_enabled(ok, egui::Button::new(tr_args("Save from #{}", &[&(queue.len().max(1))])));
+            let r = ui.add_enabled(ok, Button::new(tr_args("Save from #{}", &[&(queue.len().max(1))])));
             app.auto.add("templates.saveFromItem", r.rect, "Save from item");
             if r.clicked()
                 && let Some(id) = item
@@ -156,7 +157,7 @@ pub fn show(app: &mut PulsoApp, ctx: &egui::Context, t: &Tokens) {
         });
         ui.add_space(12.0);
         ui.with_layout(egui::Layout::right_to_left(egui::Align::Center), |ui| {
-            let r = ui.add(egui::Button::new(egui::RichText::new(tr("   OK   ")).color(t.on_accent())).fill(t.accent));
+            let r = ui.add(Button::new(egui::RichText::new(tr("   OK   ")).color(t.on_accent())).fill(t.accent));
             app.auto.add("templates.ok", r.rect, "OK");
             close = r.clicked();
         });

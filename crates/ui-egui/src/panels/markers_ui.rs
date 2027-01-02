@@ -9,6 +9,7 @@
 //! is dropped. Every change is an engine command, so it is undoable and agent-drivable.
 
 use crate::i18n::tr;
+use crate::own::{Button, Combo, Controls as _, Field, Number};
 use egui::{Align2, Color32, Pos2, Rect, Sense, Stroke, pos2, vec2};
 use pulso_engine::project::{Comp, Layer, Marker};
 use pulso_engine::time::Tick;
@@ -114,7 +115,7 @@ pub fn draft_params(d: &MarkerDraft) -> Value {
 }
 
 fn text_field(ui: &mut egui::Ui, app: &mut PulsoApp, id: &str, v: &mut String, w: f32) {
-    let r = ui.add(egui::TextEdit::singleline(v).desired_width(w));
+    let r = ui.add(Field::line(v).desired_width(w));
     app.auto.add(id, r.rect, id);
 }
 
@@ -130,15 +131,15 @@ pub fn dialog(app: &mut PulsoApp, ctx: &egui::Context, t: &Tokens) {
     super::dialogs::modal(ctx, &title, vec2(520.0, 560.0), t, |ui| {
         egui::Grid::new("marker-grid").num_columns(2).spacing([12.0, 8.0]).show(ui, |ui| {
             ui.label(tr("Time:"));
-            let r = ui.add(crate::widgets::drag_value(egui::DragValue::new(&mut d.time).speed(0.01).range(0.0..=1e6).suffix(" s").max_decimals(3)));
+            let r = ui.add(crate::widgets::drag_value(Number::new(&mut d.time).speed(0.01).range(0.0..=1e6).suffix(" s").max_decimals(3)));
             app.auto.add("dialog.marker.time", r.rect, "Time");
             ui.end_row();
             ui.label(tr("Duration:"));
-            let r = ui.add(crate::widgets::drag_value(egui::DragValue::new(&mut d.duration).speed(0.01).range(0.0..=1e6).suffix(" s").max_decimals(3)));
+            let r = ui.add(crate::widgets::drag_value(Number::new(&mut d.duration).speed(0.01).range(0.0..=1e6).suffix(" s").max_decimals(3)));
             app.auto.add("dialog.marker.duration", r.rect, "Duration");
             ui.end_row();
             ui.label(tr("Comment:"));
-            let r = ui.add(egui::TextEdit::multiline(&mut d.comment).desired_rows(3).desired_width(320.0));
+            let r = ui.add(Field::lines(&mut d.comment, 3).desired_width(320.0));
             crate::widgets::focus_on_open(ui.ctx(), &r, &d.comment);
             app.auto.add("dialog.marker.comment", r.rect, "Comment");
             ui.end_row();
@@ -157,9 +158,9 @@ pub fn dialog(app: &mut PulsoApp, ctx: &egui::Context, t: &Tokens) {
         app.auto.add("dialog.marker.cue", r.rect, "Cue Point");
         ui.add_enabled_ui(d.cue, |ui| {
             ui.horizontal(|ui| {
-                let r = ui.radio_value(&mut d.cue_navigation, false, tr("Event"));
+                let r = ui.mark_value(&mut d.cue_navigation, false, tr("Event"));
                 app.auto.add("dialog.marker.cue.event", r.rect, "Event");
-                let r = ui.radio_value(&mut d.cue_navigation, true, tr("Navigation"));
+                let r = ui.mark_value(&mut d.cue_navigation, true, tr("Navigation"));
                 app.auto.add("dialog.marker.cue.navigation", r.rect, "Navigation");
                 ui.label(tr("Name:"));
                 text_field(ui, app, "dialog.marker.cue.name", &mut d.cue_name, 160.0);
@@ -171,7 +172,7 @@ pub fn dialog(app: &mut PulsoApp, ctx: &egui::Context, t: &Tokens) {
                     text_field(ui, app, &format!("dialog.marker.cue.param.{i}.name"), k, 110.0);
                     ui.label(tr("Value:"));
                     text_field(ui, app, &format!("dialog.marker.cue.param.{i}.value"), v, 110.0);
-                    let r = ui.small_button("−");
+                    let r = ui.small_press("−");
                     app.auto.add(&format!("dialog.marker.cue.param.{i}.remove"), r.rect, "Remove");
                     if r.clicked() {
                         remove = Some(i);
@@ -181,7 +182,7 @@ pub fn dialog(app: &mut PulsoApp, ctx: &egui::Context, t: &Tokens) {
             if let Some(i) = remove {
                 d.cue_params.remove(i);
             }
-            let r = ui.small_button(crate::i18n::tr("+ Parameter"));
+            let r = ui.small_press(crate::i18n::tr("+ Parameter"));
             app.auto.add("dialog.marker.cue.addParam", r.rect, crate::i18n::tr("Add Parameter"));
             if r.clicked() {
                 d.cue_params.push((String::new(), String::new()));
@@ -195,7 +196,7 @@ pub fn dialog(app: &mut PulsoApp, ctx: &egui::Context, t: &Tokens) {
             ui.label(tr("Label:"));
             let labels = pulso_engine::color::Label::ALL;
             let cur = labels.get(d.label).copied().unwrap_or_default();
-            let r = nodalia_ui::ComboBox::from_id_salt("dialog.marker.label").selected_text(app.session.prefs.label_name(cur)).show_ui(ui, |ui| {
+            let r = Combo::new("dialog.marker.label").selected_text(app.session.prefs.label_name(cur)).show_ui(ui, |ui| {
                 for (i, l) in labels.into_iter().enumerate() {
                     if crate::widgets::label_entry(ui, l, &app.session.prefs.label_name(l), d.label == i, &app.tokens).clicked() {
                         d.label = i;
@@ -206,14 +207,14 @@ pub fn dialog(app: &mut PulsoApp, ctx: &egui::Context, t: &Tokens) {
         });
         ui.add_space(14.0);
         ui.horizontal(|ui| {
-            let r = ui.button(tr("Delete"));
+            let r = ui.press(tr("Delete"));
             app.auto.add("dialog.marker.delete", r.rect, "Delete");
             delete = r.clicked();
             ui.with_layout(egui::Layout::right_to_left(egui::Align::Center), |ui| {
-                let r = ui.add(egui::Button::new(egui::RichText::new(tr("   OK   ")).color(app.tokens.on_accent())).fill(app.tokens.accent));
+                let r = ui.add(Button::new(egui::RichText::new(tr("   OK   ")).color(app.tokens.on_accent())).fill(app.tokens.accent));
                 app.auto.add("dialog.marker.ok", r.rect, "OK");
                 ok = r.clicked();
-                let r = ui.button(tr("Cancel"));
+                let r = ui.press(tr("Cancel"));
                 app.auto.add("dialog.marker.cancel", r.rect, "Cancel");
                 cancel = r.clicked();
             });
@@ -352,7 +353,7 @@ fn marker(app: &mut PulsoApp, ui: &mut egui::Ui, p: &egui::Painter, comp: &Comp,
     }
     crate::widgets::context_menu(&resp, |ui| {
         let run = |ui: &mut egui::Ui, label: &str, cmd: &str, params: Value, app: &mut PulsoApp| {
-            if ui.button(label).clicked() {
+            if ui.press(label).clicked() {
                 if cmd == "dialog" {
                     let _ = open_dialog(app, r);
                 } else if let Err(e) = app.session.execute(cmd, params) {

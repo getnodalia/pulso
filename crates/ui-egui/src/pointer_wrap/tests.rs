@@ -1,4 +1,5 @@
 use super::*;
+use crate::own::Number;
 use egui::{Event, Id, Modifiers, PointerButton, pos2, vec2};
 
 struct Scrub {
@@ -44,7 +45,7 @@ impl Scrub {
             if self.standard {
                 ui.put(
                     Rect::from_min_size(pos2(100.0, 100.0), vec2(60.0, 20.0)),
-                    crate::widgets::drag_value(egui::DragValue::new(&mut self.value).speed(1.0).max_decimals(3)),
+                    crate::widgets::drag_value(Number::new(&mut self.value).speed(1.0).max_decimals(3)),
                 );
             } else if self.ordinary {
                 ui.interact(Rect::from_min_size(pos2(100.0, 100.0), vec2(60.0, 20.0)), Id::unique("ordinary"), egui::Sense::drag());

@@ -4,6 +4,7 @@
 //!
 //! Edits go through engine commands (`view.*`, `comp.*`); the viewer calls in from small hooks.
 
+use crate::own::{Area, Controls as _, Number};
 use egui::{Align2, Color32, Pos2, Rect, Sense, Stroke, StrokeKind, pos2, vec2};
 use pulso_engine::commands::viewer_cmds::FastPreviews;
 use pulso_engine::project::{Comp, ItemId, LayerId};
@@ -634,7 +635,7 @@ fn popup(app: &mut PulsoApp, ui: &mut egui::Ui, id: &str, anchor: Rect, items: &
             }
             // The item is the English source: the drawn text is looked up in the catalog, while
             // the automation label stays English for scripts and tests.
-            let r = ui.selectable_label(*on, crate::i18n::tr(label));
+            let r = ui.choice(*on, crate::i18n::tr(label));
             app.auto.add(&format!("viewer.{auto}.{i}"), r.rect, label);
             if r.clicked() {
                 chosen = Some(i);
@@ -775,13 +776,7 @@ pub(crate) fn bottom_bar(app: &mut PulsoApp, ui: &mut egui::Ui, bar: Rect, zoom:
     let bar = Rect::from_min_max(pos2(bar.min.x, transport.max.y), bar.max);
     app.auto.add("viewer.controls", bar, "Viewer controls");
     ui.scope_builder(egui::UiBuilder::new().max_rect(bar), |ui| {
-        let scroll = &mut ui.style_mut().spacing.scroll;
-        scroll.floating = false;
-        scroll.foreground_color = true;
-        scroll.bar_width = 4.0;
-        scroll.bar_inner_margin = 1.0;
-        scroll.bar_outer_margin = 1.0;
-        egui::ScrollArea::horizontal().id_salt("viewer-controls").auto_shrink([false, false]).show(ui, |ui| {
+        Area::horizontal().id_salt("viewer-controls").marked().auto_shrink([false, false]).show(ui, |ui| {
             let row = Rect::from_min_size(ui.max_rect().min, vec2(bar.width(), 28.0));
             let first_control = app.auto.elements.len();
             let width = bottom_bar_contents(app, ui, row, zoom, comp);
@@ -803,11 +798,7 @@ fn exposure_field(app: &mut PulsoApp, ui: &mut egui::Ui, er: Rect, stops: f64) {
     let resp = ui.put(
         er,
         crate::widgets::drag_value(
-            egui::DragValue::new(&mut ev)
-                .speed(0.05)
-                .range(-40.0..=40.0)
-                .fixed_decimals(1)
-                .custom_formatter(|v, _| if v == 0.0 { "0.0".into() } else { format!("{v:+.1}") }),
+            Number::new(&mut ev).speed(0.05).range(-40.0..=40.0).fixed_decimals(1).shows(|v| if v == 0.0 { "0.0".into() } else { format!("{v:+.1}") }),
         ),
     );
     let resp = resp.on_hover_text(crate::i18n::tr("Adjust Exposure (stops)"));

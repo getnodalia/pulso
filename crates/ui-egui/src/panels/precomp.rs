@@ -3,6 +3,7 @@
 //! (the flow of nested comps, click to open) and the Composition Mini-Flowchart popup (Tab).
 
 use crate::i18n::{tr, tr_args};
+use crate::own::{Button, Controls as _, Field};
 use egui::{Align2, Color32, Rect, Sense, Stroke, pos2, vec2};
 use pulso_engine::project::{ItemId, LayerSource, Project};
 use serde_json::json;
@@ -114,13 +115,13 @@ pub fn dialog(app: &mut PulsoApp, ctx: &egui::Context, t: &Tokens) {
     super::dialogs::modal(ctx, "Pre-compose", vec2(520.0, 360.0), t, |ui| {
         ui.horizontal(|ui| {
             ui.label(tr("New composition name:"));
-            let r = ui.add(egui::TextEdit::singleline(&mut d.name).desired_width(260.0));
+            let r = ui.add(Field::line(&mut d.name).desired_width(260.0));
             crate::widgets::focus_on_open(ui.ctx(), &r, &d.name);
             app.auto.add("dialog.precompose.name", r.rect, "New composition name");
         });
         ui.add_space(10.0);
         ui.add_enabled_ui(d.can_leave, |ui| {
-            let r = ui.radio_value(&mut d.leave, true, tr_args("Leave all attributes in \"{}\"", &[&d.layer_name]));
+            let r = ui.mark_value(&mut d.leave, true, tr_args("Leave all attributes in \"{}\"", &[&d.layer_name]));
             app.auto.add("dialog.precompose.leave", r.rect, "Leave all attributes");
             ui.label(
                 egui::RichText::new(crate::i18n::tr_args("Use this option to create a new intermediate composition with only \"{}\" in it. The new composition will become the source to the current layer.", &[&d.layer_name]))
@@ -129,7 +130,7 @@ pub fn dialog(app: &mut PulsoApp, ctx: &egui::Context, t: &Tokens) {
             );
         });
         ui.add_space(6.0);
-        let r = ui.radio_value(&mut d.leave, false, crate::i18n::tr("Move all attributes into the new composition"));
+        let r = ui.mark_value(&mut d.leave, false, crate::i18n::tr("Move all attributes into the new composition"));
         app.auto.add("dialog.precompose.move", r.rect, crate::i18n::tr("Move all attributes"));
         ui.label(
             egui::RichText::new(tr("Use this option to place the currently selected layers together into a new intermediate composition."))
@@ -146,10 +147,10 @@ pub fn dialog(app: &mut PulsoApp, ctx: &egui::Context, t: &Tokens) {
         app.auto.add("dialog.precompose.open", r.rect, "Open New Composition");
         ui.add_space(14.0);
         ui.with_layout(egui::Layout::right_to_left(egui::Align::Center), |ui| {
-            let r = ui.add(egui::Button::new(egui::RichText::new(tr("   OK   ")).color(t.on_accent())).fill(t.accent));
+            let r = ui.add(Button::new(egui::RichText::new(tr("   OK   ")).color(t.on_accent())).fill(t.accent));
             app.auto.add("dialog.precompose.ok", r.rect, "OK");
             ok = r.clicked();
-            let r = ui.button(tr("Cancel"));
+            let r = ui.press(tr("Cancel"));
             app.auto.add("dialog.precompose.cancel", r.rect, "Cancel");
             cancel = r.clicked();
         });

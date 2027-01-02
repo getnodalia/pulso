@@ -134,9 +134,13 @@ fn open_drop_shadow(h: &mut Harness<'_, PulsoApp>, scale: u32) -> u64 {
 /// `id` whole: inside the window, and painted with none of it clipped away.
 fn in_view(h: &Harness<'_, PulsoApp>, id: &str) -> Pos2 {
     let r = rect(h, id);
-    // (A shape it paints: the topmost lying inside it, not the panels behind the dialog.)
-    let clip = h.output().shapes.iter().rev().find(|c| matches!(&c.shape, egui::Shape::Rect(s) if r.expand(1.0).contains_rect(s.rect))).map(|c| c.clip_rect);
-    assert!(h.ctx.content_rect().contains_rect(r) && clip.is_some_and(|c| c.contains_rect(r)), "{id} is cut off: {r:?} in {clip:?}");
+    // What it paints, each part in its own clip rect, together has to reach both its ends. From the
+    // topmost shape down to the dialog behind it, for what other panels paint there says nothing.
+    let behind = |c: &&egui::epaint::ClippedShape| matches!(&c.shape, egui::Shape::Rect(s) if s.fill.is_opaque() && s.rect.contains_rect(r.expand(2.0)));
+    let parts = h.output().shapes.iter().rev().take_while(|c| !behind(c));
+    let parts = parts.filter(|c| matches!(&c.shape, egui::Shape::Rect(s) if r.expand(1.0).contains_rect(s.rect)));
+    let shown = parts.map(|c| c.clip_rect).reduce(Rect::union);
+    assert!(h.ctx.content_rect().contains_rect(r) && shown.is_some_and(|s| s.contains_rect(r)), "{id} is cut off: {r:?} in {shown:?}");
     r.center()
 }
 

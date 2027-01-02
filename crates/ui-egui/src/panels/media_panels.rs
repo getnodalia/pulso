@@ -11,6 +11,7 @@
 //!   progress bar and a cancel button, and the recently finished ones.
 
 use crate::i18n::tr;
+use crate::own::{Controls as _, Field};
 use egui::{Align2, Color32, Rect, Sense, Stroke, pos2, vec2};
 use pulso_engine::media_browser as mb;
 use pulso_engine::project::ItemId;
@@ -224,7 +225,7 @@ pub fn media_browser(app: &mut PulsoApp, ui: &mut egui::Ui, rect: Rect) {
             egui::DragAndDrop::set_payload(&ctx, DragPayload::Files(vec![e.path.clone()]));
         }
         crate::widgets::context_menu(&resp, |ui| {
-            let copy = ui.button(tr("Copy Source Path"));
+            let copy = ui.press(tr("Copy Source Path"));
             app.auto.add(&format!("mediaBrowser.entry.{}.copySourcePath", e.name), copy.rect, "Copy Source Path");
             if copy.clicked() {
                 if let Err(e) = crate::menus::invoke(app, &ctx, "mediaBrowser.copySourcePath", json!({"path": e.path})) {
@@ -232,15 +233,15 @@ pub fn media_browser(app: &mut PulsoApp, ui: &mut egui::Ui, rect: Rect) {
                 }
                 ui.close();
             }
-            if !e.is_dir && ui.button(tr("Import")).clicked() {
+            if !e.is_dir && ui.press(tr("Import")).clicked() {
                 actions.push(("mediaBrowser.import", json!({"paths": [e.path]})));
                 ui.close();
             }
-            if !e.is_dir && ui.button(tr("Import and Add to Composition")).clicked() {
+            if !e.is_dir && ui.press(tr("Import and Add to Composition")).clicked() {
                 actions.push(("mediaBrowser.import", json!({"paths": [e.path], "addToComp": true})));
                 ui.close();
             }
-            if e.is_dir && ui.button(tr("Add to Favorites")).clicked() {
+            if e.is_dir && ui.press(tr("Add to Favorites")).clicked() {
                 actions.push(("mediaBrowser.addFavorite", json!({"path": e.path})));
                 ui.close();
             }
@@ -280,7 +281,7 @@ fn comment_field(ui: &mut egui::Ui, r: Rect, id: &str, text: &str) -> Option<Str
     let key = egui::Id::unique(("meta-comment", id));
     let mut buf: String = ui.data(|d| d.get_temp(key)).unwrap_or_else(|| text.to_string());
     let mut child = ui.new_child(egui::UiBuilder::new().max_rect(r));
-    let resp = child.add(egui::TextEdit::multiline(&mut buf).desired_width(r.width()).desired_rows(2).hint_text(tr("Add a comment")));
+    let resp = child.add(Field::lines(&mut buf, 2).desired_width(r.width()).hint_text(tr("Add a comment")));
     if resp.has_focus() || resp.changed() {
         ui.data_mut(|d| d.insert_temp(key, buf.clone()));
     } else {

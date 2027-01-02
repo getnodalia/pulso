@@ -2,6 +2,7 @@ use super::common::{Actions, PARAM_NAME_X, ROW, effect_active, selected_layer};
 use super::editors::{curves_editor, editor_height, histogram_only, levels_editor, object_matte_editor, roto_editor, warp_editor};
 use super::rows::{FxScope, group_rows, toggle_closed};
 use super::{Align2, Color32, EvalCtx, GroupKind, Icon, Layer, PropGroup, PulsoApp, Rect, Sense, Stroke, Tokens, json, pos2, vec2, widgets};
+use crate::own::{Button, Controls as _, Field};
 
 // ---------------------------------------------------------------------------------------------
 
@@ -29,7 +30,7 @@ fn rename_field(app: &mut PulsoApp, ui: &mut egui::Ui, h: &EffectHdr, mut value:
     let EffectHdr { g, shown, r, tw, reset, rename_id, layer_id } = *h;
     let ctx = ui.ctx().clone();
     let name_rect = Rect::from_min_max(pos2(tw.max.x + 6.0, r.min.y + 2.0), pos2(reset.min.x - 6.0, r.max.y - 2.0));
-    let response = ui.put(name_rect, egui::TextEdit::singleline(&mut value).id(rename_id.with("field")).font(Tokens::semibold(12.0)));
+    let response = ui.put(name_rect, Field::line(&mut value).id(rename_id.with("field")).font(Tokens::semibold(12.0)));
     // Focus the field the frame it first exists: focusing an id not yet on screen leaves
     // the accessibility tree with a focus it doesn't contain.
     if ctx.data_mut(|d| d.remove_temp::<bool>(rename_id.with("start"))).is_some() {
@@ -302,7 +303,7 @@ pub fn show(app: &mut PulsoApp, ui: &mut egui::Ui, rect: Rect) {
             let lid = layer.id.0;
             let mut picked_label: Option<usize> = None;
             let mut item = |ui: &mut egui::Ui, label: &str, enabled: bool, cmd: &str, params: serde_json::Value| {
-                if ui.add_enabled(enabled, egui::Button::new(crate::i18n::context_item(cmd, &params, label))).clicked() {
+                if ui.add_enabled(enabled, Button::new(crate::i18n::context_item(cmd, &params, label))).clicked() {
                     actions.push((cmd.into(), params));
                     ui.close();
                 }
@@ -310,13 +311,13 @@ pub fn show(app: &mut PulsoApp, ui: &mut egui::Ui, rect: Rect) {
             item(ui, "Copy", true, "effect.copy", json!({"layer": lid, "effect": g.uid}));
             item(ui, "Paste", has_clip, "effect.paste", json!({"layers": [lid]}));
             item(ui, "Duplicate", true, "effect.duplicate", json!({"layer": lid, "effect": g.uid}));
-            if ui.button(crate::i18n::tr("Rename")).clicked() {
+            if ui.press(crate::i18n::tr("Rename")).clicked() {
                 ctx.data_mut(|d| d.insert_temp(rename_id, shown.clone()));
                 ctx.data_mut(|d| d.insert_temp(rename_id.with("start"), true));
                 ui.close();
             }
             ui.separator();
-            ui.menu_button(crate::i18n::tr("Label"), |ui| {
+            ui.menu(crate::i18n::tr("Label"), |ui| {
                 let cur = g.label.unwrap_or(pulso_engine::color::Label::None);
                 for (i, l) in pulso_engine::color::Label::ALL.into_iter().enumerate() {
                     if widgets::label_entry(ui, l, &app.session.prefs.label_name(l), l == cur, &t).clicked() {

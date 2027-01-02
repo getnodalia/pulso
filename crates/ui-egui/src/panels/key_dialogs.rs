@@ -2,6 +2,7 @@
 //! pre-filled from the engine (`keys.info`, the layer) and commits through one engine command.
 
 use crate::i18n::tr;
+use crate::own::{Button, Combo, Controls as _, Number};
 use egui::vec2;
 use serde_json::{Value, json};
 
@@ -115,10 +116,10 @@ fn buttons(ui: &mut egui::Ui, app: &mut PulsoApp, t: &Tokens, prefix: &str) -> (
     let (mut ok, mut cancel) = (false, false);
     ui.add_space(14.0);
     ui.with_layout(egui::Layout::right_to_left(egui::Align::Center), |ui| {
-        let r = ui.add(egui::Button::new(egui::RichText::new(tr("   OK   ")).color(t.on_accent())).fill(t.accent));
+        let r = ui.add(Button::new(egui::RichText::new(tr("   OK   ")).color(t.on_accent())).fill(t.accent));
         app.auto.add(&format!("{prefix}.ok"), r.rect, "OK");
         ok = r.clicked();
-        let r = ui.button(tr("Cancel"));
+        let r = ui.press(tr("Cancel"));
         app.auto.add(&format!("{prefix}.cancel"), r.rect, "Cancel");
         cancel = r.clicked();
     });
@@ -133,8 +134,7 @@ struct DragSpec<'a> {
 }
 
 fn drag(ui: &mut egui::Ui, app: &mut PulsoApp, id: &str, v: &mut f64, spec: DragSpec, enabled: bool) {
-    let r =
-        ui.add_enabled(enabled, crate::widgets::drag_value(egui::DragValue::new(v).speed(spec.speed).range(spec.range).max_decimals(2).suffix(spec.suffix)));
+    let r = ui.add_enabled(enabled, crate::widgets::drag_value(Number::new(v).speed(spec.speed).range(spec.range).max_decimals(2).suffix(spec.suffix)));
     app.auto.add(id, r.rect, id);
 }
 
@@ -199,9 +199,9 @@ pub fn velocity(app: &mut PulsoApp, ctx: &egui::Context, t: &Tokens) {
 fn combo(ui: &mut egui::Ui, app: &mut PulsoApp, id: &str, sel: &mut usize, opts: &[&str], enabled: bool) {
     ui.add_enabled_ui(enabled, |ui| {
         // The options are the English source strings; the automation id and label stay English.
-        let r = nodalia_ui::ComboBox::from_id_salt(id).width(200.0).selected_text(tr(opts[*sel])).show_ui(ui, |ui| {
+        let r = Combo::new(id).width(200.0).selected_text(tr(opts[*sel])).show_ui(ui, |ui| {
             for (i, o) in opts.iter().enumerate() {
-                ui.selectable_value(sel, i, tr(o));
+                ui.choose(sel, i, tr(o));
             }
         });
         app.auto.add(id, r.response.rect, id);
@@ -293,7 +293,7 @@ pub fn time_stretch(app: &mut PulsoApp, ctx: &egui::Context, t: &Tokens) {
         ui.add_space(10.0);
         ui.label(egui::RichText::new(tr("Hold In Place")).font(Tokens::medium(12.5)));
         for (i, l) in ["Layer In-point", "Current Frame", "Layer Out-point"].into_iter().enumerate() {
-            let r = ui.radio_value(&mut d.hold, i, tr(l));
+            let r = ui.mark_value(&mut d.hold, i, tr(l));
             app.auto.add(&format!("dialog.timeStretch.hold.{i}"), r.rect, l);
         }
         (ok, cancel) = buttons(ui, app, t, "dialog.timeStretch");
