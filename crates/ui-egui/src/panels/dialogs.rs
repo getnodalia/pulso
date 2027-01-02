@@ -225,7 +225,9 @@ impl Default for Placement {
 /// [`modal`] at `place`: a dialog that edits what is behind it keeps the canvas in view.
 pub(crate) fn modal_placed(ctx: &egui::Context, title: &str, size: egui::Vec2, t: &Tokens, place: Placement, body: impl FnOnce(&mut egui::Ui)) {
     modal_fit_placed(ctx, title, size, t, place, |ui, height| {
-        Area::both().max_height(height).auto_shrink([false, false]).show(ui, body);
+        // Leave the same safety margin for the preview and the scroll bars on short displays.
+        let view = height.min((modal_space(ctx).y - 84.0).max(40.0));
+        Area::both().max_height(view).min_scrolled_height(view).auto_shrink([false, false]).show(ui, body);
     });
 }
 
