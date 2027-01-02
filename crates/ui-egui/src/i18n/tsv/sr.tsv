@@ -681,7 +681,6 @@ Color:	Боја:
 Colour map	Мапа боја
 Columns	Колоне
 Comment:	Коментар:
-Community	Заједница
 Composition Name:	Назив композиције:
 Composition Settings ▸ 3D Renderer	Подешавања композиције ▸ 3D рендерер
 Composition Settings…	Подешавања композиције…
@@ -815,7 +814,6 @@ Method Used: {}    Average Error: {} pixels	Коришћен метод: {}    �
 Models folder: {}	Фасцикла модела: {}
 Modifiers:	Модификатори:
 More	Више
-More Nodalia apps	Још Nodalia апликација
 More tutorials	Још упутстава
 Motion Blur: {}	Замућење кретања: {}
 Motion Sketch: drag to record	Скица кретања: превуци за снимање
@@ -895,7 +893,6 @@ Proxy Use: {}	Коришћење прокси-ја: {}
 Push All to Comp	Пребаци све у композицију
 Radius	Полупречник
 Rate Control: {}	Контрола протока: {}
-Recent	Недавно
 Recording	Снимање
 Remove	Уклони
 Rename	Преименуј
@@ -1004,7 +1001,6 @@ Property: {}	Својство: {}
 Variable Font Axes: {}	Осе променљивог фонта: {}
 Video Codec: {}	Видео кодек: {}
 View:	Приказ:
-Welcome to Pulso	Добро дошли у Pulso
 Width:	Ширина:
 You can undo this.	Ово можеш да поништиш.
 You can't undo this.	Ово не можеш да поништиш.
@@ -1058,31 +1054,13 @@ RGB Straight	RGB без предмножења
 Tone map	Мапирање тонова
 Use In-Window Menu Bar on macOS	Користи траку менија у прозору на macOS-у
 sRGB IEC61966-2.1 (default)	sRGB IEC61966-2.1 (подразумевано)
-Open Project…	Отвори пројекат…
 Pulso home page	Почетна страница Pulso
-Motion graphics and visual effects · version {}	Графика у покрету и визуелни ефекти · верзија {}
 New Composition	Нова композиција
 Import Footage…	Увези материјал…
 Filter recent files	Филтрирај недавне датотеке
-NAME	НАЗИВ
-OPENED	ОТВОРЕНО
-SIZE	ВЕЛИЧИНА
-KIND	ВРСТА
 Your recent files will show here	Твоје недавне датотеке ће се приказивати овде
-Create a new project, or open the demo project to look around.	Направи нови пројекат или отвори демо пројекат да разгледаш.
-No recent files match the filter	Ниједна недавна датотека не одговара филтеру
-Try another name or folder.	Пробај други назив или фасциклу.
-Just now	Управо сада
-Yesterday	Јуче
-{} minute ago	Пре {} минут
 {} minutes ago	Пре {} минута
-{} hour ago	Пре {} сат
 {} hours ago	Пре {} сата
-{} day ago	Пре {} дан
-{} days ago	Пре {} дана
-Pulso project	Pulso пројекат
-After Effects project	After Effects пројекат
-Lottie animation	Lottie анимација
 General	Опште
 Assistant	Асистент
 Language	Језик
@@ -1167,6 +1145,7 @@ Dashed Lines	Испрекидане линије
 Dots	Тачке
 Horizontal	Хоризонтално
 Vertical	Вертикално
+Square	Квадрат
 Safe Margins	Безбедне маргине
 Action-safe	Безбедна зона радње
 Title-safe	Безбедна зона наслова

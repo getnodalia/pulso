@@ -681,7 +681,6 @@ Color:	색상:
 Colour map	색상 맵
 Columns	열
 Comment:	주석:
-Community	커뮤니티
 Composition Name:	컴포지션 이름:
 Composition Settings ▸ 3D Renderer	컴포지션 설정 ▸ 3D 렌더러
 Composition Settings…	컴포지션 설정…
@@ -815,7 +814,6 @@ Method Used: {}    Average Error: {} pixels	사용된 방법: {}    평균 오�
 Models folder: {}	모델 폴더: {}
 Modifiers:	수정자:
 More	더 보기
-More Nodalia apps	더 많은 Nodalia 앱
 More tutorials	더 많은 튜토리얼
 Motion Blur: {}	모션 블러: {}
 Motion Sketch: drag to record	모션 스케치: 드래그하여 기록
@@ -895,7 +893,6 @@ Proxy Use: {}	프록시 사용: {}
 Push All to Comp	모두 컴포지션으로 밀어 넣기
 Radius	반경
 Rate Control: {}	비율 제어: {}
-Recent	최근
 Recording	녹화 중
 Remove	제거
 Rename	이름 바꾸기
@@ -1004,7 +1001,6 @@ Property: {}	속성: {}
 Variable Font Axes: {}	가변 글꼴 축: {}
 Video Codec: {}	비디오 코덱: {}
 View:	보기:
-Welcome to Pulso	Pulso에 오신 것을 환영합니다
 Width:	너비:
 You can undo this.	되돌릴 수 있습니다.
 You can't undo this.	이 작업은 되돌릴 수 없습니다.
@@ -1058,31 +1054,13 @@ RGB Straight	RGB 스트레이트
 Tone map	톤 맵
 Use In-Window Menu Bar on macOS	macOS에서 창 내 메뉴 막대 사용
 sRGB IEC61966-2.1 (default)	sRGB IEC61966-2.1 (기본값)
-Open Project…	프로젝트 열기…
 Pulso home page	Pulso 홈페이지
-Motion graphics and visual effects · version {}	모션 그래픽 및 시각 효과 · 버전 {}
 New Composition	새 컴포지션
 Import Footage…	푸티지 가져오기…
 Filter recent files	최근 파일 필터링
-NAME	이름
-OPENED	연 날짜
-SIZE	크기
-KIND	종류
 Your recent files will show here	최근 파일이 여기에 표시됩니다
-Create a new project, or open the demo project to look around.	새 프로젝트를 만들거나 데모 프로젝트를 열어 둘러보세요.
-No recent files match the filter	필터와 일치하는 최근 파일 없음
-Try another name or folder.	다른 이름이나 폴더로 시도해 보세요.
-Just now	방금 전
-Yesterday	어제
-{} minute ago	{}분 전
 {} minutes ago	{}분 전
-{} hour ago	{}시간 전
 {} hours ago	{}시간 전
-{} day ago	{}일 전
-{} days ago	{}일 전
-Pulso project	Pulso 프로젝트
-After Effects project	After Effects 프로젝트
-Lottie animation	Lottie 애니메이션
 General	일반
 Assistant	어시스턴트
 Language	언어
@@ -1167,6 +1145,7 @@ Dashed Lines	점선
 Dots	점
 Horizontal	가로
 Vertical	세로
+Square	정사각형
 Safe Margins	안전 여백
 Action-safe	액션 안전 영역
 Title-safe	타이틀 안전 영역

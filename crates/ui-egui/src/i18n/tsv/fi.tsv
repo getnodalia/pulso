@@ -681,7 +681,6 @@ Color:	Väri:
 Colour map	Värikartta
 Columns	Sarakkeet
 Comment:	Kommentti:
-Community	Yhteisö
 Composition Name:	Komposition nimi:
 Composition Settings ▸ 3D Renderer	Komposition asetukset ▸ 3D-renderöintimoottori
 Composition Settings…	Komposition asetukset…
@@ -815,7 +814,6 @@ Method Used: {}    Average Error: {} pixels	Käytetty menetelmä: {}    Keskimä
 Models folder: {}	Mallikansio: {}
 Modifiers:	Muokkaimet:
 More	Lisää
-More Nodalia apps	Lisää Nodalia-sovelluksia
 More tutorials	Lisää opetusohjelmia
 Motion Blur: {}	Liikesumennus: {}
 Motion Sketch: drag to record	Liikeluonnos: vedä tallentaaksesi
@@ -895,7 +893,6 @@ Proxy Use: {}	Proxyn käyttö: {}
 Push All to Comp	Siirrä kaikki kompositioon
 Radius	Säde
 Rate Control: {}	Nopeudensäätö: {}
-Recent	Viimeisimmät
 Recording	Tallennus
 Remove	Poista
 Rename	Nimeä uudelleen
@@ -1004,7 +1001,6 @@ Property: {}	Ominaisuus: {}
 Variable Font Axes: {}	Muuttuvan fontin akselit: {}
 Video Codec: {}	Videokoodekki: {}
 View:	Näkymä:
-Welcome to Pulso	Tervetuloa Pulsoon
 Width:	Leveys:
 You can undo this.	Tämän voi kumota.
 You can't undo this.	Tätä ei voi kumota.
@@ -1058,31 +1054,13 @@ RGB Straight	RGB suorana
 Tone map	Sävykartoitus
 Use In-Window Menu Bar on macOS	Käytä ikkunan sisäistä valikkopalkkia macOS:ssä
 sRGB IEC61966-2.1 (default)	sRGB IEC61966-2.1 (oletus)
-Open Project…	Avaa projekti…
 Pulso home page	Pulson kotisivu
-Motion graphics and visual effects · version {}	Liikegrafiikka ja visuaaliset tehosteet · versio {}
 New Composition	Uusi kompositio
 Import Footage…	Tuo materiaalia…
 Filter recent files	Suodata viimeisimmät tiedostot
-NAME	NIMI
-OPENED	AVATTU
-SIZE	KOKO
-KIND	TYYPPI
 Your recent files will show here	Viimeisimmät tiedostosi näkyvät tässä
-Create a new project, or open the demo project to look around.	Luo uusi projekti tai avaa esittelyprojekti tutustuaksesi sovellukseen.
-No recent files match the filter	Mikään viimeisimmistä tiedostoista ei vastaa suodatinta
-Try another name or folder.	Kokeile toista nimeä tai kansiota.
-Just now	Juuri äsken
-Yesterday	Eilen
-{} minute ago	{} minuutti sitten
 {} minutes ago	{} minuuttia sitten
-{} hour ago	{} tunti sitten
 {} hours ago	{} tuntia sitten
-{} day ago	{} päivä sitten
-{} days ago	{} päivää sitten
-Pulso project	Pulso-projekti
-After Effects project	After Effects -projekti
-Lottie animation	Lottie-animaatio
 General	Yleiset
 Assistant	Avustaja
 Language	Kieli
@@ -1167,6 +1145,7 @@ Dashed Lines	Katkoviivat
 Dots	Pisteet
 Horizontal	Vaakasuora
 Vertical	Pystysuora
+Square	Neliö
 Safe Margins	Turvamarginaalit
 Action-safe	Toiminnon turva-alue
 Title-safe	Otsikon turva-alue

@@ -681,7 +681,6 @@ Color:	Renk:
 Colour map	Renk haritası
 Columns	Sütunlar
 Comment:	Yorum:
-Community	Topluluk
 Composition Name:	Kompozisyon adı:
 Composition Settings ▸ 3D Renderer	Kompozisyon ayarları ▸ 3B işleyici
 Composition Settings…	Kompozisyon ayarları…
@@ -815,7 +814,6 @@ Method Used: {}    Average Error: {} pixels	Kullanılan yöntem: {}    Ortalama 
 Models folder: {}	Modeller klasörü: {}
 Modifiers:	Değiştiriciler:
 More	Daha fazla
-More Nodalia apps	Daha fazla Nodalia uygulaması
 More tutorials	Daha fazla eğitim
 Motion Blur: {}	Hareket bulanıklığı: {}
 Motion Sketch: drag to record	Hareket taslağı: kaydetmek için sürükle
@@ -895,7 +893,6 @@ Proxy Use: {}	Vekil kullanımı: {}
 Push All to Comp	Tümünü kompozisyona gönder
 Radius	Yarıçap
 Rate Control: {}	Hız denetimi: {}
-Recent	Son kullanılan
 Recording	Kaydediliyor
 Remove	Kaldır
 Rename	Yeniden adlandır
@@ -1004,7 +1001,6 @@ Property: {}	Özellik: {}
 Variable Font Axes: {}	Değişken yazı tipi eksenleri: {}
 Video Codec: {}	Video kodeki: {}
 View:	Görünüm:
-Welcome to Pulso	Pulso'ya hoş geldin
 Width:	Genişlik:
 You can undo this.	Bunu geri alabilirsin.
 You can't undo this.	Bunu geri alamazsın.
@@ -1058,31 +1054,13 @@ RGB Straight	RGB düz
 Tone map	Ton eşleme
 Use In-Window Menu Bar on macOS	macOS'ta pencere içi menü çubuğunu kullan
 sRGB IEC61966-2.1 (default)	sRGB IEC61966-2.1 (varsayılan)
-Open Project…	Proje aç…
 Pulso home page	Pulso ana sayfası
-Motion graphics and visual effects · version {}	Hareketli grafikler ve görsel efektler · sürüm {}
 New Composition	Yeni kompozisyon
 Import Footage…	Medya içe aktar…
 Filter recent files	Son dosyaları filtrele
-NAME	AD
-OPENED	AÇILMA
-SIZE	BOYUT
-KIND	TÜR
 Your recent files will show here	Son dosyaların burada görünecek
-Create a new project, or open the demo project to look around.	Yeni bir proje oluştur veya göz atmak için demo projesini aç.
-No recent files match the filter	Filtreyle eşleşen son dosya yok
-Try another name or folder.	Başka bir ad veya klasör dene.
-Just now	Az önce
-Yesterday	Dün
-{} minute ago	{} dakika önce
 {} minutes ago	{} dakika önce
-{} hour ago	{} saat önce
 {} hours ago	{} saat önce
-{} day ago	{} gün önce
-{} days ago	{} gün önce
-Pulso project	Pulso projesi
-After Effects project	After Effects projesi
-Lottie animation	Lottie animasyonu
 General	Genel
 Assistant	Yardımcı
 Language	Dil
@@ -1167,6 +1145,7 @@ Dashed Lines	Kesikli çizgiler
 Dots	Noktalar
 Horizontal	Yatay
 Vertical	Dikey
+Square	Kare
 Safe Margins	Güvenli kenar boşlukları
 Action-safe	Eylem güvenli alanı
 Title-safe	Başlık güvenli alanı

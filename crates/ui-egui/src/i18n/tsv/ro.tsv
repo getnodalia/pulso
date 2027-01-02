@@ -681,7 +681,6 @@ Color:	Culoare:
 Colour map	Hartă de culori
 Columns	Coloane
 Comment:	Comentariu:
-Community	Comunitate
 Composition Name:	Numele compoziției:
 Composition Settings ▸ 3D Renderer	Setările compoziției ▸ Motor de randare 3D
 Composition Settings…	Setările compoziției…
@@ -815,7 +814,6 @@ Method Used: {}    Average Error: {} pixels	Metodă folosită: {}    Eroare medi
 Models folder: {}	Dosar cu modele: {}
 Modifiers:	Modificatori:
 More	Mai mult
-More Nodalia apps	Mai multe aplicații Nodalia
 More tutorials	Mai multe tutoriale
 Motion Blur: {}	Estompare de mișcare: {}
 Motion Sketch: drag to record	Schiță de mișcare: trage pentru a înregistra
@@ -895,7 +893,6 @@ Proxy Use: {}	Utilizare proxy: {}
 Push All to Comp	Trimite tot în compoziție
 Radius	Rază
 Rate Control: {}	Control al ratei: {}
-Recent	Recente
 Recording	Înregistrare
 Remove	Elimină
 Rename	Redenumește
@@ -1004,7 +1001,6 @@ Property: {}	Proprietate: {}
 Variable Font Axes: {}	Axe ale fontului variabil: {}
 Video Codec: {}	Codec video: {}
 View:	Vizualizare:
-Welcome to Pulso	Bun venit în Pulso
 Width:	Lățime:
 You can undo this.	Poți anula asta.
 You can't undo this.	Nu poți anula această acțiune.
@@ -1058,31 +1054,13 @@ RGB Straight	RGB nepremultiplicat
 Tone map	Hartă de tonuri
 Use In-Window Menu Bar on macOS	Folosește bara de meniu din fereastră pe macOS
 sRGB IEC61966-2.1 (default)	sRGB IEC61966-2.1 (implicit)
-Open Project…	Deschide proiectul…
 Pulso home page	Pagina principală Pulso
-Motion graphics and visual effects · version {}	Grafică în mișcare și efecte vizuale · versiunea {}
 New Composition	Compoziție nouă
 Import Footage…	Importă material…
 Filter recent files	Filtrează fișierele recente
-NAME	NUME
-OPENED	DESCHIS
-SIZE	DIMENSIUNE
-KIND	TIP
 Your recent files will show here	Fișierele tale recente vor apărea aici
-Create a new project, or open the demo project to look around.	Creează un proiect nou sau deschide proiectul demonstrativ pentru a explora.
-No recent files match the filter	Niciun fișier recent nu corespunde filtrului
-Try another name or folder.	Încearcă alt nume sau alt dosar.
-Just now	Chiar acum
-Yesterday	Ieri
-{} minute ago	Acum {} minut
 {} minutes ago	Acum {} minute
-{} hour ago	Acum {} oră
 {} hours ago	Acum {} ore
-{} day ago	Acum {} zi
-{} days ago	Acum {} zile
-Pulso project	Proiect Pulso
-After Effects project	Proiect After Effects
-Lottie animation	Animație Lottie
 General	General
 Assistant	Asistent
 Language	Limbă
@@ -1167,6 +1145,7 @@ Dashed Lines	Linii punctate
 Dots	Puncte
 Horizontal	Orizontal
 Vertical	Vertical
+Square	Pătrat
 Safe Margins	Margini sigure
 Action-safe	Zonă sigură pentru acțiune
 Title-safe	Zonă sigură pentru titluri

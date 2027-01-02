@@ -7,6 +7,8 @@ use crate::PulsoApp;
 
 #[cfg(not(target_arch = "wasm32"))]
 use nodalia_update::egui::{Action, Updater};
+#[cfg(target_arch = "wasm32")]
+use nodui_controls::Controls;
 
 pub(crate) struct Runtime {
     #[cfg(not(target_arch = "wasm32"))]
